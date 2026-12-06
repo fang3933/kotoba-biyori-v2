@@ -45,6 +45,7 @@ progress{width:100%;accent-color:var(--green)}
 .muted{color:#68716a;font-size:14px}
 .label{font-size:12px;letter-spacing:2px}
 .rule{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.pager{display:flex;gap:8px;margin:24px 0}.pager button{flex:1}.pager button:disabled{opacity:.4}.fill{width:100%;font:inherit;padding:14px;background:white;border:1px solid var(--line);margin:8px 0}.result{padding:12px;background:#fff;margin:12px 0}button:active{transform:scale(.97)}
 </style>
 </head>
 <body>
@@ -315,7 +316,7 @@ if(n>=0){
 s.test[n]=i;
 testFeedback=n;
 }
-answer=i;save();render();
+answer=i;save();tone(i===lessons[k].answer?'good':'bad');render();
 }
 function nextTest(){
 testFeedback=null;answer=null;render();
@@ -326,15 +327,28 @@ return '<p class="'+(i===q.answer?'good':'bad')+'">'+
 '</p><div class="grammar">'+esc(q.before)+'<p>'+esc(q.after)+'</p></div>';
 }
 
+let audio;
+function tone(kind="tap"){
+if(s.mute)return;
+try{audio??=new (window.AudioContext||window.webkitAudioContext)();audio.resume();let notes=kind==="good"?[660,880,1100]:kind==="bad"?[330,260]:[740];notes.forEach((hz,i)=>{let o=audio.createOscillator(),g=audio.createGain(),t=audio.currentTime+i*.085;o.type="sine";o.frequency.value=hz;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.065,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+.12);o.connect(g);g.connect(audio.destination);o.start(t);o.stop(t+.13)})}catch(e){}
+}
+document.addEventListener("click",e=>{if(e.target.closest("button,.flash")&&!e.target.closest("[data-grade]"))tone()},true);
+function toggleSound(){s.mute=!s.mute;save();render()}
+function norm(t){return plain(String(t||"")).normalize("NFKC").replace(/[\s。、！？,.!?]/g,"")}
+function fillGrade(n){let q=n>=0?lessons[n]:unit(),v=document.getElementById("fillAnswer").value;if(!v.trim())return;let i=q.options.findIndex(x=>norm(x)===norm(v));grade(i,n)}
+function businessCheck(){let b=business[(day-1)%business.length],v=s.notes["b"+day]||"";let el=document.getElementById("businessResult");if(!v.trim()){el.textContent="請先輸入答案";return}let match=norm(v)===norm(b[1]);el.textContent=match?"✓ 與參考答案一致！":"與參考答案不同；自由作答有多種正確表達，請對照下方句型，這不是文法判錯。";tone(match?"good":"tap");document.getElementById("businessModel").innerHTML=ruby(b[1])}
+function finishNext(){s.done[day]=true;save();if(day<90)chooseDay(day+1);else render()}
+function pager(){return '<div class="pager"><button '+(day===1?'disabled':'')+' onclick="chooseDay(day-1)">← 上一課</button><button '+(day===90?'disabled':'')+' onclick="chooseDay(day+1)">下一課 →</button></div>'}
 function render(){
 document.body.classList.toggle("hide-ruby",!!s.hideRuby);
 let u=unit(),w=u.words[idx%u.words.length],b=business[(day-1)%business.length];
 let count=Object.keys(s.done).filter(k=>s.done[k]).length;
 let h=`<header>
-<div class="row"><small>KOTOBA BIYORI</small><small>VOL.03.1 · 2026.12.06</small></div>
+<div class="row"><small>KOTOBA BIYORI</small><small>VOL.04 · 2026.12.06</small></div>
 <h1>${ruby("ことば[日和|びより]。")}</h1>
 <p>${ruby("[言葉|ことば]のある[暮|く]らし。")}</p>
 <button onclick="toggleRuby()">${s.hideRuby?"顯示振假名":"隱藏振假名"}</button>
+<button onclick="toggleSound()">${s.mute?"♪ 開啟音效":"♪ 關閉音效"}</button>
 <p class="muted">學習進度 ${count} / 90</p>
 <progress max="90" value="${count}"></progress>
 </header>`;
@@ -389,6 +403,7 @@ ${Array.from({length:90},(_,i)=>'<option value="'+(i+1)+'" '+(day===i+1?'selecte
 <button onclick="go('quiz')">文法測驗</button>
 <button onclick="go('word')">單字翻卡</button>
 <button class="primary" onclick="s.done[day]=true;save();render()">${s.done[day]?"✓ 已完成":"完成課程"}</button></p>
+${pager()}<button class="primary" style="width:100%" onclick="finishNext()">${day===90?"完成最後一課":"完成並前往下一課 →"}</button>
 </article>`;
 }
 
@@ -422,9 +437,10 @@ return '<p>'+k+'：'+score+' / '+total+'</p><progress max="'+total+'" value="'+s
 let q=tab==="test"?lessons[n]:u;
 h+=`<article><small>${tab==="test"?"QUESTION "+(n+1)+"/"+lessons.length:"GRAMMAR TEST"} / ${q.level}</small>
 <h2>${ruby(q.question)}</h2>
-${q.options.map((v,i)=>'<button class="choice" '+(answer!==null?'disabled':'')+' onclick="grade('+i+','+n+')">'+ruby(v)+'</button>').join("")}
+${tab==="quiz"&&answer===null?`<input class="fill" id="fillAnswer" placeholder="輸入日文填空答案" autocomplete="off"><button data-grade onclick="fillGrade(-1)">送出答案</button><p class="muted">也可選擇下方選項作答</p>`:""}
+${q.options.map((v,i)=>'<button class="choice" data-grade '+(answer!==null?'disabled':'')+' onclick="grade('+i+','+n+')">'+ruby(v)+'</button>').join("")}
 ${answer!==null?feedback(q,answer):""}
-${answer!==null?(tab==="test"?'<button class="primary" onclick="nextTest()">下一題 →</button>':'<button onclick="answer=null;render()">重新作答</button>'):""}
+${answer!==null?(tab==="test"?'<button class="primary" onclick="nextTest()">下一題 →</button>':'<button onclick="answer=null;render()">重新作答</button><button class="primary" onclick="finishNext()">完成並前往下一課 →</button>'):""}
 </article>`;
 }}
 
@@ -433,9 +449,9 @@ h+=`<article><small>BUSINESS JAPANESE</small>
 <h2>${ruby("[実践会話|じっせんかいわ]")}</h2>
 <p>${b[0]}</p>
 <textarea placeholder="請用日文回答" oninput="s.notes['b'+day]=this.value;save()">${esc(s.notes["b"+day])}</textarea>
-<p><button onclick="show=!show;render()">${show?"隱藏答案":"參考答案"}</button></p>
+<p><button data-grade onclick="businessCheck()">檢查答案</button> <button onclick="show=!show;render()">${show?"隱藏答案":"參考答案"}</button></p><div id="businessResult" role="status"></div><div id="businessModel" class="result"></div>
 ${show?'<div class="example">'+ruby(b[1])+'<p><button onclick="speak(business[(day-1)%business.length][1])">朗讀</button></p></div>':""}
-</article>`;
+${pager()}</article>`;
 }
 
 if(tab==="review"){
