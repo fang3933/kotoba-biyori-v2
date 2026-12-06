@@ -331,7 +331,7 @@ document.body.classList.toggle("hide-ruby",!!s.hideRuby);
 let u=unit(),w=u.words[idx%u.words.length],b=business[(day-1)%business.length];
 let count=Object.keys(s.done).filter(k=>s.done[k]).length;
 let h=`<header>
-<div class="row"><small>KOTOBA BIYORI</small><small>VOL.03 · 2026.12.06</small></div>
+<div class="row"><small>KOTOBA BIYORI</small><small>VOL.03.1 · 2026.12.06</small></div>
 <h1>${ruby("ことば[日和|びより]。")}</h1>
 <p>${ruby("[言葉|ことば]のある[暮|く]らし。")}</p>
 <button onclick="toggleRuby()">${s.hideRuby?"顯示振假名":"隱藏振假名"}</button>
@@ -442,7 +442,7 @@ if(tab==="review"){
 h+=`<article><small>REVIEW NOTES</small>
 <h2>${ruby("[復習|ふくしゅう]ノート")}</h2>
 ${Object.keys(s.wrong).filter(k=>s.wrong[k]&&lessons[k]).length?
-Object.keys(s.wrong).filter(k=>s.wrong[k]&&lessons[k]).map(k=>'<div class="rule"><small>'+lessons[k].level+'</small><h3>'+ruby(lessons[k].title)+'</h3><p>'+ruby(lessons[k].question)+'</p><button onclick="chooseDay('+ (Number(k)+1)+');go(\\'quiz\\')">重新挑戰</button></div>'.replaceAll("\\'","'")).join(""):"目前沒有錯題"}
+Object.keys(s.wrong).filter(k=>s.wrong[k]&&lessons[k]).map(k=>'<div class="rule"><small>'+lessons[k].level+'</small><h3>'+ruby(lessons[k].title)+'</h3><p>'+ruby(lessons[k].question)+'</p><button onclick="chooseDay('+ (Number(k)+1)+');go(\'quiz\')">重新挑戰</button></div>'.replaceAll("\'","'")).join(""):"目前沒有錯題"}
 </article>`;
 }
 
@@ -459,7 +459,7 @@ ${Array.from({length:90},(_,i)=>'<button class="'+(s.done[i+1]?'active':'')+'" o
 document.getElementById("app").innerHTML=h;
 document.getElementById("nav").innerHTML=[
 ["home","首頁"],["lesson","教材"],["word","單字"],["business","商務"],["review","錯題"],["calendar","目錄"]
-].map(([k,t])=>'<button class="'+(tab===k?'active':'')+'" onclick="go(\\''+k+'\\')">'+t+'</button>'.replaceAll("\\'","'")).join("");
+].map(([k,t])=>'<button class="'+(tab===k?'active':'')+'" onclick="go(\''+k+'\')">'+t+'</button>'.replaceAll("\'","'")).join("");
 }
 render();
 </script>
