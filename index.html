@@ -1,0 +1,659 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>ことば日和。｜日本語学習室</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f5f3ec;--ink:#242824;--green:#103c43;--line:#a7ada5}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+main{max-width:740px;margin:auto;padding:22px 18px 110px}
+header{border-top:1px solid;border-bottom:1px solid;padding:16px 0}
+h1{font-size:40px;font-weight:500;margin:22px 0}
+h2{font-size:26px;font-weight:500;line-height:1.7}
+h3{font-size:19px;font-weight:500}
+p{line-height:1.9}
+small{letter-spacing:1.5px}
+ruby{ruby-align:center}
+rt{font-size:.55em;font-weight:400}
+body.hide-ruby rt{visibility:hidden}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.cover{display:grid;grid-template-columns:3fr 1fr;margin-top:20px}
+.cover img{width:100%;height:260px;object-fit:cover}
+.vertical{writing-mode:vertical-rl;margin:auto;font-size:23px;letter-spacing:4px}
+.feature{background:var(--green);color:white;padding:26px;margin:18px 0}
+article{padding:24px 0;border-bottom:1px solid var(--line)}
+button,select,textarea{font:inherit;padding:12px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:0}
+button{cursor:pointer}
+.primary,.active{background:var(--green);color:white}
+.feature button{color:white}
+.choice{display:block;width:100%;margin:10px 0;text-align:left;line-height:2}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--paper);border-top:1px solid var(--green);display:flex;justify-content:center;padding:8px 0 calc(10px + env(safe-area-inset-bottom))}
+nav button{border:0;font-size:12px;padding:12px 8px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.days button{padding:12px 0}
+textarea{width:100%;min-height:120px}
+.flash{background:#fff;text-align:center;padding:50px 15px;font-size:30px;cursor:pointer}
+progress{width:100%;accent-color:var(--green)}
+.good{color:#26734d}
+.bad{color:#a43b32}
+.grammar{border-left:3px solid var(--green);background:#e7ebe4;padding:16px;margin:20px 0}
+.example{background:#fff;padding:18px;margin:16px 0;line-height:2}
+.muted{color:#68716a;font-size:14px}
+.label{font-size:12px;letter-spacing:2px}
+.rule{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav id="nav"></nav>
+
+<script>
+const lessons=[
+{
+level:"N5",
+title:"[助詞|じょし]・で",
+meaning:"在某個場所進行動作。",
+before:"場所名詞＋で",
+after:"接表示動作的動詞或句子。",
+usage:"表示動作發生的地點。存在的位置通常使用「に」。",
+example:"[駅|えき]で[友達|ともだち]と[会|あ]います。",
+translation:"在車站和朋友見面。",
+wrong:"[図書館|としょかん]に[勉強|べんきょう]します。",
+correct:"[図書館|としょかん]で[勉強|べんきょう]します。",
+reason:"讀書是動作，因此場所使用で。",
+question:"[駅|えき]（　）[友達|ともだち]と[会|あ]います。",
+options:["に","で","を","へ"],
+answer:1,
+words:[["駅","えき","車站","名詞"],["友達","ともだち","朋友","名詞"],["会う","あう","見面","五段動詞"]]
+},
+{
+level:"N5",
+title:"[過去否定|かこひてい]",
+meaning:"過去沒有做某件事。",
+before:"動詞ます形去掉ます＋ませんでした",
+after:"可作為句末的禮貌過去否定形式。",
+usage:"描述昨天、上週等過去未進行的動作。",
+example:"[昨日|きのう]は[晩|ばん]ご[飯|はん]を[食|た]べませんでした。",
+translation:"昨天沒有吃晚餐。",
+wrong:"[食|た]べないでした。",
+correct:"[食|た]べませんでした。",
+reason:"動詞的禮貌過去否定為ませんでした。",
+question:"[昨日|きのう]は[忙|いそが]しくて[晩|ばん]ご[飯|はん]を（　）。",
+options:["[食|た]べません","[食|た]べませんでした","[食|た]べましたない","[食|た]べないでした"],
+answer:1,
+words:[["昨日","きのう","昨天","名詞"],["忙しい","いそがしい","忙碌","い形容詞"],["食事","しょくじ","用餐","名詞・サ變動詞"]]
+},
+{
+level:"N4",
+title:"〜てから",
+meaning:"做完……之後再……。",
+before:"動詞て形＋から",
+after:"接後續動作、事件或狀態。",
+usage:"強調兩個動作的先後順序。",
+example:"[資料|しりょう]を[確認|かくにん]してから[送|おく]ります。",
+translation:"確認資料之後再寄送。",
+wrong:"[確認|かくにん]するから[送|おく]ります。",
+correct:"[確認|かくにん]してから[送|おく]ります。",
+reason:"辭書形＋から表示原因，て形＋から才表示動作順序。",
+question:"[資料|しりょう]を[読|よ]んで（　）[回答|かいとう]します。",
+options:["から","しか","ほど","だけ"],
+answer:0,
+words:[["資料","しりょう","資料","名詞"],["回答","かいとう","回答","名詞・サ變動詞"],["確認","かくにん","確認","名詞・サ變動詞"]]
+},
+{
+level:"N4",
+title:"[受身|うけみ]",
+meaning:"被動、受到他人的動作。",
+before:"五段動詞：未然形＋れる；一段動詞：去掉る＋られる；する→される；来る→こられる。",
+after:"可接ます、た、ない等形式。",
+usage:"直接被動句中，動作者常以に表示。",
+example:"[先生|せんせい]に[褒|ほ]められました。",
+translation:"受到老師的稱讚。",
+wrong:"[先生|せんせい]に[褒|ほ]めされました。",
+correct:"[先生|せんせい]に[褒|ほ]められました。",
+reason:"褒める是一段動詞，受身形為褒められる。",
+question:"[上司|じょうし]に[仕事|しごと]を（　）。",
+options:["[頼|たの]みました","[頼|たの]まれました","[頼|たの]ませました","[頼|たの]めました"],
+answer:1,
+words:[["上司","じょうし","主管","名詞"],["頼む","たのむ","拜託","五段動詞"],["褒める","ほめる","稱讚","一段動詞"]]
+},
+{
+level:"N3",
+title:"〜わけではない",
+meaning:"並不是……、並非……。",
+before:"動詞普通形／い形容詞普通形／な形容詞＋な／名詞＋な或である。",
+after:"接わけではない，亦可使用わけではありません。",
+usage:"用來否定某種解釋、推論或過度概括。",
+example:"[仕事|しごと]が[嫌|きら]いなわけではありません。",
+translation:"並不是討厭這份工作。",
+wrong:"[嫌|きら]いだわけではない。",
+correct:"[嫌|きら]いなわけではない。",
+reason:"な形容詞接わけ時使用な。",
+question:"[忙|いそが]しいが、[仕事|しごと]が[嫌|きら]いな（　）。",
+options:["わけではない","はずがない","ことがない","に[違|ちが]いない"],
+answer:0,
+words:[["事情","じじょう","情況","名詞"],["誤解","ごかい","誤會","名詞・サ變動詞"],["苦手","にがて","不擅長","な形容詞"]]
+},
+{
+level:"N3",
+title:"〜につれて",
+meaning:"隨著……而……。",
+before:"動詞辭書形／表示變化的名詞＋につれて。",
+after:"接伴隨前項而逐漸變化的狀態。",
+usage:"描述兩種變化之間的關聯。",
+example:"[時間|じかん]が[経|た]つにつれて、[仕事|しごと]に[慣|な]れました。",
+translation:"隨著時間經過，逐漸習慣了工作。",
+wrong:"[時間|じかん]が[経|た]ちにつれて。",
+correct:"[時間|じかん]が[経|た]つにつれて。",
+reason:"動詞使用辭書形接續。",
+question:"[年齢|ねんれい]が[上|あ]がる（　）、[体力|たいりょく]が[落|お]ちる。",
+options:["に[反|はん]して","につれて","に[限|かぎ]って","を[除|のぞ]いて"],
+answer:1,
+words:[["年齢","ねんれい","年齡","名詞"],["体力","たいりょく","體力","名詞"],["慣れる","なれる","習慣","一段動詞"]]
+},
+{
+level:"N2",
+title:"〜ものの",
+meaning:"雖然……但是……。",
+before:"動詞普通形／い形容詞普通形／な形容詞＋な或である／名詞＋である。",
+after:"接與前項預期不同的事實、結果或狀態。",
+usage:"較書面的逆接表達。",
+example:"[準備|じゅんび]したものの、うまく[説明|せつめい]できませんでした。",
+translation:"雖然做了準備，卻沒能好好說明。",
+wrong:"[準備|じゅんび]しましたものの。",
+correct:"[準備|じゅんび]したものの。",
+reason:"一般使用普通形接續ものの。",
+question:"[準備|じゅんび]した（　）、うまく[説明|せつめい]できなかった。",
+options:["ものの","につれて","に[際|さい]して","を[通|つう]じて"],
+answer:0,
+words:[["原因","げんいん","原因","名詞"],["不明","ふめい","不明","名詞・な形容詞"],["説明","せつめい","說明","名詞・サ變動詞"]]
+},
+{
+level:"N2",
+title:"〜[次第|しだい]",
+meaning:"一……就立刻……。",
+before:"動詞ます形去掉ます＋次第。",
+after:"接前項完成後立即採取的行動。",
+usage:"常用於商業郵件、工作進度回報及通知。",
+example:"[確認|かくにん]でき[次第|しだい]、ご[連絡|れんらく]します。",
+translation:"確認後會立即與您聯絡。",
+wrong:"[確認|かくにん]する[次第|しだい]。",
+correct:"[確認|かくにん]し[次第|しだい]。",
+reason:"此句型接動詞連用形。",
+question:"[詳細|しょうさい]が[分|わ]かり（　）、[報告|ほうこく]します。",
+options:["[以来|いらい]","[一方|いっぽう]","[次第|しだい]","[最中|さいちゅう]"],
+answer:2,
+words:[["詳細","しょうさい","詳細","名詞・な形容詞"],["報告","ほうこく","報告","名詞・サ變動詞"],["進捗","しんちょく","進度","名詞"]]
+},
+{
+level:"N1",
+title:"〜を[余儀|よぎ]なくされる",
+meaning:"不得不……、被迫……。",
+before:"表示行動或處置的名詞＋を余儀なくされる。",
+after:"可變化為された、されている等形式。",
+usage:"常見於新聞、正式報告，表示受到外在情況所迫。",
+example:"[災害|さいがい]により、[計画|けいかく]の[変更|へんこう]を[余儀|よぎ]なくされました。",
+translation:"因災害而不得不變更計畫。",
+wrong:"[計画|けいかく]を[変更|へんこう]するを[余儀|よぎ]なくされた。",
+correct:"[計画|けいかく]の[変更|へんこう]を[余儀|よぎ]なくされた。",
+reason:"此句型前面接名詞。",
+question:"[災害|さいがい]で[営業停止|えいぎょうていし]を（　）。",
+options:["[余儀|よぎ]なくされた","[禁|きん]じ[得|え]なかった","ものとした","[皮切|かわき]りにした"],
+answer:0,
+words:[["災害","さいがい","災害","名詞"],["停止","ていし","停止","名詞・サ變動詞"],["変更","へんこう","變更","名詞・サ變動詞"]]
+},
+{
+level:"N1",
+title:"〜いかんによって",
+meaning:"取決於……、視……而定。",
+before:"名詞（＋の）＋いかんによって。",
+after:"接依據前項條件而有所不同的判斷或結果。",
+usage:"正式書面表達，常用於決策及條件說明。",
+example:"[交渉|こうしょう]の[結果|けっか]いかんによって、[方針|ほうしん]を[決|き]めます。",
+translation:"根據交涉結果決定方針。",
+wrong:"[結果|けっか]がいかんによって。",
+correct:"[結果|けっか]いかんによって。",
+reason:"名詞直接接いかん，或使用の接續。",
+question:"[交渉|こうしょう]の[結果|けっか]（　）[方針|ほうしん]を[決|き]める。",
+options:["をよそに","を[皮切|かわき]りに","いかんによって","をもって"],
+answer:2,
+words:[["交渉","こうしょう","交涉","名詞・サ變動詞"],["方針","ほうしん","方針","名詞"],["判断","はんだん","判斷","名詞・サ變動詞"]]
+},
+{
+level:"商業",
+title:"[尊敬語|そんけいご]",
+meaning:"抬高對方或應尊敬人物的行為。",
+before:"行く、来る、いる→いらっしゃる。",
+after:"可接ます、ました、ません等形式。",
+usage:"用於客戶或應尊敬的人。向外部人士談及己方人員時，須注意內外關係。",
+example:"[部長|ぶちょう]は[何時|なんじ]にいらっしゃいますか。",
+translation:"部長幾點會來呢？",
+wrong:"お[客様|きゃくさま]は[何時|なんじ]に[参|まい]りますか。",
+correct:"お[客様|きゃくさま]は[何時|なんじ]にいらっしゃいますか。",
+reason:"参る是謙讓語Ⅱ，不用來抬高客戶的行為。",
+question:"[社長|しゃちょう]は[何時|なんじ]に（　）か。",
+options:["[参|まい]ります","[申|もう]します","いらっしゃいます","[拝見|はいけん]します"],
+answer:2,
+words:[["拝見","はいけん","拜讀","名詞・サ變動詞"],["承知","しょうち","知悉","名詞・サ變動詞"],["伺う","うかがう","拜訪、請教","五段動詞"]]
+},
+{
+level:"商業",
+title:"〜ていただけますか",
+meaning:"能否請您……？",
+before:"動詞て形＋いただけますか。",
+after:"句末使用か構成禮貌請求。",
+usage:"也可使用お／ご＋適合的動作詞＋いただけますか。",
+example:"[納期|のうき]をご[確認|かくにん]いただけますか。",
+translation:"能否請您確認交期？",
+wrong:"[確認|かくにん]するいただけますか。",
+correct:"[確認|かくにん]していただけますか。",
+reason:"いただけますか前方接動詞て形。",
+question:"[納期|のうき]を[確認|かくにん]して（　）か。",
+options:["いただけます","いただきます","[差|さ]し[上|あ]げます","[参|まい]ります"],
+answer:0,
+words:[["納期","のうき","交期","名詞"],["手配","てはい","安排","名詞・サ變動詞"],["依頼","いらい","請求、委託","名詞・サ變動詞"]]
+}
+];
+
+const business=[
+["請對方確認交期","[納期|のうき]をご[確認|かくにん]いただけますか。"],
+["請對方重寄附件","[恐|おそ]れ[入|い]りますが、[添付資料|てんぷしりょう]を[再送|さいそう]していただけますか。"],
+["告知出貨延遲","[出荷|しゅっか]に[遅|おく]れが[生|しょう]じております。"],
+["確認後立即回報","[詳細|しょうさい]が[分|わ]かり[次第|しだい]、ご[報告|ほうこく]いたします。"],
+["告知主管不在","[申|もう]し[訳|わけ]ございません。ただいま[席|せき]を[外|はず]しております。"],
+["說明轉職動機","[日本語|にほんご]を[活|い]かせる[仕事|しごと]に[挑戦|ちょうせん]したいと[考|かんが]えております。"]
+];
+
+let s;
+try{s=JSON.parse(localStorage.getItem("kotoba"))||{}}
+catch(e){s={}}
+for(let k of ["done","wrong","notes","test","known"])s[k]??={};
+let day=s.day||1,tab="home",idx=0,flip=false,show=false,answer=null;
+let testFeedback=null;
+function save(){
+s.day=day;
+try{localStorage.setItem("kotoba",JSON.stringify(s))}catch(e){}
+}
+function esc(x){
+return String(x??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+function ruby(t){
+return esc(t).replace(/\[([^\]|]+)\|([^\]]+)\]/g,"<ruby>$1<rt>$2</rt></ruby>");
+}
+function plain(t){
+return t.replace(/\[([^\]|]+)\|([^\]]+)\]/g,"$1");
+}
+function toggleRuby(){
+s.hideRuby=!s.hideRuby;
+save();render();
+}
+function unit(){return lessons[(day-1)%lessons.length]}
+function go(t){
+tab=t;answer=null;show=false;testFeedback=null;render();
+window.scrollTo(0,0);
+}
+function chooseDay(d){
+day=Math.max(1,Math.min(90,Number(d)));
+idx=0;flip=false;save();go("lesson");
+}
+function speak(t){
+if("speechSynthesis" in window){
+speechSynthesis.cancel();
+let u=new SpeechSynthesisUtterance(plain(t));
+u.lang="ja-JP";u.rate=.85;
+speechSynthesis.speak(u);
+}}
+function grade(i,n){
+let k=n>=0?n:(day-1)%lessons.length;
+if(i===lessons[k].answer)delete s.wrong[k];
+else s.wrong[k]=true;
+if(n>=0){
+s.test[n]=i;
+testFeedback=n;
+}
+answer=i;save();render();
+}
+function nextTest(){
+testFeedback=null;answer=null;render();
+}
+function feedback(q,i){
+return '<p class="'+(i===q.answer?'good':'bad')+'">'+
+(i===q.answer?'✓ 正確！':'正確答案：'+ruby(q.options[q.answer]))+
+'</p><div class="grammar">'+esc(q.before)+'<p>'+esc(q.after)+'</p></div>';
+}
+
+function render(){
+document.body.classList.toggle("hide-ruby",!!s.hideRuby);
+let u=unit(),w=u.words[idx%u.words.length],b=business[(day-1)%business.length];
+let count=Object.keys(s.done).filter(k=>s.done[k]).length;
+let h=`<header>
+<div class="row"><small>KOTOBA BIYORI</small><small>VOL.03 · 2026.12.06</small></div>
+<h1>${ruby("ことば[日和|びより]。")}</h1>
+<p>${ruby("[言葉|ことば]のある[暮|く]らし。")}</p>
+<button onclick="toggleRuby()">${s.hideRuby?"顯示振假名":"隱藏振假名"}</button>
+<p class="muted">學習進度 ${count} / 90</p>
+<progress max="90" value="${count}"></progress>
+</header>`;
+
+if(tab==="home"){
+h+=`<div class="cover">
+<img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800&fit=crop" alt="書寫日常">
+<div class="vertical">${ruby("[言葉|ことば]と[暮|く]らす[日々|ひび]。")}</div>
+</div>
+<section class="feature">
+<small>CHAPTER 01 / STUDY</small>
+<h2>${ruby("[日本語|にほんご]を、もう[一度|いちど]。")}</h2>
+<p>DAY ${day} — ${ruby(u.title)}</p>
+<button onclick="go('lesson')">繼續學習 →</button>
+</section>
+<article><small>LEVEL CHECK</small>
+<h2>${ruby("[日本語能力診断|にほんごのうりょくしんだん]")}</h2>
+<p>N5～N1・商業日文</p>
+<button onclick="go('test')">開始／繼續程度診斷</button></article>`;
+}
+
+if(tab==="lesson"){
+h+=`<article>
+<div class="row">
+<button onclick="chooseDay(day-1)">‹</button>
+<select onchange="chooseDay(this.value)">
+${Array.from({length:90},(_,i)=>'<option value="'+(i+1)+'" '+(day===i+1?'selected':'')+'>Day '+(i+1)+'</option>').join("")}
+</select>
+<button onclick="chooseDay(day+1)">›</button></div>
+<p class="label">${u.level} / GRAMMAR</p>
+<h2>${ruby(u.title)}</h2>
+<p>${u.meaning}</p>
+<div class="grammar">
+<small>STRUCTURE / 接續規則</small>
+<h3>前方接續</h3><p>${u.before}</p>
+<div class="rule"><h3>後方接續</h3><p>${u.after}</p></div>
+</div>
+<h3>使用情境</h3><p>${u.usage}</p>
+<div class="example">
+<small>EXAMPLE / 例句</small>
+<h3>${ruby(u.example)}</h3>
+<p>${u.translation}</p>
+<button onclick="speak(unit().example)">朗讀例句</button>
+</div>
+<h3>常見錯誤</h3>
+<p class="bad">✕ ${ruby(u.wrong)}</p>
+<p class="good">○ ${ruby(u.correct)}</p>
+<p class="muted">${u.reason}</p>
+<h3>造句筆記</h3>
+<textarea placeholder="試著使用今天的文法造句…" oninput="s.notes[day]=this.value;save()">${esc(s.notes[day])}</textarea>
+<p class="row">
+<button onclick="go('quiz')">文法測驗</button>
+<button onclick="go('word')">單字翻卡</button>
+<button class="primary" onclick="s.done[day]=true;save();render()">${s.done[day]?"✓ 已完成":"完成課程"}</button></p>
+</article>`;
+}
+
+if(tab==="word"){
+h+=`<article><small>DAY ${day} / VOCABULARY ${idx%u.words.length+1} OF ${u.words.length}</small>
+<div class="flash" onclick="flip=!flip;render()">
+${flip?'<ruby>'+esc(w[0])+'<rt>'+esc(w[1])+'</rt></ruby>':esc(w[0])}
+${flip?'<p>'+esc(w[2])+'</p><small>'+esc(w[3])+'</small>':'<p><small>點擊翻面</small></p>'}
+</div>
+<p class="row">
+<button onclick="speak(unit().words[idx%unit().words.length][0])">朗讀</button>
+<button onclick="idx++;flip=false;render()">下一張</button>
+<button onclick="s.known[unit().words[idx%unit().words.length][0]]=true;save();idx++;flip=false;render()">已記住</button>
+</p>
+<p class="muted">已記住 ${Object.keys(s.known).filter(k=>s.known[k]).length} 個單字</p>
+</article>`;
+}
+
+if(tab==="quiz"||tab==="test"){
+let n=tab==="test"?(testFeedback!==null?testFeedback:lessons.findIndex((_,i)=>s.test[i]===undefined)):-1;
+if(tab==="test"&&n<0){
+h+=`<article><h2>${ruby("[診断結果|しんだんけっか]")}</h2>
+${["N5","N4","N3","N2","N1","商業"].map(k=>{
+let total=lessons.filter(v=>v.level===k).length;
+let score=lessons.filter((v,i)=>v.level===k&&s.test[i]===v.answer).length;
+return '<p>'+k+'：'+score+' / '+total+'</p><progress max="'+total+'" value="'+score+'"></progress>';
+}).join("")}
+<p>請優先複習低分項目。本測驗並非正式JLPT。</p>
+<button onclick="s.test={};save();nextTest()">重新測驗</button></article>`;
+}else{
+let q=tab==="test"?lessons[n]:u;
+h+=`<article><small>${tab==="test"?"QUESTION "+(n+1)+"/"+lessons.length:"GRAMMAR TEST"} / ${q.level}</small>
+<h2>${ruby(q.question)}</h2>
+${q.options.map((v,i)=>'<button class="choice" '+(answer!==null?'disabled':'')+' onclick="grade('+i+','+n+')">'+ruby(v)+'</button>').join("")}
+${answer!==null?feedback(q,answer):""}
+${answer!==null?(tab==="test"?'<button class="primary" onclick="nextTest()">下一題 →</button>':'<button onclick="answer=null;render()">重新作答</button>'):""}
+</article>`;
+}}
+
+if(tab==="business"){
+h+=`<article><small>BUSINESS JAPANESE</small>
+<h2>${ruby("[実践会話|じっせんかいわ]")}</h2>
+<p>${b[0]}</p>
+<textarea placeholder="請用日文回答" oninput="s.notes['b'+day]=this.value;save()">${esc(s.notes["b"+day])}</textarea>
+<p><button onclick="show=!show;render()">${show?"隱藏答案":"參考答案"}</button></p>
+${show?'<div class="example">'+ruby(b[1])+'<p><button onclick="speak(business[(day-1)%business.length][1])">朗讀</button></p></div>':""}
+</article>`;
+}
+
+if(tab==="review"){
+h+=`<article><small>REVIEW NOTES</small>
+<h2>${ruby("[復習|ふくしゅう]ノート")}</h2>
+${Object.keys(s.wrong).filter(k=>s.wrong[k]&&lessons[k]).length?
+Object.keys(s.wrong).filter(k=>s.wrong[k]&&lessons[k]).map(k=>'<div class="rule"><small>'+lessons[k].level+'</small><h3>'+ruby(lessons[k].title)+'</h3><p>'+ruby(lessons[k].question)+'</p><button onclick="chooseDay('+ (Number(k)+1)+');go(\\'quiz\\')">重新挑戰</button></div>'.replaceAll("\\'","'")).join(""):"目前沒有錯題"}
+</article>`;
+}
+
+if(tab==="calendar"){
+h+=`<article><small>CONTENTS / 90 DAYS</small>
+<h2>${ruby("90[日間|にちかん]の[目次|もくじ]")}</h2>
+<div class="days">
+${Array.from({length:90},(_,i)=>'<button class="'+(s.done[i+1]?'active':'')+'" onclick="chooseDay('+(i+1)+')">'+(i+1)+'</button>').join("")}
+</div>
+<p class="muted">深青色代表已完成課程。教材採循環複習。</p>
+</article>`;
+}
+
+document.getElementById("app").innerHTML=h;
+document.getElementById("nav").innerHTML=[
+["home","首頁"],["lesson","教材"],["word","單字"],["business","商務"],["review","錯題"],["calendar","目錄"]
+].map(([k,t])=>'<button class="'+(tab===k?'active':'')+'" onclick="go(\\''+k+'\\')">'+t+'</button>'.replaceAll("\\'","'")).join("");
+}
+render();
+</script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>ことば日和 | 日本語学習室</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f3ec;color:#242824;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+main{max-width:720px;margin:auto;padding:22px 18px 110px}
+header{border-top:1px solid;border-bottom:1px solid;padding:16px 0}
+h1{font-size:42px;font-weight:500;margin:16px 0}
+h2{font-weight:500}
+small{letter-spacing:2px}
+p{line-height:1.9}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cover{display:grid;grid-template-columns:3fr 1fr;margin-top:20px}
+.cover img{width:100%;height:270px;object-fit:cover}
+.vertical{writing-mode:vertical-rl;margin:auto;font-size:23px;letter-spacing:5px}
+.feature{background:#103c43;color:#fff;padding:26px;margin:18px 0}
+article{padding:20px 0;border-bottom:1px solid #aaa}
+button,select,textarea{font:inherit;padding:12px;border:1px solid #9ba8a5;background:transparent;color:inherit}
+button{cursor:pointer}
+.primary,.active{background:#103c43;color:white}
+.feature button{color:white}
+.choice{display:block;width:100%;margin:10px 0;text-align:left}
+nav{position:fixed;bottom:0;left:0;right:0;background:#f5f3ec;border-top:1px solid #103c43;display:flex;justify-content:center;padding:8px 0 24px}
+nav button{border:0;font-size:12px;padding:12px 8px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.days button{padding:12px 0}
+textarea{width:100%;min-height:120px}
+.flash{background:white;text-align:center;padding:50px 15px;font-size:30px;cursor:pointer}
+progress{width:100%;accent-color:#103c43}
+.good{color:#26734d}
+.bad{color:#a43b32}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav id="nav"></nav>
+<script>
+const lessons=[
+["N5","助詞・で","動作發生的場所使用で。","駅で友達と会います。","駅（　）友達と会います。",["に","で","を","へ"],1,[["駅","えき","車站"],["友達","ともだち","朋友"],["会う","あう","見面"]]],
+["N5","過去否定","ませんでした表示過去否定。","昨日は食べませんでした。","昨日は忙しくて晩ご飯を（　）。",["食べません","食べませんでした","食べましたない","食べないでした"],1,[["昨日","きのう","昨天"],["忙しい","いそがしい","忙碌"],["食事","しょくじ","用餐"]]],
+["N4","てから","完成前項後再進行後項。","確認してから送ります。","資料を読んで（　）回答します。",["から","しか","ほど","だけ"],0,[["資料","しりょう","資料"],["回答","かいとう","回答"],["確認","かくにん","確認"]]],
+["N4","受身","表示受到他人的動作。","先生に褒められました。","上司に仕事を（　）。",["頼みました","頼まれました","頼ませました","頼めました"],1,[["上司","じょうし","主管"],["頼む","たのむ","拜託"],["褒める","ほめる","稱讚"]]],
+["N3","わけではない","表示部分否定。","嫌いなわけではありません。","忙しいが、仕事が嫌いな（　）。",["わけではない","はずがない","ことがない","に違いない"],0,[["事情","じじょう","情況"],["誤解","ごかい","誤會"],["苦手","にがて","不擅長"]]],
+["N3","につれて","表示伴隨變化。","時間が経つにつれて慣れました。","年齢が上がる（　）体力が落ちる。",["に反して","につれて","に限って","を除いて"],1,[["年齢","ねんれい","年齡"],["体力","たいりょく","體力"],["慣れる","なれる","習慣"]]],
+["N2","ものの","雖然前項成立，但後項不如預期。","確認したものの原因は不明です。","準備した（　）、うまく説明できなかった。",["ものの","につれて","に際して","を通じて"],0,[["原因","げんいん","原因"],["不明","ふめい","不明"],["説明","せつめい","說明"]]],
+["N2","次第","表示完成後立即進行。","確認でき次第ご連絡します。","詳細が分かり（　）、報告します。",["以来","一方","次第","最中"],2,[["詳細","しょうさい","詳細"],["報告","ほうこく","報告"],["進捗","しんちょく","進度"]]],
+["N1","を余儀なくされる","表示被迫採取行動。","計画の変更を余儀なくされた。","災害で営業停止を（　）。",["余儀なくされた","禁じ得なかった","ものとした","皮切りにした"],0,[["災害","さいがい","災害"],["停止","ていし","停止"],["変更","へんこう","變更"]]],
+["N1","いかんによって","表示依據情況而定。","結果いかんによって判断する。","交渉の結果（　）方針を決める。",["をよそに","を皮切りに","いかんによって","をもって"],2,[["交渉","こうしょう","交涉"],["方針","ほうしん","方針"],["判断","はんだん","判斷"]]],
+["商業","尊敬語","いらっしゃる是行く、来る、いる的尊敬語。","部長は何時にいらっしゃいますか。","社長は何時に（　）か。",["参ります","申します","いらっしゃいます","拝見します"],2,[["拝見","はいけん","拜讀"],["承知","しょうち","知悉"],["伺う","うかがう","拜訪"]]],
+["商業","禮貌請求","ていただけますか表示禮貌請求。","資料を送っていただけますか。","納期を確認して（　）か。",["いただけます","いただきます","差し上げます","参ります"],0,[["納期","のうき","交期"],["手配","てはい","安排"],["依頼","いらい","請求"]]]
+];
+
+const business=[
+["請對方確認交期","納期をご確認いただけますでしょうか。"],
+["請對方重寄附件","恐れ入りますが、添付資料を再送していただけますか。"],
+["告知出貨延遲","出荷に遅れが生じております。"],
+["確認後立即回報","詳細が分かり次第、ご報告いたします。"],
+["告知主管不在","申し訳ございません。ただいま席を外しております。"],
+["說明轉職動機","日本語を活かせる仕事に挑戦したいと考えております。"]
+];
+
+let s;
+try{s=JSON.parse(localStorage.getItem("kotoba"))||{}}
+catch(e){s={}}
+for(let k of ["done","wrong","notes","test","known"])s[k]??={};
+let day=s.day||1,tab="home",idx=0,flip=false,show=false,answer=null;
+function save(){
+s.day=day;
+try{localStorage.setItem("kotoba",JSON.stringify(s))}catch(e){}
+}
+function esc(x){
+return String(x??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+}
+function unit(){return lessons[(day-1)%lessons.length]}
+function go(t){tab=t;answer=null;show=false;render()}
+function chooseDay(d){
+day=Math.max(1,Math.min(90,Number(d)));
+idx=0;flip=false;save();go("lesson");
+}
+function speak(t){
+if("speechSynthesis" in window){
+let u=new SpeechSynthesisUtterance(t);
+u.lang="ja-JP";
+speechSynthesis.speak(u);
+}}
+function grade(i,n){
+let k=n>=0?n:(day-1)%lessons.length;
+if(i===lessons[k][6])delete s.wrong[k];
+else s.wrong[k]=true;
+if(n>=0)s.test[n]=i;
+answer=i;save();render();
+}
+function render(){
+let u=unit(),w=u[7][idx%3],b=business[(day-1)%business.length];
+let count=Object.keys(s.done).length;
+let h=`<header>
+<div class="row"><small>KOTOBA BIYORI</small><small>VOL.01</small></div>
+<h1>ことば日和。</h1>
+<p>言葉のある暮らし。</p>
+<small>學習進度 ${count} / 90</small>
+<progress max="90" value="${count}"></progress>
+</header>`;
+if(tab==="home"){
+h+=`<div class="cover">
+<img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800&fit=crop" alt="書寫日常">
+<div class="vertical">言葉と暮らす日々。</div>
+</div>
+<section class="feature">
+<small>CHAPTER 01 / 今日の学び</small>
+<h2>日本語を、もう一度。</h2>
+<p>DAY ${day} — ${u[1]}</p>
+<button onclick="go('lesson')">繼續學習 →</button>
+</section>
+<article><small>LEVEL CHECK</small>
+<h2>日本語能力診断</h2>
+<p>N5～N1・商業日文</p>
+<button onclick="go('test')">開始程度診斷</button></article>`;
+}
+if(tab==="lesson"){
+h+=`<article>
+<div class="row">
+<button onclick="chooseDay(day-1)">‹</button>
+<select onchange="chooseDay(this.value)">
+${Array.from({length:90},(_,i)=>`<option value="${i+1}" ${day===i+1?"selected":""}>Day ${i+1}</option>`).join("")}
+</select>
+<button onclick="chooseDay(day+1)">›</button></div>
+<small>${u[0]} / GRAMMAR</small>
+<h2>${u[1]}</h2><p>${u[2]}</p>
+<h3>${u[3]}</h3>
+<button onclick="speak(unit()[3])">朗讀例句</button>
+<p>造句筆記</p>
+<textarea oninput="s.notes[day]=this.value;save()">${esc(s.notes[day])}</textarea>
+<p><button onclick="go('quiz')">文法測驗</button>
+<button class="primary" onclick="s.done[day]=true;save();render()">${s.done[day]?"✓ 已完成":"完成今日課程"}</button></p>
+</article>`;
+}
+if(tab==="word"){
+h+=`<article><small>VOCABULARY / ${idx%3+1} OF 3</small>
+<div class="flash" onclick="flip=!flip;render()">
+${w[0]}${flip?`<p>${w[1]}<br>${w[2]}</p>`:"<p><small>點擊翻面</small></p>"}
+</div><p class="row">
+<button onclick="speak(unit()[7][idx%3][0])">朗讀</button>
+<button onclick="idx++;flip=false;render()">下一張</button>
+<button onclick="s.known[unit()[7][idx%3][0]]=true;save();idx++;flip=false;render()">已記住</button>
+</p></article>`;
+}
+if(tab==="quiz"||tab==="test"){
+let n=tab==="test"?lessons.findIndex((_,i)=>s.test[i]===undefined):-1;
+if(tab==="test"&&n<0){
+h+=`<article><h2>診断結果</h2>
+${["N5","N4","N3","N2","N1","商業"].map(k=>`<p>${k}：${lessons.filter((v,i)=>v[0]===k&&s.test[i]===v[6]).length}/2</p>`).join("")}
+<p>請優先複習低分項目。本測驗並非正式JLPT。</p>
+<button onclick="s.test={};save();render()">重新測驗</button></article>`;
+}else{
+let q=tab==="test"?lessons[n]:u;
+h+=`<article><small>${tab==="test"?"QUESTION "+(n+1)+"/12":"GRAMMAR TEST"} / ${q[0]}</small>
+<h2>${q[4]}</h2>
+${q[5].map((v,i)=>`<button class="choice" onclick="grade(${i},${n})">${v}</button>`).join("")}
+${tab==="quiz"&&answer!==null?`<p class="${answer===q[6]?"good":"bad"}">${answer===q[6]?"正解！":"正確答案："+q[5][q[6]]}</p><p>${q[2]}</p>`:""}
+</article>`;
+}}
+if(tab==="business"){
+h+=`<article><small>BUSINESS JAPANESE</small>
+<h2>職場情境</h2><p>${b[0]}</p>
+<textarea placeholder="請用日文回答" oninput="s.notes['b'+day]=this.value;save()">${esc(s.notes["b"+day])}</textarea>
+<p><button onclick="show=!show;render()">參考答案</button></p>
+${show?`<p>${b[1]}</p>`:""}</article>`;
+}
+if(tab==="review"){
+h+=`<article><small>REVIEW NOTES</small><h2>復習ノート</h2>
+${Object.keys(s.wrong).length?Object.keys(s.wrong).map(k=>`<p>${lessons[k][4]}<br><button onclick="chooseDay(${Number(k)+1});go('quiz')">重新挑戰</button></p>`).join(""):"目前沒有錯題"}
+</article>`;
+}
+if(tab==="calendar"){
+h+=`<article><small>CONTENTS</small><h2>90日間の目次</h2>
+<div class="days">${Array.from({length:90},(_,i)=>`<button class="${s.done[i+1]?"active":""}" onclick="chooseDay(${i+1})">${i+1}</button>`).join("")}</div></article>`;
+}
+document.getElementById("app").innerHTML=h;
+document.getElementById("nav").innerHTML=[
+["home","首頁"],["lesson","教材"],["word","單字"],["business","商務"],["review","錯題"],["calendar","目錄"]
+].map(([k,t])=>`<button class="${tab===k?"active":""}" onclick="go('${k}')">${t}</button>`).join("");
+}
+render();
+</script>
+</body>
+</html>
