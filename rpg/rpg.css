@@ -69,3 +69,33 @@ input[type=text],textarea{width:100%;background:#0f1722;color:#f4ecd8;border:2px
 .tag{display:inline-block;background:#3a2f12;color:#ffd878;border-radius:8px;padding:1px 7px;font-size:11px;margin-right:4px}
 .toast{position:absolute;left:50%;top:14%;transform:translateX(-50%);z-index:50;background:#ffd878;color:#2b1c05;border-radius:12px;padding:9px 16px;font-weight:700;animation:pop .4s}
 .unlock{position:absolute;inset:0;z-index:40;background:radial-gradient(#3b5a8a,#0b111a);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+/* 饅頭動畫 */
+.mt{overflow:visible}.mt .m-all{transform-origin:60px 138px;animation:mbob 2.4s ease-in-out infinite}
+.mt .m-tail{transform-origin:78px 108px;animation:mwag .8s ease-in-out infinite alternate}
+.mt .blink{transform-origin:60px 53px;animation:mblink 4.2s infinite}
+.mt .m-gem{animation:mglow 2s infinite}.mt .zz{animation:mzz 2.2s infinite}.mt .z2{animation-delay:.9s}
+.mt .m-spark circle{animation:mspark .8s infinite alternate}
+@keyframes mbob{50%{transform:translateY(-2px) scaleY(1.015)}}
+@keyframes mwag{from{transform:rotate(-9deg)}to{transform:rotate(15deg)}}
+@keyframes mblink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+@keyframes mglow{50%{opacity:.6}}@keyframes mzz{0%{opacity:0;transform:translateY(6px)}50%{opacity:1}100%{opacity:0;transform:translateY(-8px)}}
+@keyframes mspark{to{transform:scale(1.7);opacity:.4}}
+.mt.walk .m-all{animation:mwalk .32s ease-in-out infinite alternate}.mt.walk .m-tail{animation-duration:.3s}
+.mt.walk .m-legL{transform-origin:49px 116px;animation:mleg .32s infinite alternate}.mt.walk .m-legR{transform-origin:70px 116px;animation:mleg .32s infinite alternate-reverse}
+.mt.walk .m-armL{transform-origin:38px 90px;animation:mleg .32s infinite alternate-reverse}.mt.walk .m-armR{transform-origin:82px 90px;animation:mleg .32s infinite alternate}
+@keyframes mwalk{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-4px) rotate(2deg)}}@keyframes mleg{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+.mt.atk .m-all{animation:mlean .4s}.mt.atk .m-weapon{transform-origin:87px 106px;animation:mswing .4s}
+@keyframes mlean{40%{transform:rotate(9deg) translateX(4px)}}@keyframes mswing{0%{transform:translate(87px,106px) rotate(-60deg)}60%{transform:translate(87px,106px) rotate(110deg)}100%{transform:translate(87px,106px) rotate(22deg)}}
+.mt.cast .m-armR{transform-origin:82px 92px;animation:mraise .6s forwards}.mt.cast .m-gem{animation:mglow .3s infinite}
+@keyframes mraise{to{transform:rotate(-40deg) translateY(-8px)}}
+.mt.hurt .m-all{animation:mhurt .45s}.mt.hurt .m-tail{animation:none;transform:rotate(30deg)}
+@keyframes mhurt{20%{transform:translateX(-5px) rotate(-8deg)}60%{transform:translateX(3px) rotate(4deg)}}
+.mt.win .m-all{animation:mjump .62s ease-in-out infinite}.mt.win .m-armL,.mt.win .m-armR{transform:translateY(-14px) rotate(-20deg)}.mt.win .m-tail{animation-duration:.25s}
+@keyframes mjump{50%{transform:translateY(-16px) rotate(-3deg)}}
+.mt.sleep .m-all{transform:translateY(10px) scaleY(.9);animation:mbreathe 3.2s ease-in-out infinite}.mt.sleep .m-tail{animation:none;transform:rotate(-6deg)}
+@keyframes mbreathe{50%{transform:translateY(10px) scale(1.02,.93)}}
+.hero svg.mt{max-height:130px}
+
+.enemy svg{animation:ebob 2.6s ease-in-out infinite;transform-origin:50% 90%}@keyframes ebob{50%{transform:translateY(-3px) scale(1.02,.98)}}
+.enemy.elunge.ek-goblin{animation:ehop .45s}.enemy.elunge.ek-skeleton{animation:eclat .45s}.enemy.elunge.ek-mimic svg{animation:echomp .45s}.enemy.elunge.ek-dragon,.enemy.elunge.ek-gking{animation:ebig .5s}
+@keyframes ehop{30%{transform:translate(-14px,-22px)}60%{transform:translate(-34px,0)}}@keyframes eclat{20%,60%{transform:translateX(-10px) rotate(-6deg)}40%,80%{transform:translateX(-26px) rotate(6deg)}}@keyframes echomp{40%{transform:scaleY(.8) scaleX(1.12)}60%{transform:scaleY(1.15)}}@keyframes ebig{50%{transform:translateX(-44px) scale(1.18)}}
