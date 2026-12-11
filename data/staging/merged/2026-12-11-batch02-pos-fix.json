@@ -1,0 +1,3805 @@
+{
+ "batch": "batch02-pos-fix",
+ "created": "2026-12-11",
+ "generator": "unidic",
+ "request": "修正舊資料詞性欄位「核心單字」",
+ "items": [
+  {
+   "id": "V-00007",
+   "word": "学校",
+   "reading": "がっこう",
+   "meaning": "學校",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    3
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「学校」的讀音是？",
+    "options": [
+     "がっごう",
+     "かっこう",
+     "がっこ",
+     "がっこう"
+    ],
+    "answer": 3,
+    "explanation": "学校（がっこう）：學校。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00008",
+   "word": "本",
+   "reading": "ほん",
+   "meaning": "書",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    4
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「本」的讀音是？",
+    "options": [
+     "ぼん",
+     "ほうん",
+     "よやく",
+     "ほん"
+    ],
+    "answer": 3,
+    "explanation": "本（ほん）：書。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00015",
+   "word": "音楽",
+   "reading": "おんがく",
+   "meaning": "音樂",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    8
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「音楽」的讀音是？",
+    "options": [
+     "おんがく",
+     "おんかく",
+     "おうんがく",
+     "おんがぐ"
+    ],
+    "answer": 0,
+    "explanation": "音楽（おんがく）：音樂。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00016",
+   "word": "予約",
+   "reading": "よやく",
+   "meaning": "預約",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    9
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「予約」的讀音是？",
+    "options": [
+     "ようやく",
+     "よやぐ",
+     "しんちょく",
+     "よやく"
+    ],
+    "answer": 3,
+    "explanation": "予約（よやく）：預約。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00017",
+   "word": "泳ぐ",
+   "reading": "およぐ",
+   "meaning": "游泳",
+   "pos": "五段動詞",
+   "level": "N4",
+   "lesson_days": [
+    10
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「泳ぐ」的讀音是？",
+    "options": [
+     "おようぐ",
+     "およぐ",
+     "おうよぐ",
+     "およく"
+    ],
+    "answer": 1,
+    "explanation": "泳ぐ（およぐ）：游泳。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00024",
+   "word": "毎朝",
+   "reading": "まいあさ",
+   "meaning": "每天早上",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    13
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「毎朝」的讀音是？",
+    "options": [
+     "まいあざ",
+     "まいあさ",
+     "かいてん",
+     "ほうこく"
+    ],
+    "answer": 1,
+    "explanation": "毎朝（まいあさ）：每天早上。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00025",
+   "word": "転勤",
+   "reading": "てんきん",
+   "meaning": "調職",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    14
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「転勤」的讀音是？",
+    "options": [
+     "でんきん",
+     "てんっきん",
+     "てんぎん",
+     "てんきん"
+    ],
+    "answer": 3,
+    "explanation": "転勤（てんきん）：調職。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00026",
+   "word": "帰る",
+   "reading": "かえる",
+   "meaning": "回家",
+   "pos": "五段動詞",
+   "level": "N3",
+   "lesson_days": [
+    15
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「帰る」的讀音是？",
+    "options": [
+     "がえる",
+     "かえる",
+     "おくれる",
+     "へんしん"
+    ],
+    "answer": 1,
+    "explanation": "帰る（かえる）：回家。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00027",
+   "word": "出かける",
+   "reading": "でかける",
+   "meaning": "出門",
+   "pos": "一段動詞",
+   "level": "N3",
+   "lesson_days": [
+    16
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「出かける」的讀音是？",
+    "options": [
+     "でがける",
+     "でかける",
+     "でかっける",
+     "てかける"
+    ],
+    "answer": 1,
+    "explanation": "出かける（でかける）：出門。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00028",
+   "word": "届く",
+   "reading": "とどく",
+   "meaning": "送達",
+   "pos": "五段動詞",
+   "level": "N3",
+   "lesson_days": [
+    17
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「届く」的讀音是？",
+    "options": [
+     "とどぐ",
+     "とうどく",
+     "とどく",
+     "どどく"
+    ],
+    "answer": 2,
+    "explanation": "届く（とどく）：送達。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00029",
+   "word": "雨",
+   "reading": "あめ",
+   "meaning": "雨",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    18
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「雨」的讀音是？",
+    "options": [
+     "りょこう",
+     "しりょう",
+     "あめ",
+     "おれい"
+    ],
+    "answer": 2,
+    "explanation": "雨（あめ）：雨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00030",
+   "word": "夢",
+   "reading": "ゆめ",
+   "meaning": "夢",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    19
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「夢」的讀音是？",
+    "options": [
+     "ひつよう",
+     "ぎろん",
+     "じょうし",
+     "ゆめ"
+    ],
+    "answer": 3,
+    "explanation": "夢（ゆめ）：夢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00031",
+   "word": "助かる",
+   "reading": "たすかる",
+   "meaning": "得救",
+   "pos": "五段動詞",
+   "level": "N3",
+   "lesson_days": [
+    20
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「助かる」的讀音是？",
+    "options": [
+     "だすかる",
+     "たっすかる",
+     "たすかる",
+     "たすっかる"
+    ],
+    "answer": 2,
+    "explanation": "助かる（たすかる）：得救。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00032",
+   "word": "遅れる",
+   "reading": "おくれる",
+   "meaning": "遲到",
+   "pos": "一段動詞",
+   "level": "N3",
+   "lesson_days": [
+    21
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「遅れる」的讀音是？",
+    "options": [
+     "おくれる",
+     "おうくれる",
+     "おっくれる",
+     "おぐれる"
+    ],
+    "answer": 0,
+    "explanation": "遅れる（おくれる）：遲到。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00033",
+   "word": "貯金",
+   "reading": "ちょきん",
+   "meaning": "存款",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    22
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「貯金」的讀音是？",
+    "options": [
+     "ちょっきん",
+     "ぢょきん",
+     "ちょきん",
+     "ちょぎん"
+    ],
+    "answer": 2,
+    "explanation": "貯金（ちょきん）：存款。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00034",
+   "word": "忘れる",
+   "reading": "わすれる",
+   "meaning": "忘記",
+   "pos": "一段動詞",
+   "level": "N3",
+   "lesson_days": [
+    23,
+    52
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「忘れる」的讀音是？",
+    "options": [
+     "わっすれる",
+     "わずれる",
+     "わすれる",
+     "たすかる"
+    ],
+    "answer": 2,
+    "explanation": "忘れる（わすれる）：忘記。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00035",
+   "word": "元気",
+   "reading": "げんき",
+   "meaning": "精神",
+   "pos": "名詞・な形容詞",
+   "level": "N3",
+   "lesson_days": [
+    24
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「元気」的讀音是？",
+    "options": [
+     "げんぎ",
+     "げんき",
+     "けんき",
+     "れい"
+    ],
+    "answer": 1,
+    "explanation": "元気（げんき）：精神。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00036",
+   "word": "温かい",
+   "reading": "あたたかい",
+   "meaning": "溫暖",
+   "pos": "い形容詞",
+   "level": "N3",
+   "lesson_days": [
+    25
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「温かい」的讀音是？",
+    "options": [
+     "あたたかい",
+     "あただかい",
+     "あたたがい",
+     "あたたっかい"
+    ],
+    "answer": 0,
+    "explanation": "温かい（あたたかい）：溫暖。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00037",
+   "word": "寝る",
+   "reading": "ねる",
+   "meaning": "睡覺",
+   "pos": "一段動詞",
+   "level": "N3",
+   "lesson_days": [
+    26
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「寝る」的讀音是？",
+    "options": [
+     "まいあさ",
+     "いそがしい",
+     "ねる",
+     "でんわ"
+    ],
+    "answer": 2,
+    "explanation": "寝る（ねる）：睡覺。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00038",
+   "word": "質問",
+   "reading": "しつもん",
+   "meaning": "問題",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    27
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「質問」的讀音是？",
+    "options": [
+     "しっつもん",
+     "しづもん",
+     "しつもん",
+     "じつもん"
+    ],
+    "answer": 2,
+    "explanation": "質問（しつもん）：問題。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00039",
+   "word": "旅行",
+   "reading": "りょこう",
+   "meaning": "旅行",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    28
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「旅行」的讀音是？",
+    "options": [
+     "りょごう",
+     "りょうこう",
+     "りょっこう",
+     "りょこう"
+    ],
+    "answer": 3,
+    "explanation": "旅行（りょこう）：旅行。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00040",
+   "word": "考え",
+   "reading": "かんがえ",
+   "meaning": "想法",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    29
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「考え」的讀音是？",
+    "options": [
+     "かんかえ",
+     "かんがえ",
+     "がんがえ",
+     "かいてん"
+    ],
+    "answer": 1,
+    "explanation": "考え（かんがえ）：想法。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00041",
+   "word": "代わり",
+   "reading": "かわり",
+   "meaning": "代替",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    30
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「代わり」的讀音是？",
+    "options": [
+     "かわり",
+     "がわり",
+     "ぎろん",
+     "じたい"
+    ],
+    "answer": 0,
+    "explanation": "代わり（かわり）：代替。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00048",
+   "word": "疲れる",
+   "reading": "つかれる",
+   "meaning": "疲累",
+   "pos": "一段動詞",
+   "level": "N2",
+   "lesson_days": [
+    33
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「疲れる」的讀音是？",
+    "options": [
+     "つかれる",
+     "つっかれる",
+     "つがれる",
+     "づかれる"
+    ],
+    "answer": 0,
+    "explanation": "疲れる（つかれる）：疲累。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00049",
+   "word": "例",
+   "reading": "れい",
+   "meaning": "例子",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    34
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「例」的讀音是？",
+    "options": [
+     "あう",
+     "つかれ",
+     "あんない",
+     "れい"
+    ],
+    "answer": 3,
+    "explanation": "例（れい）：例子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00050",
+   "word": "参加",
+   "reading": "さんか",
+   "meaning": "參加",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    35
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「参加」的讀音是？",
+    "options": [
+     "さんか",
+     "さんが",
+     "ざんか",
+     "しんぱい"
+    ],
+    "answer": 0,
+    "explanation": "参加（さんか）：參加。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00051",
+   "word": "電話",
+   "reading": "でんわ",
+   "meaning": "電話",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    36
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「電話」的讀音是？",
+    "options": [
+     "てんわ",
+     "さいがい",
+     "でんわ",
+     "てはい"
+    ],
+    "answer": 2,
+    "explanation": "電話（でんわ）：電話。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00052",
+   "word": "予算",
+   "reading": "よさん",
+   "meaning": "預算",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    37
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「予算」的讀音是？",
+    "options": [
+     "よざん",
+     "ようさん",
+     "よさん",
+     "よっさん"
+    ],
+    "answer": 2,
+    "explanation": "予算（よさん）：預算。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00053",
+   "word": "需要",
+   "reading": "じゅよう",
+   "meaning": "需求",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    38
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「需要」的讀音是？",
+    "options": [
+     "じゅよう",
+     "じゅよ",
+     "しゅよう",
+     "こんなん"
+    ],
+    "answer": 0,
+    "explanation": "需要（じゅよう）：需求。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00054",
+   "word": "予想",
+   "reading": "よそう",
+   "meaning": "預測",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    39
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「予想」的讀音是？",
+    "options": [
+     "よっそう",
+     "よぞう",
+     "よそう",
+     "ようそう"
+    ],
+    "answer": 2,
+    "explanation": "予想（よそう）：預測。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00055",
+   "word": "計画",
+   "reading": "けいかく",
+   "meaning": "計畫",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    40
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「計画」的讀音是？",
+    "options": [
+     "けいっかく",
+     "げいかく",
+     "けいがく",
+     "けいかく"
+    ],
+    "answer": 3,
+    "explanation": "計画（けいかく）：計畫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00056",
+   "word": "仕事",
+   "reading": "しごと",
+   "meaning": "工作",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    41
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「仕事」的讀音是？",
+    "options": [
+     "しごとう",
+     "しごと",
+     "しごど",
+     "じごと"
+    ],
+    "answer": 1,
+    "explanation": "仕事（しごと）：工作。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00057",
+   "word": "留学",
+   "reading": "りゅうがく",
+   "meaning": "留學",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    42
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「留学」的讀音是？",
+    "options": [
+     "りゅうがぐ",
+     "りゅうがく",
+     "りゅうかく",
+     "ごかい"
+    ],
+    "answer": 1,
+    "explanation": "留学（りゅうがく）：留學。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00058",
+   "word": "議論",
+   "reading": "ぎろん",
+   "meaning": "討論",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    43
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「議論」的讀音是？",
+    "options": [
+     "ぎろうん",
+     "きろん",
+     "いらい",
+     "ぎろん"
+    ],
+    "answer": 3,
+    "explanation": "議論（ぎろん）：討論。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00059",
+   "word": "入社",
+   "reading": "にゅうしゃ",
+   "meaning": "入職",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    44
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「入社」的讀音是？",
+    "options": [
+     "にゅうしゃ",
+     "にゅうっしゃ",
+     "にゅうじゃ",
+     "しゃちょう"
+    ],
+    "answer": 0,
+    "explanation": "入社（にゅうしゃ）：入職。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00060",
+   "word": "開店",
+   "reading": "かいてん",
+   "meaning": "開店",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    45
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「開店」的讀音是？",
+    "options": [
+     "かいてん",
+     "がいてん",
+     "かいってん",
+     "かいでん"
+    ],
+    "answer": 0,
+    "explanation": "開店（かいてん）：開店。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00061",
+   "word": "改善",
+   "reading": "かいぜん",
+   "meaning": "改善",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    46
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「改善」的讀音是？",
+    "options": [
+     "がいぜん",
+     "かいせん",
+     "ぎろん",
+     "かいぜん"
+    ],
+    "answer": 3,
+    "explanation": "改善（かいぜん）：改善。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00062",
+   "word": "黙る",
+   "reading": "だまる",
+   "meaning": "沉默",
+   "pos": "五段動詞",
+   "level": "N2",
+   "lesson_days": [
+    47
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「黙る」的讀音是？",
+    "options": [
+     "たまる",
+     "だまる",
+     "ねる",
+     "じこ"
+    ],
+    "answer": 1,
+    "explanation": "黙る（だまる）：沉默。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00063",
+   "word": "答える",
+   "reading": "こたえる",
+   "meaning": "回答",
+   "pos": "一段動詞",
+   "level": "N2",
+   "lesson_days": [
+    48
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「答える」的讀音是？",
+    "options": [
+     "こたえる",
+     "こうたえる",
+     "こったえる",
+     "こだえる"
+    ],
+    "answer": 0,
+    "explanation": "答える（こたえる）：回答。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00064",
+   "word": "事故",
+   "reading": "じこ",
+   "meaning": "事故",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    49
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「事故」的讀音是？",
+    "options": [
+     "じこ",
+     "じご",
+     "しこ",
+     "じこう"
+    ],
+    "answer": 0,
+    "explanation": "事故（じこ）：事故。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00065",
+   "word": "最近",
+   "reading": "さいきん",
+   "meaning": "最近",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    50
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「最近」的讀音是？",
+    "options": [
+     "さいっきん",
+     "さいきん",
+     "さいぎん",
+     "ざいきん"
+    ],
+    "answer": 1,
+    "explanation": "最近（さいきん）：最近。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00066",
+   "word": "疲れ",
+   "reading": "つかれ",
+   "meaning": "疲勞",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    51
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「疲れ」的讀音是？",
+    "options": [
+     "つかれ",
+     "つっかれ",
+     "づかれ",
+     "つがれ"
+    ],
+    "answer": 0,
+    "explanation": "疲れ（つかれ）：疲勞。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00067",
+   "word": "残業",
+   "reading": "ざんぎょう",
+   "meaning": "加班",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    53
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「残業」的讀音是？",
+    "options": [
+     "さんぎょう",
+     "ざんぎょ",
+     "ざんきょう",
+     "ざんぎょう"
+    ],
+    "answer": 3,
+    "explanation": "残業（ざんぎょう）：加班。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00068",
+   "word": "簡単",
+   "reading": "かんたん",
+   "meaning": "簡單",
+   "pos": "な形容詞",
+   "level": "N2",
+   "lesson_days": [
+    54
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「簡単」的讀音是？",
+    "options": [
+     "かんたん",
+     "かんだん",
+     "かんったん",
+     "がんたん"
+    ],
+    "answer": 0,
+    "explanation": "簡単（かんたん）：簡單。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00069",
+   "word": "約束",
+   "reading": "やくそく",
+   "meaning": "約定",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    55
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「約束」的讀音是？",
+    "options": [
+     "やくっそく",
+     "やぐそく",
+     "やくそく",
+     "やっくそく"
+    ],
+    "answer": 2,
+    "explanation": "約束（やくそく）：約定。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00076",
+   "word": "公演",
+   "reading": "こうえん",
+   "meaning": "演出",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [
+    58
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「公演」的讀音是？",
+    "options": [
+     "ごうえん",
+     "こうえん",
+     "こえん",
+     "しょうち"
+    ],
+    "answer": 1,
+    "explanation": "公演（こうえん）：演出。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00077",
+   "word": "心配",
+   "reading": "しんぱい",
+   "meaning": "擔心",
+   "pos": "名詞・サ變動詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [
+    59
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「心配」的讀音是？",
+    "options": [
+     "しんっぱい",
+     "じんぱい",
+     "こんなん",
+     "しんぱい"
+    ],
+    "answer": 3,
+    "explanation": "心配（しんぱい）：擔心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00078",
+   "word": "困難",
+   "reading": "こんなん",
+   "meaning": "困難",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [
+    60
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「困難」的讀音是？",
+    "options": [
+     "ごんなん",
+     "こんなん",
+     "こうんなん",
+     "ほめる"
+    ],
+    "answer": 1,
+    "explanation": "困難（こんなん）：困難。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00079",
+   "word": "終了",
+   "reading": "しゅうりょう",
+   "meaning": "結束",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [
+    61
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「終了」的讀音是？",
+    "options": [
+     "しゅうりょ",
+     "じゅうりょう",
+     "しゅうりょう",
+     "およぐ"
+    ],
+    "answer": 2,
+    "explanation": "終了（しゅうりょう）：結束。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00080",
+   "word": "細部",
+   "reading": "さいぶ",
+   "meaning": "細節",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    62
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「細部」的讀音是？",
+    "options": [
+     "ざいぶ",
+     "さいふ",
+     "うかがう",
+     "さいぶ"
+    ],
+    "answer": 3,
+    "explanation": "細部（さいぶ）：細節。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00081",
+   "word": "事態",
+   "reading": "じたい",
+   "meaning": "事態",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    63
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「事態」的讀音是？",
+    "options": [
+     "じだい",
+     "じったい",
+     "したい",
+     "じたい"
+    ],
+    "answer": 3,
+    "explanation": "事態（じたい）：事態。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00082",
+   "word": "現実",
+   "reading": "げんじつ",
+   "meaning": "現實",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    64
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「現実」的讀音是？",
+    "options": [
+     "げんじつ",
+     "けんじつ",
+     "げんしつ",
+     "げんじづ"
+    ],
+    "answer": 0,
+    "explanation": "現実（げんじつ）：現實。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00083",
+   "word": "規則",
+   "reading": "きそく",
+   "meaning": "規則",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    65
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「規則」的讀音是？",
+    "options": [
+     "きそうく",
+     "きそく",
+     "きぞく",
+     "きそぐ"
+    ],
+    "answer": 1,
+    "explanation": "規則（きそく）：規則。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00084",
+   "word": "堪える",
+   "reading": "たえる",
+   "meaning": "忍受",
+   "pos": "一段動詞",
+   "level": "N1",
+   "lesson_days": [
+    66
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「堪える」的讀音是？",
+    "options": [
+     "たえる",
+     "だえる",
+     "にゅうしゃ",
+     "ざんぎょう"
+    ],
+    "answer": 0,
+    "explanation": "堪える（たえる）：忍受。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00085",
+   "word": "信頼",
+   "reading": "しんらい",
+   "meaning": "信賴",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [
+    67
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「信頼」的讀音是？",
+    "options": [
+     "じんらい",
+     "ぎろん",
+     "しんらい",
+     "どりょく"
+    ],
+    "answer": 2,
+    "explanation": "信頼（しんらい）：信賴。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00086",
+   "word": "捨てる",
+   "reading": "すてる",
+   "meaning": "丟棄",
+   "pos": "一段動詞",
+   "level": "N1",
+   "lesson_days": [
+    68
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「捨てる」的讀音是？",
+    "options": [
+     "ずてる",
+     "すでる",
+     "すってる",
+     "すてる"
+    ],
+    "answer": 3,
+    "explanation": "捨てる（すてる）：丟棄。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00087",
+   "word": "感動",
+   "reading": "かんどう",
+   "meaning": "感動",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [
+    69
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「感動」的讀音是？",
+    "options": [
+     "かんとう",
+     "がんどう",
+     "かんど",
+     "かんどう"
+    ],
+    "answer": 3,
+    "explanation": "感動（かんどう）：感動。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00088",
+   "word": "謝る",
+   "reading": "あやまる",
+   "meaning": "道歉",
+   "pos": "五段動詞",
+   "level": "N1",
+   "lesson_days": [
+    70
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「謝る」的讀音是？",
+    "options": [
+     "ねんまつ",
+     "しんぱい",
+     "おくれる",
+     "あやまる"
+    ],
+    "answer": 3,
+    "explanation": "謝る（あやまる）：道歉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00089",
+   "word": "努力",
+   "reading": "どりょく",
+   "meaning": "努力",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [
+    71
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「努力」的讀音是？",
+    "options": [
+     "とりょく",
+     "どりょうく",
+     "どうりょく",
+     "どりょく"
+    ],
+    "answer": 3,
+    "explanation": "努力（どりょく）：努力。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00090",
+   "word": "言う",
+   "reading": "いう",
+   "meaning": "說",
+   "pos": "五段動詞",
+   "level": "N1",
+   "lesson_days": [
+    72
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「言う」的讀音是？",
+    "options": [
+     "かわり",
+     "いう",
+     "ふめい",
+     "きそく"
+    ],
+    "answer": 1,
+    "explanation": "言う（いう）：說。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00091",
+   "word": "年末",
+   "reading": "ねんまつ",
+   "meaning": "年底",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    73
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「年末」的讀音是？",
+    "options": [
+     "ねんまづ",
+     "こうしょう",
+     "ねんまつ",
+     "さいぶ"
+    ],
+    "answer": 2,
+    "explanation": "年末（ねんまつ）：年底。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00092",
+   "word": "混雑",
+   "reading": "こんざつ",
+   "meaning": "擁擠",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [
+    74
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「混雑」的讀音是？",
+    "options": [
+     "こうんざつ",
+     "ごんざつ",
+     "こんざづ",
+     "こんざつ"
+    ],
+    "answer": 3,
+    "explanation": "混雑（こんざつ）：擁擠。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00093",
+   "word": "専門家",
+   "reading": "せんもんか",
+   "meaning": "專家",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    75
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「専門家」的讀音是？",
+    "options": [
+     "せんもんが",
+     "せんもんか",
+     "せんもうんか",
+     "ぜんもんか"
+    ],
+    "answer": 1,
+    "explanation": "専門家（せんもんか）：專家。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00100",
+   "word": "お礼",
+   "reading": "おれい",
+   "meaning": "謝意",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [
+    81
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「お礼」的讀音是？",
+    "options": [
+     "おうれい",
+     "よやく",
+     "おれい",
+     "にがて"
+    ],
+    "answer": 2,
+    "explanation": "お礼（おれい）：謝意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00101",
+   "word": "社長",
+   "reading": "しゃちょう",
+   "meaning": "社長",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [
+    82
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「社長」的讀音是？",
+    "options": [
+     "しゃっちょう",
+     "しゃちょ",
+     "しゃぢょう",
+     "しゃちょう"
+    ],
+    "answer": 3,
+    "explanation": "社長（しゃちょう）：社長。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00102",
+   "word": "案内",
+   "reading": "あんない",
+   "meaning": "介紹",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    83
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「案内」的讀音是？",
+    "options": [
+     "ほめる",
+     "りゅうがく",
+     "れい",
+     "あんない"
+    ],
+    "answer": 3,
+    "explanation": "案内（あんない）：介紹。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00103",
+   "word": "件",
+   "reading": "けん",
+   "meaning": "事項",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [
+    84
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「件」的讀音是？",
+    "options": [
+     "げん",
+     "けん",
+     "しごと",
+     "ほうこく"
+    ],
+    "answer": 1,
+    "explanation": "件（けん）：事項。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00104",
+   "word": "指示",
+   "reading": "しじ",
+   "meaning": "指示",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    85
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「指示」的讀音是？",
+    "options": [
+     "しじ",
+     "じじ",
+     "しし",
+     "どりょく"
+    ],
+    "answer": 0,
+    "explanation": "指示（しじ）：指示。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00105",
+   "word": "幸い",
+   "reading": "さいわい",
+   "meaning": "幸甚",
+   "pos": "な形容詞・副詞",
+   "level": "商業",
+   "lesson_days": [
+    86
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「幸い」的讀音是？",
+    "options": [
+     "ざいわい",
+     "だまる",
+     "かくにん",
+     "さいわい"
+    ],
+    "answer": 3,
+    "explanation": "幸い（さいわい）：幸甚。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00106",
+   "word": "必要",
+   "reading": "ひつよう",
+   "meaning": "必要",
+   "pos": "名詞・な形容詞",
+   "level": "商業",
+   "lesson_days": [
+    87
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「必要」的讀音是？",
+    "options": [
+     "ひつよう",
+     "ひつよ",
+     "ひづよう",
+     "びつよう"
+    ],
+    "answer": 0,
+    "explanation": "必要（ひつよう）：必要。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00107",
+   "word": "工事",
+   "reading": "こうじ",
+   "meaning": "施工",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    88
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「工事」的讀音是？",
+    "options": [
+     "こうし",
+     "ごうじ",
+     "こじ",
+     "こうじ"
+    ],
+    "answer": 3,
+    "explanation": "工事（こうじ）：施工。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00108",
+   "word": "お願い",
+   "reading": "おねがい",
+   "meaning": "請求",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    89
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「お願い」的讀音是？",
+    "options": [
+     "おねがい",
+     "おうねがい",
+     "おねかい",
+     "あう"
+    ],
+    "answer": 0,
+    "explanation": "お願い（おねがい）：請求。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "id": "V-00109",
+   "word": "返信",
+   "reading": "へんしん",
+   "meaning": "回覆",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    90
+   ],
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    },
+    {
+     "source_id": "unidic",
+     "url": "",
+     "note": "詞性由 UniDic 自動判定"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「返信」的讀音是？",
+    "options": [
+     "べんしん",
+     "へんっしん",
+     "へんじん",
+     "へんしん"
+    ],
+    "answer": 3,
+    "explanation": "返信（へんしん）：回覆。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

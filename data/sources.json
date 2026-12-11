@@ -1,0 +1,17 @@
+{
+ "description": "資料來源登記簿。每筆教材的 sources[].source_id 必須在此登記。usage 說明本站可以如何使用該來源。",
+ "sources": [
+  {"id": "kb-legacy", "name": "ことば日和 原有教材（KOTOBA_BIYORI Excel／index.html v5）", "url": "https://github.com/fang3933/kotoba-biyori-v2", "license": "站方自有", "usage": "own", "note": "2026-12 遷移前的 90 天課程與商務句"},
+  {"id": "claude-original", "name": "AI 原創撰寫（經多來源交叉比對）", "url": "", "license": "站方自有", "usage": "own", "note": "例句、中文說明、練習題皆為原創；不複製任何來源文字"},
+  {"id": "jmdict", "name": "JMdict（EDRDG）", "url": "https://www.edrdg.org/jmdict/j_jmdict.html", "license": "CC BY-SA 4.0", "usage": "verify", "note": "用於讀音／詞條存在性校驗；不轉載英文釋義。網站頁尾需標示 EDRDG 出處。"},
+  {"id": "unidic", "name": "UniDic（unidic-lite）＋ fugashi", "url": "https://pypi.org/project/unidic-lite/", "license": "BSD-3-Clause", "usage": "verify", "note": "自動標注振假名與斷詞；自動結果標記 needs_review"},
+  {"id": "jlpt-official", "name": "日本語能力試験 公式サイト（認定の目安）", "url": "https://www.jlpt.jp/about/levelsummary.html", "license": "著作權屬 JF／JEES", "usage": "reference", "note": "只參考各級能力描述；官方不公開單字／文法清單，亦禁止散布試題"},
+  {"id": "bunka-keigo", "name": "文化審議会答申「敬語の指針」（平成19年）", "url": "https://www.bunka.go.jp/seisaku/bunkashingikai/sokai/", "license": "政府公開資料（引用需標示出處）", "usage": "reference", "note": "敬語分類（尊敬語・謙譲語Ⅰ・謙譲語Ⅱ・丁寧語・美化語）的依據"},
+  {"id": "irodori", "name": "国際交流基金『いろどり 生活の日本語』", "url": "https://www.irodori.jpf.go.jp/", "license": "JF 著作；規約禁止用於製作與該站無關的新教材", "usage": "reference-only", "note": "只作程度與主題的參考比對，不改寫、不轉載其文字、圖片、音檔"},
+  {"id": "nhk-easy", "name": "NHK NEWS WEB EASY", "url": "https://www3.nhk.or.jp/news/easy/", "license": "NHK 著作；不得轉載", "usage": "reference-only", "note": "只作閱讀難度／用詞的參考；閱讀教材一律原創撰寫"},
+  {"id": "sigure", "name": "時雨の町", "url": "https://www.sigure.tw/", "license": "未確認（視為保留所有權利）", "usage": "reference-only", "note": "文法解說交叉比對用，不複製文字"},
+  {"id": "j-nihongo", "name": "日本語の例文", "url": "https://j-nihongo.com/", "license": "未確認（視為保留所有權利）", "usage": "reference-only", "note": "文法解說交叉比對用，不複製例句"},
+  {"id": "jn1et", "name": "日本語教師のN1et", "url": "https://jn1et.com/", "license": "未確認（視為保留所有權利）", "usage": "reference-only", "note": "文法接續、相似文法比較的交叉比對用"},
+  {"id": "tatoeba", "name": "Tatoeba 例句庫", "url": "https://tatoeba.org/", "license": "CC BY 2.0 FR（部分 CC0）", "usage": "data-allowed", "note": "可在標示出處下使用例句；目前尚未採用"}
+ ]
+}

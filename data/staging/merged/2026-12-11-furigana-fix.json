@@ -1,0 +1,188 @@
+{
+ "batch": "furigana-fix",
+ "created": "2026-12-11",
+ "generator": "unidic",
+ "request": "更新正式教材缺漏的振假名",
+ "items": [
+  {
+   "id": "L-047",
+   "day": 47,
+   "level": "N2",
+   "title": "つつも",
+   "meaning": "雖然仍然",
+   "before": "動詞ます形去ます ＋ つつも",
+   "after": "接後續述語，構成完整句子。",
+   "usage": "雖然仍然。",
+   "example": "[知|し]りつつも[黙|だま]っていた。",
+   "translation": "明知卻保持沉默",
+   "wrong": "[知|し]り[次第|しだい][黙|だま]っていた。",
+   "correct": "[知|し]りつつも[黙|だま]っていた。",
+   "reason": "此題指定語意為「雖然仍然」，應使用 つつも。",
+   "question": "[知|し]り（　）[黙|だま]っていた。",
+   "options": [
+    "までに",
+    "つつも",
+    "[次第|しだい]"
+   ],
+   "answer": 1,
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "lesson"
+  },
+  {
+   "id": "L-050",
+   "day": 50,
+   "level": "N2",
+   "title": "がち",
+   "meaning": "容易有某傾向",
+   "before": "動詞ます形去ます或名詞 ＋ がち",
+   "after": "接後續述語，構成完整句子。",
+   "usage": "容易有某傾向。",
+   "example": "[最近|さいきん][忘|わす]れがちだ。",
+   "translation": "最近容易忘記",
+   "wrong": "[最近|さいきん][忘|わす]れつつだ。",
+   "correct": "[最近|さいきん][忘|わす]れがちだ。",
+   "reason": "此題指定語意為「容易有某傾向」，應使用 がち。",
+   "question": "[最近|さいきん][忘|わす]れ（　）だ。",
+   "options": [
+    "[次第|しだい]",
+    "がち",
+    "つつ"
+   ],
+   "answer": 1,
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "lesson"
+  },
+  {
+   "id": "L-051",
+   "day": 51,
+   "level": "N2",
+   "title": "[気味|ぎみ]",
+   "meaning": "略有某狀態",
+   "before": "動詞ます形去ます或名詞 ＋ [気味|ぎみ]",
+   "after": "接後續述語，構成完整句子。",
+   "usage": "略有某狀態。",
+   "example": "[疲|つか]れ[気味|ぎみ]だ。",
+   "translation": "有點疲累",
+   "wrong": "[疲|つか]れ[次第|しだい]だ。",
+   "correct": "[疲|つか]れ[気味|ぎみ]だ。",
+   "reason": "此題指定語意為「略有某狀態」，應使用 [気味|ぎみ]。",
+   "question": "[疲|つか]れ（　）だ。",
+   "options": [
+    "[気味|ぎみ]",
+    "[次第|しだい]",
+    "ながら"
+   ],
+   "answer": 0,
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "lesson"
+  },
+  {
+   "id": "L-052",
+   "day": 52,
+   "level": "N2",
+   "title": "っぽい",
+   "meaning": "帶有某特質",
+   "before": "名詞或動詞ます形去ます ＋ っぽい",
+   "after": "可作句末述語，依語境調整時態。",
+   "usage": "帶有某特質。",
+   "example": "[忘|わす]れっぽい。",
+   "translation": "健忘",
+   "wrong": "[忘|わす]れながら。",
+   "correct": "[忘|わす]れっぽい。",
+   "reason": "此題指定語意為「帶有某特質」，應使用 っぽい。",
+   "question": "[忘|わす]れ（　）。",
+   "options": [
+    "ながら",
+    "[次第|しだい]",
+    "っぽい"
+   ],
+   "answer": 2,
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "needs_review",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "lesson"
+  }
+ ]
+}

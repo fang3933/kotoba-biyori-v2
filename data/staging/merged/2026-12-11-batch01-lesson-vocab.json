@@ -1,0 +1,8288 @@
+{
+ "batch": "batch01-lesson-vocab",
+ "created": "2026-12-11",
+ "generator": "claude",
+ "request": "每課補 2 個主題相關單字（第一批）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "図書館",
+   "reading": "としょかん",
+   "meaning": "圖書館",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    1
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00110",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「図書館」的讀音是？",
+    "options": [
+     "としょかん",
+     "としょがん",
+     "とうしょかん",
+     "としょっかん"
+    ],
+    "answer": 0,
+    "explanation": "図書館（としょかん）：圖書館。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "勉強",
+   "reading": "べんきょう",
+   "meaning": "讀書、學習",
+   "pos": "名詞・サ變動詞",
+   "level": "N5",
+   "lesson_days": [
+    1
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00111",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「勉強」的讀音是？",
+    "options": [
+     "べんきょ",
+     "べんっきょう",
+     "べんきょう",
+     "へんきょう"
+    ],
+    "answer": 2,
+    "explanation": "勉強（べんきょう）：讀書、學習。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "晩ご飯",
+   "reading": "ばんごはん",
+   "meaning": "晚餐",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    2
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00112",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「晩ご飯」的讀音是？",
+    "options": [
+     "ばんごはん",
+     "ばんこはん",
+     "ばんごばん",
+     "ばんごうはん"
+    ],
+    "answer": 0,
+    "explanation": "晩ご飯（ばんごはん）：晚餐。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "食べる",
+   "reading": "たべる",
+   "meaning": "吃",
+   "pos": "一段動詞",
+   "level": "N5",
+   "lesson_days": [
+    2
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00113",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「食べる」的讀音是？",
+    "options": [
+     "たへる",
+     "だべる",
+     "へいてん",
+     "たべる"
+    ],
+    "answer": 3,
+    "explanation": "食べる（たべる）：吃。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "行く",
+   "reading": "いく",
+   "meaning": "去",
+   "pos": "五段動詞",
+   "level": "N5",
+   "lesson_days": [
+    3
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00114",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「行く」的讀音是？",
+    "options": [
+     "いく",
+     "いぐ",
+     "かいてん",
+     "しんぶん"
+    ],
+    "answer": 0,
+    "explanation": "行く（いく）：去。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "毎日",
+   "reading": "まいにち",
+   "meaning": "每天",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    3
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00115",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「毎日」的讀音是？",
+    "options": [
+     "まいにぢ",
+     "せきにん",
+     "やくそく",
+     "まいにち"
+    ],
+    "answer": 3,
+    "explanation": "毎日（まいにち）：每天。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "読む",
+   "reading": "よむ",
+   "meaning": "讀、閱讀",
+   "pos": "五段動詞",
+   "level": "N5",
+   "lesson_days": [
+    4
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00116",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「読む」的讀音是？",
+    "options": [
+     "ようむ",
+     "よむ",
+     "こうりゅう",
+     "あるく"
+    ],
+    "answer": 1,
+    "explanation": "読む（よむ）：讀、閱讀。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "新聞",
+   "reading": "しんぶん",
+   "meaning": "報紙",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    4
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00117",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「新聞」的讀音是？",
+    "options": [
+     "じんぶん",
+     "しんぶん",
+     "しんふん",
+     "ねる"
+    ],
+    "answer": 1,
+    "explanation": "新聞（しんぶん）：報紙。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "話す",
+   "reading": "はなす",
+   "meaning": "說話、聊天",
+   "pos": "五段動詞",
+   "level": "N5",
+   "lesson_days": [
+    5
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00118",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「話す」的讀音是？",
+    "options": [
+     "はなず",
+     "ばなす",
+     "はなす",
+     "よやく"
+    ],
+    "answer": 2,
+    "explanation": "話す（はなす）：說話、聊天。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "家族",
+   "reading": "かぞく",
+   "meaning": "家人",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    5
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00119",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「家族」的讀音是？",
+    "options": [
+     "かぞうく",
+     "かぞぐ",
+     "かぞく",
+     "がぞく"
+    ],
+    "answer": 2,
+    "explanation": "家族（かぞく）：家人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "送る",
+   "reading": "おくる",
+   "meaning": "寄送",
+   "pos": "五段動詞",
+   "level": "N4",
+   "lesson_days": [
+    6
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00120",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「送る」的讀音是？",
+    "options": [
+     "おうくる",
+     "おぐる",
+     "おくる",
+     "おっくる"
+    ],
+    "answer": 2,
+    "explanation": "送る（おくる）：寄送。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "会議",
+   "reading": "かいぎ",
+   "meaning": "會議",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    6
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00121",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「会議」的讀音是？",
+    "options": [
+     "かいぎ",
+     "かいき",
+     "がいぎ",
+     "じゅんび"
+    ],
+    "answer": 0,
+    "explanation": "会議（かいぎ）：會議。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "先生",
+   "reading": "せんせい",
+   "meaning": "老師",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    7
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00122",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「先生」的讀音是？",
+    "options": [
+     "ぜんせい",
+     "せんっせい",
+     "せんぜい",
+     "せんせい"
+    ],
+    "answer": 3,
+    "explanation": "先生（せんせい）：老師。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "注意",
+   "reading": "ちゅうい",
+   "meaning": "提醒、警告；留意",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    7
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00123",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「注意」的讀音是？",
+    "options": [
+     "ぢゅうい",
+     "てんきよほう",
+     "おこる",
+     "ちゅうい"
+    ],
+    "answer": 3,
+    "explanation": "注意（ちゅうい）：提醒、警告；留意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "聞く",
+   "reading": "きく",
+   "meaning": "聽；問",
+   "pos": "五段動詞",
+   "level": "N5",
+   "lesson_days": [
+    8
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00124",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「聞く」的讀音是？",
+    "options": [
+     "ぎく",
+     "きぐ",
+     "きく",
+     "さんか"
+    ],
+    "answer": 2,
+    "explanation": "聞く（きく）：聽；問。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歩く",
+   "reading": "あるく",
+   "meaning": "走路",
+   "pos": "五段動詞",
+   "level": "N5",
+   "lesson_days": [
+    8
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00125",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歩く」的讀音是？",
+    "options": [
+     "あるぐ",
+     "あるく",
+     "たすかる",
+     "おくれる"
+    ],
+    "answer": 1,
+    "explanation": "歩く（あるく）：走路。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "準備",
+   "reading": "じゅんび",
+   "meaning": "準備",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    9
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00126",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「準備」的讀音是？",
+    "options": [
+     "しゅんび",
+     "じゅんひ",
+     "しじ",
+     "じゅんび"
+    ],
+    "answer": 3,
+    "explanation": "準備（じゅんび）：準備。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "切符",
+   "reading": "きっぷ",
+   "meaning": "車票、票",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    9
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00127",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「切符」的讀音是？",
+    "options": [
+     "ぎっぷ",
+     "きぷ",
+     "きっぷ",
+     "はじめる"
+    ],
+    "answer": 2,
+    "explanation": "切符（きっぷ）：車票、票。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "練習",
+   "reading": "れんしゅう",
+   "meaning": "練習",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    10
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00128",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「練習」的讀音是？",
+    "options": [
+     "れんっしゅう",
+     "れんじゅう",
+     "じじょう",
+     "れんしゅう"
+    ],
+    "answer": 3,
+    "explanation": "練習（れんしゅう）：練習。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "自転車",
+   "reading": "じてんしゃ",
+   "meaning": "腳踏車",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    10
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00129",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「自転車」的讀音是？",
+    "options": [
+     "じてんしゃ",
+     "じてんっしゃ",
+     "じてんじゃ",
+     "してんしゃ"
+    ],
+    "answer": 0,
+    "explanation": "自転車（じてんしゃ）：腳踏車。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "嫌い",
+   "reading": "きらい",
+   "meaning": "討厭",
+   "pos": "な形容詞",
+   "level": "N5",
+   "lesson_days": [
+    11
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00130",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「嫌い」的讀音是？",
+    "options": [
+     "ぎらい",
+     "すてる",
+     "あきる",
+     "きらい"
+    ],
+    "answer": 3,
+    "explanation": "嫌い（きらい）：討厭。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "理由",
+   "reading": "りゆう",
+   "meaning": "理由",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    11
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00131",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「理由」的讀音是？",
+    "options": [
+     "さいがい",
+     "りゆう",
+     "げんしょう",
+     "もどる"
+    ],
+    "answer": 1,
+    "explanation": "理由（りゆう）：理由。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "経つ",
+   "reading": "たつ",
+   "meaning": "（時間）經過",
+   "pos": "五段動詞",
+   "level": "N3",
+   "lesson_days": [
+    12
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00132",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「経つ」的讀音是？",
+    "options": [
+     "たつ",
+     "たづ",
+     "だつ",
+     "さしつかえる"
+    ],
+    "answer": 0,
+    "explanation": "経つ（たつ）：（時間）經過。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "経験",
+   "reading": "けいけん",
+   "meaning": "經驗",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    12
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00133",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「経験」的讀音是？",
+    "options": [
+     "けいげん",
+     "けいっけん",
+     "けいけん",
+     "げいけん"
+    ],
+    "answer": 2,
+    "explanation": "経験（けいけん）：經驗。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "走る",
+   "reading": "はしる",
+   "meaning": "跑",
+   "pos": "五段動詞",
+   "level": "N5",
+   "lesson_days": [
+    13
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00134",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「走る」的讀音是？",
+    "options": [
+     "はっしる",
+     "はじる",
+     "ばしる",
+     "はしる"
+    ],
+    "answer": 3,
+    "explanation": "走る（はしる）：跑。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "決める",
+   "reading": "きめる",
+   "meaning": "決定",
+   "pos": "一段動詞",
+   "level": "N4",
+   "lesson_days": [
+    13
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00135",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「決める」的讀音是？",
+    "options": [
+     "ぎめる",
+     "きめる",
+     "じょうし",
+     "めしあがる"
+    ],
+    "answer": 1,
+    "explanation": "決める（きめる）：決定。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "引っ越し",
+   "reading": "ひっこし",
+   "meaning": "搬家",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    14
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00136",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「引っ越し」的讀音是？",
+    "options": [
+     "ひっごし",
+     "ひっこうし",
+     "ひっこじ",
+     "ひっこし"
+    ],
+    "answer": 3,
+    "explanation": "引っ越し（ひっこし）：搬家。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "決定",
+   "reading": "けってい",
+   "meaning": "決定",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    14
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00137",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「決定」的讀音是？",
+    "options": [
+     "けてい",
+     "けっでい",
+     "げってい",
+     "けってい"
+    ],
+    "answer": 3,
+    "explanation": "決定（けってい）：決定。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "着く",
+   "reading": "つく",
+   "meaning": "抵達",
+   "pos": "五段動詞",
+   "level": "N4",
+   "lesson_days": [
+    15
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00138",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「着く」的讀音是？",
+    "options": [
+     "づく",
+     "つぐ",
+     "しんこく",
+     "つく"
+    ],
+    "answer": 3,
+    "explanation": "着く（つく）：抵達。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "始める",
+   "reading": "はじめる",
+   "meaning": "開始",
+   "pos": "一段動詞",
+   "level": "N5",
+   "lesson_days": [
+    15
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00139",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「始める」的讀音是？",
+    "options": [
+     "はしめる",
+     "はじめる",
+     "ばじめる",
+     "うわさ"
+    ],
+    "answer": 1,
+    "explanation": "始める（はじめる）：開始。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "出発",
+   "reading": "しゅっぱつ",
+   "meaning": "出發",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    16
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00140",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「出発」的讀音是？",
+    "options": [
+     "しゅっぱづ",
+     "しゅぱつ",
+     "じゅっぱつ",
+     "しゅっぱつ"
+    ],
+    "answer": 3,
+    "explanation": "出発（しゅっぱつ）：出發。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "電車",
+   "reading": "でんしゃ",
+   "meaning": "電車",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    16
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00141",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「電車」的讀音是？",
+    "options": [
+     "でんじゃ",
+     "でんっしゃ",
+     "でんしゃ",
+     "てんしゃ"
+    ],
+    "answer": 2,
+    "explanation": "電車（でんしゃ）：電車。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "荷物",
+   "reading": "にもつ",
+   "meaning": "行李、包裹",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    17
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00142",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「荷物」的讀音是？",
+    "options": [
+     "にもうつ",
+     "にもづ",
+     "じょうし",
+     "にもつ"
+    ],
+    "answer": 3,
+    "explanation": "荷物（にもつ）：行李、包裹。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "予定",
+   "reading": "よてい",
+   "meaning": "預定、行程",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    17
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00143",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「予定」的讀音是？",
+    "options": [
+     "よでい",
+     "ようてい",
+     "よてい",
+     "よってい"
+    ],
+    "answer": 2,
+    "explanation": "予定（よてい）：預定、行程。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "天気予報",
+   "reading": "てんきよほう",
+   "meaning": "天氣預報",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    18
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00144",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「天気予報」的讀音是？",
+    "options": [
+     "てんっきよほう",
+     "てんきようほう",
+     "てんぎよほう",
+     "てんきよほう"
+    ],
+    "answer": 3,
+    "explanation": "天気予報（てんきよほう）：天氣預報。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "噂",
+   "reading": "うわさ",
+   "meaning": "傳聞、謠言",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    18
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00145",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「噂」的讀音是？",
+    "options": [
+     "うわざ",
+     "ばんごはん",
+     "うわさ",
+     "あんない"
+    ],
+    "answer": 2,
+    "explanation": "噂（うわさ）：傳聞、謠言。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "本物",
+   "reading": "ほんもの",
+   "meaning": "真品、真的",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    19
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00146",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「本物」的讀音是？",
+    "options": [
+     "ほんもの",
+     "ほんもうの",
+     "ほうんもの",
+     "ぼんもの"
+    ],
+    "answer": 0,
+    "explanation": "本物（ほんもの）：真品、真的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "冗談",
+   "reading": "じょうだん",
+   "meaning": "玩笑",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    19
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00147",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「冗談」的讀音是？",
+    "options": [
+     "じょうたん",
+     "しょうだん",
+     "じょうだん",
+     "じょだん"
+    ],
+    "answer": 2,
+    "explanation": "冗談（じょうだん）：玩笑。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "感謝",
+   "reading": "かんしゃ",
+   "meaning": "感謝",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    20
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00148",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「感謝」的讀音是？",
+    "options": [
+     "かんしゃ",
+     "かんじゃ",
+     "かんっしゃ",
+     "がんしゃ"
+    ],
+    "answer": 0,
+    "explanation": "感謝（かんしゃ）：感謝。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手伝う",
+   "reading": "てつだう",
+   "meaning": "幫忙",
+   "pos": "五段動詞",
+   "level": "N4",
+   "lesson_days": [
+    20
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00149",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手伝う」的讀音是？",
+    "options": [
+     "てつたう",
+     "でつだう",
+     "てつだう",
+     "てっつだう"
+    ],
+    "answer": 2,
+    "explanation": "手伝う（てつだう）：幫忙。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "渋滞",
+   "reading": "じゅうたい",
+   "meaning": "塞車",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    21
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00150",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「渋滞」的讀音是？",
+    "options": [
+     "じゅうだい",
+     "しゅうたい",
+     "じゅうったい",
+     "じゅうたい"
+    ],
+    "answer": 3,
+    "explanation": "渋滞（じゅうたい）：塞車。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "失敗",
+   "reading": "しっぱい",
+   "meaning": "失敗",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    21
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00151",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「失敗」的讀音是？",
+    "options": [
+     "じっぱい",
+     "しっぱい",
+     "しぱい",
+     "こたえる"
+    ],
+    "answer": 1,
+    "explanation": "失敗（しっぱい）：失敗。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "目的",
+   "reading": "もくてき",
+   "meaning": "目的",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    22
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00152",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「目的」的讀音是？",
+    "options": [
+     "もうくてき",
+     "もっくてき",
+     "もくてき",
+     "もくってき"
+    ],
+    "answer": 2,
+    "explanation": "目的（もくてき）：目的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "将来",
+   "reading": "しょうらい",
+   "meaning": "將來",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    22
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00153",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「将来」的讀音是？",
+    "options": [
+     "しょらい",
+     "じょうらい",
+     "しょうらい",
+     "りんじ"
+    ],
+    "answer": 2,
+    "explanation": "将来（しょうらい）：將來。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "遅刻",
+   "reading": "ちこく",
+   "meaning": "遲到",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    23
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00154",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「遅刻」的讀音是？",
+    "options": [
+     "ちこぐ",
+     "ちこく",
+     "ちっこく",
+     "ちこうく"
+    ],
+    "answer": 1,
+    "explanation": "遅刻（ちこく）：遲到。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手帳",
+   "reading": "てちょう",
+   "meaning": "記事本",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    23
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00155",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手帳」的讀音是？",
+    "options": [
+     "てちょ",
+     "てちょう",
+     "てっちょう",
+     "てぢょう"
+    ],
+    "answer": 1,
+    "explanation": "手帳（てちょう）：記事本。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "写真",
+   "reading": "しゃしん",
+   "meaning": "照片",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    24
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00156",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「写真」的讀音是？",
+    "options": [
+     "しゃしん",
+     "じゃしん",
+     "しゃじん",
+     "しゃっしん"
+    ],
+    "answer": 0,
+    "explanation": "写真（しゃしん）：照片。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "思い出す",
+   "reading": "おもいだす",
+   "meaning": "想起",
+   "pos": "五段動詞",
+   "level": "N4",
+   "lesson_days": [
+    24
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00157",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「思い出す」的讀音是？",
+    "options": [
+     "おもいたす",
+     "おうもいだす",
+     "おもいだす",
+     "おもういだす"
+    ],
+    "answer": 2,
+    "explanation": "思い出す（おもいだす）：想起。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "冷める",
+   "reading": "さめる",
+   "meaning": "（熱的東西）變涼",
+   "pos": "一段動詞",
+   "level": "N3",
+   "lesson_days": [
+    25
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00158",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「冷める」的讀音是？",
+    "options": [
+     "ざめる",
+     "じゅうたい",
+     "さめる",
+     "まいる"
+    ],
+    "answer": 2,
+    "explanation": "冷める（さめる）：（熱的東西）變涼。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "若い",
+   "reading": "わかい",
+   "meaning": "年輕",
+   "pos": "い形容詞",
+   "level": "N5",
+   "lesson_days": [
+    25
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00159",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「若い」的讀音是？",
+    "options": [
+     "わっかい",
+     "わがい",
+     "しょうさい",
+     "わかい"
+    ],
+    "answer": 3,
+    "explanation": "若い（わかい）：年輕。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "留守",
+   "reading": "るす",
+   "meaning": "不在家",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    26
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00160",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「留守」的讀音是？",
+    "options": [
+     "るず",
+     "しょうかい",
+     "るす",
+     "けんとう"
+    ],
+    "answer": 2,
+    "explanation": "留守（るす）：不在家。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "掃除",
+   "reading": "そうじ",
+   "meaning": "打掃",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    26
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00161",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「掃除」的讀音是？",
+    "options": [
+     "そうし",
+     "そうじ",
+     "ぞうじ",
+     "そじ"
+    ],
+    "answer": 1,
+    "explanation": "掃除（そうじ）：打掃。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "意見",
+   "reading": "いけん",
+   "meaning": "意見",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    27
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00162",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「意見」的讀音是？",
+    "options": [
+     "いけん",
+     "いげん",
+     "いっけん",
+     "じゅうなん"
+    ],
+    "answer": 0,
+    "explanation": "意見（いけん）：意見。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "態度",
+   "reading": "たいど",
+   "meaning": "態度",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    27
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00163",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「態度」的讀音是？",
+    "options": [
+     "たいど",
+     "たいと",
+     "だいど",
+     "たいどう"
+    ],
+    "answer": 0,
+    "explanation": "態度（たいど）：態度。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歴史",
+   "reading": "れきし",
+   "meaning": "歷史",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    28
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00164",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歴史」的讀音是？",
+    "options": [
+     "れきじ",
+     "れきし",
+     "れぎし",
+     "れっきし"
+    ],
+    "answer": 1,
+    "explanation": "歴史（れきし）：歷史。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "文化",
+   "reading": "ぶんか",
+   "meaning": "文化",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    28
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00165",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「文化」的讀音是？",
+    "options": [
+     "ぶんか",
+     "ぶんが",
+     "ふんか",
+     "おもいだす"
+    ],
+    "answer": 0,
+    "explanation": "文化（ぶんか）：文化。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "違う",
+   "reading": "ちがう",
+   "meaning": "不同；錯誤",
+   "pos": "五段動詞",
+   "level": "N5",
+   "lesson_days": [
+    29
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00166",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「違う」的讀音是？",
+    "options": [
+     "ちかう",
+     "ぢがう",
+     "つうじる",
+     "ちがう"
+    ],
+    "answer": 3,
+    "explanation": "違う（ちがう）：不同；錯誤。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "習慣",
+   "reading": "しゅうかん",
+   "meaning": "習慣",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    29
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00167",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「習慣」的讀音是？",
+    "options": [
+     "じゅうかん",
+     "しゅうがん",
+     "しゅうかん",
+     "しゅうっかん"
+    ],
+    "answer": 2,
+    "explanation": "習慣（しゅうかん）：習慣。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "代理",
+   "reading": "だいり",
+   "meaning": "代理（人）",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    30
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00168",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「代理」的讀音是？",
+    "options": [
+     "たいり",
+     "かんしゃ",
+     "てつだう",
+     "だいり"
+    ],
+    "answer": 3,
+    "explanation": "代理（だいり）：代理（人）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "出席",
+   "reading": "しゅっせき",
+   "meaning": "出席",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    30
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00169",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「出席」的讀音是？",
+    "options": [
+     "しゅせき",
+     "しゅっぜき",
+     "しゅっせぎ",
+     "しゅっせき"
+    ],
+    "answer": 3,
+    "explanation": "出席（しゅっせき）：出席。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "結果",
+   "reading": "けっか",
+   "meaning": "結果",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    31
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00170",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「結果」的讀音是？",
+    "options": [
+     "げっか",
+     "けっか",
+     "けっが",
+     "けか"
+    ],
+    "answer": 1,
+    "explanation": "結果（けっか）：結果。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "発表",
+   "reading": "はっぴょう",
+   "meaning": "發表",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    31
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00171",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「発表」的讀音是？",
+    "options": [
+     "はっぴょう",
+     "はぴょう",
+     "ばっぴょう",
+     "はっぴょ"
+    ],
+    "answer": 0,
+    "explanation": "発表（はっぴょう）：發表。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "連絡",
+   "reading": "れんらく",
+   "meaning": "聯絡",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    32
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00172",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「連絡」的讀音是？",
+    "options": [
+     "れんらぐ",
+     "じこ",
+     "れんらく",
+     "おくる"
+    ],
+    "answer": 2,
+    "explanation": "連絡（れんらく）：聯絡。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "到着",
+   "reading": "とうちゃく",
+   "meaning": "抵達",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    32
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00173",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「到着」的讀音是？",
+    "options": [
+     "とうちゃぐ",
+     "とうぢゃく",
+     "とちゃく",
+     "とうちゃく"
+    ],
+    "answer": 3,
+    "explanation": "到着（とうちゃく）：抵達。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "表情",
+   "reading": "ひょうじょう",
+   "meaning": "表情",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    33
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00174",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「表情」的讀音是？",
+    "options": [
+     "ひょうしょう",
+     "ひょじょう",
+     "ひょうじょう",
+     "びょうじょう"
+    ],
+    "answer": 2,
+    "explanation": "表情（ひょうじょう）：表情。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "犯人",
+   "reading": "はんにん",
+   "meaning": "犯人",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    33
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00175",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「犯人」的讀音是？",
+    "options": [
+     "ばんにん",
+     "とどく",
+     "はんにん",
+     "かいふく"
+    ],
+    "answer": 2,
+    "explanation": "犯人（はんにん）：犯人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "単なる",
+   "reading": "たんなる",
+   "meaning": "單純的、只不過是",
+   "pos": "連體詞",
+   "level": "N2",
+   "lesson_days": [
+    34
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00176",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「単なる」的讀音是？",
+    "options": [
+     "だんなる",
+     "かんどう",
+     "じょうしき",
+     "たんなる"
+    ],
+    "answer": 3,
+    "explanation": "単なる（たんなる）：單純的、只不過是。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "推測",
+   "reading": "すいそく",
+   "meaning": "推測",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    34
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00177",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「推測」的讀音是？",
+    "options": [
+     "すいぞく",
+     "すいそうく",
+     "すいそく",
+     "すいそぐ"
+    ],
+    "answer": 2,
+    "explanation": "推測（すいそく）：推測。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "対象",
+   "reading": "たいしょう",
+   "meaning": "對象",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    35
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00178",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「対象」的讀音是？",
+    "options": [
+     "たいじょう",
+     "たいっしょう",
+     "だいしょう",
+     "たいしょう"
+    ],
+    "answer": 3,
+    "explanation": "対象（たいしょう）：對象。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "年代",
+   "reading": "ねんだい",
+   "meaning": "年代、世代",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    35
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00179",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「年代」的讀音是？",
+    "options": [
+     "ねんたい",
+     "きっぷ",
+     "かいし",
+     "ねんだい"
+    ],
+    "answer": 3,
+    "explanation": "年代（ねんだい）：年代、世代。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "急用",
+   "reading": "きゅうよう",
+   "meaning": "急事",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    36
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00180",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「急用」的讀音是？",
+    "options": [
+     "きゅうよ",
+     "きゅうよう",
+     "ぎゅうよう",
+     "しゃしん"
+    ],
+    "answer": 1,
+    "explanation": "急用（きゅうよう）：急事。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "故障",
+   "reading": "こしょう",
+   "meaning": "故障",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    36
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00181",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「故障」的讀音是？",
+    "options": [
+     "こっしょう",
+     "こじょう",
+     "こしょう",
+     "こしょ"
+    ],
+    "answer": 2,
+    "explanation": "故障（こしょう）：故障。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "希望",
+   "reading": "きぼう",
+   "meaning": "希望、期望",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    37
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00182",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「希望」的讀音是？",
+    "options": [
+     "きぼう",
+     "きほう",
+     "きぼ",
+     "ぎぼう"
+    ],
+    "answer": 0,
+    "explanation": "希望（きぼう）：希望、期望。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "条件",
+   "reading": "じょうけん",
+   "meaning": "條件",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    37
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00183",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「条件」的讀音是？",
+    "options": [
+     "じょうけん",
+     "じょけん",
+     "しょうけん",
+     "じょうげん"
+    ],
+    "answer": 0,
+    "explanation": "条件（じょうけん）：條件。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "増加",
+   "reading": "ぞうか",
+   "meaning": "增加",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    38
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00184",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「増加」的讀音是？",
+    "options": [
+     "ぞか",
+     "そうか",
+     "ぞうか",
+     "ぞうが"
+    ],
+    "answer": 2,
+    "explanation": "増加（ぞうか）：增加。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "減少",
+   "reading": "げんしょう",
+   "meaning": "減少",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    38
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00185",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「減少」的讀音是？",
+    "options": [
+     "げんしょう",
+     "げんじょう",
+     "げんしょ",
+     "げんっしょう"
+    ],
+    "answer": 0,
+    "explanation": "減少（げんしょう）：減少。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "期待",
+   "reading": "きたい",
+   "meaning": "期待",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    39
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00186",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「期待」的讀音是？",
+    "options": [
+     "きったい",
+     "きたい",
+     "ぎたい",
+     "きだい"
+    ],
+    "answer": 1,
+    "explanation": "期待（きたい）：期待。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "結局",
+   "reading": "けっきょく",
+   "meaning": "結果、最終",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [
+    39
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00187",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「結局」的讀音是？",
+    "options": [
+     "けっきょうく",
+     "げっきょく",
+     "けきょく",
+     "けっきょく"
+    ],
+    "answer": 3,
+    "explanation": "結局（けっきょく）：結果、最終。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手順",
+   "reading": "てじゅん",
+   "meaning": "步驟、程序",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    40
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00188",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手順」的讀音是？",
+    "options": [
+     "てじゅん",
+     "てしゅん",
+     "でじゅん",
+     "しつもん"
+    ],
+    "answer": 0,
+    "explanation": "手順（てじゅん）：步驟、程序。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "目標",
+   "reading": "もくひょう",
+   "meaning": "目標",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    40
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00189",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「目標」的讀音是？",
+    "options": [
+     "もくひょう",
+     "もっくひょう",
+     "もくびょう",
+     "もぐひょう"
+    ],
+    "answer": 0,
+    "explanation": "目標（もくひょう）：目標。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "交流",
+   "reading": "こうりゅう",
+   "meaning": "交流",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    41
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00190",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「交流」的讀音是？",
+    "options": [
+     "こうりゅう",
+     "こりゅう",
+     "ごうりゅう",
+     "よそう"
+    ],
+    "answer": 0,
+    "explanation": "交流（こうりゅう）：交流。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "通じる",
+   "reading": "つうじる",
+   "meaning": "相通；透過",
+   "pos": "一段動詞",
+   "level": "N2",
+   "lesson_days": [
+    41
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00191",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「通じる」的讀音是？",
+    "options": [
+     "づうじる",
+     "つうしる",
+     "ともだち",
+     "つうじる"
+    ],
+    "answer": 3,
+    "explanation": "通じる（つうじる）：相通；透過。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "出会い",
+   "reading": "であい",
+   "meaning": "相遇",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    42
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00192",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「出会い」的讀音是？",
+    "options": [
+     "であい",
+     "てあい",
+     "かわり",
+     "めしあがる"
+    ],
+    "answer": 0,
+    "explanation": "出会い（であい）：相遇。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "興味",
+   "reading": "きょうみ",
+   "meaning": "興趣",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    42
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00193",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「興味」的讀音是？",
+    "options": [
+     "ぎょうみ",
+     "きょうみ",
+     "きょみ",
+     "およぐ"
+    ],
+    "answer": 1,
+    "explanation": "興味（きょうみ）：興趣。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "対立",
+   "reading": "たいりつ",
+   "meaning": "對立",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    43
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00194",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「対立」的讀音是？",
+    "options": [
+     "だいりつ",
+     "たいりつ",
+     "たいりづ",
+     "しごと"
+    ],
+    "answer": 1,
+    "explanation": "対立（たいりつ）：對立。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "争う",
+   "reading": "あらそう",
+   "meaning": "爭奪、爭執",
+   "pos": "五段動詞",
+   "level": "N2",
+   "lesson_days": [
+    43
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00195",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「争う」的讀音是？",
+    "options": [
+     "あらそう",
+     "あらぞう",
+     "あらそ",
+     "あらっそう"
+    ],
+    "answer": 0,
+    "explanation": "争う（あらそう）：爭奪、爭執。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手続き",
+   "reading": "てつづき",
+   "meaning": "手續",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    44
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00196",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手続き」的讀音是？",
+    "options": [
+     "てつづき",
+     "てつづぎ",
+     "でつづき",
+     "てづづき"
+    ],
+    "answer": 0,
+    "explanation": "手続き（てつづき）：手續。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "契約",
+   "reading": "けいやく",
+   "meaning": "契約",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    44
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00197",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「契約」的讀音是？",
+    "options": [
+     "けいやぐ",
+     "げいやく",
+     "けいやく",
+     "せいひ"
+    ],
+    "answer": 2,
+    "explanation": "契約（けいやく）：契約。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "挨拶",
+   "reading": "あいさつ",
+   "meaning": "致詞；問候",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    45
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00198",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「挨拶」的讀音是？",
+    "options": [
+     "あいさづ",
+     "あいさつ",
+     "あいっさつ",
+     "あいざつ"
+    ],
+    "answer": 1,
+    "explanation": "挨拶（あいさつ）：致詞；問候。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "開始",
+   "reading": "かいし",
+   "meaning": "開始",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    45
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00199",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「開始」的讀音是？",
+    "options": [
+     "がいし",
+     "かいじ",
+     "ちがう",
+     "かいし"
+    ],
+    "answer": 3,
+    "explanation": "開始（かいし）：開始。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "回復",
+   "reading": "かいふく",
+   "meaning": "恢復",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    46
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00200",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「回復」的讀音是？",
+    "options": [
+     "かいぶく",
+     "がいふく",
+     "かいふく",
+     "かいふぐ"
+    ],
+    "answer": 2,
+    "explanation": "回復（かいふく）：恢復。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "景気",
+   "reading": "けいき",
+   "meaning": "景氣",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    46
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00201",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「景気」的讀音是？",
+    "options": [
+     "けいぎ",
+     "げいき",
+     "けいき",
+     "ちゅうい"
+    ],
+    "answer": 2,
+    "explanation": "景気（けいき）：景氣。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "事実",
+   "reading": "じじつ",
+   "meaning": "事實",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    47
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00202",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「事実」的讀音是？",
+    "options": [
+     "じじつ",
+     "じしつ",
+     "しじつ",
+     "じじづ"
+    ],
+    "answer": 0,
+    "explanation": "事実（じじつ）：事實。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気付く",
+   "reading": "きづく",
+   "meaning": "察覺",
+   "pos": "五段動詞",
+   "level": "N3",
+   "lesson_days": [
+    47
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00203",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気付く」的讀音是？",
+    "options": [
+     "きづく",
+     "ぎづく",
+     "きつく",
+     "きづぐ"
+    ],
+    "answer": 0,
+    "explanation": "気付く（きづく）：察覺。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "返事",
+   "reading": "へんじ",
+   "meaning": "回覆",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [
+    48
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00204",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「返事」的讀音是？",
+    "options": [
+     "へんし",
+     "へんじ",
+     "べんじ",
+     "でんわ"
+    ],
+    "answer": 1,
+    "explanation": "返事（へんじ）：回覆。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "責任",
+   "reading": "せきにん",
+   "meaning": "責任",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    48
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00205",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「責任」的讀音是？",
+    "options": [
+     "ぜきにん",
+     "せぎにん",
+     "せきにん",
+     "せっきにん"
+    ],
+    "answer": 2,
+    "explanation": "責任（せきにん）：責任。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "危険",
+   "reading": "きけん",
+   "meaning": "危險",
+   "pos": "名詞・な形容詞",
+   "level": "N3",
+   "lesson_days": [
+    49
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00206",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「危険」的讀音是？",
+    "options": [
+     "ぎけん",
+     "きっけん",
+     "きけん",
+     "きげん"
+    ],
+    "answer": 2,
+    "explanation": "危険（きけん）：危險。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "発展",
+   "reading": "はってん",
+   "meaning": "發展",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    49
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00207",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「発展」的讀音是？",
+    "options": [
+     "はってん",
+     "はっでん",
+     "はてん",
+     "ばってん"
+    ],
+    "answer": 0,
+    "explanation": "発展（はってん）：發展。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "病気",
+   "reading": "びょうき",
+   "meaning": "生病、疾病",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    50
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00208",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「病気」的讀音是？",
+    "options": [
+     "びょうき",
+     "びょうぎ",
+     "びょき",
+     "ひょうき"
+    ],
+    "answer": 0,
+    "explanation": "病気（びょうき）：生病、疾病。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "遠慮",
+   "reading": "えんりょ",
+   "meaning": "客氣；顧慮",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    50
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00209",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「遠慮」的讀音是？",
+    "options": [
+     "えんりょう",
+     "えんりょ",
+     "りかい",
+     "きづく"
+    ],
+    "answer": 1,
+    "explanation": "遠慮（えんりょ）：客氣；顧慮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "風邪",
+   "reading": "かぜ",
+   "meaning": "感冒",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [
+    51
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00210",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「風邪」的讀音是？",
+    "options": [
+     "がぜ",
+     "かせ",
+     "れい",
+     "かぜ"
+    ],
+    "answer": 3,
+    "explanation": "風邪（かぜ）：感冒。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "熱",
+   "reading": "ねつ",
+   "meaning": "發燒；熱",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    51
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00211",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「熱」的讀音是？",
+    "options": [
+     "ねづ",
+     "しんらい",
+     "あやまる",
+     "ねつ"
+    ],
+    "answer": 3,
+    "explanation": "熱（ねつ）：發燒；熱。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "飽きる",
+   "reading": "あきる",
+   "meaning": "厭倦",
+   "pos": "一段動詞",
+   "level": "N2",
+   "lesson_days": [
+    52
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00212",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「飽きる」的讀音是？",
+    "options": [
+     "あぎる",
+     "あきる",
+     "あっきる",
+     "あらそう"
+    ],
+    "answer": 1,
+    "explanation": "飽きる（あきる）：厭倦。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "怒る",
+   "reading": "おこる",
+   "meaning": "生氣",
+   "pos": "五段動詞",
+   "level": "N4",
+   "lesson_days": [
+    52
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00213",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「怒る」的讀音是？",
+    "options": [
+     "おっこる",
+     "おこうる",
+     "おこる",
+     "おうこる"
+    ],
+    "answer": 2,
+    "explanation": "怒る（おこる）：生氣。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "休む",
+   "reading": "やすむ",
+   "meaning": "休息；請假",
+   "pos": "五段動詞",
+   "level": "N5",
+   "lesson_days": [
+    53
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00214",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「休む」的讀音是？",
+    "options": [
+     "やすむ",
+     "やずむ",
+     "やっすむ",
+     "ねつ"
+    ],
+    "answer": 0,
+    "explanation": "休む（やすむ）：休息；請假。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "徹夜",
+   "reading": "てつや",
+   "meaning": "熬夜、通宵",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    53
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00215",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「徹夜」的讀音是？",
+    "options": [
+     "でつや",
+     "てづや",
+     "てっつや",
+     "てつや"
+    ],
+    "answer": 3,
+    "explanation": "徹夜（てつや）：熬夜、通宵。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "試験",
+   "reading": "しけん",
+   "meaning": "考試",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [
+    54
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00216",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「試験」的讀音是？",
+    "options": [
+     "しっけん",
+     "しげん",
+     "しけん",
+     "じけん"
+    ],
+    "answer": 2,
+    "explanation": "試験（しけん）：考試。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "合格",
+   "reading": "ごうかく",
+   "meaning": "合格、考上",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    54
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00217",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「合格」的讀音是？",
+    "options": [
+     "ごうかぐ",
+     "ごうかく",
+     "こうかく",
+     "ごうがく"
+    ],
+    "answer": 1,
+    "explanation": "合格（ごうかく）：合格、考上。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "破る",
+   "reading": "やぶる",
+   "meaning": "打破；違背（約定）",
+   "pos": "五段動詞",
+   "level": "N2",
+   "lesson_days": [
+    55
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00218",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「破る」的讀音是？",
+    "options": [
+     "やふる",
+     "かえる",
+     "へんこう",
+     "やぶる"
+    ],
+    "answer": 3,
+    "explanation": "破る（やぶる）：打破；違背（約定）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "守る",
+   "reading": "まもる",
+   "meaning": "遵守；保護",
+   "pos": "五段動詞",
+   "level": "N3",
+   "lesson_days": [
+    55
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00219",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「守る」的讀音是？",
+    "options": [
+     "まもうる",
+     "じょうだん",
+     "かんがえ",
+     "まもる"
+    ],
+    "answer": 3,
+    "explanation": "守る（まもる）：遵守；保護。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "中止",
+   "reading": "ちゅうし",
+   "meaning": "中止",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    56
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00220",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「中止」的讀音是？",
+    "options": [
+     "ぢゅうし",
+     "ちゅうじ",
+     "ちゅうし",
+     "ほうしん"
+    ],
+    "answer": 2,
+    "explanation": "中止（ちゅうし）：中止。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "避難",
+   "reading": "ひなん",
+   "meaning": "避難",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [
+    56
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00221",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「避難」的讀音是？",
+    "options": [
+     "ひなん",
+     "びなん",
+     "おわび",
+     "とうぜん"
+    ],
+    "answer": 0,
+    "explanation": "避難（ひなん）：避難。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "成否",
+   "reading": "せいひ",
+   "meaning": "成敗",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    57
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00222",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「成否」的讀音是？",
+    "options": [
+     "せいび",
+     "せいひ",
+     "ぜいひ",
+     "さいがい"
+    ],
+    "answer": 1,
+    "explanation": "成否（せいひ）：成敗。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "結論",
+   "reading": "けつろん",
+   "meaning": "結論",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    57
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00223",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「結論」的讀音是？",
+    "options": [
+     "けづろん",
+     "げつろん",
+     "けつろうん",
+     "けつろん"
+    ],
+    "answer": 3,
+    "explanation": "結論（けつろん）：結論。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "全国",
+   "reading": "ぜんこく",
+   "meaning": "全國",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    58
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00224",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「全国」的讀音是？",
+    "options": [
+     "ぜんごく",
+     "ぜんこぐ",
+     "ぜんこく",
+     "せんこく"
+    ],
+    "answer": 2,
+    "explanation": "全国（ぜんこく）：全國。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "各地",
+   "reading": "かくち",
+   "meaning": "各地",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    58
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00225",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「各地」的讀音是？",
+    "options": [
+     "かぐち",
+     "かくち",
+     "がくち",
+     "かっくち"
+    ],
+    "answer": 1,
+    "explanation": "各地（かくち）：各地。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "周囲",
+   "reading": "しゅうい",
+   "meaning": "周圍、身邊的人",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    59
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00226",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「周囲」的讀音是？",
+    "options": [
+     "じゅうい",
+     "こしょう",
+     "しゅうい",
+     "あたたかい"
+    ],
+    "answer": 2,
+    "explanation": "周囲（しゅうい）：周圍、身邊的人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "反対",
+   "reading": "はんたい",
+   "meaning": "反對",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [
+    59
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00227",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「反対」的讀音是？",
+    "options": [
+     "ばんたい",
+     "はんったい",
+     "はんたい",
+     "はんだい"
+    ],
+    "answer": 2,
+    "explanation": "反対（はんたい）：反對。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "逆境",
+   "reading": "ぎゃっきょう",
+   "meaning": "逆境",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    60
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00228",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「逆境」的讀音是？",
+    "options": [
+     "ぎゃっきょう",
+     "ぎゃっぎょう",
+     "ぎゃきょう",
+     "ぎゃっきょ"
+    ],
+    "answer": 0,
+    "explanation": "逆境（ぎゃっきょう）：逆境。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "挑む",
+   "reading": "いどむ",
+   "meaning": "挑戰",
+   "pos": "五段動詞",
+   "level": "N1",
+   "lesson_days": [
+    60
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00229",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「挑む」的讀音是？",
+    "options": [
+     "いとむ",
+     "いどむ",
+     "いどうむ",
+     "しゅうい"
+    ],
+    "answer": 1,
+    "explanation": "挑む（いどむ）：挑戰。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "閉店",
+   "reading": "へいてん",
+   "meaning": "打烊、停業",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    61
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00230",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「閉店」的讀音是？",
+    "options": [
+     "へいってん",
+     "べいてん",
+     "へいてん",
+     "へいでん"
+    ],
+    "answer": 2,
+    "explanation": "閉店（へいてん）：打烊、停業。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "退職",
+   "reading": "たいしょく",
+   "meaning": "離職",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    61
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00231",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「退職」的讀音是？",
+    "options": [
+     "たいしょうく",
+     "だいしょく",
+     "たいしょく",
+     "たいっしょく"
+    ],
+    "answer": 2,
+    "explanation": "退職（たいしょく）：離職。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "隅々",
+   "reading": "すみずみ",
+   "meaning": "各個角落",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    62
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00232",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「隅々」的讀音是？",
+    "options": [
+     "すみずみ",
+     "すみすみ",
+     "ずみずみ",
+     "ぎゃっきょう"
+    ],
+    "answer": 0,
+    "explanation": "隅々（すみずみ）：各個角落。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "点検",
+   "reading": "てんけん",
+   "meaning": "檢查、檢修",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    62
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00233",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「点検」的讀音是？",
+    "options": [
+     "てんっけん",
+     "でんけん",
+     "てんけん",
+     "てんげん"
+    ],
+    "answer": 2,
+    "explanation": "点検（てんけん）：檢查、檢修。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "深刻",
+   "reading": "しんこく",
+   "meaning": "嚴重",
+   "pos": "な形容詞",
+   "level": "N2",
+   "lesson_days": [
+    63
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00234",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「深刻」的讀音是？",
+    "options": [
+     "しんごく",
+     "じんこく",
+     "しんこく",
+     "しんこうく"
+    ],
+    "answer": 2,
+    "explanation": "深刻（しんこく）：嚴重。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "対策",
+   "reading": "たいさく",
+   "meaning": "對策",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    63
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00235",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「対策」的讀音是？",
+    "options": [
+     "たいさく",
+     "たいっさく",
+     "だいさく",
+     "たいざく"
+    ],
+    "answer": 0,
+    "explanation": "対策（たいさく）：對策。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "実情",
+   "reading": "じつじょう",
+   "meaning": "實際情況",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    64
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00236",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「実情」的讀音是？",
+    "options": [
+     "じつじょ",
+     "じづじょう",
+     "じつじょう",
+     "じっつじょう"
+    ],
+    "answer": 2,
+    "explanation": "実情（じつじょう）：實際情況。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "柔軟",
+   "reading": "じゅうなん",
+   "meaning": "靈活、柔軟",
+   "pos": "な形容詞",
+   "level": "N2",
+   "lesson_days": [
+    64
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00237",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「柔軟」的讀音是？",
+    "options": [
+     "しゅうなん",
+     "れきし",
+     "きのう",
+     "じゅうなん"
+    ],
+    "answer": 3,
+    "explanation": "柔軟（じゅうなん）：靈活、柔軟。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "基準",
+   "reading": "きじゅん",
+   "meaning": "基準",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    65
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00238",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「基準」的讀音是？",
+    "options": [
+     "ぎじゅん",
+     "きしゅん",
+     "きじゅん",
+     "じょうし"
+    ],
+    "answer": 2,
+    "explanation": "基準（きじゅん）：基準。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "違反",
+   "reading": "いはん",
+   "meaning": "違反",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    65
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00239",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「違反」的讀音是？",
+    "options": [
+     "いばん",
+     "いはん",
+     "しょうげき",
+     "もどる"
+    ],
+    "answer": 1,
+    "explanation": "違反（いはん）：違反。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "悲惨",
+   "reading": "ひさん",
+   "meaning": "悲慘",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [
+    66
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00240",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「悲惨」的讀音是？",
+    "options": [
+     "ひっさん",
+     "びさん",
+     "ひさん",
+     "ひざん"
+    ],
+    "answer": 2,
+    "explanation": "悲惨（ひさん）：悲慘。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "鑑賞",
+   "reading": "かんしょう",
+   "meaning": "欣賞",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    66
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00241",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「鑑賞」的讀音是？",
+    "options": [
+     "かんしょう",
+     "かんじょう",
+     "がんしょう",
+     "かんしょ"
+    ],
+    "answer": 0,
+    "explanation": "鑑賞（かんしょう）：欣賞。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "根拠",
+   "reading": "こんきょ",
+   "meaning": "根據",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    67
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00242",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「根拠」的讀音是？",
+    "options": [
+     "こんきょ",
+     "ごんきょ",
+     "こうんきょ",
+     "こんっきょ"
+    ],
+    "answer": 0,
+    "explanation": "根拠（こんきょ）：根據。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "人物",
+   "reading": "じんぶつ",
+   "meaning": "人物",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    67
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00243",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「人物」的讀音是？",
+    "options": [
+     "じんふつ",
+     "しんぶつ",
+     "じんぶづ",
+     "じんぶつ"
+    ],
+    "answer": 3,
+    "explanation": "人物（じんぶつ）：人物。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気の毒",
+   "reading": "きのどく",
+   "meaning": "可憐、令人同情",
+   "pos": "な形容詞",
+   "level": "N2",
+   "lesson_days": [
+    68
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00244",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気の毒」的讀音是？",
+    "options": [
+     "きのどく",
+     "ぎのどく",
+     "きのとく",
+     "きのどうく"
+    ],
+    "answer": 0,
+    "explanation": "気の毒（きのどく）：可憐、令人同情。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見捨てる",
+   "reading": "みすてる",
+   "meaning": "拋棄、見死不救",
+   "pos": "一段動詞",
+   "level": "N1",
+   "lesson_days": [
+    68
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00245",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見捨てる」的讀音是？",
+    "options": [
+     "みずてる",
+     "みすてる",
+     "みすでる",
+     "みっすてる"
+    ],
+    "answer": 1,
+    "explanation": "見捨てる（みすてる）：拋棄、見死不救。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "観客",
+   "reading": "かんきゃく",
+   "meaning": "觀眾",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    69
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00246",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「観客」的讀音是？",
+    "options": [
+     "かんぎゃく",
+     "かんっきゃく",
+     "がんきゃく",
+     "かんきゃく"
+    ],
+    "answer": 3,
+    "explanation": "観客（かんきゃく）：觀眾。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "衝撃",
+   "reading": "しょうげき",
+   "meaning": "衝擊",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    69
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00247",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「衝撃」的讀音是？",
+    "options": [
+     "しょうげき",
+     "しょうげぎ",
+     "しょげき",
+     "しょうけき"
+    ],
+    "answer": 0,
+    "explanation": "衝撃（しょうげき）：衝擊。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "迷惑",
+   "reading": "めいわく",
+   "meaning": "麻煩、困擾",
+   "pos": "名詞・な形容詞",
+   "level": "N3",
+   "lesson_days": [
+    70
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00248",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「迷惑」的讀音是？",
+    "options": [
+     "めいわぐ",
+     "めいわく",
+     "ほん",
+     "あやまり"
+    ],
+    "answer": 1,
+    "explanation": "迷惑（めいわく）：麻煩、困擾。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "謝罪",
+   "reading": "しゃざい",
+   "meaning": "謝罪、道歉",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [
+    70
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00249",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「謝罪」的讀音是？",
+    "options": [
+     "しゃさい",
+     "じゃざい",
+     "しゃざい",
+     "ざんぎょう"
+    ],
+    "answer": 2,
+    "explanation": "謝罪（しゃざい）：謝罪、道歉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "達成",
+   "reading": "たっせい",
+   "meaning": "達成",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    71
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00250",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「達成」的讀音是？",
+    "options": [
+     "たっせい",
+     "たっぜい",
+     "たせい",
+     "だっせい"
+    ],
+    "answer": 0,
+    "explanation": "達成（たっせい）：達成。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "課題",
+   "reading": "かだい",
+   "meaning": "課題",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    71
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00251",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「課題」的讀音是？",
+    "options": [
+     "かだい",
+     "かたい",
+     "がだい",
+     "たえる"
+    ],
+    "answer": 0,
+    "explanation": "課題（かだい）：課題。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "当然",
+   "reading": "とうぜん",
+   "meaning": "當然",
+   "pos": "名詞・な形容詞",
+   "level": "N3",
+   "lesson_days": [
+    72
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00252",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「当然」的讀音是？",
+    "options": [
+     "どうぜん",
+     "とうせん",
+     "とうぜん",
+     "とぜん"
+    ],
+    "answer": 2,
+    "explanation": "当然（とうぜん）：當然。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "常識",
+   "reading": "じょうしき",
+   "meaning": "常識",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    72
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00253",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「常識」的讀音是？",
+    "options": [
+     "しょうしき",
+     "じょしき",
+     "じょうしき",
+     "じょうしぎ"
+    ],
+    "answer": 2,
+    "explanation": "常識（じょうしき）：常識。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "師走",
+   "reading": "しわす",
+   "meaning": "十二月（農曆，年末）",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    73
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00254",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「師走」的讀音是？",
+    "options": [
+     "じわす",
+     "しわす",
+     "しわず",
+     "もくてき"
+    ],
+    "answer": 1,
+    "explanation": "師走（しわす）：十二月（農曆，年末）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "帰省",
+   "reading": "きせい",
+   "meaning": "返鄉",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [
+    73
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00255",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「帰省」的讀音是？",
+    "options": [
+     "ぎせい",
+     "きぜい",
+     "きっせい",
+     "きせい"
+    ],
+    "answer": 3,
+    "explanation": "帰省（きせい）：返鄉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "行楽地",
+   "reading": "こうらくち",
+   "meaning": "遊覽勝地",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [
+    74
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00256",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「行楽地」的讀音是？",
+    "options": [
+     "こうらくち",
+     "こうらぐち",
+     "こうらくぢ",
+     "ごうらくち"
+    ],
+    "answer": 0,
+    "explanation": "行楽地（こうらくち）：遊覽勝地。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "大勢",
+   "reading": "おおぜい",
+   "meaning": "許多人",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [
+    74
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00257",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「大勢」的讀音是？",
+    "options": [
+     "おうおぜい",
+     "おおうぜい",
+     "おおせい",
+     "おおぜい"
+    ],
+    "answer": 3,
+    "explanation": "大勢（おおぜい）：許多人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "素人",
+   "reading": "しろうと",
+   "meaning": "外行人",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    75
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00258",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「素人」的讀音是？",
+    "options": [
+     "しろと",
+     "しろうと",
+     "しろうとう",
+     "じろうと"
+    ],
+    "answer": 1,
+    "explanation": "素人（しろうと）：外行人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "誤り",
+   "reading": "あやまり",
+   "meaning": "錯誤",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [
+    75
+   ],
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00259",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「誤り」的讀音是？",
+    "options": [
+     "あやまり",
+     "かいとう",
+     "りゆう",
+     "さいがい"
+    ],
+    "answer": 0,
+    "explanation": "誤り（あやまり）：錯誤。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "いらっしゃる",
+   "reading": "いらっしゃる",
+   "meaning": "來、去、在（尊敬語）",
+   "pos": "五段動詞",
+   "level": "商業",
+   "lesson_days": [
+    76
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00260",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「いらっしゃる」的意思是？",
+    "options": [
+     "來、去、在（尊敬語）",
+     "存款",
+     "成敗",
+     "表情"
+    ],
+    "answer": 0,
+    "explanation": "いらっしゃる（五段動詞）：來、去、在（尊敬語）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "召し上がる",
+   "reading": "めしあがる",
+   "meaning": "吃、喝（尊敬語）",
+   "pos": "五段動詞",
+   "level": "商業",
+   "lesson_days": [
+    76
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00261",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「召し上がる」的讀音是？",
+    "options": [
+     "めじあがる",
+     "めしあかる",
+     "めっしあがる",
+     "めしあがる"
+    ],
+    "answer": 3,
+    "explanation": "召し上がる（めしあがる）：吃、喝（尊敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見積もり",
+   "reading": "みつもり",
+   "meaning": "估價、報價單",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [
+    77
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00262",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見積もり」的讀音是？",
+    "options": [
+     "みづもり",
+     "みっつもり",
+     "みつもうり",
+     "みつもり"
+    ],
+    "answer": 3,
+    "explanation": "見積もり（みつもり）：估價、報價單。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "発注",
+   "reading": "はっちゅう",
+   "meaning": "下訂單",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    77
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00263",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「発注」的讀音是？",
+    "options": [
+     "ばっちゅう",
+     "はっちゅう",
+     "はっぢゅう",
+     "はちゅう"
+    ],
+    "answer": 1,
+    "explanation": "発注（はっちゅう）：下訂單。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手数",
+   "reading": "てすう",
+   "meaning": "麻煩、費事（常用「お手数」）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [
+    78
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00264",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手数」的讀音是？",
+    "options": [
+     "ですう",
+     "てっすう",
+     "てすう",
+     "てずう"
+    ],
+    "answer": 2,
+    "explanation": "手数（てすう）：麻煩、費事（常用「お手数」）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "恐れ入る",
+   "reading": "おそれいる",
+   "meaning": "不好意思、惶恐",
+   "pos": "五段動詞",
+   "level": "商業",
+   "lesson_days": [
+    78
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00265",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「恐れ入る」的讀音是？",
+    "options": [
+     "おそれいる",
+     "おそうれいる",
+     "おうそれいる",
+     "おっそれいる"
+    ],
+    "answer": 0,
+    "explanation": "恐れ入る（おそれいる）：不好意思、惶恐。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "差し支える",
+   "reading": "さしつかえる",
+   "meaning": "有妨礙、不方便",
+   "pos": "一段動詞",
+   "level": "商業",
+   "lesson_days": [
+    79
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00266",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「差し支える」的讀音是？",
+    "options": [
+     "さっしつかえる",
+     "ざしつかえる",
+     "さしつかえる",
+     "さじつかえる"
+    ],
+    "answer": 2,
+    "explanation": "差し支える（さしつかえる）：有妨礙、不方便。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "都合",
+   "reading": "つごう",
+   "meaning": "方便與否、情況",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [
+    79
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00267",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「都合」的讀音是？",
+    "options": [
+     "つご",
+     "づごう",
+     "つごう",
+     "つこう"
+    ],
+    "answer": 2,
+    "explanation": "都合（つごう）：方便與否、情況。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "担当",
+   "reading": "たんとう",
+   "meaning": "負責、承辦",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    80
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00268",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「担当」的讀音是？",
+    "options": [
+     "たんっとう",
+     "たんとう",
+     "たんどう",
+     "だんとう"
+    ],
+    "answer": 1,
+    "explanation": "担当（たんとう）：負責、承辦。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "紹介",
+   "reading": "しょうかい",
+   "meaning": "介紹",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    80
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00269",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「紹介」的讀音是？",
+    "options": [
+     "じょうかい",
+     "しょかい",
+     "しょうかい",
+     "しょうがい"
+    ],
+    "answer": 2,
+    "explanation": "紹介（しょうかい）：介紹。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お詫び",
+   "reading": "おわび",
+   "meaning": "道歉",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [
+    81
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00270",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お詫び」的讀音是？",
+    "options": [
+     "おわひ",
+     "おうわび",
+     "しんぶん",
+     "おわび"
+    ],
+    "answer": 3,
+    "explanation": "お詫び（おわび）：道歉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "申し上げる",
+   "reading": "もうしあげる",
+   "meaning": "說、致（謙讓語）",
+   "pos": "一段動詞",
+   "level": "商業",
+   "lesson_days": [
+    81
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00271",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「申し上げる」的讀音是？",
+    "options": [
+     "もうっしあげる",
+     "もうしあける",
+     "もうしあげる",
+     "もうじあげる"
+    ],
+    "answer": 2,
+    "explanation": "申し上げる（もうしあげる）：說、致（謙讓語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "外出",
+   "reading": "がいしゅつ",
+   "meaning": "外出",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    82
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00272",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「外出」的讀音是？",
+    "options": [
+     "がいじゅつ",
+     "がいしゅつ",
+     "がいっしゅつ",
+     "がいしゅづ"
+    ],
+    "answer": 1,
+    "explanation": "外出（がいしゅつ）：外出。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "戻る",
+   "reading": "もどる",
+   "meaning": "回來、返回",
+   "pos": "五段動詞",
+   "level": "商業",
+   "lesson_days": [
+    82
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00273",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「戻る」的讀音是？",
+    "options": [
+     "もとる",
+     "もどる",
+     "もうどる",
+     "もどうる"
+    ],
+    "answer": 1,
+    "explanation": "戻る（もどる）：回來、返回。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "参る",
+   "reading": "まいる",
+   "meaning": "去、來（謙讓語）",
+   "pos": "五段動詞",
+   "level": "商業",
+   "lesson_days": [
+    83
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00274",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「参る」的讀音是？",
+    "options": [
+     "じゅんび",
+     "まいる",
+     "きょうりょく",
+     "あやまり"
+    ],
+    "answer": 1,
+    "explanation": "参る（まいる）：去、來（謙讓語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "弊社",
+   "reading": "へいしゃ",
+   "meaning": "敝公司",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [
+    83
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00275",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「弊社」的讀音是？",
+    "options": [
+     "へいじゃ",
+     "べいしゃ",
+     "へいしゃ",
+     "へいっしゃ"
+    ],
+    "answer": 2,
+    "explanation": "弊社（へいしゃ）：敝公司。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "存じる",
+   "reading": "ぞんじる",
+   "meaning": "知道；認為（謙讓語）",
+   "pos": "一段動詞",
+   "level": "商業",
+   "lesson_days": [
+    84
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00276",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「存じる」的讀音是？",
+    "options": [
+     "ぞうんじる",
+     "そんじる",
+     "ぞんじる",
+     "ぞんしる"
+    ],
+    "answer": 2,
+    "explanation": "存じる（ぞんじる）：知道；認為（謙讓語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "御社",
+   "reading": "おんしゃ",
+   "meaning": "貴公司（口語）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [
+    84
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00277",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「御社」的讀音是？",
+    "options": [
+     "おんっしゃ",
+     "おんじゃ",
+     "おうんしゃ",
+     "おんしゃ"
+    ],
+    "answer": 3,
+    "explanation": "御社（おんしゃ）：貴公司（口語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "承る",
+   "reading": "うけたまわる",
+   "meaning": "承接；恭聽（謙讓語）",
+   "pos": "五段動詞",
+   "level": "商業",
+   "lesson_days": [
+    85
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00278",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「承る」的讀音是？",
+    "options": [
+     "うけたまわる",
+     "うっけたまわる",
+     "うけだまわる",
+     "うげたまわる"
+    ],
+    "answer": 0,
+    "explanation": "承る（うけたまわる）：承接；恭聽（謙讓語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "了解",
+   "reading": "りょうかい",
+   "meaning": "了解（對上司宜用「承知」）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    85
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00279",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「了解」的讀音是？",
+    "options": [
+     "りょうっかい",
+     "りょうがい",
+     "りょうかい",
+     "りょかい"
+    ],
+    "answer": 2,
+    "explanation": "了解（りょうかい）：了解（對上司宜用「承知」）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "添付",
+   "reading": "てんぷ",
+   "meaning": "附件、附加",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    86
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00280",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「添付」的讀音是？",
+    "options": [
+     "でんぷ",
+     "ねつ",
+     "てんぷ",
+     "たっせい"
+    ],
+    "answer": 2,
+    "explanation": "添付（てんぷ）：附件、附加。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "検討",
+   "reading": "けんとう",
+   "meaning": "研議、考慮",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    86
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00281",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「検討」的讀音是？",
+    "options": [
+     "けんっとう",
+     "けんとう",
+     "げんとう",
+     "けんどう"
+    ],
+    "answer": 1,
+    "explanation": "検討（けんとう）：研議、考慮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "恐縮",
+   "reading": "きょうしゅく",
+   "meaning": "惶恐、過意不去",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    87
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00282",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「恐縮」的讀音是？",
+    "options": [
+     "きょうしゅく",
+     "きょうしゅぐ",
+     "きょうじゅく",
+     "ぎょうしゅく"
+    ],
+    "answer": 0,
+    "explanation": "恐縮（きょうしゅく）：惶恐、過意不去。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "妥当",
+   "reading": "だとう",
+   "meaning": "妥當",
+   "pos": "な形容詞",
+   "level": "商業",
+   "lesson_days": [
+    87
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00283",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「妥当」的讀音是？",
+    "options": [
+     "だどう",
+     "だとう",
+     "たとう",
+     "だっとう"
+    ],
+    "answer": 1,
+    "explanation": "妥当（だとう）：妥當。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "改装",
+   "reading": "かいそう",
+   "meaning": "改裝",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    88
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00284",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「改装」的讀音是？",
+    "options": [
+     "かいぞう",
+     "がいそう",
+     "かいそう",
+     "かいっそう"
+    ],
+    "answer": 2,
+    "explanation": "改装（かいそう）：改裝。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "臨時",
+   "reading": "りんじ",
+   "meaning": "臨時",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [
+    88
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00285",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「臨時」的讀音是？",
+    "options": [
+     "りんし",
+     "でんしゃ",
+     "きじゅん",
+     "りんじ"
+    ],
+    "answer": 3,
+    "explanation": "臨時（りんじ）：臨時。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "協力",
+   "reading": "きょうりょく",
+   "meaning": "協助、合作",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    89
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00286",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「協力」的讀音是？",
+    "options": [
+     "きょうりょうく",
+     "きょうりょく",
+     "きょうりょぐ",
+     "きょりょく"
+    ],
+    "answer": 1,
+    "explanation": "協力（きょうりょく）：協助、合作。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "理解",
+   "reading": "りかい",
+   "meaning": "理解",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [
+    89
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00287",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「理解」的讀音是？",
+    "options": [
+     "りかい",
+     "りっかい",
+     "りがい",
+     "たんなる"
+    ],
+    "answer": 0,
+    "explanation": "理解（りかい）：理解。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "締め切り",
+   "reading": "しめきり",
+   "meaning": "截止期限",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [
+    90
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00288",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「締め切り」的讀音是？",
+    "options": [
+     "しめっきり",
+     "しめきり",
+     "しめぎり",
+     "じめきり"
+    ],
+    "answer": 1,
+    "explanation": "締め切り（しめきり）：截止期限。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "期限",
+   "reading": "きげん",
+   "meaning": "期限",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [
+    90
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ]
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：依常見 JLPT 對策教材的詞彙分布判斷（JLPT 未公布官方單字表）；商業=商務情境用語",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "依課程主題選詞、原創中文釋義"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+     "note": "讀音自動校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-00289",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「期限」的讀音是？",
+    "options": [
+     "きけん",
+     "ぎげん",
+     "しつもん",
+     "きげん"
+    ],
+    "answer": 3,
+    "explanation": "期限（きげん）：期限。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

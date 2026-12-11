@@ -1,0 +1,178 @@
+{
+ "meta": {
+  "schema": 1,
+  "kind": "business",
+  "updated": "2026-12-11",
+  "count": 6
+ },
+ "items": [
+  {
+   "id": "B-001",
+   "prompt": "請對方確認交期",
+   "answer": "[納期|のうき]をご[確認|かくにん]いただけますか。",
+   "level": "商業",
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "legacy",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "keigo",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   }
+  },
+  {
+   "id": "B-002",
+   "prompt": "請對方重寄附件",
+   "answer": "[恐|おそ]れ[入|い]りますが、[添付資料|てんぷしりょう]を[再送|さいそう]していただけますか。",
+   "level": "商業",
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "legacy",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "keigo",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   }
+  },
+  {
+   "id": "B-003",
+   "prompt": "告知出貨延遲",
+   "answer": "[出荷|しゅっか]に[遅|おく]れが[生|しょう]じております。",
+   "level": "商業",
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "legacy",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "keigo",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   }
+  },
+  {
+   "id": "B-004",
+   "prompt": "確認後立即回報",
+   "answer": "[詳細|しょうさい]が[分|わ]かり[次第|しだい]、ご[報告|ほうこく]いたします。",
+   "level": "商業",
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "legacy",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "keigo",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   }
+  },
+  {
+   "id": "B-005",
+   "prompt": "告知主管不在",
+   "answer": "[申|もう]し[訳|わけ]ございません。ただいま[席|せき]を[外|はず]しております。",
+   "level": "商業",
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "legacy",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "keigo",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   }
+  },
+  {
+   "id": "B-006",
+   "prompt": "說明轉職動機",
+   "answer": "[日本語|にほんご]を[活|い]かせる[仕事|しごと]に[挑戦|ちょうせん]したいと[考|かんが]えております。",
+   "level": "商業",
+   "version": 1,
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "review_status": "legacy",
+   "level_basis": "沿用原 90 天課程規劃之分級（參考分級，非 JLPT 官方清單）",
+   "sources": [
+    {
+     "source_id": "kb-legacy",
+     "url": "",
+     "note": "index.html VOL.05"
+    }
+   ],
+   "license": "站方自有",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "keigo",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   }
+  }
+ ]
+}
