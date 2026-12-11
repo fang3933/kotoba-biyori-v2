@@ -177,7 +177,14 @@ def _ruby_token(surf: str, kana: str) -> str:
 
 
 def add_furigana(text: str):
-    """為 ruby 標記外的漢字補上振假名。回傳 (新字串, 是否有修改, 無法處理的字)。"""
+    """為 ruby 標記外的漢字補上振假名。回傳 (新字串, 是否有修改, 無法處理的字)。逐行處理以保留換行。"""
+    if "\n" in text:
+        parts = [_add_furigana_line(t) for t in text.split("\n")]
+        return "\n".join(p[0] for p in parts), any(p[1] for p in parts), [f for p in parts for f in p[2]]
+    return _add_furigana_line(text)
+
+
+def _add_furigana_line(text: str):
     out, pos, changed, failed = [], 0, False, []
     for m in list(RUBY.finditer(text)) + [None]:
         seg = text[pos:m.start()] if m else text[pos:]
@@ -465,6 +472,14 @@ def cmd_furigana(args):
         b = jload(p)
         for it in b["items"]:
             k = it["kind"]
+            if k == "reading":
+                for q in it.get("questions") or []:
+                    for key in ("question",):
+                        y, ch, _ = add_furigana(q.get(key, ""))
+                        if ch:
+                            q[key] = y
+                            total += 1
+                    q["options"] = [add_furigana(o)[0] for o in q.get("options") or []]
             for f in RUBY_FIELDS[k]:
                 v = it.get(f)
                 if isinstance(v, list):
@@ -634,14 +649,22 @@ def cmd_build(args):
         sys.exit("建置中止：90 天課程不完整，請先執行 check")
     html = INDEX.read_text("utf-8")
     js_lessons = "const lessons=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n"
+    bank = [[v["word"], kata2hira(v["reading"]), v["meaning"], v["pos"], v["level"], v.get("example", ""), v.get("example_zh", "")]
+            for v in sorted(vocab, key=lambda v: (LEVELS.index(v["level"]), v["id"]))]
+    readings = [{k: r[k] for k in ["id", "level", "title", "passage", "translation", "questions"]}
+                for r in sorted(load("reading")["items"], key=lambda r: (LEVELS.index(r["level"]), r["id"]))]
+    js_bank = "const wordbank=" + json.dumps(bank, ensure_ascii=False, separators=(",", ":")) + ";\n"
+    js_read = "const readings=" + json.dumps(readings, ensure_ascii=False, separators=(",", ":")) + ";\n"
     js_business = "const business=[\n" + ",\n".join(json.dumps([b["prompt"], b["answer"]], ensure_ascii=False, separators=(",", ":")) for b in business) + "\n];\n"
     new, n1 = re.subn(r"const lessons=\[.*?\];\n", lambda m: js_lessons, html, count=1, flags=re.S)
     new, n2 = re.subn(r"const business=\[\n.*?\n\];\n", lambda m: js_business, new, count=1, flags=re.S)
-    if n1 != 1 or n2 != 1:
+    new, n3 = re.subn(r"const wordbank=\[.*?\];\n", lambda m: js_bank, new, count=1, flags=re.S)
+    new, n4 = re.subn(r"const readings=\[.*?\];\n", lambda m: js_read, new, count=1, flags=re.S)
+    if n1 != 1 or n2 != 1 or n3 != 1 or n4 != 1:
         sys.exit("建置中止：index.html 找不到 lessons／business 資料區塊")
     if new != html:
         INDEX.write_text(new, "utf-8")
-        print(f"網站已更新：{len(out)} 課、{sum(len(x['words']) for x in out)} 個課內單字、{len(business)} 句商務會話")
+        print(f"網站已更新：{len(out)} 課、{sum(len(x['words']) for x in out)} 個課內單字、單字庫 {len(bank)} 個、閱讀 {len(readings)} 篇、{len(business)} 句商務會話")
     else:
         print("網站內容無變更")
 

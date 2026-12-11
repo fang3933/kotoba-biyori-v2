@@ -3,7 +3,7 @@
 站長（FANG）只會給一句指令（例：「幫我補齊 N2 單字」「新增 100 個國際貿易日文單字」「增加 N1 閱讀教材」「補充容易混淆的文法」「更新所有教材的振假名」）並確認成果。檢索、撰寫、校對、分類、入庫、更新網站都由你完成。
 
 ## 結構
-- `index.html`：網站本體。`const lessons=` 與 `const business=` 兩段**由 `tools/kb.py build` 產生，不要手改**。
+- `index.html`：網站本體。`const lessons=`、`const business=`、`const wordbank=`、`const readings=` 四段**由 `tools/kb.py build` 產生，不要手改**。單字頁有「今日單字／單字庫（依級別）」兩種模式；閱讀頁顯示 `reading.json`。
 - `data/lessons.json` 文法（`day` 1–90 = 90 天課程；`day: null` = 文法庫，尚未上網站）
 - `data/vocab.json` 單字（`lesson_days` 決定出現在哪幾天的單字卡）
 - `data/reading.json` 閱讀、`data/business.json` 商務句
@@ -25,6 +25,7 @@
 3. 撰寫 staging 批次（格式見下），`review_status: "draft"`。
 4. `python tools/kb.py update`：自動編 ID → 補振假名 → 產生練習題 → 去重 → 驗證（含 JMdict 讀音校驗）→ 併入 → 重寫報告 → 更新網站。
 5. 看 `data/staging/rejected/`，修正後重送。
+   **自動振假名（UniDic）常見錯誤，併入前一定要檢查**：「〇曜日」「利用日」「納品日」「面接日」的日（び，常被標成ひ）、「一日」作日期時（ついたち）、「四月」（しがつ）、「〜四回」（よん）、「日本」（にほん）、「物」在「農作物（もつ）／洗濯物（もの）」、「御社」（おんしゃ）、「付け」接在名詞後（づけ）。可用腳本列出含數字與「日・方・人・物・間・分・上・下・生」等多音字的振假名逐一確認。
 6. 用 playwright 開 index.html 抽查，確認沒有 JS 錯誤。
 7. commit（若推送被拒，請站長安裝 Claude GitHub App，或把變更打包給站長）。
 8. 向站長回報：新增／更新數量、被退回的項目、需要人工確認的地方。
