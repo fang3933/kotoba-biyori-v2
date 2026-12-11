@@ -94,7 +94,7 @@ function gView(g){
   return`<div class="rule"><span class="k">接續 / STRUCTURE</span><p>${esc(g.connect)||"（待補）"}</p>${g.limit?`<p class="mute">限制：${esc(g.limit)}</p>`:""}</div>
   <h3>詳解</h3><p>${esc(g.detail)||"（待補）"}</p>${g.tier==="draft"?'<p class="mute small">此課尚缺：詳細解說／口語書面差異／錯例／相似文法，內容為自編草稿。</p>':""}
   <h3>例句（${g.examples.length}）</h3>${ex||'<p class="mute">（待補）</p>'}
-  ${g.errors?`<h3>常見錯誤</h3><p>${esc(g.errors)}</p>`:""}${g.similar?`<h3>相似文法</h3><p>${esc(g.similar)}</p>`:""}`;
+  ${g.scene?`<h3>使用情境</h3><p>${esc(g.scene)}</p>`:""}${g.tone?`<h3>語氣・正式程度</h3><p>${esc(g.tone)}</p>`:""}${g.errors?`<h3>常見錯誤</h3><p>${esc(g.errors)}</p>`:""}${g.similar?`<h3>相似文法</h3><p>${esc(g.similar)}</p>`:""}`;
 }
 /* ---------- 畫面 ---------- */
 const head=(k,t,sub="")=>`<div class="enter"><span class="k">${k}</span><h2>${t}</h2>${sub?`<p class="mute">${sub}</p>`:""}`;
@@ -184,7 +184,7 @@ function ics(){const[h,m]=S.set.time.split(":"),d=ymd(new Date()).replace(/-/g,"
   const x=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//kotoba-biyori//JP","BEGIN:VEVENT","UID:kotoba-daily@kotoba-biyori","DTSTAMP:"+d+"T000000","DTSTART:"+t,"DURATION:PT"+S.set.mins+"M","RRULE:FREQ=DAILY","SUMMARY:ことば日和：今日の学習","BEGIN:VALARM","TRIGGER:PT0M","ACTION:DISPLAY","DESCRIPTION:毎日、少しずつ","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
   const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([x],{type:"text/calendar"}));a.download="kotoba-biyori.ics";document.body.appendChild(a);a.click();a.remove()}
 function sessionIds(){return plan().tasks.filter(x=>!x.done).map(x=>({k:x.k,id:x.id,rev:x.rev}))}
-const A={
+const A={mlv:v=>{MAPLV=v;render()},
  tab:v=>tab(v),nav:v=>go(...REG[v]),back:()=>back(),go2:v=>go(v),
  today:()=>{const ids=sessionIds();ids.length&&openSeq(ids,0,true)},cont:()=>{const l=S.last;go(l.k==="g"?"gdet":l.k==="v"?"vdet":"rdet",{id:l.id})},
  seq:v=>{const p=V.p,d=+v,x=p.ids[p.i];if(d>0&&p.ses){finish(x.k,x.id);if(x.k!=="r"&&!S.it[x.id])srs(x.id,"weak")}const i=p.i+d;
@@ -366,7 +366,7 @@ const chunk=s=>s.match(/.+?(?:から|まで|より|[はがをにでとものへ�
 function orderInit(g){const e=g.examples[(st.oi||0)%g.examples.length],ja=plain(e.ja),ch=chunkA(ja);st.or={ja,zh:e.zh,pool:shuf(ch.map((t,i)=>({t,i}))),ans:[],res:null}}
 function gTab(g,T){
   if(g.tier==="index")return'<div class="card"><p>此文法目前只有目錄索引，尚未有詳解，因此不列入每日新教材。</p></div>';
-  if(T==="解說")return`<h3>句型結構</h3>${structure(g)}<h3>詳解</h3><p>${esc(g.detail)||"（待補）"}</p><div class="rule"><span class="k">後方限制</span><p>${esc(g.limit)||"（待補）"}</p></div><div class="rule"><span class="k">語感・正式程度・口語與書面</span><p class="mute">這幾項資料尚未建立（待補）。</p></div>${g.errors?`<h3>常見錯誤</h3><p>${esc(g.errors)}</p>`:""}`;
+  if(T==="解說")return`<h3>句型結構</h3>${structure(g)}<h3>詳解</h3><p>${esc(g.detail)||"（待補）"}</p><div class="rule"><span class="k">後方限制</span><p>${esc(g.limit)||"（待補）"}</p></div>${g.scene||g.tone?`<div class="rule"><span class="k">使用情境・語氣・正式程度</span><p>${esc(g.scene||"")}${g.scene&&g.tone?"／":""}${esc(g.tone||"")}</p></div>`:'<div class="rule"><span class="k">語感・正式程度・口語與書面</span><p class="mute">這幾項資料尚未建立（待補）。</p></div>'}${g.errors?`<h3>常見錯誤</h3><p>${esc(g.errors)}</p>`:""}${g.similar?`<h3>相似文法</h3><p>${esc(g.similar)}</p>`:""}`;
   if(T==="例句")return`<div class="bar fit">${b("slow","",st.slow?"語速：慢":"語速：正常")}${b("zhs","",st.hz?"顯示翻譯":"隱藏翻譯")}</div>`+g.examples.map((e,i)=>`<div class="ex"><p>${rbw(e.ruby||e.ja)}</p><p class="mute" style="font-size:15px;${st.hz?"visibility:hidden":""}">${esc(e.zh)}</p><div class="bar fit">${b("gsay",e.ja,"▶ 朗讀")}${b("fe",g.id+"#"+i,(S.fe||{})[g.id+"#"+i]?"★ 已收藏":"☆ 收藏")}</div></div>`).join("")+`<p class="mute small">目前 ${g.examples.length} 句（目標 5 句，其餘待補）。點擊帶振假名的單字可查看意思。</p>`;
   if(T==="比較"){const names=(g.similar||"").split(/[、，;；\n]/).map(x=>x.trim()).filter(Boolean),ex0=x=>x.examples[0]?rb(x.examples[0].ruby||x.examples[0].ja):"";
     const rows=names.map(n=>{const nm=n.replace(/[（(].*$/,"").replace(/[〜～]/g,""),o=D.g.find(x=>x.id!==g.id&&x.tier!=="index"&&plain(x.name).replace(/[〜～]/g,"")===nm);return o?`<tr><td><b>${esc(o.name)}</b></td><td>${esc(o.meaning)}<br><span class="mute small">${esc(o.connect)}</span></td><td>${ex0(o)}</td></tr>`:`<tr><td><b>${esc(n)}</b></td><td colspan="2" class="mute">本教材庫尚無此文法詳解</td></tr>`}).join("");
@@ -488,16 +488,18 @@ const STN=[["eki","駅","車站","基礎文法","#4f8a8b"],["cafe","喫茶店","
 function chunkA(a,n){const r=[];for(let i=0;i<a.length;i+=n)r.push(a.slice(i,i+n));return r}
 function exOf(ids,n){const l=ids.flatMap(i=>(D.EX[i]||[]).filter(e=>!e.orphan&&e.mode==="fixed"&&e.a0)).slice(0,n);return l.map(e=>({...e,sk:"文法"}))}
 function vq(vs){return vs.filter(v=>v.kana&&/[一-鿿]/.test(v.word)).map(v=>({id:"VQ-"+v.id,ref:v.id,kind:"v",type:"單字讀音",sk:"單字",q:`「${v.word}」的平假名為何？`,a:v.kana,a0:v.kana,alts:[],mode:"fixed",why:`「${v.word}」讀作「${v.kana}」，意思是「${v.meaning}」。`}))}
-function stages(){if(D._stg)return D._stg;
-  const L=[],g=D.g.filter(x=>x.level==="N4"&&x.tier!=="index"),v=D.v.filter(x=>x.level==="N4"),R=D.r.filter(x=>x.level==="N4"),T=D.t;
-  (()=>{const c=chunkA(g,5);if(c.length>1&&c[c.length-1].length<3)c[c.length-2].push(...c.pop());return c})().forEach((c,i)=>{const ids=c.map(x=>x.id);L.push({id:"n4-g"+(i+1),st:0,t:"quiz",name:"文法 "+(i+1)+"："+c.map(x=>plain(x.name)).slice(0,3).join("・"),sub:c.length+" 個文法",mk:()=>exOf(ids,6)})});
-  L.push({id:"n4-conn",st:0,t:"conn",name:"文法接續挑戰",sub:"選出正確的接續形"});
-  chunkA(v,30).forEach((c,i)=>L.push({id:"n4-v"+(i+1),st:1,t:"quiz",name:"生活單字 "+(i+1),sub:"漢字讀音挑戰",mk:()=>shuf(vq(c)).slice(0,6)}));
-  R.forEach((r,i)=>L.push({id:"n4-r-"+r.id,st:2,t:"read",rid:r.id,name:"閱讀："+plain(r.title),sub:"讀文章並答題"}));
-  T.forEach(c=>L.push({id:"n4-c-"+c.id,st:3,t:"conv",cid:c.id,name:"會話："+c.scene,sub:"角色扮演"}));
-  [1,2].forEach(i=>L.push({id:"n4-l"+i,st:4,t:"lis",name:"聽音辨字 "+i,sub:"聽句子選答案"}));
-  L.push({id:"n4-boss",st:5,t:"boss",name:"章節 Boss 挑戰",sub:"單字＋文法＋閱讀綜合"});
-  return D._stg=L}
+let MAPLV="N4";const MLVS=["N4","N3","N2","N1"];
+function stages(lv){lv=lv||MAPLV;D._stg??={};if(D._stg[lv])return D._stg[lv];const P=lv.toLowerCase()+"-",T0=lv==="N4";
+  const L=[],g=D.g.filter(x=>x.level===lv&&x.tier!=="index"&&(T0||exOf([x.id],1).length)),v=D.v.filter(x=>x.level===lv&&(T0||(x.kana&&/[一-鿿]/.test(x.word)))),R=D.r.filter(x=>x.level===lv),T=T0?D.t:[];
+  (()=>{const c=chunkA(g,5);if(c.length>1&&c[c.length-1].length<3)c[c.length-2].push(...c.pop());return c})().forEach((c,i)=>{const ids=c.map(x=>x.id);L.push({id:P+"g"+(i+1),st:0,t:"quiz",name:"文法 "+(i+1)+"："+c.map(x=>plain(x.name)).slice(0,3).join("・"),sub:c.length+" 個文法",mk:()=>exOf(ids,6)})});
+  L.push({id:P+"conn",st:0,t:"conn",name:"文法接續挑戰",sub:"選出正確的接續形"});
+  chunkA(v,30).forEach((c,i)=>L.push({id:P+"v"+(i+1),st:1,t:"quiz",name:(T0?"生活單字 ":"單字 ")+(i+1),sub:"漢字讀音挑戰",mk:()=>shuf(vq(c)).slice(0,6)}));
+  R.forEach((r,i)=>L.push({id:P+"r-"+r.id,st:2,t:"read",rid:r.id,name:"閱讀："+plain(r.title),sub:"讀文章並答題"}));
+  T.forEach(c=>L.push({id:P+"c-"+c.id,st:3,t:"conv",cid:c.id,name:"會話："+c.scene,sub:"角色扮演"}));
+  [1,2].forEach(i=>L.push({id:P+"l"+i,st:4,t:"lis",name:"聽音辨字 "+i,sub:"聽句子選答案"}));
+  L.push({id:P+"boss",st:5,t:"boss",name:"章節 Boss 挑戰",sub:"單字＋文法＋閱讀綜合"});
+  return D._stg[lv]=L}
+function findStage(id){for(const l of MLVS){const x=stages(l).find(y=>y.id===id);if(x){x.lv=l;return x}}}
 function stStat(s){const m=(S.map||{})[s.id];
   if(s.t==="read"){return S.read[s.rid]?{k:"done",s:3}:m?.att?{k:"prog",s:0}:{k:"todo",s:0}}
   if(s.t==="conv"){return S.cs?.[s.cid]?{k:"done",s:3}:{k:"todo",s:0}}
@@ -508,27 +510,27 @@ const stars=n=>"★".repeat(n)+"☆".repeat(3-n);
 function stageDone(id,ok,n){const r=n?ok/n:0,s=r>=.9?3:r>=.7?2:r>=.6?1:0,M=(S.map??={}),o=M[id]||{s:0,att:0};o.att++;
   const first=!o.s&&s>0;let gain=0;if(s>o.s){gain=first?20+10*s:10*(s-o.s);S.xp=(S.xp||0)+gain;o.s=s}
   o.d=TODAY();o.best=Math.max(o.best||0,Math.round(r*100));M[id]=o;
-  const st=stages().find(x=>x.id===id);if(st){const all=stages().filter(x=>x.st===st.st);
-    if(all.every(x=>stStat(x).k==="done"||stStat(x).k==="rev")&&!(S.stn??={})[STN[st.st][0]]){S.stn[STN[st.st][0]]=TODAY();S.xp+=50;S.sn=STN[st.st][2]}}
+  const st=findStage(id);if(st){const all=stages(st.lv).filter(x=>x.st===st.st),sk=STN[st.st][0]+(st.lv==="N4"?"":"-"+st.lv);
+    if(all.every(x=>stStat(x).k==="done"||stStat(x).k==="rev")&&!(S.stn??={})[sk]){S.stn[sk]=TODAY();S.xp+=50;S.sn=(st.lv==="N4"?"":st.lv+" ")+STN[st.st][2]}}
   if(S.maxc===undefined)S.maxc=0;if(qz?.maxc>S.maxc)S.maxc=qz.maxc;chkBadge();save();return{s,gain,first}}
-function launch(id){const s=stages().find(x=>x.id===id);if(!s)return;
+function launch(id){const s=findStage(id);if(!s)return;const LV=s.lv;
   if(s.t==="quiz"){const l=s.mk();if(!l.length){alert("此關卡的題目尚未補齊，請先挑戰其他關卡。");return}go("quiz",{title:s.name,list:l,stn:id})}
   else if(s.t==="conn")go("conn",{stn:id});else if(s.t==="lis")go("lis",{stn:id});
   else if(s.t==="read")go("rdet",{id:s.rid});else if(s.t==="conv")go("cdet",{k:"t",id:s.cid});
-  else if(s.t==="boss"){const g=exOf(D.g.filter(x=>x.level==="N4"&&x.tier!=="index").map(x=>x.id),20),vv=vq(D.v.filter(x=>x.level==="N4")),
-    rd=D.r.filter(x=>x.level==="N4").flatMap(r=>r.qs.map(q=>({id:q.id,kind:"r",type:"読解",sk:"閱讀",q:plain(r.text)+"　／　"+q.q,a:q.a,a0:q.a,alts:[],mode:"self",why:q.why}))),
+  else if(s.t==="boss"){const g=exOf(D.g.filter(x=>x.level===LV&&x.tier!=="index").map(x=>x.id),20),vv=vq(D.v.filter(x=>x.level===LV)),
+    rd=D.r.filter(x=>x.level===LV).flatMap(r=>r.qs.map(q=>({id:q.id,kind:"r",type:"読解",sk:"閱讀",q:plain(r.text)+"　／　"+q.q,a:q.a,a0:q.a,alts:[],mode:"self",why:q.why}))),
     l=[...shuf(g).slice(0,5),...shuf(vv).slice(0,3),...shuf(rd).slice(0,2)];go("quiz",{title:"Boss 挑戰",list:shuf(l),stn:id,boss:1})}}
 function stageResult(){const p=qz.src,n=p.list.length,ok=qz.ok,r=ok/n,s=r>=.9?3:r>=.7?2:r>=.6?1:0;
   const bk=qz.bk||{},rows=Object.keys(bk).map(k=>`<li>${k}　${bk[k].ok}/${bk[k].n}　<progress max="${bk[k].n}" value="${bk[k].ok}"></progress></li>`).join("");
   const weak=Object.keys(bk).filter(k=>bk[k].ok/bk[k].n<.6);
   return`<div class="card pop"><div class="starsb">${stars(s)}</div><p>${s?"クリア！":"もう少し！60% 以上で通過"}　最高連擊 ${qz.maxc||0}</p>${rows?`<ul class="bk">${rows}</ul>`:""}${weak.length?`<p class="mute small">建議複習：${weak.join("、")}</p>`:""}</div>`}
 VIEWS.map=function(){const L=stages(),first=L.find(x=>["todo","prog"].includes(stStat(x).k)),lv=lvOf(S.xp);
-  let h=`<div class="enter"><span class="k">TRAVEL MAP</span><h2>N4 日本小旅行</h2><div class="card lvl"><b>Lv.${lv}　${lvName(lv)}</b><div class="meter"><i style="width:${Math.min(100,100*((S.xp||0)-lvNeed(lv))/(lvNeed(lv+1)-lvNeed(lv)))}%"></i></div><p class="mute small">${S.xp||0} XP　下一級需要 ${lvNeed(lv+1)} XP</p></div>`;
+  let h=`<div class="enter"><span class="k">TRAVEL MAP</span><h2>${MAPLV} 日本小旅行</h2><div class="pills">${MLVS.map(l=>`<button class="pill ${l===MAPLV?"on":""}" data-a="mlv" data-v="${l}">${l}</button>`).join("")}</div><div class="card lvl"><b>Lv.${lv}　${lvName(lv)}</b><div class="meter"><i style="width:${Math.min(100,100*((S.xp||0)-lvNeed(lv))/(lvNeed(lv+1)-lvNeed(lv)))}%"></i></div><p class="mute small">${S.xp||0} XP　下一級需要 ${lvNeed(lv+1)} XP</p></div>`;
   if(S.newbd?.length){h+=`<div class="card pop">🎖 新徽章：${S.newbd.map(i=>BADGES.find(b=>b[0]===i)[1]).join("、")}</div>`;S.newbd=null;save()}
   if(S.sn){h+=`<div class="card pop">🏮 ${S.sn}全部通關，獲得旅行印章！</div>`;S.sn=null;save()}
-  h+=first?`<div class="card goal"><span class="k">NEXT</span><p>下一個目標：<b>${esc(first.name)}</b></p>${b("stg",first.id,"出發 →","pri")}</div>`:`<div class="card">N4 全部通關！可以自由複習任何關卡。</div>`;
+  h+=first?`<div class="card goal"><span class="k">NEXT</span><p>下一個目標：<b>${esc(first.name)}</b></p>${b("stg",first.id,"出發 →","pri")}</div>`:`<div class="card">${L.length?MAPLV+" 全部通關！可以自由複習任何關卡。":MAPLV+" 的關卡內容尚在建置中。"}</div>`;
   STN.forEach((s,i)=>{const a=L.filter(x=>x.st===i);if(!a.length)return;const dn=a.filter(x=>["done","rev"].includes(stStat(x).k)).length;
-    h+=`<section class="stn" style="--c:${s[4]}"><div class="stnh"><b>${s[1]}</b><span>${s[2]}・${s[3]}</span><em>${S.stn?.[s[0]]?"🏮":dn+"/"+a.length}</em></div><div class="nodes">${a.map(x=>{const t=stStat(x);return`<button class="node ${t.k}" data-a="stg" data-v="${x.id}"><span>${esc(x.name)}</span><small>${esc(x.sub)}</small><i>${t.k==="todo"?STK.todo:t.k==="prog"?STK.prog:stars(t.s)+" "+STK[t.k]}</i></button>`}).join("")}</div></section>`});
+    h+=`<section class="stn" style="--c:${s[4]}"><div class="stnh"><b>${s[1]}</b><span>${s[2]}・${s[3]}</span><em>${S.stn?.[s[0]+(MAPLV==="N4"?"":"-"+MAPLV)]?"🏮":dn+"/"+a.length}</em></div><div class="nodes">${a.map(x=>{const t=stStat(x);return`<button class="node ${t.k}" data-a="stg" data-v="${x.id}"><span>${esc(x.name)}</span><small>${esc(x.sub)}</small><i>${t.k==="todo"?STK.todo:t.k==="prog"?STK.prog:stars(t.s)+" "+STK[t.k]}</i></button>`}).join("")}</div></section>`});
   return h+`<p class="mute small">已完成的關卡可以隨時重新挑戰，拿到更高星星。</p></div>`};
 /* --- 文法接續挑戰 --- */
 const FN={dict:"辭書形",masu:"ます形（去ます）",te:"て形",ta:"た形",nai:"ない形"};
@@ -563,7 +565,7 @@ VIEWS.conn=function(){const g=st.cn;TOPT="接續挑戰";
   else{h+=fox("think",56);BOT=""}
   return h+"</div>"};
 /* --- 聽音辨字 --- */
-function lisPool(){const L=D.g.filter(x=>x.level==="N4"||x.level==="N5").flatMap(x=>x.examples.map(e=>({ja:plain(e.ruby||e.ja),ruby:e.ruby||e.ja,zh:e.zh})));return L.filter(e=>e.ja.length>=6&&e.ja.length<=28)}
+function lisPool(){const L=D.g.filter(x=>x.level===MAPLV||(MAPLV==="N4"&&x.level==="N5")).flatMap(x=>x.examples.map(e=>({ja:plain(e.ruby||e.ja),ruby:e.ruby||e.ja,zh:e.zh})));return L.filter(e=>e.ja.length>=6&&e.ja.length<=28)}
 function lisQ(){const P=lisPool(),c=rnd(P),ds=shuf(P.filter(x=>x.ja!==c.ja)).slice(0,3);return{c,opts:shuf([c,...ds]),res:null,pick:null}}
 VIEWS.lis=function(){const g=st.ls;TOPT="聽音辨字";if(!g)return"";
   if(g.fin){const o=g.fin;return head("RESULT","聽音辨字 結果")+`<div class="card pop"><div class="starsb">${stars(o.s)}</div><h3>${g.ok} / 5</h3><p class="mute">+${o.gain} XP　最高連擊 ${g.maxc}</p></div>${(BOT=b("lend","","回到地圖","pri main"),"")}</div>`}

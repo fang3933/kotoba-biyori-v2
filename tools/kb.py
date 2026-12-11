@@ -290,7 +290,7 @@ def validate_item(kind, it, cfg, strict=True):
     E, W = [], []
     for f in REQUIRED[kind] + META_REQUIRED:
         v = it.get(f)
-        if v in (None, "", []) and not (f == "answer" and v == 0) and not (f == "day" and v):
+        if v in (None, "", []) and not (f == "answer" and v == 0) and not (f == "day" and "day" in it):  # day:null = 文法庫
             E.append(f"缺少欄位 {f}")
     if it.get("level") and it["level"] not in LEVELS:
         E.append(f"level 不合法：{it['level']}")

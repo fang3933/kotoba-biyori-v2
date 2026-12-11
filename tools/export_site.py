@@ -36,6 +36,12 @@ def build():
              "detail": l["usage"], "examples": ex, "errors": f"{plain(l['wrong'])} → {plain(l['correct'])}（{l['reason']}）",
              "similar": sim, "source": "；".join(s.get("source_id", "") for s in l.get("sources", [])), "status": STAT(l.get("review_status")),
              "proof": "已校對" if l.get("review_status") == "verified" else "未校對", "tier": "full", "day": l.get("day"), "db": l["id"]}
+        for e2 in l.get("examples") or []:  # 選填：多例句 [{ruby, zh}]
+            if e2.get("ruby") and e2.get("zh"):
+                g["examples"].append({"ja": plain(e2["ruby"]), "ruby": e2["ruby"], "zh": e2["zh"]})
+        if l.get("similar_note"): g["similar"] = l["similar_note"]
+        if l.get("scene"): g["scene"] = l["scene"]
+        if l.get("tone"): g["tone"] = l["tone"]
         m = byname.get(nname(l["title"]))
         if m:
             idmap[m["id"]] = gid; used.add(m["id"])

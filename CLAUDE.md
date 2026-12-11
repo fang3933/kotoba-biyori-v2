@@ -49,3 +49,7 @@
 - lesson 必填：level, title, meaning, before, after, usage, example, translation, wrong, correct, reason, question, options, answer, day（或 null）。
 - reading 必填：level, title, passage, translation, questions[{question, options, answer, explanation}]。
 - 分類標籤 `tags`：domain（daily/business/travel/reading/trade…）、register（plain/polite/keigo，可自動判斷）、style（spoken/written/neutral）、frequency（high/mid/low/unrated）、similar（相似教材 ID）。
+
+## 選填欄位（文法）
+文法 staging 可加：`examples`（[{ruby, zh}] 額外例句）、`similar_note`（相似文法比較）、`scene`（使用情境）、`tone`（語氣／正式程度）。`kb.py build` 會輸出到網站；`day: null` 代表文法庫（不排進 90 天課）。
+闖關地圖依級別（N4/N3/N2/N1）自動由資料庫產生關卡，N4 關卡 ID（`n4-…`）不可更動。
