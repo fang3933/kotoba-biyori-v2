@@ -26,7 +26,7 @@
 ## 4. 逐筆檢查（振假名／接續／翻譯／答案解析／讀音）
 
 
-### 提醒：尚未人工校對（983）
+### 提醒：尚未人工校對（1058）
 
 - L-001 尚未人工校對
 - L-002 尚未人工校對
@@ -68,12 +68,12 @@
 - L-038 尚未人工校對
 - L-039 尚未人工校對
 - L-040 尚未人工校對
-- …其餘 943 筆
+- …其餘 1018 筆
 
 ## 5. 校對狀態
 
 - lesson：legacy 86、needs_review 6、auto_checked 14
-- vocab：legacy 36、needs_review 757、auto_checked 337
+- vocab：legacy 30、needs_review 838、auto_checked 262
 - business：legacy 6、needs_review 54
 - reading：needs_review 38
 
@@ -82,4 +82,4 @@
 - 待處理批次：無
 
 ---
-錯誤 0 項、提醒 983 項。
+錯誤 0 項、提醒 1058 項。
