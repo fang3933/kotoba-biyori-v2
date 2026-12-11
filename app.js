@@ -32,8 +32,8 @@ function sfx(k,force){if(S.mute&&!force)return;try{unlock();const go=()=>SFX[k](
 async function boot(){
   load();
   try{const n=["grammar","vocabulary","exercises","reading","travel","business"];
-    const r=await Promise.all(n.map(x=>fetch("data/"+x+".json").then(r=>{if(!r.ok)throw 0;return r.json()})));
-    [D.g,D.v,D.ex,D.r,D.t,D.b]=r;
+    const r=await Promise.all(n.map(x=>fetch("data/app/"+x+".json").then(r=>{if(!r.ok)throw 0;return r.json()})));
+    [D.g,D.v,D.ex,D.r,D.t,D.b]=r;try{D.p=await fetch("data/app/phrases.json").then(x=>x.json())}catch(e){D.p=[]}
   }catch(e){$("app").innerHTML='<div class="card"><b>無法讀取教材資料。</b><p class="mute">請透過 GitHub Pages 或本機伺服器開啟（python3 -m http.server），不能直接雙擊 index.html。</p></div>';return}
   D.G=Object.fromEntries(D.g.map(x=>[x.id,x]));D.V=Object.fromEntries(D.v.map(x=>[x.id,x]));D.R=Object.fromEntries(D.r.map(x=>[x.id,x]));
   D.EX={};D.ex.forEach(e=>(D.EX[e.ref]??=[]).push(e));D.EXid=Object.fromEntries(D.ex.map(e=>[e.id,e]));
@@ -546,7 +546,7 @@ const RULES=[["てから","te","から","先做前項，再做後項"],["なが�
  ["ようになる","dict","ようになる","變得能夠／開始"],["たり〜たりする","ta","り","列舉動作"],["ないでください","nai","でください","請不要…"],["なければならない","nai","ければならない","必須…",1],
  ["たほうがいい","ta","ほうがいい","最好…"],["てもいい","te","もいい","可以…"],["てはいけない","te","はいけない","不可以…"],["たい","masu","たい","想要…"],
  ["ことにする","dict","ことにする","決定…"],["つもりだ","dict","つもりだ","打算…"],["ている","te","いる","正在…／狀態"],["ことができる","dict","ことができる","能夠…"]];
-async function connInit(){if(!D.conj){try{D.conj=await fetch("data/conj.json").then(r=>r.json())}catch(e){D.conj=[]}}}
+async function connInit(){if(!D.conj){try{D.conj=await fetch("data/app/conj.json").then(r=>r.json())}catch(e){D.conj=[]}}}
 function connQ(){const v=rnd(D.conj),F=conj(v),r=rnd(RULES),need=r[1],cut=r[4];
   const form=k=>{const [w,y]=F[k];return cut&&k===need?[w.slice(0,-1),y.slice(0,-1)]:[w,y]};
   const mkO=k=>{const [w,y]=form(k);return{k,html:rbOf(w+r[2],y+r[2])}};
@@ -612,5 +612,13 @@ function growthCards(){const lv=lvOf(S.xp),wk=Object.entries(S.days).filter(([d]
 const _me=VIEWS.me;VIEWS.me=function(){const h=_me();return h.replace(/<div class="card"><h3>各程度掌握率/,growthCards()+'<div class="card"><h3>各程度掌握率')};
 const _col10=VIEWS.col;VIEWS.col=function(){const h=_col10(),pg=STN.map(s=>`<span class="${S.stn?.[s[0]]?"got":""}">${S.stn?.[s[0]]?"🏮":"？"}<small>${s[1]}</small></span>`).join("");
   return h.replace("<h3>旅程紀念卡</h3>",`<h3>N4 旅行手帳</h3><div class="stamps">${pg}</div><h3>旅程紀念卡</h3>`)};
+
+/* --- 商務句（資料庫 business.json）--- */
+VIEWS.bizp=function(){const P=D.p||[];if(st.bi===undefined)st.bi=0;const i=st.bi,x=P[i];if(!x)return head("BUSINESS","商務句")+"<p class='mute'>尚無資料</p></div>";
+  PROG=i/P.length;TOPT=`${i+1} / ${P.length}`;BOT=`<div class="act">${b("bprev","","‹ 上一句","ghost")}${b("bnext","","下一句 ›","pri main")}</div>`;
+  return`<div class="enter"><span class="k">商務句 ${i+1} / ${P.length}</span><h2>${esc(x.prompt)}</h2>${st.bshow?`<div class="card pop"><p style="font-size:20px">${rb(x.answer)}</p>${tts(plain(x.answer))}</div>`:b("bshow","","顯示日文說法","pri")}</div>`};
+Object.assign(A,{bshow:()=>{st.bshow=1;render()},bnext:()=>{st.bi=Math.min((st.bi||0)+1,D.p.length-1);st.bshow=0;render()},bprev:()=>{st.bi=Math.max((st.bi||0)-1,0);st.bshow=0;render()}});
+FOCUS.add("bizp");TITLES.bizp="商務句";THEME.bizp="t";GRP.bizp="explore";
+const _exp2=VIEWS.explore;VIEWS.explore=function(){return _exp2().replace('<div class="card"><span class="k">COMING SOON',`${nv("💼 商務句練習（"+(D.p||[]).length+" 句）","bizp","","ghost",'style="width:100%;margin:6px 0"')}<div class="card"><span class="k">COMING SOON`)};
 
 boot();

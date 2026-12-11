@@ -636,37 +636,14 @@ def cmd_promote(args):
 
 
 def cmd_build(args):
+    """資料庫 → 網站資料（data/app/*.json）。網站本體（index.html／app.js）是靜態檔，不再被改寫。"""
     lessons = sorted((x for x in load("lesson")["items"] if x.get("day")), key=lambda x: x["day"])
-    vocab = load("vocab")["items"]
-    business = load("business")["items"]
-    out = []
-    for L in lessons:
-        words = [[v["word"], kata2hira(v["reading"]), v["meaning"], v["pos"]]
-                 for v in sorted(vocab, key=lambda v: v["id"]) if L["day"] in (v.get("lesson_days") or [])]
-        out.append({k: L[k] for k in ["level", "title", "meaning", "before", "after", "usage", "example", "translation",
-                                      "wrong", "correct", "reason", "question", "options", "answer"]} | {"id": L["id"], "words": words or [["—", "", "本課尚無單字", ""]]})
     if [x["day"] for x in lessons] != list(range(1, 91)):
         sys.exit("建置中止：90 天課程不完整，請先執行 check")
-    html = INDEX.read_text("utf-8")
-    js_lessons = "const lessons=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n"
-    bank = [[v["word"], kata2hira(v["reading"]), v["meaning"], v["pos"], v["level"], v.get("example", ""), v.get("example_zh", "")]
-            for v in sorted(vocab, key=lambda v: (LEVELS.index(v["level"]), v["id"]))]
-    readings = [{k: r[k] for k in ["id", "level", "title", "passage", "translation", "questions"]}
-                for r in sorted(load("reading")["items"], key=lambda r: (LEVELS.index(r["level"]), r["id"]))]
-    js_bank = "const wordbank=" + json.dumps(bank, ensure_ascii=False, separators=(",", ":")) + ";\n"
-    js_read = "const readings=" + json.dumps(readings, ensure_ascii=False, separators=(",", ":")) + ";\n"
-    js_business = "const business=[\n" + ",\n".join(json.dumps([b["prompt"], b["answer"]], ensure_ascii=False, separators=(",", ":")) for b in business) + "\n];\n"
-    new, n1 = re.subn(r"const lessons=\[.*?\];\n", lambda m: js_lessons, html, count=1, flags=re.S)
-    new, n2 = re.subn(r"const business=\[\n.*?\n\];\n", lambda m: js_business, new, count=1, flags=re.S)
-    new, n3 = re.subn(r"const wordbank=\[.*?\];\n", lambda m: js_bank, new, count=1, flags=re.S)
-    new, n4 = re.subn(r"const readings=\[.*?\];\n", lambda m: js_read, new, count=1, flags=re.S)
-    if n1 != 1 or n2 != 1 or n3 != 1 or n4 != 1:
-        sys.exit("建置中止：index.html 找不到 lessons／business 資料區塊")
-    if new != html:
-        INDEX.write_text(new, "utf-8")
-        print(f"網站已更新：{len(out)} 課、{sum(len(x['words']) for x in out)} 個課內單字、單字庫 {len(bank)} 個、閱讀 {len(readings)} 篇、{len(business)} 句商務會話")
-    else:
-        print("網站內容無變更")
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    import export_site
+    n = export_site.build()
+    print("網站資料已更新：" + "、".join(f"{k} {v}" for k, v in n.items()))
 
 
 def cmd_check_sources(args):

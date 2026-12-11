@@ -2,7 +2,7 @@
 ことば日和｜日本語学習室
 
 ## 教材資料庫
-教材存放在 `data/*.json`，網站（`index.html`）由工具自動產生。
+教材存放在 `data/*.json`（主檔）；`tools/kb.py build` 會把它轉成 `data/app/*.json` 給網站（`index.html`＋`app.js`）讀取。舊版單檔網站保留在 `legacy/`。
 
 ```bash
 pip install -r tools/requirements.txt
