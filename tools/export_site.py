@@ -80,6 +80,12 @@ def build():
             for k in ("verbClass", "transitivity", "collocation", "similar", "nuance", "accent"): o[k] = m.get(k, "")
             if not o["example"]: o["example"], o["zh"] = m.get("example", ""), m.get("zh", "")
             if not o["pos"]: o["pos"] = m.get("pos", "")
+        if v.get("collocations"):
+            o["col"] = v["collocations"]
+            o["collocation"] = "；".join(plain(c["ruby"].replace("{", "").replace("}", "")) + "（" + c["zh"] + "）" for c in v["collocations"])
+        if v.get("similar_pair"):
+            sp = v["similar_pair"]; o["sim"] = sp
+            o["similar"] = f"{sp['a']} ⇔ {sp['b']}：{sp['note']}"
         o["tier"] = "ready" if o["example"] else "core"
         Vo.append(o); seen.add((v["word"], kana))
     for x in xv:

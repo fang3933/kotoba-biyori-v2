@@ -145,6 +145,7 @@ vdet(){const v=D.V[V.p.id],n=(D.EX[v.id]||[]).length,fl=st.flip,j=st.m==="cj";S.
   return`<div class="enter"><span class="k">${v.level} / ${v.id}</span><span class="badge">${v.tier==="core"?"例句待補":"完成"}</span><div class="seg"><button class="${!j?"on":""}" data-a="vm" data-v="jc">日→中</button><button class="${j?"on":""}" data-a="vm" data-v="cj">中→日</button></div>
   <div class="flash" data-a="flip"><div>${fl?bk:front}</div>${fl?`<p class="mute" style="font-size:14px">${esc(v.pos)||"詞性：（待補）"}${v.collocation?"｜搭配："+esc(v.collocation):""}</p>`:'<p class="mute" style="font-size:13px">點擊翻面</p>'}</div>
   <div class="bar fit">${b("say2",v.word,"▶ 朗讀")}${fav(v.id)}</div>${v.example?`<div class="ex">${rb(v.example)}<p class="mute" style="font-size:15px">${esc(v.zh)}</p></div>`:""}
+  ${v.col?.length?`<div class="card"><h3>常見搭配</h3>${v.col.map(c=>`<p>${rb(c.ruby.replace(/[{}]/g,""))}<span class="mute small">　${esc(c.zh)}</span></p>`).join("")}</div>`:""}${v.sim?`<div class="card"><h3>相似詞辨析</h3><p>${esc(v.similar)}</p></div>`:""}
   ${n?nv(`讀音測驗（${n}）`,"quiz",{list:D.EX[v.id],title:v.word,ref:v.id}):""}${mark3(v.id)}${seqPager()}</div>`},
 rdet(){const r=D.R[V.p.id],zh=S.zh;S.last={k:"r",id:r.id};
   return`<div class="enter"><span class="k">${r.level} / ${r.id}</span><span class="badge">${esc(r.status)}</span><h2>${esc(r.title)}</h2>${tts(r.text)}<div class="ex">${rb(r.text)}</div>${b("zh","",zh?"隱藏中文翻譯":"顯示中文翻譯")}${zh?`<p class="mute">${esc(r.zh)}</p>`:""}
@@ -488,12 +489,21 @@ const STN=[["eki","駅","車站","基礎文法","#4f8a8b"],["cafe","喫茶店","
 function chunkA(a,n){const r=[];for(let i=0;i<a.length;i+=n)r.push(a.slice(i,i+n));return r}
 function exOf(ids,n){const l=ids.flatMap(i=>(D.EX[i]||[]).filter(e=>!e.orphan&&e.mode==="fixed"&&e.a0)).slice(0,n);return l.map(e=>({...e,sk:"文法"}))}
 function vq(vs){return vs.filter(v=>v.kana&&/[一-鿿]/.test(v.word)).map(v=>({id:"VQ-"+v.id,ref:v.id,kind:"v",type:"單字讀音",sk:"單字",q:`「${v.word}」的平假名為何？`,a:v.kana,a0:v.kana,alts:[],mode:"fixed",why:`「${v.word}」讀作「${v.kana}」，意思是「${v.meaning}」。`}))}
+const CSPLIT=t=>{const m=t.match(/^(.*)\{(.*)\}(.*)$/);return m?{pre:m[1],ans:m[2],post:m[3]}:null};
+function colQs(cs,lv){const all=D.v.filter(x=>x.level===lv&&x.col).flatMap(x=>x.col).map(c=>({...c,...CSPLIT(c.ruby)})).filter(c=>c.ans!==undefined);
+  const valid=new Set(all.map(c=>plain(c.pre+c.ans+c.post)));
+  return shuf(cs.map(c=>({...c,...CSPLIT(c.ruby)}))).map(c=>{const ds=shuf([...new Set(all.map(x=>x.ans))].filter(a=>plain(a)!==plain(c.ans)&&!valid.has(plain(c.pre+a+c.post)))).slice(0,3);
+    const opts=shuf([c.ans,...ds]);return{s:c.pre+"（　）"+c.post,full:c.pre+c.ans+c.post,opts,a:opts.indexOf(c.ans),zh:c.zh,note:"",sk:"單字"}})}
+function simQs(ps){return shuf(ps.flatMap(v=>{const p=v.sim;return p.qs.map(q=>({s:q.s,full:q.s,opts:[p.ra,p.rb],a:q.a,zh:"",note:p.note,sk:"單字"}))}))}
 let MAPLV="N4";const MLVS=["N4","N3","N2","N1"];
 function stages(lv){lv=lv||MAPLV;D._stg??={};if(D._stg[lv])return D._stg[lv];const P=lv.toLowerCase()+"-",T0=lv==="N4";
   const L=[],g=D.g.filter(x=>x.level===lv&&x.tier!=="index"&&(T0||exOf([x.id],1).length)),v=D.v.filter(x=>x.level===lv&&(T0||(x.kana&&/[一-鿿]/.test(x.word)))),R=D.r.filter(x=>x.level===lv),T=T0?D.t:[];
   (()=>{const c=chunkA(g,5);if(c.length>1&&c[c.length-1].length<3)c[c.length-2].push(...c.pop());return c})().forEach((c,i)=>{const ids=c.map(x=>x.id);L.push({id:P+"g"+(i+1),st:0,t:"quiz",name:"文法 "+(i+1)+"："+c.map(x=>plain(x.name)).slice(0,3).join("・"),sub:c.length+" 個文法",mk:()=>exOf(ids,6)})});
   L.push({id:P+"conn",st:0,t:"conn",name:"文法接續挑戰",sub:"選出正確的接續形"});
   chunkA(v,30).forEach((c,i)=>L.push({id:P+"v"+(i+1),st:1,t:"quiz",name:(T0?"生活單字 ":"單字 ")+(i+1),sub:"漢字讀音挑戰",mk:()=>shuf(vq(c)).slice(0,6)}));
+  const CP=D.v.filter(x=>x.level===lv&&x.col?.length),SP=D.v.filter(x=>x.level===lv&&x.sim);
+  chunkA(CP.flatMap(x=>x.col),10).forEach((c,i)=>{if(c.length>=4)L.push({id:P+"col"+(i+1),st:1,t:"mc",name:"搭配詞 "+(i+1),sub:"選出最自然的搭配",mk:()=>colQs(c,lv)})});
+  chunkA(SP,5).forEach((c,i)=>L.push({id:P+"sim"+(i+1),st:1,t:"mc",name:"相似詞 "+(i+1),sub:"近義詞辨析",mk:()=>simQs(c)}));
   R.forEach((r,i)=>L.push({id:P+"r-"+r.id,st:2,t:"read",rid:r.id,name:"閱讀："+plain(r.title),sub:"讀文章並答題"}));
   T.forEach(c=>L.push({id:P+"c-"+c.id,st:3,t:"conv",cid:c.id,name:"會話："+c.scene,sub:"角色扮演"}));
   [1,2].forEach(i=>L.push({id:P+"l"+i,st:4,t:"lis",name:"聽音辨字 "+i,sub:"聽句子選答案"}));
@@ -515,7 +525,7 @@ function stageDone(id,ok,n){const r=n?ok/n:0,s=r>=.9?3:r>=.7?2:r>=.6?1:0,M=(S.ma
   if(S.maxc===undefined)S.maxc=0;if(qz?.maxc>S.maxc)S.maxc=qz.maxc;chkBadge();save();return{s,gain,first}}
 function launch(id){const s=findStage(id);if(!s)return;const LV=s.lv;
   if(s.t==="quiz"){const l=s.mk();if(!l.length){alert("此關卡的題目尚未補齊，請先挑戰其他關卡。");return}go("quiz",{title:s.name,list:l,stn:id})}
-  else if(s.t==="conn")go("conn",{stn:id});else if(s.t==="lis")go("lis",{stn:id});
+  else if(s.t==="mc"){go("mc",{stn:id,title:s.name,list:s.mk()})}else if(s.t==="conn")go("conn",{stn:id});else if(s.t==="lis")go("lis",{stn:id});
   else if(s.t==="read")go("rdet",{id:s.rid});else if(s.t==="conv")go("cdet",{k:"t",id:s.cid});
   else if(s.t==="boss"){const g=exOf(D.g.filter(x=>x.level===LV&&x.tier!=="index").map(x=>x.id),20),vv=vq(D.v.filter(x=>x.level===LV)),
     rd=D.r.filter(x=>x.level===LV).flatMap(r=>r.qs.map(q=>({id:q.id,kind:"r",type:"読解",sk:"閱讀",q:plain(r.text)+"　／　"+q.q,a:q.a,a0:q.a,alts:[],mode:"self",why:q.why}))),
@@ -575,6 +585,14 @@ VIEWS.lis=function(){const g=st.ls;TOPT="聽音辨字";if(!g)return"";
   if(r){h+=`<div class="fb ${r.ok?"good":"bad"} pop">${r.ok?"○ 正確":"✕ 不正確"}　${esc(q.c.zh)}</div>`+fox(r.ok?"happy":"sad",56);BOT=b("lsnext","",g.n>=4?"看結果":"下一題 →","pri main")}
   else{h+=fox("think",56);BOT=""}
   return h+"</div>"};
+VIEWS.mc=function(){const g=st.mc;TOPT=V.p.title||"挑戰";if(!g)return"";const N=g.list.length;
+  if(g.fin){const o=g.fin;return head("RESULT",esc(TOPT)+" 結果")+`<div class="card pop"><div class="starsb">${stars(o.s)}</div><h3>${g.ok} / ${N}</h3><p class="mute">+${o.gain} XP　最高連擊 ${g.maxc}</p></div>${(BOT=b("mcend","","回到地圖","pri main"),"")}</div>`}
+  const q=g.list[g.n],r=q.res;PROG=g.n/N;
+  let h=`<div class="enter"><span class="k">${esc(TOPT)} ${g.n+1} / ${N}</span><h2>${rb(q.s)}</h2><p class="mute small">${q.opts.length===2?"選出適合填入的詞":"選出最自然的搭配"}</p><div class="opts">`;
+  h+=q.opts.map((o,i)=>`<button class="opt ${r?(i===q.a?"sel good":i===r.pick?"bad":""):""}" data-a="mcpick" data-v="${i}" ${r?"disabled":""}>${rb(o)}</button>`).join("")+"</div>";
+  if(r){const full=q.full.replace("（　）",q.opts[q.a]).replace(/[{}]/g,"");h+=`<div class="fb ${r.ok?"good":"bad"} pop">${r.ok?"○ 正確":"✕ 不正確"}　${rb(full)}${q.zh?"　"+esc(q.zh):""}${q.note?`<p class="mute small">${esc(q.note)}</p>`:""}</div>`+fox(r.ok?"happy":"sad",56);BOT=b("mcnext","",g.n>=N-1?"看結果":"下一題 →","pri main")}
+  else{h+=fox("think",56);BOT=""}
+  return h+"</div>"};
 function endGame(g,stn){const o=stn?stageDone(stn,g.ok,5):{s:0,gain:0};g.fin={...o};sfx("done")}
 Object.assign(A,{
  stg:v=>launch(v),
@@ -586,12 +604,17 @@ Object.assign(A,{
  lspick:v=>{const g=st.ls,q=g.q;if(q.res)return;q.pick=+v;const ok=q.opts[q.pick]===q.c;q.res={ok};if(ok){g.ok++;g.combo++;g.maxc=Math.max(g.maxc,g.combo)}else g.combo=0;
    skAdd("聽力",ok);S.xp=(S.xp||0)+(ok?10:3);save();sfx(ok?"good":"bad");render()},
  lsnext:()=>{const g=st.ls;if(++g.n>=5){if((S.maxc||0)<g.maxc)S.maxc=g.maxc;endGame(g,V.p.stn)}else{g.q=lisQ();setTimeout(A.lpl,50)}render()},
- lend:()=>{back()}});
+ lend:()=>{back()},
+ mcpick:v=>{const g=st.mc,q=g.list[g.n];if(q.res)return;const ok=+v===q.a;q.res={ok,pick:+v};if(ok){g.ok++;g.combo++;g.maxc=Math.max(g.maxc,g.combo)}else g.combo=0;
+   skAdd(q.sk,ok);S.xp=(S.xp||0)+(ok?10:3);save();sfx(ok?"good":"bad");render()},
+ mcnext:()=>{const g=st.mc;if(++g.n>=g.list.length){if((S.maxc||0)<g.maxc)S.maxc=g.maxc;const o=V.p.stn?stageDone(V.p.stn,g.ok,g.list.length):{s:0,gain:0};g.fin={...o};sfx("done")}render()},
+ mcend:()=>{back()}});
 /* 進入遊戲畫面時初始化狀態 */
 const _go=go;
 go=function(v,p={}){_go(v,p);if(v==="conn"){connInit().then(()=>{if(!D.conj.length){alert("找不到動詞資料");return}st.cn={n:0,ok:0,combo:0,maxc:0,q:connQ()};render(1)})}
+  if(v==="mc"){st.mc={n:0,ok:0,combo:0,maxc:0,list:p.list||[]};render(1)}
   if(v==="lis"){st.ls={n:0,ok:0,combo:0,maxc:0,q:lisQ(),slow:false};render(1);setTimeout(()=>say(st.ls.q.c.ja),150)}};
-FOCUS.add("conn");FOCUS.add("lis");Object.assign(TITLES,{map:"旅の地図",conn:"文法接續",lis:"聽音辨字"});Object.assign(THEME,{map:"t",conn:"g",lis:"t"});GRP.map="explore";
+FOCUS.add("conn");FOCUS.add("lis");FOCUS.add("mc");Object.assign(TITLES,{map:"旅の地図",conn:"文法接續",lis:"聽音辨字",mc:"單字挑戰"});Object.assign(THEME,{map:"t",conn:"g",lis:"t",mc:"v"});GRP.map="explore";
 /* --- 套用到現有畫面：結果星星、連擊提示、首頁任務、探索入口、我的／收藏 --- */
 const _qd=A.qdone;A.qdone=()=>{const p=qz?.src;if(p?.stn){const n=p.list.length,ok=qz.ok;if((S.maxc||0)<(qz.maxc||0))S.maxc=qz.maxc;stageDone(p.stn,ok,n)}else chkBadge();_qd()};
 const _quiz=VIEWS.quiz;VIEWS.quiz=function(){let h=_quiz();const p=V.p;
