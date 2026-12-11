@@ -68,7 +68,7 @@ def build():
     G += extra
     # ---------- 單字 ----------
     xvm = {}
-    for x in xv: xvm.setdefault((x["word"], x["kana"]), x)
+    for x in xv: xvm.setdefault((x["word"], k2h(x["kana"])), x)
     Vo, seen = [], set()
     for v in sorted(V, key=lambda x: (LVO.index(lv(x["level"])), x["id"])):
         kana = k2h(v["reading"]); gid = "V" + re.sub(r"\D", "", v["id"]); m = xvm.get((v["word"], kana))
@@ -83,7 +83,7 @@ def build():
         o["tier"] = "ready" if o["example"] else "core"
         Vo.append(o); seen.add((v["word"], kana))
     for x in xv:
-        if (x["word"], x["kana"]) in seen: continue
+        if (x["word"], x["kana"]) in seen or (x["word"], k2h(x["kana"])) in seen: continue
         seen.add((x["word"], x["kana"])); idmap[x["id"]] = x["id"]; Vo.append(dict(x))
     # ---------- 閱讀 ----------
     Ro = []

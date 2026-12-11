@@ -3,7 +3,7 @@
   "schema": 1,
   "kind": "vocab",
   "updated": "2026-12-11",
-  "count": 1130
+  "count": 1267
  },
  "items": [
   {
@@ -58148,6 +58148,6993 @@
     ],
     "answer": 2,
     "explanation": "レベル（名詞）：程度、水準。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "建前",
+   "reading": "たてまえ",
+   "meaning": "表面上的原則、場面話（與「本音」相對）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[建前|たてまえ]と[本音|ほんね]は[違|ちが]うことが[多|おお]い。",
+   "example_zh": "場面話和真心話常常不一樣。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01131",
+   "exercise": {
+    "type": "reading",
+    "question": "「建前」的讀音是？",
+    "options": [
+     "たでまえ",
+     "たってまえ",
+     "たてまえ",
+     "だてまえ"
+    ],
+    "answer": 2,
+    "explanation": "建前（たてまえ）：表面上的原則、場面話（與「本音」相對）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "戸惑う",
+   "reading": "とまどう",
+   "meaning": "困惑、不知所措",
+   "pos": "五段動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[急|きゅう]に[質問|しつもん]されて、[戸惑|とまど]ってしまった。",
+   "example_zh": "被突然問問題，一時不知所措。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01132",
+   "exercise": {
+    "type": "reading",
+    "question": "「戸惑う」的讀音是？",
+    "options": [
+     "とまどう",
+     "どまどう",
+     "とまど",
+     "とうまどう"
+    ],
+    "answer": 0,
+    "explanation": "戸惑う（とまどう）：困惑、不知所措。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "共感",
+   "reading": "きょうかん",
+   "meaning": "共鳴、有同感",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[話|はなし]に[深|ふか]く[共感|きょうかん]した。",
+   "example_zh": "我對他說的話深有同感。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01133",
+   "exercise": {
+    "type": "reading",
+    "question": "「共感」的讀音是？",
+    "options": [
+     "きょうかん",
+     "ぎょうかん",
+     "きょうがん",
+     "きょうっかん"
+    ],
+    "answer": 0,
+    "explanation": "共感（きょうかん）：共鳴、有同感。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "経過",
+   "reading": "けいか",
+   "meaning": "（時間）經過、過程",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[手術|しゅじゅつ]の[後|あと]の[経過|けいか]は[順調|じゅんちょう]です。",
+   "example_zh": "手術後的恢復過程很順利。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01134",
+   "exercise": {
+    "type": "reading",
+    "question": "「経過」的讀音是？",
+    "options": [
+     "けいが",
+     "げいか",
+     "けいか",
+     "ゆめ"
+    ],
+    "answer": 2,
+    "explanation": "経過（けいか）：（時間）經過、過程。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "適応",
+   "reading": "てきおう",
+   "meaning": "適應",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[子供|こども]は[新|あたら]しい[学校|がっこう]にすぐ[適応|てきおう]した。",
+   "example_zh": "孩子很快就適應了新學校。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01135",
+   "exercise": {
+    "type": "reading",
+    "question": "「適応」的讀音是？",
+    "options": [
+     "てきお",
+     "てっきおう",
+     "てぎおう",
+     "てきおう"
+    ],
+    "answer": 3,
+    "explanation": "適応（てきおう）：適應。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "推移",
+   "reading": "すいい",
+   "meaning": "變遷、推移",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[人口|じんこう]の[推移|すいい]をグラフで[見|み]る。",
+   "example_zh": "用圖表看人口的變遷。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01136",
+   "exercise": {
+    "type": "reading",
+    "question": "「推移」的讀音是？",
+    "options": [
+     "ずいい",
+     "もくてきち",
+     "ほんじつ",
+     "すいい"
+    ],
+    "answer": 3,
+    "explanation": "推移（すいい）：變遷、推移。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "段階",
+   "reading": "だんかい",
+   "meaning": "階段、步驟",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[計画|けいかく]はまだ[準備|じゅんび]の[段階|だんかい]だ。",
+   "example_zh": "計畫還在準備階段。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01137",
+   "exercise": {
+    "type": "reading",
+    "question": "「段階」的讀音是？",
+    "options": [
+     "たんかい",
+     "だんっかい",
+     "だんがい",
+     "だんかい"
+    ],
+    "answer": 3,
+    "explanation": "段階（だんかい）：階段、步驟。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "起床",
+   "reading": "きしょう",
+   "meaning": "起床",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[合宿|がっしゅく]では[毎朝|まいあさ][六時|ろくじ]に[起床|きしょう]する。",
+   "example_zh": "集訓時每天早上六點起床。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01138",
+   "exercise": {
+    "type": "reading",
+    "question": "「起床」的讀音是？",
+    "options": [
+     "きしょう",
+     "きっしょう",
+     "ぎしょう",
+     "きしょ"
+    ],
+    "answer": 0,
+    "explanation": "起床（きしょう）：起床。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "就寝",
+   "reading": "しゅうしん",
+   "meaning": "就寢",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[就寝|しゅうしん]の[前|まえ]に、[歯|は]を[磨|みが]きます。",
+   "example_zh": "睡前會刷牙。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01139",
+   "exercise": {
+    "type": "reading",
+    "question": "「就寝」的讀音是？",
+    "options": [
+     "じゅうしん",
+     "しゅうしん",
+     "しゅうっしん",
+     "しゅうじん"
+    ],
+    "answer": 1,
+    "explanation": "就寝（しゅうしん）：就寢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "洗顔",
+   "reading": "せんがん",
+   "meaning": "洗臉",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[朝|あさ]と[夜|よる]、[洗顔|せんがん]を[欠|か]かさない。",
+   "example_zh": "早晚都不會漏掉洗臉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01140",
+   "exercise": {
+    "type": "reading",
+    "question": "「洗顔」的讀音是？",
+    "options": [
+     "せんかん",
+     "せんがん",
+     "ぜんがん",
+     "こんきょ"
+    ],
+    "answer": 1,
+    "explanation": "洗顔（せんがん）：洗臉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "身支度",
+   "reading": "みじたく",
+   "meaning": "打理儀容、準備出門",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[身支度|みじたく]に[三十分|さんじゅっぷん]かかる。",
+   "example_zh": "打理儀容要花三十分鐘。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01141",
+   "exercise": {
+    "type": "reading",
+    "question": "「身支度」的讀音是？",
+    "options": [
+     "みじたく",
+     "みしたく",
+     "みじったく",
+     "みじたぐ"
+    ],
+    "answer": 0,
+    "explanation": "身支度（みじたく）：打理儀容、準備出門。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "休憩",
+   "reading": "きゅうけい",
+   "meaning": "休息",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[少|すこ]し[休憩|きゅうけい]してから、[続|つづ]けましょう。",
+   "example_zh": "稍微休息後再繼續吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01142",
+   "exercise": {
+    "type": "reading",
+    "question": "「休憩」的讀音是？",
+    "options": [
+     "きゅうげい",
+     "きゅうけい",
+     "きゅうっけい",
+     "ぎゅうけい"
+    ],
+    "answer": 1,
+    "explanation": "休憩（きゅうけい）：休息。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "昼寝",
+   "reading": "ひるね",
+   "meaning": "午睡",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[日曜日|にちようび]は[昼寝|ひるね]をして[過|す]ごした。",
+   "example_zh": "星期日是在午睡中度過的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01143",
+   "exercise": {
+    "type": "reading",
+    "question": "「昼寝」的讀音是？",
+    "options": [
+     "ひるね",
+     "びるね",
+     "いぞん",
+     "れいせい"
+    ],
+    "answer": 0,
+    "explanation": "昼寝（ひるね）：午睡。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "入浴",
+   "reading": "にゅうよく",
+   "meaning": "洗澡、泡澡",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[入浴|にゅうよく]すると、[疲|つか]れが[取|と]れる。",
+   "example_zh": "泡澡後疲勞就消除了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01144",
+   "exercise": {
+    "type": "reading",
+    "question": "「入浴」的讀音是？",
+    "options": [
+     "にゅうよぐ",
+     "にゅうようく",
+     "にゅうよく",
+     "ざんぎょう"
+    ],
+    "answer": 2,
+    "explanation": "入浴（にゅうよく）：洗澡、泡澡。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "洗濯",
+   "reading": "せんたく",
+   "meaning": "洗衣服",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[天気|てんき]がいいので、[洗濯|せんたく]をした。",
+   "example_zh": "天氣好，所以洗了衣服。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01145",
+   "exercise": {
+    "type": "reading",
+    "question": "「洗濯」的讀音是？",
+    "options": [
+     "せんったく",
+     "せんたぐ",
+     "ぜんたく",
+     "せんたく"
+    ],
+    "answer": 3,
+    "explanation": "洗濯（せんたく）：洗衣服。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "配属",
+   "reading": "はいぞく",
+   "meaning": "分派（到部門）",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[新入社員|しんにゅうしゃいん]は[営業部|えいぎょうぶ]に[配属|はいぞく]された。",
+   "example_zh": "新進員工被分派到業務部。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01146",
+   "exercise": {
+    "type": "reading",
+    "question": "「配属」的讀音是？",
+    "options": [
+     "はいぞく",
+     "はいそく",
+     "はいぞぐ",
+     "ばいぞく"
+    ],
+    "answer": 0,
+    "explanation": "配属（はいぞく）：分派（到部門）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "勤務",
+   "reading": "きんむ",
+   "meaning": "上班、任職",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[姉|あね]は[病院|びょういん]に[勤務|きんむ]している。",
+   "example_zh": "姊姊在醫院工作。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01147",
+   "exercise": {
+    "type": "reading",
+    "question": "「勤務」的讀音是？",
+    "options": [
+     "ぎんむ",
+     "きんむ",
+     "いたむ",
+     "しょうらい"
+    ],
+    "answer": 1,
+    "explanation": "勤務（きんむ）：上班、任職。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "転職",
+   "reading": "てんしょく",
+   "meaning": "轉職、換工作",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[来年|らいねん]、[転職|てんしょく]を[考|かんが]えている。",
+   "example_zh": "我正在考慮明年換工作。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01148",
+   "exercise": {
+    "type": "reading",
+    "question": "「転職」的讀音是？",
+    "options": [
+     "てんしょく",
+     "てんっしょく",
+     "でんしょく",
+     "てんしょぐ"
+    ],
+    "answer": 0,
+    "explanation": "転職（てんしょく）：轉職、換工作。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "採用",
+   "reading": "さいよう",
+   "meaning": "錄用、採用",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[面接|めんせつ]の[結果|けっか]、[採用|さいよう]が[決|き]まった。",
+   "example_zh": "面試的結果，決定錄用了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01149",
+   "exercise": {
+    "type": "reading",
+    "question": "「採用」的讀音是？",
+    "options": [
+     "さいよ",
+     "ざいよう",
+     "さまたげる",
+     "さいよう"
+    ],
+    "answer": 3,
+    "explanation": "採用（さいよう）：錄用、採用。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "履歴書",
+   "reading": "りれきしょ",
+   "meaning": "履歷表",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[履歴書|りれきしょ]に[写真|しゃしん]を[貼|は]る。",
+   "example_zh": "在履歷表上貼照片。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01150",
+   "exercise": {
+    "type": "reading",
+    "question": "「履歴書」的讀音是？",
+    "options": [
+     "りれっきしょ",
+     "りれきしょ",
+     "りれぎしょ",
+     "りれきっしょ"
+    ],
+    "answer": 1,
+    "explanation": "履歴書（りれきしょ）：履歷表。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "帰宅",
+   "reading": "きたく",
+   "meaning": "回家",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう]は[残業|ざんぎょう]で[帰宅|きたく]が[遅|おそ]くなった。",
+   "example_zh": "今天加班，所以晚回家了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01151",
+   "exercise": {
+    "type": "reading",
+    "question": "「帰宅」的讀音是？",
+    "options": [
+     "きたく",
+     "きたぐ",
+     "きだく",
+     "ぎたく"
+    ],
+    "answer": 0,
+    "explanation": "帰宅（きたく）：回家。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "出勤",
+   "reading": "しゅっきん",
+   "meaning": "上班（前往工作地點）",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[毎朝|まいあさ][電車|でんしゃ]で[出勤|しゅっきん]している。",
+   "example_zh": "每天早上搭電車上班。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01152",
+   "exercise": {
+    "type": "reading",
+    "question": "「出勤」的讀音是？",
+    "options": [
+     "しゅっきん",
+     "じゅっきん",
+     "しゅっぎん",
+     "しゅきん"
+    ],
+    "answer": 0,
+    "explanation": "出勤（しゅっきん）：上班（前往工作地點）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "移動",
+   "reading": "いどう",
+   "meaning": "移動",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[会場|かいじょう]までバスで[移動|いどう]します。",
+   "example_zh": "搭公車移動到會場。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01153",
+   "exercise": {
+    "type": "reading",
+    "question": "「移動」的讀音是？",
+    "options": [
+     "いど",
+     "いどう",
+     "いとう",
+     "せいしん"
+    ],
+    "answer": 1,
+    "explanation": "移動（いどう）：移動。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "鍵",
+   "reading": "かぎ",
+   "meaning": "鑰匙、鎖",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[部屋|へや]の[鍵|かぎ]を[失|な]くしてしまった。",
+   "example_zh": "弄丟了房間鑰匙。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01154",
+   "exercise": {
+    "type": "reading",
+    "question": "「鍵」的讀音是？",
+    "options": [
+     "かぎ",
+     "かき",
+     "がぎ",
+     "つかまる"
+    ],
+    "answer": 0,
+    "explanation": "鍵（かぎ）：鑰匙、鎖。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "支度",
+   "reading": "したく",
+   "meaning": "準備",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[出|で]かける[支度|したく]ができた。",
+   "example_zh": "出門的準備好了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01155",
+   "exercise": {
+    "type": "reading",
+    "question": "「支度」的讀音是？",
+    "options": [
+     "したく",
+     "したぐ",
+     "しったく",
+     "じたく"
+    ],
+    "answer": 0,
+    "explanation": "支度（したく）：準備。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "集合",
+   "reading": "しゅうごう",
+   "meaning": "集合",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[駅|えき]の[前|まえ]に[九時|くじ]に[集合|しゅうごう]してください。",
+   "example_zh": "請九點在車站前集合。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "keigo",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01156",
+   "exercise": {
+    "type": "reading",
+    "question": "「集合」的讀音是？",
+    "options": [
+     "しゅうこう",
+     "しゅうご",
+     "じゅうごう",
+     "しゅうごう"
+    ],
+    "answer": 3,
+    "explanation": "集合（しゅうごう）：集合。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "解散",
+   "reading": "かいさん",
+   "meaning": "解散",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう]はここで[解散|かいさん]します。",
+   "example_zh": "今天就在這裡解散。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01157",
+   "exercise": {
+    "type": "reading",
+    "question": "「解散」的讀音是？",
+    "options": [
+     "がいさん",
+     "かいっさん",
+     "かいざん",
+     "かいさん"
+    ],
+    "answer": 3,
+    "explanation": "解散（かいさん）：解散。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "配送",
+   "reading": "はいそう",
+   "meaning": "配送",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[商品|しょうひん]は[三日|みっか][以内|いない]に[配送|はいそう]します。",
+   "example_zh": "商品會在三天內配送。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01158",
+   "exercise": {
+    "type": "reading",
+    "question": "「配送」的讀音是？",
+    "options": [
+     "はいそ",
+     "はいっそう",
+     "はいそう",
+     "はいぞう"
+    ],
+    "answer": 2,
+    "explanation": "配送（はいそう）：配送。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "発送",
+   "reading": "はっそう",
+   "meaning": "寄出",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[荷物|にもつ]は[今日|きょう][発送|はっそう]しました。",
+   "example_zh": "包裹今天已經寄出了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01159",
+   "exercise": {
+    "type": "reading",
+    "question": "「発送」的讀音是？",
+    "options": [
+     "ばっそう",
+     "はっそ",
+     "はっぞう",
+     "はっそう"
+    ],
+    "answer": 3,
+    "explanation": "発送（はっそう）：寄出。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "出荷",
+   "reading": "しゅっか",
+   "meaning": "出貨",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[注文|ちゅうもん]を[受|う]けてから[二日|ふつか]で[出荷|しゅっか]する。",
+   "example_zh": "接到訂單後兩天內出貨。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01160",
+   "exercise": {
+    "type": "reading",
+    "question": "「出荷」的讀音是？",
+    "options": [
+     "しゅっが",
+     "じゅっか",
+     "しゅか",
+     "しゅっか"
+    ],
+    "answer": 3,
+    "explanation": "出荷（しゅっか）：出貨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "入荷",
+   "reading": "にゅうか",
+   "meaning": "進貨",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[人気|にんき]の[商品|しょうひん]が[入荷|にゅうか]した。",
+   "example_zh": "熱門商品進貨了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01161",
+   "exercise": {
+    "type": "reading",
+    "question": "「入荷」的讀音是？",
+    "options": [
+     "にゅうが",
+     "かなう",
+     "にゅうか",
+     "かいとう"
+    ],
+    "answer": 2,
+    "explanation": "入荷（にゅうか）：進貨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "在庫",
+   "reading": "ざいこ",
+   "meaning": "庫存",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "その[色|いろ]は[在庫|ざいこ]がありません。",
+   "example_zh": "那個顏色沒有庫存。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01162",
+   "exercise": {
+    "type": "reading",
+    "question": "「在庫」的讀音是？",
+    "options": [
+     "ざいこう",
+     "ざいこ",
+     "さいこ",
+     "ざいご"
+    ],
+    "answer": 1,
+    "explanation": "在庫（ざいこ）：庫存。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "倉庫",
+   "reading": "そうこ",
+   "meaning": "倉庫",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[荷物|にもつ]を[倉庫|そうこ]に[運|はこ]んだ。",
+   "example_zh": "把貨物搬進了倉庫。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "spoken",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01163",
+   "exercise": {
+    "type": "reading",
+    "question": "「倉庫」的讀音是？",
+    "options": [
+     "そこ",
+     "そうこ",
+     "そうご",
+     "ぞうこ"
+    ],
+    "answer": 1,
+    "explanation": "倉庫（そうこ）：倉庫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "梱包",
+   "reading": "こんぽう",
+   "meaning": "打包、包裝",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[割|わ]れないように、[丁寧|ていねい]に[梱包|こんぽう]する。",
+   "example_zh": "為了不弄破，仔細地包裝。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01164",
+   "exercise": {
+    "type": "reading",
+    "question": "「梱包」的讀音是？",
+    "options": [
+     "こうんぽう",
+     "こんぽう",
+     "こんっぽう",
+     "ごんぽう"
+    ],
+    "answer": 1,
+    "explanation": "梱包（こんぽう）：打包、包裝。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "追跡",
+   "reading": "ついせき",
+   "meaning": "追蹤",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[荷物|にもつ]の[位置|いち]をネットで[追跡|ついせき]できる。",
+   "example_zh": "可以在網路上追蹤包裹的位置。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01165",
+   "exercise": {
+    "type": "reading",
+    "question": "「追跡」的讀音是？",
+    "options": [
+     "ついせき",
+     "づいせき",
+     "ついせぎ",
+     "ついぜき"
+    ],
+    "answer": 0,
+    "explanation": "追跡（ついせき）：追蹤。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "伝票",
+   "reading": "でんぴょう",
+   "meaning": "單據、傳票",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[伝票|でんぴょう]に[名前|なまえ]と[住所|じゅうしょ]を[書|か]く。",
+   "example_zh": "在單據上寫名字和地址。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01166",
+   "exercise": {
+    "type": "reading",
+    "question": "「伝票」的讀音是？",
+    "options": [
+     "でんぴょう",
+     "でんぴょ",
+     "てんぴょう",
+     "でんっぴょう"
+    ],
+    "answer": 0,
+    "explanation": "伝票（でんぴょう）：單據、傳票。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "小雨",
+   "reading": "こさめ",
+   "meaning": "小雨",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[朝|あさ]から[小雨|こさめ]が[降|ふ]っている。",
+   "example_zh": "從早上就下著小雨。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01167",
+   "exercise": {
+    "type": "reading",
+    "question": "「小雨」的讀音是？",
+    "options": [
+     "ごさめ",
+     "こさめ",
+     "こっさめ",
+     "こざめ"
+    ],
+    "answer": 1,
+    "explanation": "小雨（こさめ）：小雨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "大雨",
+   "reading": "おおあめ",
+   "meaning": "大雨",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[大雨|おおあめ]で[道|みち]が[川|かわ]のようになった。",
+   "example_zh": "大雨使路變得像河一樣。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01168",
+   "exercise": {
+    "type": "reading",
+    "question": "「大雨」的讀音是？",
+    "options": [
+     "おうおあめ",
+     "おおうあめ",
+     "おおあめ",
+     "じれい"
+    ],
+    "answer": 2,
+    "explanation": "大雨（おおあめ）：大雨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "雷",
+   "reading": "かみなり",
+   "meaning": "雷、打雷",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[夜|よる]、[大|おお]きな[雷|かみなり]が[鳴|な]った。",
+   "example_zh": "夜裡響起了大雷聲。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01169",
+   "exercise": {
+    "type": "reading",
+    "question": "「雷」的讀音是？",
+    "options": [
+     "がみなり",
+     "じゅんちょう",
+     "ふめい",
+     "かみなり"
+    ],
+    "answer": 3,
+    "explanation": "雷（かみなり）：雷、打雷。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "湿度",
+   "reading": "しつど",
+   "meaning": "濕度",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[梅雨|つゆ]は[湿度|しつど]が[高|たか]くて[蒸|む]し[暑|あつ]い。",
+   "example_zh": "梅雨季濕度高，悶熱。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01170",
+   "exercise": {
+    "type": "reading",
+    "question": "「湿度」的讀音是？",
+    "options": [
+     "しつと",
+     "じつど",
+     "しつど",
+     "しっつど"
+    ],
+    "answer": 2,
+    "explanation": "湿度（しつど）：濕度。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "記憶",
+   "reading": "きおく",
+   "meaning": "記憶",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[子供|こども]のころの[記憶|きおく]はあまりない。",
+   "example_zh": "小時候的記憶不太多。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01171",
+   "exercise": {
+    "type": "reading",
+    "question": "「記憶」的讀音是？",
+    "options": [
+     "きおうく",
+     "きおぐ",
+     "きおく",
+     "ぎおく"
+    ],
+    "answer": 2,
+    "explanation": "記憶（きおく）：記憶。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "憧れ",
+   "reading": "あこがれ",
+   "meaning": "嚮往、憧憬",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[日本|にほん]での[生活|せいかつ]は[私|わたし]の[憧|あこが]れだった。",
+   "example_zh": "在日本生活曾是我的嚮往。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01172",
+   "exercise": {
+    "type": "reading",
+    "question": "「憧れ」的讀音是？",
+    "options": [
+     "あこかれ",
+     "あこがれ",
+     "あこうがれ",
+     "あっこがれ"
+    ],
+    "answer": 1,
+    "explanation": "憧れ（あこがれ）：嚮往、憧憬。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "願い",
+   "reading": "ねがい",
+   "meaning": "願望、請求",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[一|ひと]つだけ[願|ねが]いを[聞|き]いてください。",
+   "example_zh": "請聽我唯一的一個請求。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "keigo",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01173",
+   "exercise": {
+    "type": "reading",
+    "question": "「願い」的讀音是？",
+    "options": [
+     "ねがい",
+     "ねかい",
+     "きわめて",
+     "とつぜん"
+    ],
+    "answer": 0,
+    "explanation": "願い（ねがい）：願望、請求。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "恩返し",
+   "reading": "おんがえし",
+   "meaning": "報恩",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[育|そだ]ててくれた[両親|りょうしん]に[恩返|おんがえ]しがしたい。",
+   "example_zh": "我想報答養育我的父母。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01174",
+   "exercise": {
+    "type": "reading",
+    "question": "「恩返し」的讀音是？",
+    "options": [
+     "おうんがえし",
+     "おんがえし",
+     "おんかえし",
+     "おんがえじ"
+    ],
+    "answer": 1,
+    "explanation": "恩返し（おんがえし）：報恩。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "助言",
+   "reading": "じょげん",
+   "meaning": "建議、忠告",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[先輩|せんぱい]の[助言|じょげん]のおかげで[合格|ごうかく]できた。",
+   "example_zh": "多虧學長的建議才能合格。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01175",
+   "exercise": {
+    "type": "reading",
+    "question": "「助言」的讀音是？",
+    "options": [
+     "しょげん",
+     "じょげん",
+     "じょけん",
+     "じょうげん"
+    ],
+    "answer": 1,
+    "explanation": "助言（じょげん）：建議、忠告。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "見守る",
+   "reading": "みまもる",
+   "meaning": "守望、關注",
+   "pos": "五段動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[母|はは]は[黙|だま]って[私|わたし]を[見守|みまも]ってくれた。",
+   "example_zh": "媽媽默默地守護著我。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01176",
+   "exercise": {
+    "type": "reading",
+    "question": "「見守る」的讀音是？",
+    "options": [
+     "みまもうる",
+     "きがえる",
+     "みまもる",
+     "あどばいす"
+    ],
+    "answer": 2,
+    "explanation": "見守る（みまもる）：守望、關注。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "小銭",
+   "reading": "こぜに",
+   "meaning": "零錢",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[自動販売機|じどうはんばいき]で[使|つか]う[小銭|こぜに]がない。",
+   "example_zh": "沒有可以用在自動販賣機的零錢。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01177",
+   "exercise": {
+    "type": "reading",
+    "question": "「小銭」的讀音是？",
+    "options": [
+     "ごぜに",
+     "こせに",
+     "こぜに",
+     "こうぜに"
+    ],
+    "answer": 2,
+    "explanation": "小銭（こぜに）：零錢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "税金",
+   "reading": "ぜいきん",
+   "meaning": "稅金",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[毎年|まいとし][税金|ぜいきん]を[払|はら]う。",
+   "example_zh": "每年繳稅。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01178",
+   "exercise": {
+    "type": "reading",
+    "question": "「税金」的讀音是？",
+    "options": [
+     "せいきん",
+     "ぜいっきん",
+     "ぜいぎん",
+     "ぜいきん"
+    ],
+    "answer": 3,
+    "explanation": "税金（ぜいきん）：稅金。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "賞金",
+   "reading": "しょうきん",
+   "meaning": "獎金（比賽等）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[優勝|ゆうしょう]して、[賞金|しょうきん]をもらった。",
+   "example_zh": "奪冠後拿到了獎金。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01179",
+   "exercise": {
+    "type": "reading",
+    "question": "「賞金」的讀音是？",
+    "options": [
+     "しょうきん",
+     "しょうっきん",
+     "しょきん",
+     "しょうぎん"
+    ],
+    "answer": 0,
+    "explanation": "賞金（しょうきん）：獎金（比賽等）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "本代",
+   "reading": "ほんだい",
+   "meaning": "書費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[大学|だいがく]の[勉強|べんきょう]には[本代|ほんだい]がかかる。",
+   "example_zh": "大學的課業需要花書費。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01180",
+   "exercise": {
+    "type": "reading",
+    "question": "「本代」的讀音是？",
+    "options": [
+     "ほうんだい",
+     "ぼんだい",
+     "ほんだい",
+     "ほんたい"
+    ],
+    "answer": 2,
+    "explanation": "本代（ほんだい）：書費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "薬代",
+   "reading": "くすりだい",
+   "meaning": "藥費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[病院|びょういん]で[薬代|くすりだい]を[払|はら]った。",
+   "example_zh": "在醫院付了藥費。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01181",
+   "exercise": {
+    "type": "reading",
+    "question": "「薬代」的讀音是？",
+    "options": [
+     "くすりだい",
+     "くずりだい",
+     "くすりたい",
+     "くっすりだい"
+    ],
+    "answer": 0,
+    "explanation": "薬代（くすりだい）：藥費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "部屋代",
+   "reading": "へやだい",
+   "meaning": "房租",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[部屋代|へやだい]は[毎月|まいつき][末|まつ]に[払|はら]う。",
+   "example_zh": "房租每月底繳。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01182",
+   "exercise": {
+    "type": "reading",
+    "question": "「部屋代」的讀音是？",
+    "options": [
+     "べやだい",
+     "へやたい",
+     "つもる",
+     "へやだい"
+    ],
+    "answer": 3,
+    "explanation": "部屋代（へやだい）：房租。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "ガス代",
+   "reading": "ガスだい",
+   "meaning": "瓦斯費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[冬|ふゆ]はガス[代|だい]が[高|たか]くなる。",
+   "example_zh": "冬天瓦斯費會變貴。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01183",
+   "exercise": {
+    "type": "reading",
+    "question": "「ガス代」的讀音是？",
+    "options": [
+     "がっすだい",
+     "がすだい",
+     "がずだい",
+     "かすだい"
+    ],
+    "answer": 1,
+    "explanation": "ガス代（がすだい）：瓦斯費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "電気代",
+   "reading": "でんきだい",
+   "meaning": "電費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "エアコンを[使|つか]いすぎて、[電気代|でんきだい]が[上|あ]がった。",
+   "example_zh": "冷氣用太多，電費上漲了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01184",
+   "exercise": {
+    "type": "reading",
+    "question": "「電気代」的讀音是？",
+    "options": [
+     "てんきだい",
+     "でんきだい",
+     "でんきたい",
+     "でんっきだい"
+    ],
+    "answer": 1,
+    "explanation": "電気代（でんきだい）：電費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "電話代",
+   "reading": "でんわだい",
+   "meaning": "電話費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[先月|せんげつ]の[電話代|でんわだい]は[五千円|ごせんえん]だった。",
+   "example_zh": "上個月的電話費是五千日圓。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01185",
+   "exercise": {
+    "type": "reading",
+    "question": "「電話代」的讀音是？",
+    "options": [
+     "でんわだい",
+     "てんわだい",
+     "でんわたい",
+     "しょうひ"
+    ],
+    "answer": 0,
+    "explanation": "電話代（でんわだい）：電話費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "修理代",
+   "reading": "しゅうりだい",
+   "meaning": "維修費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "パソコンの[修理代|しゅうりだい]が[高|たか]くて[驚|おどろ]いた。",
+   "example_zh": "電腦的維修費太貴，嚇了一跳。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01186",
+   "exercise": {
+    "type": "reading",
+    "question": "「修理代」的讀音是？",
+    "options": [
+     "しゅうりたい",
+     "じゅうりだい",
+     "しゅうりだい",
+     "あせ"
+    ],
+    "answer": 2,
+    "explanation": "修理代（しゅうりだい）：維修費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "食事代",
+   "reading": "しょくじだい",
+   "meaning": "餐費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう]の[食事代|しょくじだい]は[私|わたし]が[払|はら]います。",
+   "example_zh": "今天的餐費由我付。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01187",
+   "exercise": {
+    "type": "reading",
+    "question": "「食事代」的讀音是？",
+    "options": [
+     "しょくじたい",
+     "じょくじだい",
+     "しょぐじだい",
+     "しょくじだい"
+    ],
+    "answer": 3,
+    "explanation": "食事代（しょくじだい）：餐費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "治療代",
+   "reading": "ちりょうだい",
+   "meaning": "治療費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[歯|は]の[治療代|ちりょうだい]が[思|おも]ったより[高|たか]かった。",
+   "example_zh": "牙齒的治療費比想像中貴。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01188",
+   "exercise": {
+    "type": "reading",
+    "question": "「治療代」的讀音是？",
+    "options": [
+     "ちりょうだい",
+     "ちりょうたい",
+     "ぢりょうだい",
+     "ちりょだい"
+    ],
+    "answer": 0,
+    "explanation": "治療代（ちりょうだい）：治療費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "電車代",
+   "reading": "でんしゃだい",
+   "meaning": "電車費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[毎日|まいにち]の[電車代|でんしゃだい]は[馬鹿|ばか]にならない。",
+   "example_zh": "每天的電車費用不容小覷。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01189",
+   "exercise": {
+    "type": "reading",
+    "question": "「電車代」的讀音是？",
+    "options": [
+     "でんしゃだい",
+     "でんじゃだい",
+     "でんしゃたい",
+     "てんしゃだい"
+    ],
+    "answer": 0,
+    "explanation": "電車代（でんしゃだい）：電車費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "水道代",
+   "reading": "すいどうだい",
+   "meaning": "水費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[水道代|すいどうだい]は[銀行|ぎんこう]から[引|ひ]き[落|お]とされる。",
+   "example_zh": "水費是從銀行帳戶自動扣款。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01190",
+   "exercise": {
+    "type": "reading",
+    "question": "「水道代」的讀音是？",
+    "options": [
+     "すいどうたい",
+     "すいとうだい",
+     "すいどだい",
+     "すいどうだい"
+    ],
+    "answer": 3,
+    "explanation": "水道代（すいどうだい）：水費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "ネット代",
+   "reading": "ネットだい",
+   "meaning": "網路費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ネット[代|だい]を[安|やす]くするために、[会社|かいしゃ]を[変|か]えた。",
+   "example_zh": "為了降低網路費，換了業者。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01191",
+   "exercise": {
+    "type": "reading",
+    "question": "「ネット代」的讀音是？",
+    "options": [
+     "ねっどだい",
+     "ねっとうだい",
+     "ねっとだい",
+     "ねっとたい"
+    ],
+    "answer": 2,
+    "explanation": "ネット代（ねっとだい）：網路費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "使用料",
+   "reading": "しようりょう",
+   "meaning": "使用費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[会議室|かいぎしつ]の[使用料|しようりょう]は[一時間|いちじかん][千円|せんえん]だ。",
+   "example_zh": "會議室的使用費是一小時一千日圓。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01192",
+   "exercise": {
+    "type": "reading",
+    "question": "「使用料」的讀音是？",
+    "options": [
+     "しようりょう",
+     "しよりょう",
+     "しようりょ",
+     "じようりょう"
+    ],
+    "answer": 0,
+    "explanation": "使用料（しようりょう）：使用費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "郵送料",
+   "reading": "ゆうそうりょう",
+   "meaning": "郵寄費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[郵送料|ゆうそうりょう]は[別|べつ]にかかります。",
+   "example_zh": "郵寄費另外計算。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01193",
+   "exercise": {
+    "type": "reading",
+    "question": "「郵送料」的讀音是？",
+    "options": [
+     "ゆうそうりょ",
+     "ゆうそうりょう",
+     "ゆうそりょう",
+     "ゆうっそうりょう"
+    ],
+    "answer": 1,
+    "explanation": "郵送料（ゆうそうりょう）：郵寄費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "入場料",
+   "reading": "にゅうじょうりょう",
+   "meaning": "入場費、門票",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[美術館|びじゅつかん]は[入場料|にゅうじょうりょう]が[無料|むりょう]だ。",
+   "example_zh": "這間美術館入場免費。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01194",
+   "exercise": {
+    "type": "reading",
+    "question": "「入場料」的讀音是？",
+    "options": [
+     "にゅうじょうりょう",
+     "にゅうじょりょう",
+     "にゅうじょうりょ",
+     "にゅうしょうりょう"
+    ],
+    "answer": 0,
+    "explanation": "入場料（にゅうじょうりょう）：入場費、門票。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "授業料",
+   "reading": "じゅぎょうりょう",
+   "meaning": "學費（授課費）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[大学|だいがく]の[授業料|じゅぎょうりょう]は[年|ねん]に[一度|いちど][払|はら]う。",
+   "example_zh": "大學的學費一年繳一次。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01195",
+   "exercise": {
+    "type": "reading",
+    "question": "「授業料」的讀音是？",
+    "options": [
+     "じゅぎょりょう",
+     "じゅきょうりょう",
+     "しゅぎょうりょう",
+     "じゅぎょうりょう"
+    ],
+    "answer": 3,
+    "explanation": "授業料（じゅぎょうりょう）：學費（授課費）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "学費",
+   "reading": "がくひ",
+   "meaning": "學費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "アルバイトをして[学費|がくひ]を[稼|かせ]いでいる。",
+   "example_zh": "打工賺學費。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01196",
+   "exercise": {
+    "type": "reading",
+    "question": "「学費」的讀音是？",
+    "options": [
+     "かくひ",
+     "がぐひ",
+     "がっくひ",
+     "がくひ"
+    ],
+    "answer": 3,
+    "explanation": "学費（がくひ）：學費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "食費",
+   "reading": "しょくひ",
+   "meaning": "伙食費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[一人暮|ひとりぐ]らしで[一番|いちばん]かかるのは[食費|しょくひ]だ。",
+   "example_zh": "一個人生活最花錢的是伙食費。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01197",
+   "exercise": {
+    "type": "reading",
+    "question": "「食費」的讀音是？",
+    "options": [
+     "しょっくひ",
+     "しょくひ",
+     "しょくび",
+     "しょぐひ"
+    ],
+    "answer": 1,
+    "explanation": "食費（しょくひ）：伙食費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "医療費",
+   "reading": "いりょうひ",
+   "meaning": "醫療費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[高齢|こうれい]になると[医療費|いりょうひ]が[増|ふ]える。",
+   "example_zh": "年紀大了醫療費會增加。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01198",
+   "exercise": {
+    "type": "reading",
+    "question": "「医療費」的讀音是？",
+    "options": [
+     "いりょうひ",
+     "いりょうび",
+     "いりょひ",
+     "たがやす"
+    ],
+    "answer": 0,
+    "explanation": "医療費（いりょうひ）：醫療費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "衣料費",
+   "reading": "いりょうひ",
+   "meaning": "衣物開支",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[子供|こども]が[大|おお]きくなって、[衣料費|いりょうひ]が[増|ふ]えた。",
+   "example_zh": "孩子長大了，衣物開支增加了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01199",
+   "exercise": {
+    "type": "reading",
+    "question": "「衣料費」的讀音是？",
+    "options": [
+     "いりょひ",
+     "いりょうび",
+     "とういつ",
+     "いりょうひ"
+    ],
+    "answer": 3,
+    "explanation": "衣料費（いりょうひ）：衣物開支。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "交際費",
+   "reading": "こうさいひ",
+   "meaning": "交際費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]の[交際費|こうさいひ]で[接待|せったい]をした。",
+   "example_zh": "用公司的交際費招待了客人。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01200",
+   "exercise": {
+    "type": "reading",
+    "question": "「交際費」的讀音是？",
+    "options": [
+     "ごうさいひ",
+     "こうさいひ",
+     "こうざいひ",
+     "こさいひ"
+    ],
+    "answer": 1,
+    "explanation": "交際費（こうさいひ）：交際費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "交通費",
+   "reading": "こうつうひ",
+   "meaning": "交通費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]から[交通費|こうつうひ]が[出|で]る。",
+   "example_zh": "公司會給交通費。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01201",
+   "exercise": {
+    "type": "reading",
+    "question": "「交通費」的讀音是？",
+    "options": [
+     "ごうつうひ",
+     "こうっつうひ",
+     "こうつうひ",
+     "こうづうひ"
+    ],
+    "answer": 2,
+    "explanation": "交通費（こうつうひ）：交通費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "光熱費",
+   "reading": "こうねつひ",
+   "meaning": "水電瓦斯費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[光熱費|こうねつひ]を[節約|せつやく]するために、[早|はや]く[寝|ね]る。",
+   "example_zh": "為了節省水電瓦斯費，早點睡覺。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01202",
+   "exercise": {
+    "type": "reading",
+    "question": "「光熱費」的讀音是？",
+    "options": [
+     "こうねづひ",
+     "こうねつひ",
+     "ごうねつひ",
+     "こうねっつひ"
+    ],
+    "answer": 1,
+    "explanation": "光熱費（こうねつひ）：水電瓦斯費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "生活費",
+   "reading": "せいかつひ",
+   "meaning": "生活費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[東京|とうきょう]は[生活費|せいかつひ]が[高|たか]い。",
+   "example_zh": "東京的生活費很高。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01203",
+   "exercise": {
+    "type": "reading",
+    "question": "「生活費」的讀音是？",
+    "options": [
+     "せいかつび",
+     "せいかづひ",
+     "せいかつひ",
+     "ぜいかつひ"
+    ],
+    "answer": 2,
+    "explanation": "生活費（せいかつひ）：生活費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "住居費",
+   "reading": "じゅうきょひ",
+   "meaning": "居住費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[収入|しゅうにゅう]の[三割|さんわり]が[住居費|じゅうきょひ]だ。",
+   "example_zh": "收入的三成是居住費。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01204",
+   "exercise": {
+    "type": "reading",
+    "question": "「住居費」的讀音是？",
+    "options": [
+     "じゅうぎょひ",
+     "じゅうっきょひ",
+     "じゅうきょひ",
+     "しゅうきょひ"
+    ],
+    "answer": 2,
+    "explanation": "住居費（じゅうきょひ）：居住費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "教育費",
+   "reading": "きょういくひ",
+   "meaning": "教育費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[子供|こども]の[教育費|きょういくひ]のために[貯金|ちょきん]している。",
+   "example_zh": "為了孩子的教育費在存錢。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01205",
+   "exercise": {
+    "type": "reading",
+    "question": "「教育費」的讀音是？",
+    "options": [
+     "きょいくひ",
+     "ぎょういくひ",
+     "きょういくひ",
+     "きょういぐひ"
+    ],
+    "answer": 2,
+    "explanation": "教育費（きょういくひ）：教育費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "船賃",
+   "reading": "ふなちん",
+   "meaning": "船費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[島|しま]までの[船賃|ふなちん]は[片道|かたみち][千円|せんえん]だ。",
+   "example_zh": "到島上的船資單程一千日圓。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01206",
+   "exercise": {
+    "type": "reading",
+    "question": "「船賃」的讀音是？",
+    "options": [
+     "ふなぢん",
+     "ぶなちん",
+     "ふなちん",
+     "ふなっちん"
+    ],
+    "answer": 2,
+    "explanation": "船賃（ふなちん）：船費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "借り賃",
+   "reading": "かりちん",
+   "meaning": "租借費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[自転車|じてんしゃ]の[借|か]り[賃|ちん]は[一日|いちにち][五百円|ごひゃくえん]だ。",
+   "example_zh": "自行車的租借費一天五百日圓。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01207",
+   "exercise": {
+    "type": "reading",
+    "question": "「借り賃」的讀音是？",
+    "options": [
+     "かりぢん",
+     "かりっちん",
+     "かりちん",
+     "がりちん"
+    ],
+    "answer": 2,
+    "explanation": "借り賃（かりちん）：租借費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "貸し賃",
+   "reading": "かしちん",
+   "meaning": "出租費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[部屋|へや]の[貸|か]し[賃|ちん]を[決|き]める。",
+   "example_zh": "決定房間的出租費。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01208",
+   "exercise": {
+    "type": "reading",
+    "question": "「貸し賃」的讀音是？",
+    "options": [
+     "がしちん",
+     "かしちん",
+     "かっしちん",
+     "かしぢん"
+    ],
+    "answer": 1,
+    "explanation": "貸し賃（かしちん）：出租費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "電車賃",
+   "reading": "でんしゃちん",
+   "meaning": "電車車資",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[電車賃|でんしゃちん]は[友達|ともだち]に[借|か]りた。",
+   "example_zh": "電車車資是跟朋友借的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01209",
+   "exercise": {
+    "type": "reading",
+    "question": "「電車賃」的讀音是？",
+    "options": [
+     "でんしゃぢん",
+     "てんしゃちん",
+     "でんじゃちん",
+     "でんしゃちん"
+    ],
+    "answer": 3,
+    "explanation": "電車賃（でんしゃちん）：電車車資。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "水道料金",
+   "reading": "すいどうりょうきん",
+   "meaning": "水費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[水道料金|すいどうりょうきん]のお[知|し]らせが[届|とど]いた。",
+   "example_zh": "水費的通知單寄來了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01210",
+   "exercise": {
+    "type": "reading",
+    "question": "「水道料金」的讀音是？",
+    "options": [
+     "すいどうりょきん",
+     "すいどうりょうきん",
+     "ずいどうりょうきん",
+     "すいどりょうきん"
+    ],
+    "answer": 1,
+    "explanation": "水道料金（すいどうりょうきん）：水費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "電気料金",
+   "reading": "でんきりょうきん",
+   "meaning": "電費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[来月|らいげつ]から[電気料金|でんきりょうきん]が[上|あ]がる。",
+   "example_zh": "下個月起電費會調漲。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01211",
+   "exercise": {
+    "type": "reading",
+    "question": "「電気料金」的讀音是？",
+    "options": [
+     "てんきりょうきん",
+     "でんぎりょうきん",
+     "でんきりょうぎん",
+     "でんきりょうきん"
+    ],
+    "answer": 3,
+    "explanation": "電気料金（でんきりょうきん）：電費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "長女",
+   "reading": "ちょうじょ",
+   "meaning": "長女",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[私|わたし]は[三人|さんにん][姉妹|しまい]の[長女|ちょうじょ]です。",
+   "example_zh": "我是三姊妹中的長女。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01212",
+   "exercise": {
+    "type": "reading",
+    "question": "「長女」的讀音是？",
+    "options": [
+     "ちょうじょ",
+     "ちょじょ",
+     "ちょうしょ",
+     "ぢょうじょ"
+    ],
+    "answer": 0,
+    "explanation": "長女（ちょうじょ）：長女。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "長男",
+   "reading": "ちょうなん",
+   "meaning": "長子（長男）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[兄|あに]は[長男|ちょうなん]として[家|いえ]を[継|つ]いだ。",
+   "example_zh": "哥哥身為長子繼承了家業。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01213",
+   "exercise": {
+    "type": "reading",
+    "question": "「長男」的讀音是？",
+    "options": [
+     "ちょなん",
+     "ぢょうなん",
+     "ちょうなん",
+     "ゆたか"
+    ],
+    "answer": 2,
+    "explanation": "長男（ちょうなん）：長子（長男）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "夫婦",
+   "reading": "ふうふ",
+   "meaning": "夫妻",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[隣|となり]の[夫婦|ふうふ]はとても[仲|なか]がいい。",
+   "example_zh": "隔壁的夫妻感情很好。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01214",
+   "exercise": {
+    "type": "reading",
+    "question": "「夫婦」的讀音是？",
+    "options": [
+     "ふうふ",
+     "ぶうふ",
+     "ふうぶ",
+     "そん"
+    ],
+    "answer": 0,
+    "explanation": "夫婦（ふうふ）：夫妻。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "姪",
+   "reading": "めい",
+   "meaning": "姪女、外甥女",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[姪|めい]は[今年|ことし][小学生|しょうがくせい]になった。",
+   "example_zh": "姪女今年成為小學生了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01215",
+   "exercise": {
+    "type": "reading",
+    "question": "「姪」的讀音是？",
+    "options": [
+     "にげる",
+     "ぼしゅう",
+     "めい",
+     "きじ"
+    ],
+    "answer": 2,
+    "explanation": "姪（めい）：姪女、外甥女。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "甥",
+   "reading": "おい",
+   "meaning": "姪子、外甥",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[甥|おい]に[誕生日|たんじょうび]のプレゼントを[送|おく]った。",
+   "example_zh": "寄了生日禮物給外甥。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01216",
+   "exercise": {
+    "type": "reading",
+    "question": "「甥」的讀音是？",
+    "options": [
+     "おうい",
+     "きらく",
+     "おい",
+     "ぞうか"
+    ],
+    "answer": 2,
+    "explanation": "甥（おい）：姪子、外甥。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "孫",
+   "reading": "まご",
+   "meaning": "孫子",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[祖父|そふ]は[孫|まご]に[会|あ]うのを[楽|たの]しみにしている。",
+   "example_zh": "爺爺很期待見到孫子。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01217",
+   "exercise": {
+    "type": "reading",
+    "question": "「孫」的讀音是？",
+    "options": [
+     "まごう",
+     "まご",
+     "まこ",
+     "こうせい"
+    ],
+    "answer": 1,
+    "explanation": "孫（まご）：孫子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "従兄弟",
+   "reading": "いとこ",
+   "meaning": "堂表兄弟姊妹",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[夏休|なつやす]みに[従兄弟|いとこ]の[家|いえ]に[遊|あそ]びに[行|い]った。",
+   "example_zh": "暑假去堂（表）兄弟家玩。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01218",
+   "exercise": {
+    "type": "reading",
+    "question": "「従兄弟」的讀音是？",
+    "options": [
+     "いとこう",
+     "いっとこ",
+     "いとこ",
+     "いとご"
+    ],
+    "answer": 2,
+    "explanation": "従兄弟（いとこ）：堂表兄弟姊妹。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "義母",
+   "reading": "ぎぼ",
+   "meaning": "婆婆、岳母（或繼母）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[義母|ぎぼ]は[料理|りょうり]が[上手|じょうず]だ。",
+   "example_zh": "婆婆（岳母）很會做菜。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01219",
+   "exercise": {
+    "type": "reading",
+    "question": "「義母」的讀音是？",
+    "options": [
+     "ぎぼ",
+     "ぎほ",
+     "きぼ",
+     "ぎぼう"
+    ],
+    "answer": 0,
+    "explanation": "義母（ぎぼ）：婆婆、岳母（或繼母）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "義父",
+   "reading": "ぎふ",
+   "meaning": "公公、岳父（或繼父）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[義父|ぎふ]と[一緒|いっしょ]に[釣|つ]りに[行|い]った。",
+   "example_zh": "和公公（岳父）一起去釣魚。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01220",
+   "exercise": {
+    "type": "reading",
+    "question": "「義父」的讀音是？",
+    "options": [
+     "きふ",
+     "ぎぶ",
+     "ぎふ",
+     "うたがう"
+    ],
+    "answer": 2,
+    "explanation": "義父（ぎふ）：公公、岳父（或繼父）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "花嫁",
+   "reading": "はなよめ",
+   "meaning": "新娘",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[花嫁|はなよめ]は[白|しろ]いドレスを[着|き]ていた。",
+   "example_zh": "新娘穿著白色禮服。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01221",
+   "exercise": {
+    "type": "reading",
+    "question": "「花嫁」的讀音是？",
+    "options": [
+     "ばなよめ",
+     "はなよめ",
+     "はなようめ",
+     "ふめい"
+    ],
+    "answer": 1,
+    "explanation": "花嫁（はなよめ）：新娘。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "花婿",
+   "reading": "はなむこ",
+   "meaning": "新郎",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[花婿|はなむこ]が[挨拶|あいさつ]をした。",
+   "example_zh": "新郎致了詞。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01222",
+   "exercise": {
+    "type": "reading",
+    "question": "「花婿」的讀音是？",
+    "options": [
+     "ばなむこ",
+     "はなむご",
+     "はなむこう",
+     "はなむこ"
+    ],
+    "answer": 3,
+    "explanation": "花婿（はなむこ）：新郎。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "幼児",
+   "reading": "ようじ",
+   "meaning": "幼兒",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[幼児|ようじ]は[無料|むりょう]で[入|はい]れる。",
+   "example_zh": "幼兒可免費入場。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01223",
+   "exercise": {
+    "type": "reading",
+    "question": "「幼児」的讀音是？",
+    "options": [
+     "よじ",
+     "ようじ",
+     "ようし",
+     "せいかく"
+    ],
+    "answer": 1,
+    "explanation": "幼児（ようじ）：幼兒。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "少女",
+   "reading": "しょうじょ",
+   "meaning": "少女",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[少女|しょうじょ]は[花|はな]を[持|も]って[立|た]っていた。",
+   "example_zh": "少女拿著花站著。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01224",
+   "exercise": {
+    "type": "reading",
+    "question": "「少女」的讀音是？",
+    "options": [
+     "しょじょ",
+     "しょうしょ",
+     "しょうじょ",
+     "じょうじょ"
+    ],
+    "answer": 2,
+    "explanation": "少女（しょうじょ）：少女。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "少年",
+   "reading": "しょうねん",
+   "meaning": "少年",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[少年|しょうねん]は[野球選手|やきゅうせんしゅ]になるのが[夢|ゆめ]だ。",
+   "example_zh": "少年的夢想是成為棒球選手。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01225",
+   "exercise": {
+    "type": "reading",
+    "question": "「少年」的讀音是？",
+    "options": [
+     "じょうねん",
+     "しょねん",
+     "しょうねん",
+     "さんこう"
+    ],
+    "answer": 2,
+    "explanation": "少年（しょうねん）：少年。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "若者",
+   "reading": "わかもの",
+   "meaning": "年輕人",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[店|みせ]は[若者|わかもの]に[人気|にんき]がある。",
+   "example_zh": "這家店很受年輕人歡迎。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01226",
+   "exercise": {
+    "type": "reading",
+    "question": "「若者」的讀音是？",
+    "options": [
+     "わっかもの",
+     "わかもうの",
+     "わかもの",
+     "わかものう"
+    ],
+    "answer": 2,
+    "explanation": "若者（わかもの）：年輕人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "青年",
+   "reading": "せいねん",
+   "meaning": "青年",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[真面目|まじめ]な[青年|せいねん]だ。",
+   "example_zh": "他是個認真的青年。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01227",
+   "exercise": {
+    "type": "reading",
+    "question": "「青年」的讀音是？",
+    "options": [
+     "ぜいねん",
+     "むしろ",
+     "せいねん",
+     "すいみん"
+    ],
+    "answer": 2,
+    "explanation": "青年（せいねん）：青年。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "成人",
+   "reading": "せいじん",
+   "meaning": "成年人",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[成人|せいじん]の[日|ひ]に[着物|きもの]を[着|き]た。",
+   "example_zh": "成人節那天穿了和服。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01228",
+   "exercise": {
+    "type": "reading",
+    "question": "「成人」的讀音是？",
+    "options": [
+     "ぜいじん",
+     "せいじん",
+     "せいしん",
+     "してき"
+    ],
+    "answer": 1,
+    "explanation": "成人（せいじん）：成年人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "年寄り",
+   "reading": "としより",
+   "meaning": "老人、年長者",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[年寄|としよ]りには[親切|しんせつ]にしましょう。",
+   "example_zh": "對年長者要親切。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01229",
+   "exercise": {
+    "type": "reading",
+    "question": "「年寄り」的讀音是？",
+    "options": [
+     "とっしより",
+     "とじより",
+     "としようり",
+     "としより"
+    ],
+    "answer": 3,
+    "explanation": "年寄り（としより）：老人、年長者。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "高齢者",
+   "reading": "こうれいしゃ",
+   "meaning": "高齡者",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[高齢者|こうれいしゃ]のための[席|せき]がある。",
+   "example_zh": "有高齡者專用的座位。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01230",
+   "exercise": {
+    "type": "reading",
+    "question": "「高齢者」的讀音是？",
+    "options": [
+     "こうれいしゃ",
+     "こうれいっしゃ",
+     "こうれいじゃ",
+     "これいしゃ"
+    ],
+    "answer": 0,
+    "explanation": "高齢者（こうれいしゃ）：高齡者。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "本人",
+   "reading": "ほんにん",
+   "meaning": "本人",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[本人|ほんにん]に[直接|ちょくせつ][確認|かくにん]してください。",
+   "example_zh": "請直接向本人確認。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "keigo",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01231",
+   "exercise": {
+    "type": "reading",
+    "question": "「本人」的讀音是？",
+    "options": [
+     "ぼんにん",
+     "ほうんにん",
+     "ないよう",
+     "ほんにん"
+    ],
+    "answer": 3,
+    "explanation": "本人（ほんにん）：本人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "相手",
+   "reading": "あいて",
+   "meaning": "對方、對手",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[話|はな]し[相手|あいて]がいなくて[寂|さび]しい。",
+   "example_zh": "沒有聊天的對象很寂寞。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01232",
+   "exercise": {
+    "type": "reading",
+    "question": "「相手」的讀音是？",
+    "options": [
+     "あいで",
+     "たよう",
+     "あいて",
+     "きしゃ"
+    ],
+    "answer": 2,
+    "explanation": "相手（あいて）：對方、對手。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "知り合い",
+   "reading": "しりあい",
+   "meaning": "熟人",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[駅|えき]で[知|し]り[合|あ]いに[会|あ]った。",
+   "example_zh": "在車站遇到了熟人。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01233",
+   "exercise": {
+    "type": "reading",
+    "question": "「知り合い」的讀音是？",
+    "options": [
+     "じりあい",
+     "れいぎ",
+     "すくう",
+     "しりあい"
+    ],
+    "answer": 3,
+    "explanation": "知り合い（しりあい）：熟人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "友人",
+   "reading": "ゆうじん",
+   "meaning": "朋友（較正式）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[大学|だいがく]の[友人|ゆうじん]の[結婚式|けっこんしき]に[出|で]た。",
+   "example_zh": "參加了大學朋友的婚禮。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01234",
+   "exercise": {
+    "type": "reading",
+    "question": "「友人」的讀音是？",
+    "options": [
+     "ゆうしん",
+     "きたく",
+     "ほぼ",
+     "ゆうじん"
+    ],
+    "answer": 3,
+    "explanation": "友人（ゆうじん）：朋友（較正式）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "恋人",
+   "reading": "こいびと",
+   "meaning": "戀人",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[私|わたし]の[恋人|こいびと]です。",
+   "example_zh": "他是我的戀人。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01235",
+   "exercise": {
+    "type": "reading",
+    "question": "「恋人」的讀音是？",
+    "options": [
+     "こいひと",
+     "こいびど",
+     "こいびとう",
+     "こいびと"
+    ],
+    "answer": 3,
+    "explanation": "恋人（こいびと）：戀人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "家主",
+   "reading": "やぬし",
+   "meaning": "屋主、房東",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[家主|やぬし]に[家賃|やちん]を[払|はら]った。",
+   "example_zh": "把房租付給了房東。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01236",
+   "exercise": {
+    "type": "reading",
+    "question": "「家主」的讀音是？",
+    "options": [
+     "やぬじ",
+     "かてい",
+     "したがう",
+     "やぬし"
+    ],
+    "answer": 3,
+    "explanation": "家主（やぬし）：屋主、房東。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "美人",
+   "reading": "びじん",
+   "meaning": "美女",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]は[町|まち]で[評判|ひょうばん]の[美人|びじん]だ。",
+   "example_zh": "她是鎮上有名的美女。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01237",
+   "exercise": {
+    "type": "reading",
+    "question": "「美人」的讀音是？",
+    "options": [
+     "ひじん",
+     "びしん",
+     "ぎょうれつ",
+     "びじん"
+    ],
+    "answer": 3,
+    "explanation": "美人（びじん）：美女。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "画家",
+   "reading": "がか",
+   "meaning": "畫家",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[祖父|そふ]は[有名|ゆうめい]な[画家|がか]だった。",
+   "example_zh": "爺爺曾是有名的畫家。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01238",
+   "exercise": {
+    "type": "reading",
+    "question": "「画家」的讀音是？",
+    "options": [
+     "かか",
+     "がが",
+     "ごうけい",
+     "がか"
+    ],
+    "answer": 3,
+    "explanation": "画家（がか）：畫家。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "詩人",
+   "reading": "しじん",
+   "meaning": "詩人",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[詩人|しじん]が[自然|しぜん]の[美|うつく]しさを[詩|し]に[書|か]いた。",
+   "example_zh": "詩人把自然之美寫成了詩。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01239",
+   "exercise": {
+    "type": "reading",
+    "question": "「詩人」的讀音是？",
+    "options": [
+     "ししん",
+     "じじん",
+     "しじん",
+     "だんかい"
+    ],
+    "answer": 2,
+    "explanation": "詩人（しじん）：詩人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "歌手",
+   "reading": "かしゅ",
+   "meaning": "歌手",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[好|す]きな[歌手|かしゅ]のコンサートに[行|い]く。",
+   "example_zh": "要去喜歡的歌手的演唱會。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01240",
+   "exercise": {
+    "type": "reading",
+    "question": "「歌手」的讀音是？",
+    "options": [
+     "かしゅ",
+     "がしゅ",
+     "かっしゅ",
+     "かじゅ"
+    ],
+    "answer": 0,
+    "explanation": "歌手（かしゅ）：歌手。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "作曲家",
+   "reading": "さっきょくか",
+   "meaning": "作曲家",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[有名|ゆうめい]な[作曲家|さっきょくか]が[新|あたら]しい[曲|きょく]を[発表|はっぴょう]した。",
+   "example_zh": "有名的作曲家發表了新曲。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01241",
+   "exercise": {
+    "type": "reading",
+    "question": "「作曲家」的讀音是？",
+    "options": [
+     "さっきょくが",
+     "さきょくか",
+     "さっきょくか",
+     "さっきょっくか"
+    ],
+    "answer": 2,
+    "explanation": "作曲家（さっきょくか）：作曲家。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "大工",
+   "reading": "だいく",
+   "meaning": "木匠",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[父|ちち]は[大工|だいく]として[働|はたら]いている。",
+   "example_zh": "爸爸從事木匠的工作。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01242",
+   "exercise": {
+    "type": "reading",
+    "question": "「大工」的讀音是？",
+    "options": [
+     "だいく",
+     "たいく",
+     "だいぐ",
+     "はずれる"
+    ],
+    "answer": 0,
+    "explanation": "大工（だいく）：木匠。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "建築家",
+   "reading": "けんちくか",
+   "meaning": "建築師",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[建築家|けんちくか]が[美術館|びじゅつかん]を[設計|せっけい]した。",
+   "example_zh": "建築師設計了美術館。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01243",
+   "exercise": {
+    "type": "reading",
+    "question": "「建築家」的讀音是？",
+    "options": [
+     "げんちくか",
+     "けんちくか",
+     "けんぢくか",
+     "けんちくが"
+    ],
+    "answer": 1,
+    "explanation": "建築家（けんちくか）：建築師。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "職人",
+   "reading": "しょくにん",
+   "meaning": "工匠、職人",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[職人|しょくにん]が[一|ひと]つずつ[手|て]で[作|つく]っている。",
+   "example_zh": "職人一件一件用手製作。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01244",
+   "exercise": {
+    "type": "reading",
+    "question": "「職人」的讀音是？",
+    "options": [
+     "じょくにん",
+     "しょくにん",
+     "しょうくにん",
+     "しょっくにん"
+    ],
+    "answer": 1,
+    "explanation": "職人（しょくにん）：工匠、職人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "記者",
+   "reading": "きしゃ",
+   "meaning": "記者",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[記者|きしゃ]が[市長|しちょう]に[質問|しつもん]した。",
+   "example_zh": "記者向市長提問。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01245",
+   "exercise": {
+    "type": "reading",
+    "question": "「記者」的讀音是？",
+    "options": [
+     "きじゃ",
+     "きっしゃ",
+     "きしゃ",
+     "ぎしゃ"
+    ],
+    "answer": 2,
+    "explanation": "記者（きしゃ）：記者。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "農家",
+   "reading": "のうか",
+   "meaning": "農家",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[農家|のうか]は[朝|あさ]が[早|はや]い。",
+   "example_zh": "農家早上起得很早。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01246",
+   "exercise": {
+    "type": "reading",
+    "question": "「農家」的讀音是？",
+    "options": [
+     "のうか",
+     "のうが",
+     "のか",
+     "さます"
+    ],
+    "answer": 0,
+    "explanation": "農家（のうか）：農家。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "巡査",
+   "reading": "じゅんさ",
+   "meaning": "巡查（警察）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[道|みち]に[迷|まよ]って、[巡査|じゅんさ]に[聞|き]いた。",
+   "example_zh": "迷路了，問了巡查。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01247",
+   "exercise": {
+    "type": "reading",
+    "question": "「巡査」的讀音是？",
+    "options": [
+     "じゅんさ",
+     "しゅんさ",
+     "じゅんざ",
+     "もくひょう"
+    ],
+    "answer": 0,
+    "explanation": "巡査（じゅんさ）：巡查（警察）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "漁師",
+   "reading": "りょうし",
+   "meaning": "漁夫",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[漁師|りょうし]は[毎朝|まいあさ][海|うみ]に[出|で]る。",
+   "example_zh": "漁夫每天早上出海。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01248",
+   "exercise": {
+    "type": "reading",
+    "question": "「漁師」的讀音是？",
+    "options": [
+     "りょし",
+     "りょうじ",
+     "じょげん",
+     "りょうし"
+    ],
+    "answer": 3,
+    "explanation": "漁師（りょうし）：漁夫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "行員",
+   "reading": "こういん",
+   "meaning": "銀行行員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[姉|あね]は[銀行|ぎんこう]の[行員|こういん]だ。",
+   "example_zh": "姊姊是銀行行員。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01249",
+   "exercise": {
+    "type": "reading",
+    "question": "「行員」的讀音是？",
+    "options": [
+     "こういん",
+     "こいん",
+     "ごういん",
+     "あこがれ"
+    ],
+    "answer": 0,
+    "explanation": "行員（こういん）：銀行行員。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "自営業",
+   "reading": "じえいぎょう",
+   "meaning": "自營業",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[父|ちち]は[自営業|じえいぎょう]で[小|ちい]さな[店|みせ]をしている。",
+   "example_zh": "爸爸是自營業，開了一家小店。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01250",
+   "exercise": {
+    "type": "reading",
+    "question": "「自営業」的讀音是？",
+    "options": [
+     "じえいぎょう",
+     "じえいぎょ",
+     "しえいぎょう",
+     "じえいきょう"
+    ],
+    "answer": 0,
+    "explanation": "自営業（じえいぎょう）：自營業。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "調理師",
+   "reading": "ちょうりし",
+   "meaning": "廚師（持證）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[調理師|ちょうりし]の[資格|しかく]を[取|と]った。",
+   "example_zh": "取得了廚師資格。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01251",
+   "exercise": {
+    "type": "reading",
+    "question": "「調理師」的讀音是？",
+    "options": [
+     "ちょうりじ",
+     "ぢょうりし",
+     "ちょりし",
+     "ちょうりし"
+    ],
+    "answer": 3,
+    "explanation": "調理師（ちょうりし）：廚師（持證）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "美容師",
+   "reading": "びようし",
+   "meaning": "美髮師",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[美容師|びようし]に[髪|かみ]を[切|き]ってもらった。",
+   "example_zh": "請美髮師幫我剪了頭髮。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01252",
+   "exercise": {
+    "type": "reading",
+    "question": "「美容師」的讀音是？",
+    "options": [
+     "びようし",
+     "びようじ",
+     "ひようし",
+     "びよし"
+    ],
+    "answer": 0,
+    "explanation": "美容師（びようし）：美髮師。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "俳優",
+   "reading": "はいゆう",
+   "meaning": "演員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[舞台|ぶたい]で[活躍|かつやく]している[俳優|はいゆう]だ。",
+   "example_zh": "他是活躍於舞台的演員。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01253",
+   "exercise": {
+    "type": "reading",
+    "question": "「俳優」的讀音是？",
+    "options": [
+     "ばいゆう",
+     "はいゆう",
+     "くらす",
+     "きたえる"
+    ],
+    "answer": 1,
+    "explanation": "俳優（はいゆう）：演員。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "女優",
+   "reading": "じょゆう",
+   "meaning": "女演員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[女優|じょゆう]が[主役|しゅやく]を[演|えん]じた。",
+   "example_zh": "女演員飾演了主角。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01254",
+   "exercise": {
+    "type": "reading",
+    "question": "「女優」的讀音是？",
+    "options": [
+     "じょゆう",
+     "しょゆう",
+     "じょうゆう",
+     "おこる"
+    ],
+    "answer": 0,
+    "explanation": "女優（じょゆう）：女演員。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "男優",
+   "reading": "だんゆう",
+   "meaning": "男演員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[男優|だんゆう]の[演技|えんぎ]が[素晴|すば]らしかった。",
+   "example_zh": "男演員的演技非常出色。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01255",
+   "exercise": {
+    "type": "reading",
+    "question": "「男優」的讀音是？",
+    "options": [
+     "たんゆう",
+     "だんゆう",
+     "ちゅうだん",
+     "せきにん"
+    ],
+    "answer": 1,
+    "explanation": "男優（だんゆう）：男演員。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "声優",
+   "reading": "せいゆう",
+   "meaning": "配音員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "アニメの[声優|せいゆう]になるのが[夢|ゆめ]だ。",
+   "example_zh": "夢想成為動畫的配音員。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01256",
+   "exercise": {
+    "type": "reading",
+    "question": "「声優」的讀音是？",
+    "options": [
+     "ぜいゆう",
+     "こたえる",
+     "ぜんりょく",
+     "せいゆう"
+    ],
+    "answer": 3,
+    "explanation": "声優（せいゆう）：配音員。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "医師",
+   "reading": "いし",
+   "meaning": "醫師",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[医師|いし]から[薬|くすり]の[飲|の]み[方|かた]を[聞|き]いた。",
+   "example_zh": "從醫師那裡聽了藥的服用方法。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01257",
+   "exercise": {
+    "type": "reading",
+    "question": "「医師」的讀音是？",
+    "options": [
+     "いじ",
+     "ひょうか",
+     "にってい",
+     "いし"
+    ],
+    "answer": 3,
+    "explanation": "医師（いし）：醫師。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "介護士",
+   "reading": "かいごし",
+   "meaning": "照護員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[介護士|かいごし]がお[年寄|としよ]りの[世話|せわ]をしている。",
+   "example_zh": "照護員正在照顧老人。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01258",
+   "exercise": {
+    "type": "reading",
+    "question": "「介護士」的讀音是？",
+    "options": [
+     "かいごじ",
+     "がいごし",
+     "かいこし",
+     "かいごし"
+    ],
+    "answer": 3,
+    "explanation": "介護士（かいごし）：照護員。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "教員",
+   "reading": "きょういん",
+   "meaning": "教職員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[姉|あね]は[小学校|しょうがっこう]の[教員|きょういん]だ。",
+   "example_zh": "姊姊是小學的教師。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01259",
+   "exercise": {
+    "type": "reading",
+    "question": "「教員」的讀音是？",
+    "options": [
+     "きょいん",
+     "きょういん",
+     "ぎょういん",
+     "かみなり"
+    ],
+    "answer": 1,
+    "explanation": "教員（きょういん）：教職員。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "弁護士",
+   "reading": "べんごし",
+   "meaning": "律師",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[弁護士|べんごし]に[相談|そうだん]することにした。",
+   "example_zh": "決定去找律師諮詢。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01260",
+   "exercise": {
+    "type": "reading",
+    "question": "「弁護士」的讀音是？",
+    "options": [
+     "べんごし",
+     "へんごし",
+     "べんごじ",
+     "べんごうし"
+    ],
+    "answer": 0,
+    "explanation": "弁護士（べんごし）：律師。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "保育士",
+   "reading": "ほいくし",
+   "meaning": "保育員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[保育士|ほいくし]が[子供|こども]たちと[遊|あそ]んでいる。",
+   "example_zh": "保育員正在和孩子們玩。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01261",
+   "exercise": {
+    "type": "reading",
+    "question": "「保育士」的讀音是？",
+    "options": [
+     "ほいくし",
+     "ぼいくし",
+     "ほいぐし",
+     "ほいっくし"
+    ],
+    "answer": 0,
+    "explanation": "保育士（ほいくし）：保育員。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "政治家",
+   "reading": "せいじか",
+   "meaning": "政治人物",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[政治家|せいじか]が[駅前|えきまえ]で[演説|えんぜつ]をしていた。",
+   "example_zh": "政治人物在車站前演說。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01262",
+   "exercise": {
+    "type": "reading",
+    "question": "「政治家」的讀音是？",
+    "options": [
+     "ぜいじか",
+     "せいじか",
+     "せいじが",
+     "せいしか"
+    ],
+    "answer": 1,
+    "explanation": "政治家（せいじか）：政治人物。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "公民",
+   "reading": "こうみん",
+   "meaning": "公民",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[公民|こうみん]の[授業|じゅぎょう]で[選挙|せんきょ]について[学|まな]んだ。",
+   "example_zh": "在公民課學習了選舉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "spoken",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01263",
+   "exercise": {
+    "type": "reading",
+    "question": "「公民」的讀音是？",
+    "options": [
+     "こみん",
+     "ごうみん",
+     "こうみん",
+     "きゅうりょう"
+    ],
+    "answer": 2,
+    "explanation": "公民（こうみん）：公民。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "駅員",
+   "reading": "えきいん",
+   "meaning": "站務員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[駅員|えきいん]に[出口|でぐち]を[聞|き]いた。",
+   "example_zh": "向站務員詢問了出口。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01264",
+   "exercise": {
+    "type": "reading",
+    "question": "「駅員」的讀音是？",
+    "options": [
+     "えっきいん",
+     "えぎいん",
+     "ほこる",
+     "えきいん"
+    ],
+    "answer": 3,
+    "explanation": "駅員（えきいん）：站務員。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "車掌",
+   "reading": "しゃしょう",
+   "meaning": "列車長、車掌",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[車掌|しゃしょう]が[次|つぎ]の[駅|えき]を[知|し]らせた。",
+   "example_zh": "車掌廣播了下一站。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01265",
+   "exercise": {
+    "type": "reading",
+    "question": "「車掌」的讀音是？",
+    "options": [
+     "しゃっしょう",
+     "しゃじょう",
+     "しゃしょう",
+     "じゃしょう"
+    ],
+    "answer": 2,
+    "explanation": "車掌（しゃしょう）：列車長、車掌。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "運転士",
+   "reading": "うんてんし",
+   "meaning": "（電車）駕駛員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[電車|でんしゃ]の[運転士|うんてんし]になるのが[夢|ゆめ]だった。",
+   "example_zh": "曾經夢想成為電車駕駛員。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01266",
+   "exercise": {
+    "type": "reading",
+    "question": "「運転士」的讀音是？",
+    "options": [
+     "うんでんし",
+     "うんってんし",
+     "うんてんじ",
+     "うんてんし"
+    ],
+    "answer": 3,
+    "explanation": "運転士（うんてんし）：（電車）駕駛員。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "version": 1
+  },
+  {
+   "word": "客室乗務員",
+   "reading": "きゃくしつじょうむいん",
+   "meaning": "客艙乘務員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[客室乗務員|きゃくしつじょうむいん]が[飲|の]み[物|もの]を[配|くば]っている。",
+   "example_zh": "客艙乘務員正在發送飲料。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依原 Excel 教材資料庫之 N3 分級（參考分級，非 JLPT 官方清單）；讀音以 JMdict 校驗，例句為原創，待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01267",
+   "exercise": {
+    "type": "reading",
+    "question": "「客室乗務員」的讀音是？",
+    "options": [
+     "きゃくしつじょうむいん",
+     "きゃくっしつじょうむいん",
+     "きゃくしつしょうむいん",
+     "きゃくじつじょうむいん"
+    ],
+    "answer": 0,
+    "explanation": "客室乗務員（きゃくしつじょうむいん）：客艙乘務員。其他選項多為長音、促音或濁音的常見混淆。",
     "auto": true
    },
    "created": "2026-12-11",
