@@ -492,7 +492,8 @@ function vq(vs){return vs.filter(v=>v.kana&&/[一-鿿]/.test(v.word)).map(v=>({i
 const CSPLIT=t=>{const m=t.match(/^(.*)\{(.*)\}(.*)$/);return m?{pre:m[1],ans:m[2],post:m[3]}:null};
 function colQs(cs,lv){const all=D.v.filter(x=>x.level===lv&&x.col).flatMap(x=>x.col).map(c=>({...c,...CSPLIT(c.ruby)})).filter(c=>c.ans!==undefined);
   const valid=new Set(all.map(c=>plain(c.pre+c.ans+c.post)));
-  return shuf(cs.map(c=>({...c,...CSPLIT(c.ruby)}))).map(c=>{const ds=shuf([...new Set(all.map(x=>x.ans))].filter(a=>plain(a)!==plain(c.ans)&&!valid.has(plain(c.pre+a+c.post)))).slice(0,3);
+  return shuf(cs.map(c=>({...c,...CSPLIT(c.ruby)}))).map(c=>{const cat=a=>{const t=plain(a);return/^[ぁ-んー]+$/.test(t)?"k":/い$/.test(t)?"a":/[るうくぐすつぬぶむ]$/.test(t)?"v":"n"},pool=[...new Set(all.map(x=>x.ans))].filter(a=>plain(a)!==plain(c.ans)&&!valid.has(plain(c.pre+a+c.post))),
+      same=shuf(pool.filter(a=>cat(a)===cat(c.ans))),ds=[...same,...shuf(pool.filter(a=>cat(a)!==cat(c.ans)))].slice(0,3);
     const opts=shuf([c.ans,...ds]);return{s:c.pre+"（　）"+c.post,full:c.pre+c.ans+c.post,opts,a:opts.indexOf(c.ans),zh:c.zh,note:"",sk:"單字"}})}
 function simQs(ps){return shuf(ps.flatMap(v=>{const p=v.sim;return p.qs.map(q=>({s:q.s,full:q.s,opts:[p.ra,p.rb],a:q.a,zh:"",note:p.note,sk:"單字"}))}))}
 let MAPLV="N4";const MLVS=["N4","N3","N2","N1"];
@@ -502,7 +503,7 @@ function stages(lv){lv=lv||MAPLV;D._stg??={};if(D._stg[lv])return D._stg[lv];con
   L.push({id:P+"conn",st:0,t:"conn",name:"文法接續挑戰",sub:"選出正確的接續形"});
   chunkA(v,30).forEach((c,i)=>L.push({id:P+"v"+(i+1),st:1,t:"quiz",name:(T0?"生活單字 ":"單字 ")+(i+1),sub:"漢字讀音挑戰",mk:()=>shuf(vq(c)).slice(0,6)}));
   const CP=D.v.filter(x=>x.level===lv&&x.col?.length),SP=D.v.filter(x=>x.level===lv&&x.sim);
-  chunkA(CP.flatMap(x=>x.col),10).forEach((c,i)=>{if(c.length>=4)L.push({id:P+"col"+(i+1),st:1,t:"mc",name:"搭配詞 "+(i+1),sub:"選出最自然的搭配",mk:()=>colQs(c,lv)})});
+  (()=>{const c=chunkA(CP.flatMap(x=>x.col),16);if(c.length>1&&c[c.length-1].length<8)c[c.length-2].push(...c.pop());return c})().forEach((c,i)=>L.push({id:P+"col"+(i+1),st:1,t:"mc",name:"搭配詞 "+(i+1),sub:"選出最自然的搭配（每次抽 10 題）",mk:()=>colQs(c,lv).slice(0,10)}));
   chunkA(SP,5).forEach((c,i)=>L.push({id:P+"sim"+(i+1),st:1,t:"mc",name:"相似詞 "+(i+1),sub:"近義詞辨析",mk:()=>simQs(c)}));
   R.forEach((r,i)=>L.push({id:P+"r-"+r.id,st:2,t:"read",rid:r.id,name:"閱讀："+plain(r.title),sub:"讀文章並答題"}));
   T.forEach(c=>L.push({id:P+"c-"+c.id,st:3,t:"conv",cid:c.id,name:"會話："+c.scene,sub:"角色扮演"}));
