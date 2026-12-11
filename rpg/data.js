@@ -1,0 +1,54 @@
+/* 獨立資料庫：素材、裝備、技能、敵人、關卡、任務 */
+const MATS={
+ crystal:{n:"言葉の結晶",rar:"N",use:"在冒險者小屋換成經驗值（1 個＝25 XP）",src:"擊敗任何敵人（機率掉落）"},
+ leaf:{n:"記憶の葉",rar:"N",use:"在鍛造工坊製作回復藥（3 片＝1 瓶）",src:"史萊姆、蘑菇兵掉落"},
+ stone:{n:"文法の石",rar:"R",use:"強化技能（提高技能效果）",src:"幽靈、石像掉落；3 星通關"},
+ shard:{n:"星の欠片",rar:"R",use:"裝備強化、製作護符",src:"3 星通關、隱藏寶箱、石像"},
+ book:{n:"古代の書",rar:"SR",use:"製作稀有裝備、解鎖稱號",src:"Boss、隱藏寶箱"},
+ cloth:{n:"魔法の布",rar:"N",use:"製作帽子、衣服、披風",src:"蝙蝠、蘑菇兵掉落；商店購買"},
+ ore:{n:"銀の鉱石",rar:"R",use:"製作武器與鞋子",src:"石像、幽靈掉落"},
+ gold:{n:"金幣",rar:"N",use:"商店交易、製作與強化的費用",src:"每場戰鬥、任務"}};
+const SLOTS={weapon:"武器",hat:"帽子",body:"上衣",cape:"披風",shoes:"鞋子",acc:"飾品"};
+const GEAR={
+ w_sword:{n:"初心者之劍",slot:"weapon",kind:"sword",col:"#cfd6e0",atk:3},
+ w_staff:{n:"初心者之杖",slot:"weapon",kind:"staff",col:"#9ad4ff",atk:3},
+ w_book:{n:"記憶魔法書",slot:"weapon",kind:"book",col:"#c9a2ff",atk:3},
+ w_silver:{n:"銀の剣",slot:"weapon",kind:"silver",col:"#e8f0ff",atk:8,rec:{ore:4,gold:80}},
+ w_star:{n:"星辰法杖",slot:"weapon",kind:"staff",col:"#ffe08a",atk:12,rec:{shard:5,book:1,gold:150}},
+ h_hat:{n:"旅人の帽子",slot:"hat",col:"#4a8a5a",def:2,rec:{cloth:2,gold:30}},
+ b_tunic:{n:"旅人の上衣",slot:"body",col:"#3f9a8a",hp:12,rec:{cloth:3,gold:40}},
+ c_forest:{n:"森林旅人披風",slot:"cape",col:"#4f9a58",def:3,hp:8,rec:{cloth:4,leaf:2,gold:60}},
+ s_boots:{n:"旅人の靴",slot:"shoes",col:"#8a5a33",def:1,hp:6,rec:{ore:2,cloth:1,gold:30}},
+ a_moon:{n:"月光護符",slot:"acc",col:"#b9d8ff",hp:20,def:1,rec:{shard:3,book:1,gold:100}}};
+const SKILLS={
+ sword:{n:"言葉の剣",cost:4,lv:1,d:"立即造成 3 倍攻擊傷害（技能 Lv 越高越強）"},
+ guess:{n:"旅人の直感",cost:2,lv:2,d:"移除目前題目的一個錯誤選項"},
+ heal:{n:"記憶の光",cost:5,lv:3,d:"恢復 HP（最大 HP 的 35%，技能 Lv 越高越多）"}};
+const ENEMIES={
+ slime:{n:"緑スライム",hp:28,atk:7,col:"#6bd08a",drops:{leaf:.5,crystal:.4,cloth:0}},
+ bat:{n:"森コウモリ",hp:30,atk:8,col:"#7a66b8",drops:{cloth:.45,crystal:.4}},
+ mush:{n:"きのこ兵",hp:38,atk:9,col:"#d85a4a",drops:{leaf:.5,cloth:.35,crystal:.4}},
+ ghost:{n:"迷い火",hp:40,atk:10,col:"#cfe6ff",drops:{stone:.3,ore:.3,crystal:.45}},
+ golem:{n:"石のゴーレム",hp:62,atk:13,col:"#8a8f98",drops:{ore:.55,shard:.3,stone:.35,crystal:.5}},
+ witch:{n:"忘れ霧の魔女",hp:90,atk:14,col:"#8a5ad8",drops:{}}};
+/* 四季の森：10 關。type = 題型池 */
+const STAGES=[
+ {id:1,n:"はじまりの森口",th:"spring",w:["slime","slime"],q:["mean","read"],x:400,y:1380,lore:"森の入口。ことばの光が、ほんのりと道を照らしている。"},
+ {id:2,n:"さくら並木",th:"spring",w:["slime","bat"],q:["read","mean"],x:250,y:1290,chest:true,lore:"桜の花びらが舞う並木道。読み方を思い出せ。"},
+ {id:3,n:"小さな橋",th:"spring",w:["bat","mush"],q:["fill","read"],x:520,y:1200,lore:"橋を渡るには、正しい助詞が必要だ。"},
+ {id:4,n:"きのこの村",th:"summer",w:["mush","slime","bat"],q:["conn","mean"],x:300,y:1090,npc:"村人のミホ",lore:"きのこ兵が村を荒らしている。"},
+ {id:5,n:"夏の湖畔",th:"summer",w:["ghost","mush"],q:["mean","fill","conn"],x:560,y:990,chest:true,lore:"湖のほとりに、迷い火が揺れている。"},
+ {id:6,n:"風の洞窟",th:"summer",w:["bat","ghost","mush"],q:["gmean","fill","read"],x:330,y:880,lore:"洞窟の奥から、不思議な風が吹いてくる。"},
+ {id:7,n:"紅葉の丘",th:"autumn",w:["golem","ghost"],q:["conn","gmean","mean"],x:560,y:770,npc:"商人のタロウ",lore:"丘の上の古い石像が動き出した。"},
+ {id:8,n:"古代遺跡",th:"autumn",w:["mush","ghost","golem"],q:["fill","conn","read","mean"],x:300,y:660,chest:true,lore:"遺跡の壁に、古い文字が刻まれている。"},
+ {id:9,n:"霧の回廊",th:"autumn",w:["golem","ghost","golem"],q:["fill","conn","gmean","read","mean"],x:520,y:550,lore:"霧が深くなる。魔女の気配が近い。"},
+ {id:10,n:"忘れ霧の城",th:"winter",w:["witch","witch","witch"],q:["fill","conn","gmean","read","mean"],x:400,y:380,boss:true,lore:"言葉を忘れさせる魔女が、城で待っている。"}];
+const QUESTS=[
+ {id:"q1",n:"初陣",d:"完成 1 場戰鬥",chk:s=>s.st.battles>=1,r:{potion:2}},
+ {id:"q2",n:"單字修行",d:"累計答對 30 題",chk:s=>s.st.correct>=30,r:{cloth:2}},
+ {id:"q3",n:"連擊の達人",d:"達成 5 連擊",chk:s=>s.st.maxCombo>=5,r:{stone:1}},
+ {id:"q4",n:"森の探索者",d:"通過「夏の湖畔」（第 5 關）",chk:s=>(s.cleared[5]||0)>0,r:{shard:2},title:"森の探索者"},
+ {id:"q5",n:"錯題克服",d:"在錯題複習中答對 5 題",chk:s=>s.st.wrongCleared>=5,r:{leaf:3}},
+ {id:"q6",n:"鍛冶見習い",d:"製作 1 件裝備",chk:s=>s.st.crafted>=1,r:{gold:120}},
+ {id:"q7",n:"森の魔女討伐",d:"擊敗 Boss「忘れ霧の魔女」",chk:s=>(s.cleared[10]||0)>0,r:{book:1,gold:200},title:"森の守護者"},
+ {id:"q8",n:"連擊王",d:"達成 10 連擊",chk:s=>s.st.maxCombo>=10,r:{shard:1},title:"連擊王"}];
