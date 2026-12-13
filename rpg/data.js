@@ -19,6 +19,8 @@ const GEAR={
  b_tunic:{n:"旅人の上衣",slot:"body",col:"#3f9a8a",hp:12,rec:{cloth:3,gold:40}},
  c_forest:{n:"森林旅人披風",slot:"cape",col:"#4f9a58",def:3,hp:8,rec:{cloth:4,leaf:2,gold:60}},
  s_boots:{n:"旅人の靴",slot:"shoes",col:"#8a5a33",def:1,hp:6,rec:{ore:2,cloth:1,gold:30}},
+ w_moon:{n:"月影の杖",slot:"weapon",kind:"staff",col:"#cbb8ff",atk:26,rec:{ore:8,shard:6,book:1,gold:400}},
+ c_moon:{n:"月影のマント",slot:"cape",col:"#4a3a8a",def:9,hp:25,rec:{cloth:8,shard:3,gold:300}},
  w_wave:{n:"波紋の剣",slot:"weapon",kind:"silver",col:"#8ad0ff",atk:18,rec:{ore:6,shard:4,gold:250}},
  h_cap:{n:"船乗りの帽子",slot:"hat",col:"#3a5a9a",def:4,hp:6,rec:{cloth:4,gold:100}},
  c_sea:{n:"港町の外套",slot:"cape",col:"#2f6a9a",def:6,hp:15,rec:{cloth:6,shard:2,gold:150}},
@@ -45,6 +47,12 @@ const ENEMIES={
  mimic:{n:"宝箱モンスター",hp:64,atk:12,col:"#d8402a",drops:{shard:.5,stone:.3,cloth:.4,crystal:.6}},
  gking:{n:"ゴブリン王",hp:95,atk:15,col:"#6aa84a",drops:{}},
  dragon:{n:"ドラゴン",hp:150,atk:19,col:"#6ab0e8",drops:{}},
+ lampy:{art:"ghost",n:"月影のランプ霊",hp:48,atk:12,col:"#cbb8ff",drops:{stone:.35,crystal:.45,cloth:.25}},
+ tome:{art:"mimic",n:"暴れる魔導書",hp:70,atk:14,col:"#8a5ad8",drops:{book:.12,shard:.45,stone:.3,crystal:.6}},
+ knight:{art:"skeleton",n:"亡霊の騎士",hp:62,atk:15,col:"#c9a2ff",drops:{ore:.45,shard:.3,crystal:.5}},
+ garg:{art:"golem",n:"ガーゴイル",hp:78,atk:14,col:"#7a7f9a",drops:{ore:.5,stone:.3,shard:.3,crystal:.5}},
+ bat2:{art:"bat",n:"月夜のコウモリ",hp:46,atk:12,col:"#5a4a9a",drops:{cloth:.5,crystal:.4}},
+ sage:{art:"witch",n:"月影の賢者",hp:100,atk:17,col:"#5a3a9a",drops:{}},
  sslime:{art:"slime",n:"海スライム",hp:30,atk:7,col:"#5ab0e0",drops:{leaf:.5,crystal:.4,cloth:.2}},
  gull:{art:"bat",n:"港のカモメ",hp:32,atk:8,col:"#9ad0f0",drops:{cloth:.45,crystal:.4}},
  crab:{art:"golem",n:"岩ガニ",hp:60,atk:12,col:"#e07a5a",drops:{ore:.5,shard:.3,stone:.3,crystal:.5}},
@@ -96,3 +104,21 @@ const PETS={
  fox:{n:"小狐狸",art:"fox",col:"#e9a84f",unlock:"累計答對 100 題",chk:s=>s.st.correct>=100,eff:"通關經驗值 +8%"},
  goblin:{n:"小哥布林",art:"goblin",col:"#7fbf5a",unlock:"通關ゴブリン野営地（第 9 關）",chk:s=>(s.cleared[9]||0)>0,eff:"通關金幣 +10%"},
  dragon:{n:"小飛龍",art:"dragon",col:"#6ab0e8",unlock:"打倒嵐の船長（N3 Boss）",chk:s=>(s.cleared[110]||0)>0,eff:"攻擊力 +3"}};
+
+const N2S=[
+ {lv:"N2",id:201,n:"月門の広場",th:"winter",w:["bat2","lampy"],q:["mean","read"],x:400,y:1380,lore:"月の光に照らされた都の入口。石畳が淡く光る。"},
+ {lv:"N2",id:202,n:"魔法市場",th:"winter",w:["lampy","bat2","lampy"],q:["read","mean"],x:560,y:1290,lore:"不思議な品が並ぶ夜市。言葉の使い方が値段を決める。"},
+ {lv:"N2",id:203,n:"星見の塔",th:"winter",w:["garg","lampy"],q:["fill","read"],x:260,y:1200,chest:true,lore:"星を観測する塔。らせん階段の先に何かある。"},
+ {lv:"N2",id:204,n:"古書店",th:"autumn",w:["tome","lampy","bat2"],q:["conn","mean"],x:540,y:1100,npc:"司書のミナ",lore:"埃っぽい古書店。司書が困った顔をしている。"},
+ {lv:"N2",id:205,n:"魔導図書館",th:"autumn",w:["tome","garg"],q:["mean","fill","conn"],x:300,y:990,lore:"天井まで本が積まれた大図書館。本が勝手に動いている。"},
+ {lv:"N2",id:206,n:"月光の庭園",th:"autumn",w:["bat2","knight","lampy"],q:["gmean","fill","read"],x:540,y:880,chest:true,lore:"白い花が咲く静かな庭。奥で何かが光っている。"},
+ {lv:"N2",id:207,n:"時計塔",th:"winter",w:["garg","knight"],q:["conn","gmean","mean"],x:280,y:770,npc:"時計職人のロイ",lore:"都の大時計が止まっている。職人が助けを求めている。"},
+ {lv:"N2",id:208,n:"地下書庫",th:"winter",w:["tome","knight","tome"],q:["fill","conn","read","mean"],x:520,y:660,chest:true,lore:"禁じられた本が眠る地下。読み間違えると本が襲ってくる。"},
+ {lv:"N2",id:209,n:"城の大階段",th:"winter",w:["knight","garg","knight"],q:["fill","conn","gmean","read","mean"],x:320,y:540,lore:"月影城へ続く長い階段。亡霊の騎士が見張っている。"},
+ {lv:"N2",id:210,n:"月影の賢者",th:"winter",w:["sage","sage","sage"],q:["fill","conn","gmean","read","mean"],x:400,y:380,boss:true,lore:"月影城の主、都を守る賢者が試練を与える。"}];
+STAGES.push(...N2S);
+const REG={N4:{n:"四季の森",base:1,mul:1,short:"魔女",title:"森の守護者",bossGold:150,win:"忘れ霧の魔女を討伐！"},N3:{n:"風の港町",base:1.7,mul:1.6,short:"船長",title:"嵐の航海士",bossGold:300,win:"嵐の船長を討伐！"},N2:{n:"月影の都",base:2.6,mul:2.4,short:"賢者",title:"月影の導き手",bossGold:500,win:"月影の賢者を討伐！"}};
+QUESTS.push(
+ {id:"q12",n:"月影の都の旅人",d:"通過月影の都第 5 關（魔導図書館）",chk:s=>(s.cleared[205]||0)>0,r:{shard:3,gold:250},title:"月影の旅人"},
+ {id:"q13",n:"月光の試練",d:"擊敗 Boss「月影の賢者」",chk:s=>(s.cleared[210]||0)>0,r:{book:2,gold:500},title:"月影の導き手"},
+ {id:"q14",n:"月影の杖",d:"製作「月影の杖」",chk:s=>!!(s.gear.owned.w_moon!==undefined),r:{stone:3}});
