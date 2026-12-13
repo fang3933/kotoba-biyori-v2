@@ -30,7 +30,10 @@ const GEAR={
 const SKILLS={
  sword:{n:"言葉の剣",cost:4,lv:1,d:"立即造成 3 倍攻擊傷害（技能 Lv 越高越強）"},
  guess:{n:"旅人の直感",cost:2,lv:2,d:"移除目前題目的一個錯誤選項"},
- heal:{n:"記憶の光",cost:5,lv:3,d:"恢復 HP（最大 HP 的 35%，技能 Lv 越高越多）"}};
+ heal:{n:"記憶の光",cost:5,lv:3,d:"恢復 HP（最大 HP 的 35%，技能 Lv 越高越多）"},
+ shield:{n:"知識の盾",cost:3,lv:4,d:"下一次受到的傷害減少 60%（技能 Lv 越高越多，最多 80%）"},
+ time:{n:"時の魔法",cost:2,lv:5,d:"答題計時開啟時，這一題增加 8 秒（需在設定開啟計時）"},
+ grammar:{n:"文法の導き",cost:2,lv:6,d:"顯示接續／讀音提示，並排除一個錯誤選項"}};
 const ENEMIES={
  slime:{n:"緑スライム",hp:28,atk:7,col:"#6bd08a",drops:{leaf:.5,crystal:.4,cloth:0}},
  bat:{n:"森コウモリ",hp:30,atk:8,col:"#7a66b8",drops:{cloth:.45,crystal:.4}},
@@ -86,3 +89,10 @@ QUESTS.push(
  {id:"q9",n:"港町の旅人",d:"通過風の港町第 5 關（桟橋）",chk:s=>(s.cleared[105]||0)>0,r:{shard:2,gold:150},title:"港町の旅人"},
  {id:"q10",n:"嵐を越えて",d:"擊敗 Boss「嵐の船長」",chk:s=>(s.cleared[110]||0)>0,r:{book:1,gold:300},title:"嵐の航海士"},
  {id:"q11",n:"波紋の剣士",d:"製作「波紋の剣」",chk:s=>!!(s.gear.owned.w_wave!==undefined),r:{stone:2}});
+
+const PETS={
+ slime:{n:"小史萊姆",art:"slime",col:"#7fd8a0",unlock:"通關四季の森第 2 關",chk:s=>(s.cleared[2]||0)>0,eff:"答對時恢復 2 HP"},
+ cat:{n:"小黑貓",art:"cat",col:"#3a3446",unlock:"通關四季の森第 5 關",chk:s=>(s.cleared[5]||0)>0,eff:"每答對 4 題，技能能量 +1"},
+ fox:{n:"小狐狸",art:"fox",col:"#e9a84f",unlock:"累計答對 100 題",chk:s=>s.st.correct>=100,eff:"通關經驗值 +8%"},
+ goblin:{n:"小哥布林",art:"goblin",col:"#7fbf5a",unlock:"通關ゴブリン野営地（第 9 關）",chk:s=>(s.cleared[9]||0)>0,eff:"通關金幣 +10%"},
+ dragon:{n:"小飛龍",art:"dragon",col:"#6ab0e8",unlock:"打倒嵐の船長（N3 Boss）",chk:s=>(s.cleared[110]||0)>0,eff:"攻擊力 +3"}};

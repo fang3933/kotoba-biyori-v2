@@ -8,11 +8,11 @@ const $=s=>document.querySelector(s);
 const G={view:"town",p:{},timers:[],data:null,B:null};
 /* ---------- 存檔 ---------- */
 const DEF=()=>({v:VER,created:false,name:"饅頭",look:{fur:"orange",weapon:"sword"},lv:1,xp:0,mats:{crystal:0,leaf:0,stone:0,shard:0,book:0,cloth:0,ore:0,gold:100},items:{potion:2},
- gear:{owned:{},eq:{}},skillLv:{sword:1,guess:1,heal:1},stars:{},cleared:{},chests:{},npc:{},quest:{},titles:["新米旅人"],title:"新米旅人",wrong:[],claims:{},
+ gear:{owned:{},eq:{}},skillLv:{sword:1,guess:1,heal:1,shield:1,time:1,grammar:1},pets:{owned:{},active:null},stars:{},cleared:{},chests:{},npc:{},quest:{},titles:["新米旅人"],title:"新米旅人",wrong:[],claims:{},
  st:{answered:0,correct:0,maxCombo:0,battles:0,wins:0,wrongCleared:0,crafted:0},set:{mute:false,reduce:false,timer:false,bgm:true},saved:0});
 let S=DEF();
 function load(){try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.v)S=migrate(j)}catch(e){}}
-function migrate(j){const d=DEF();const m={...d,...j,mats:{...d.mats,...j.mats},st:{...d.st,...j.st},set:{...d.set,...j.set},skillLv:{...d.skillLv,...j.skillLv},items:{...d.items,...j.items},gear:{owned:{...(j.gear?.owned)},eq:{...(j.gear?.eq)}}};m.v=VER;m.look={...(j.look||{}),fur:(j.look&&j.look.fur)||"orange",weapon:(j.look&&j.look.weapon)||"sword"};if(!m.name)m.name="饅頭";return m}
+function migrate(j){const d=DEF();const m={...d,...j,mats:{...d.mats,...j.mats},st:{...d.st,...j.st},set:{...d.set,...j.set},skillLv:{...d.skillLv,...j.skillLv},items:{...d.items,...j.items},gear:{owned:{...(j.gear?.owned)},eq:{...(j.gear?.eq)}}};m.pets={owned:{...((j.pets&&j.pets.owned)||{})},active:(j.pets&&j.pets.active)||null};m.v=VER;m.look={...(j.look||{}),fur:(j.look&&j.look.fur)||"orange",weapon:(j.look&&j.look.weapon)||"sword"};if(!m.name)m.name="饅頭";return m}
 function save(){try{S.saved=Date.now();localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 function exportSave(){return JSON.stringify({app:"kotoba-rpg",version:VER,exported:new Date().toISOString(),save:S})}
 function importSave(t){try{const j=JSON.parse(t);if(j.app!=="kotoba-rpg"||!j.save||!j.save.v)return"這不是有效的存檔檔案。";if(j.save.v>VER)return"存檔版本較新，請先更新遊戲。";S=migrate(j.save);save();return""}catch(e){return"無法讀取存檔：格式錯誤。"}}
@@ -28,10 +28,14 @@ const need=lv=>50+25*(lv-1);
 const upg=id=>S.gear.owned[id]||0;
 const eqObj=()=>{const o={};for(const k in S.gear.eq){const g=GEAR[S.gear.eq[k]];if(g)o[k]={...g,id:S.gear.eq[k]}}return o};
 function stats(){const e=eqObj();let hp=0,atk=0,def=0;for(const k in e){const g=e[k],m=1+.25*upg(S.gear.eq[k]);hp+=Math.round((g.hp||0)*m);atk+=Math.round((g.atk||0)*m);def+=Math.round((g.def||0)*m)}
- return{hp:50+12*S.lv+hp,atk:8+2*S.lv+atk,def:1+Math.floor(S.lv/2)+def}}
+ return{hp:50+12*S.lv+hp,atk:8+2*S.lv+atk+(S.pets.active==="dragon"?3:0),def:1+Math.floor(S.lv/2)+def}}
 function addMat(id,n){if(id==="potion"){S.items.potion=(S.items.potion||0)+n}else S.mats[id]=(S.mats[id]||0)+n}
 function gainXP(n){const ups=[];S.xp+=n;while(S.xp>=need(S.lv)){S.xp-=need(S.lv);S.lv++;ups.push(S.lv)}return ups}
 function toast(t){const d=document.createElement("div");d.className="toast";d.textContent=t;$("#game").appendChild(d);setTimeout(()=>d.remove(),1900)}
+function checkPets(){const n=[];for(const k in PETS)if(!S.pets.owned[k]&&PETS[k].chk(S)){S.pets.owned[k]=1;if(!S.pets.active)S.pets.active=k;n.push(k)}if(n.length){G.petPop=(G.petPop||[]).concat(n);save()}return n}
+const petHTML=(cls)=>S.pets.active?`<div class="pet ${cls||""}">${ART.pet(PETS[S.pets.active].art,PETS[S.pets.active].col)}</div>`:"";
+function fxOverlay(icon,text,ms=1100){const d=document.createElement("div");d.className="fxo";d.innerHTML=`<div class="fxi">${icon}</div><div class="fxt">${esc(text)}</div>`+Array.from({length:12},(_,i)=>`<i style="--a:${i*30}deg"></i>`).join("");$("#game").appendChild(d);setTimeout(()=>d.remove(),ms)}
+function showPetPop(){const k=G.petPop&&G.petPop.shift();if(!k)return;const P=PETS[k];sfx("lv");const h=`<div class="modal" data-a="petok"><div class="sheet c"><h3 style="color:#ffd878">新しい仲間！</h3><div class="pop" style="width:120px;margin:0 auto">${ART.pet(P.art,P.col)}</div><b>${P.n}</b><p class="small mute">${P.eff}</p><button class="btn sm" data-a="petok">一緒に行こう</button></div></div>`;$("#game").insertAdjacentHTML("beforeend",h)}
 function lookObj(){return S.look}
 const heroSVG=(o)=>ART.char(S.look,eqObj(),o);
 /* ---------- 教材資料與題庫 ---------- */
@@ -60,7 +64,7 @@ function go(v,p={}){clearTimers();G.view=v;G.p=p;render()}
 function shell(inner,{nav=true,top=true}={}){const st=stats();
  return(top?`<div class="top"><b>Lv.${S.lv}</b><div style="flex:1"><div class="bar xp"><i style="width:${100*S.xp/need(S.lv)}%"></i></div></div><span class="pill">●${S.mats.gold}</span><button class="pill" data-a="mute" style="border:0;color:inherit">${S.set.mute?"🔇":"🔊"}</button></div>`:"")+`<div class="view" id="vw">${inner}</div>`+(nav?`<div class="nav">${NAV.map(n=>`<button class="${(G.view===n[0]||(n[0]==="town"&&["forge","shop","train","review"].includes(G.view)))?"on":""}" data-a="nav" data-v="${n[0]}"><b>${n[1]}</b>${n[2]}</button>`).join("")}</div>`:"")}
 function render(){const g=$("#game");g.className=S.set.reduce?"reduce":"";if(!S.created&&G.view!=="create")G.view="create";
- const V=VIEWS[G.view];if(!V){go("town");return}const out=V();g.innerHTML=out.html;out.after&&out.after();bgm(!["battle"].includes(G.view)&&true)}
+ const V=VIEWS[G.view];if(!V){go("town");return}const out=V();g.innerHTML=out.html;out.after&&out.after();bgm(!["battle"].includes(G.view)&&true);if(G.petPop&&G.petPop.length&&G.view!=="battle"&&G.view!=="create"&&!document.querySelector(".modal"))showPetPop()}
 const VIEWS={};
 /* --- 建立角色 --- */
 const HC=["#5a3a22","#2a2430","#c9803a","#e8d27a","#8a5ad8","#d85a8a"],OC=["#4f7cc2","#4f9a58","#c05a5a","#8a5ad8","#d49a2c","#3a3f55"];
@@ -72,7 +76,7 @@ VIEWS.create=()=>{const t=G.p.tmp||(G.p.tmp={name:S.name||"饅頭",fur:S.look.fu
  <p class="small mute" style="margin:10px 0 2px">初始武器</p><div class="row">${[["sword","初心者之劍"],["staff","初心者之杖"],["book","記憶魔法書"]].map(w=>`<button class="btn sm ${t.weapon===w[0]?"":"sec"}" data-a="look" data-k="weapon" data-v="${w[0]}">${w[1]}</button>`).join("")}</div></div>
  <button class="btn" data-a="start">冒険を始める</button></div>`,{nav:false,top:false})}};
 /* --- 主城 --- */
-VIEWS.town=()=>{const st=nextStage();return{html:shell(`<div style="position:absolute;inset:0;background:#ffcf8a">${ART.town()}<div style="position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:24%;text-align:center" class="floaty">${heroSVG()}<div class="pill" style="display:inline-block;margin-top:2px">${esc(S.name)}｜${esc(S.title)}</div></div>
+VIEWS.town=()=>{const st=nextStage();return{html:shell(`<div style="position:absolute;inset:0;background:#ffcf8a">${ART.town()}<div style="position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:24%;text-align:center" class="floaty">${petHTML()}${heroSVG()}<div class="pill" style="display:inline-block;margin-top:2px">${esc(S.name)}｜${esc(S.title)}</div></div>
  <div style="position:absolute;left:0;right:0;top:8px;text-align:center"><button class="btn" data-a="cont">⚔ 繼續冒險（${st?"第 "+loc(st.id)+" 關 "+st.n:"四季の森 全制覇"}）</button></div></div>`),after:()=>{document.querySelectorAll("[data-go]").forEach(n=>n.addEventListener("click",()=>{sfx("click");const t=n.dataset.go;if(t==="guild")go("quest");else if(t==="lib")location.href="index.html";else if(t==="train")go("train");else if(t==="forge")go("forge");else if(t==="shop")go("shop");else go("char")}))}}};
 function nextStage(){return STAGES.find(s=>!S.cleared[s.id])||null}
 const prevId=id=>id===101?10:id-1;
@@ -151,6 +155,7 @@ VIEWS.char=()=>{const st=stats(),e=eqObj(),A=S.st.answered?Math.round(100*S.st.c
  <div class="card"><div class="small">Lv.${S.lv}　經驗 ${S.xp}/${need(S.lv)}</div><div class="bar xp"><i style="width:${100*S.xp/need(S.lv)}%"></i></div><div class="grid" style="margin-top:8px"><div class="slot">HP　<b>${st.hp}</b></div><div class="slot">攻擊力　<b>${st.atk}</b></div><div class="slot">防禦力　<b>${st.def}</b></div><div class="slot">稱號<br><select data-a="title" style="background:#0f1722;color:#f4ecd8;border:1px solid #4a6288;border-radius:6px;font-size:13px">${S.titles.map(t=>`<option ${t===S.title?"selected":""}>${esc(t)}</option>`).join("")}</select></div></div></div>
  <div class="card"><b>裝備</b><div class="grid" style="margin-top:6px">${slots}</div></div>${pick}
  <div class="card"><b>技能</b>${Object.entries(SKILLS).map(([k,s])=>`<div class="row" style="margin:6px 0"><span style="flex:1"><b>${s.n}</b> Lv.${S.skillLv[k]}${S.lv<s.lv?` <span class="tag">Lv.${s.lv} 解鎖</span>`:""}<br><span class="mute small">能量 ${s.cost}｜${s.d}</span></span><button class="btn sm sec" data-a="skup" data-v="${k}">強化 ◇${S.skillLv[k]}</button></div>`).join("")}<p class="mute small">強化消耗「文法の石」（等級數量）。</p></div>
+ <div class="card"><b>寵物夥伴</b><p class="mute small">選一隻跟著饅頭（再點一次取消）。</p>${Object.entries(PETS).map(([k,P])=>`<div class="row" style="margin:6px 0"><div style="width:44px">${S.pets.owned[k]?ART.pet(P.art,P.col):'<div style="font-size:30px;text-align:center;opacity:.5">？</div>'}</div><span style="flex:1"><b>${S.pets.owned[k]?P.n:"？？？"}</b><br><span class="mute small">${S.pets.owned[k]?P.eff:"解鎖：" +P.unlock}</span></span>${S.pets.owned[k]?`<button class="btn sm ${S.pets.active===k?"":"sec"}" data-a="pet" data-v="${k}">${S.pets.active===k?"同行中":"同行"}</button>`:""}</div>`).join("")}</div>
  <div class="card"><b>學習紀錄</b><p class="small">累計答題 ${S.st.answered}｜答對 ${S.st.correct}（${A}%）｜最大連擊 ${S.st.maxCombo}｜戰鬥 ${S.st.battles}（勝 ${S.st.wins}）｜錯題本 ${S.wrong.length} 題</p></div>
  <div class="card"><b>設定與存檔</b><div class="row" style="margin:8px 0"><button class="btn sm sec" data-a="set" data-v="mute">${S.set.mute?"🔇 靜音中":"🔊 音效開"}</button><button class="btn sm sec" data-a="set" data-v="bgm">BGM ${S.set.bgm?"開":"關"}</button><button class="btn sm sec" data-a="set" data-v="reduce">減少動畫 ${S.set.reduce?"開":"關"}</button><button class="btn sm sec" data-a="set" data-v="timer">答題計時 ${S.set.timer?"開":"關"}</button></div>
  <div class="row"><button class="btn sm" data-a="exp">匯出存檔</button><button class="btn sm sec" data-a="imp">匯入存檔</button><button class="btn sm sec" data-a="reset">重新開始</button></div><textarea id="sv" rows="3" placeholder="匯出的存檔文字會顯示在這裡；匯入時請貼上存檔文字" style="margin-top:8px;font-size:12px">${esc(G.p.sv||"")}</textarea><p class="mute small">${G.p.msg||"存檔版本 v"+VER+"（自動儲存在這個瀏覽器；換裝置請匯出再匯入）"}</p></div>`)}};
@@ -188,8 +193,8 @@ function nextQ(){let q;
  else if(B.mode==="train"){const s=(B.lv==="N3"?100:0)+1+Math.floor(Math.random()*10);q=mkQ(B.type==="all"?rnd(["mean","read","fill","conn","gmean"]):B.type,s)}
  else if(S.wrong.length&&Math.random()<.25&&loc(B.st.id)>1){const w=rnd(S.wrong);q={...w,rev:true,opts:[...w.opts]};const ans=w.opts[w.a];q.opts=shuf(q.opts);q.a=q.opts.indexOf(ans)}
  else q=stageQ(B.st,B.used);
- B.q=q;B.locked=false;B.ans=null;B.gone=new Set();B.t0=Date.now();renderBattle();startTimer()}
-function startTimer(){clearInterval(B.tm);if(!S.set.timer||B.mode==="review"&&false)return;const T=15000;B.tm=setInterval(()=>{if(!B||B.locked||G.view!=="battle")return;const r=1-(Date.now()-B.t0)/T,b=$("#tmb");if(b)b.style.width=Math.max(0,r*100)+"%";if(r<=0){clearInterval(B.tm);answer(-1)}},100)}
+ B.q=q;B.hint=null;B.locked=false;B.ans=null;B.gone=new Set();B.t0=Date.now();renderBattle();startTimer()}
+function startTimer(){clearInterval(B.tm);if(!S.set.timer||B.mode==="review"&&false)return;const T=15000;B.tm=setInterval(()=>{if(!B||B.locked||G.view!=="battle")return;const r=Math.min(1,1-(Date.now()-B.t0)/T),b=$("#tmb");if(b)b.style.width=Math.max(0,r*100)+"%";if(r<=0){clearInterval(B.tm);answer(-1)}},100)}
 function dmgNum(sel,txt,cls=""){const a=$(sel);if(!a)return;const d=document.createElement("div");d.className="dmg "+cls;d.textContent=txt;d.style.left=(30+Math.random()*40)+"%";d.style.top="20%";a.appendChild(d);setTimeout(()=>d.remove(),900)}
 function renderBattle(){const g=$("#game");g.className=S.set.reduce?"reduce":"";const q=B.q,e=B.e,P=stats(),boss=B.st.boss&&B.mode==="stage";
  const sk=Object.entries(SKILLS).map(([k,s])=>{const lock=S.lv<s.lv;return`<button data-a="skill" data-v="${k}" ${lock||B.energy<0||B.en<s.cost||B.locked?"disabled":""} class="${!lock&&B.en>=s.cost&&!B.locked?"ready":""}">${s.n}<br><span class="small">${lock?"Lv."+s.lv+"解鎖":"⚡"+s.cost}</span></button>`}).join("")+`<button data-a="potion" ${(S.items.potion||0)<1||B.locked?"disabled":""}>🧪回復藥<br><span class="small">×${S.items.potion||0}</span></button>`;
@@ -198,10 +203,10 @@ function renderBattle(){const g=$("#game");g.className=S.set.reduce?"reduce":"";
  g.innerHTML=`<div class="battle"><div class="bbg">${ART.battleBG(B.st.th)}</div>
  <div class="btop"><div class="row" style="justify-content:space-between"><b>${lbl}${boss?" ⚔BOSS":""}</b><span>第 ${B.wi+1}/${B.waves.length} 波｜答題 ${B.stat.n}｜連擊 <b style="color:#ffd878">${B.stat.combo}</b>${B.stat.combo>=3?" 🔥×1.5":""}</span><button class="pill" data-a="flee" style="border:0;color:inherit">退出</button></div>
  <div class="row small" style="margin-top:4px"><span style="min-width:110px">${e.n}</span><div class="bar ehp" style="flex:1"><i style="width:${100*e.hp/e.max}%"></i></div><span>${Math.max(0,e.hp)}/${e.max}</span><span class="pill" title="攻擊倒數">💥${e.cd}</span></div></div>
- <div class="arena" id="arena"><div class="enemy ek-${ENEMIES[e.k].art||e.k} ${B.fx.eh?"shake":""} ${B.fx.elunge?"elunge":""}">${ART.enemy(ENEMIES[e.k].art||e.k,ENEMIES[e.k].col)}</div><div class="hero ${B.fx.lunge?"lunge":""} ${B.fx.hh?"shake":""}">${heroSVG({state:B.fx.cast?"cast":B.fx.lunge?"atk":B.fx.hh?"hurt":(B.hp<B.hpMax*.25?"hurt":"idle")})}</div></div>
- <div class="qbox"><div class="row small" style="justify-content:space-between"><span class="qtype tag">${q.t}${q.rev?"（錯題再現）":""}</span>${S.set.timer?'<div class="bar" style="flex:1;height:7px;margin-left:8px"><i id="tmb" style="width:100%;background:#ffd878"></i></div>':""}</div><div class="qtext">${q.ruby?rb(q.q):esc(q.q)}</div>${opts}${B.ans!==null?`<div class="fb">${B.ans===q.a?"✔ 正解！":"✘ 答案是「"+esc(q.opts[q.a])+"」"}<br>${esc(q.why)}</div><button class="btn sm" data-a="next" style="margin-top:6px">次へ ▶</button>`:""}</div>
- <div class="top" style="position:relative;z-index:2;background:#0f1722f0"><span class="small">HP</span><div style="flex:1"><div class="bar hp"><i style="width:${100*B.hp/B.hpMax}%"></i></div></div><span class="small">${Math.max(0,B.hp)}/${B.hpMax}</span><span class="small">⚡</span><div style="width:70px"><div class="bar en"><i style="width:${10*B.en}%"></i></div></div><span class="small">${B.en}</span></div>
- <div class="skills">${sk}</div></div>`;
+ <div class="arena" id="arena"><div class="enemy ek-${ENEMIES[e.k].art||e.k} ${B.fx.eh?"shake":""} ${B.fx.elunge?"elunge":""}">${ART.enemy(ENEMIES[e.k].art||e.k,ENEMIES[e.k].col)}</div><div class="hero ${B.fx.lunge?"lunge":""} ${B.fx.hh?"shake":""}">${petHTML()}${heroSVG({state:B.fx.cast?"cast":B.fx.lunge?"atk":B.fx.hh?"hurt":(B.hp<B.hpMax*.25?"hurt":"idle")})}</div></div>
+ <div class="qbox"><div class="row small" style="justify-content:space-between"><span class="qtype tag">${q.t}${q.rev?"（錯題再現）":""}</span>${S.set.timer?'<div class="bar" style="flex:1;height:7px;margin-left:8px"><i id="tmb" style="width:100%;background:#ffd878"></i></div>':""}</div><div class="qtext">${q.ruby?rb(q.q):esc(q.q)}</div>${B.hint&&B.ans===null?`<div class="fb">💡 ${esc(B.hint)}</div>`:""}${opts}${B.ans!==null?`<div class="fb">${B.ans===q.a?"✔ 正解！":"✘ 答案是「"+esc(q.opts[q.a])+"」"}<br>${esc(q.why)}</div><button class="btn sm" data-a="next" style="margin-top:6px">次へ ▶</button>`:""}</div>
+ <div class="top" style="position:relative;z-index:2;background:#0f1722f0"><span class="small">${B.shield?"🛡":""}HP</span><div style="flex:1"><div class="bar hp"><i style="width:${100*B.hp/B.hpMax}%"></i></div></div><span class="small">${Math.max(0,B.hp)}/${B.hpMax}</span><span class="small">⚡</span><div style="width:70px"><div class="bar en"><i style="width:${10*B.en}%"></i></div></div><span class="small">${B.en}</span></div>
+ <div class="skills sk${Object.keys(SKILLS).length}">${sk}</div></div>`;
  B.fx={}}
 function hitEnemy(d,crit){B.e.hp-=d;B.stat.dmg+=d;B.fx={lunge:1,eh:1};sfx("hit");setTimeout(()=>{if(G.view==="battle")dmgNum("#arena",(crit?"🔥":"")+d)},30)}
 function answer(i){if(!B||B.locked)return;clearInterval(B.tm);B.locked=true;const q=B.q,ok=i===q.a,P=stats();B.ans=i;B.stat.n++;S.st.answered++;
@@ -209,18 +214,21 @@ function answer(i){if(!B||B.locked)return;clearInterval(B.tm);B.locked=true;cons
  if(ok){B.stat.ok++;S.st.correct++;B.stat.combo++;B.stat.max=Math.max(B.stat.max,B.stat.combo);S.st.maxCombo=Math.max(S.st.maxCombo,B.stat.combo);B.en=Math.min(10,B.en+(B.stat.combo>=3?2:1));
   const cb=B.stat.combo>=3,d=Math.max(1,Math.round(P.atk*(cb?1.5:1)*(.9+Math.random()*.2)));
   const wi=S.wrong.findIndex(w=>w.t+w.ref+w.q===key);if(wi>=0){S.wrong.splice(wi,1);if(B.mode==="review")S.st.wrongCleared++}
-  sfx("good");hitEnemy(d,cb);if(B.mode!=="train")B.e.cd=Math.max(1,B.e.cd-1)}
+  sfx("good");hitEnemy(d,cb);B.okc=(B.okc||0)+1;if(S.pets.active==="slime"&&B.hp>0){B.hp=Math.min(B.hpMax,B.hp+2)}if(S.pets.active==="cat"&&B.okc%4===0){B.en=Math.min(10,B.en+1);toast("🐈 小黑貓：能量 +1")}if(B.mode!=="train")B.e.cd=Math.max(1,B.e.cd-1)}
  else{B.stat.combo=0;sfx("bad");if(!S.wrong.some(w=>w.t+w.ref+w.q===key)&&B.mode!=="train"){S.wrong.push({t:q.t,ref:q.ref,q:q.q,opts:q.opts,a:q.a,why:q.why,ruby:q.ruby});if(S.wrong.length>80)S.wrong.shift()}
   if(B.mode!=="train")B.e.cd=Math.max(0,B.e.cd-2)}
  save();renderBattle();
  if(B.e.hp<=0){B.locked=true;B.pending="kill";return}
  if(B.e.cd<=0&&B.mode!=="train"){setTimeout(enemyAttack,350)}}
-function enemyAttack(){if(!B||G.view!=="battle")return;const P=stats(),d=Math.max(1,B.e.atk-P.def+Math.floor(Math.random()*3));B.hp-=d;B.e.cd=3;B.fx={elunge:1,hh:1};sfx("hit");renderBattle();B.fx={};dmgNum("#arena","-"+d,"me");
+function enemyAttack(){if(!B||G.view!=="battle")return;const P=stats();let d=Math.max(1,B.e.atk-P.def+Math.floor(Math.random()*3));if(B.shield){const L=S.skillLv.shield||1;d=Math.max(1,Math.round(d*(1-Math.min(.8,.6+.05*(L-1)))));B.shield=false;setTimeout(()=>toast("🛡 知識の盾で軽減！"),50)}B.hp-=d;B.e.cd=3;B.fx={elunge:1,hh:1};sfx("hit");renderBattle();B.fx={};dmgNum("#arena","-"+d,"me");
  if(B.hp<=0){B.hp=0;B.pending="dead";renderBattle()}}
 function nextStep(){if(B.pending==="dead"){endBattle(false);return}if(B.pending==="kill"||B.e.hp<=0){B.pending=null;B.stat.kills.push(B.e.k);B.wi++;if(B.wi>=B.waves.length){endBattle(true)}else nextWave();return}
  if(B.mode==="review"&&B.stat.n>=B.rev.length){endBattle(true);return}if(B.mode==="train"&&B.stat.n>=10){endBattle(true);return}nextQ()}
-function useSkill(k){if(B.locked)return;const s=SKILLS[k],L=S.skillLv[k]||1;if(S.lv<s.lv||B.en<s.cost)return;B.en-=s.cost;sfx("skill");const P=stats();
+function useSkill(k){if(B.locked)return;const s=SKILLS[k],L=S.skillLv[k]||1;if(S.lv<s.lv||B.en<s.cost)return;if(k==="time"&&!S.set.timer){toast("需要先在角色頁開啟「答題計時」");return}if(k==="shield"&&B.shield){toast("盾已經展開了");return}B.en-=s.cost;sfx("skill");const P=stats();
  if(k==="sword"){const d=Math.round(P.atk*3*(1+.25*(L-1)));B.e.hp-=d;B.stat.dmg+=d;B.fx={lunge:1,eh:1};renderBattle();dmgNum("#arena","⚔"+d);if(B.e.hp<=0){B.locked=true;B.pending="kill";setTimeout(nextStep,700)}}
+ else if(k==="shield"){B.fx={cast:1};B.shield=true;renderBattle();toast("🛡 下一次受到的傷害減少")}
+ else if(k==="time"){B.fx={cast:1};B.t0+=8000+2000*(L-1);renderBattle();toast("⏳ 時間延長！")}
+ else if(k==="grammar"){B.fx={cast:1};const q=B.q,g=G.data.g.find(x=>x.id===q.ref);B.hint=g&&q.t.startsWith("文法")?`${g.name}：接續「${g.connect}」`:`答案的第一個字是「${String(q.opts[q.a])[0]}」`;const wr=q.opts.map((_,i)=>i).filter(i=>i!==q.a&&!B.gone.has(i));if(wr.length>1)B.gone.add(rnd(wr));renderBattle()}
  else if(k==="guess"){B.fx={cast:1};const wrong=B.q.opts.map((_,i)=>i).filter(i=>i!==B.q.a&&!B.gone.has(i));const n=Math.min(wrong.length-1,1+(L>=3?1:0));shuf(wrong).slice(0,Math.max(0,n)).forEach(i=>B.gone.add(i));renderBattle();toast("✨ 排除錯誤選項")}
  else{B.fx={cast:1};const h=Math.round(B.hpMax*(.35+.08*(L-1)));B.hp=Math.min(B.hpMax,B.hp+h);renderBattle();dmgNum("#arena","+"+h,"heal")}}
 function usePotion(){if(B.locked||(S.items.potion||0)<1)return;S.items.potion--;const h=Math.round(B.hpMax*.4);B.hp=Math.min(B.hpMax,B.hp+h);save();renderBattle();dmgNum("#arena","+"+h,"heal");sfx("good")}
@@ -235,12 +243,12 @@ function endBattle(win){if(B.done)return;B.done=true;clearInterval(B.tm);const s
   if(first&&!S.claims["clr"+st.id]){S.claims["clr"+st.id]=1;add("crystal",1)}
   const old=S.stars[st.id]||0;if(R.stars>old){S.stars[st.id]=R.stars;if(R.stars===3&&!S.claims["s3-"+st.id]){S.claims["s3-"+st.id]=1;add("shard",1);add("stone",1);R.notes.push("★3 初回獎勵")}}
   if(st.boss){const bk=st.id===10?"boss":"boss"+st.id;if(!S.claims[bk]){S.claims[bk]=1;add("book",1);add("shard",2);R.gold+=st.lv==="N3"?300:150;R.notes.push("Boss 初回獎勵：古代の書");const tt=st.id===10?"森の守護者":"嵐の航海士";if(!S.titles.includes(tt)){S.titles.push(tt);R.notes.push("獲得稱號「"+tt+"」")}}}
-  S.cleared[st.id]=(S.cleared[st.id]||0)+1;
+  if(S.pets.active==="fox")R.xp=Math.round(R.xp*1.08);if(S.pets.active==="goblin")R.gold=Math.round(R.gold*1.1);S.cleared[st.id]=(S.cleared[st.id]||0)+1;
   if(!S.claims["bid:"+B.bid]){S.claims["bid:"+B.bid]=1;for(const k in R.drops)addMat(k,R.drops[k]);addMat("gold",R.gold);R.ups=gainXP(R.xp)}}
  else if(B.mode!=="stage"&&win){R.xp=s.ok*2;if(!S.claims["bid:"+B.bid]){S.claims["bid:"+B.bid]=1;R.ups=gainXP(R.xp)}}
  else if(!win){R.xp=Math.round(s.ok);R.gold=0;if(!S.claims["bid:"+B.bid]){S.claims["bid:"+B.bid]=1;R.ups=gainXP(R.xp)}}
  const ks=Object.keys(S.claims).filter(k=>k.startsWith("bid:"));if(ks.length>60)ks.slice(0,ks.length-60).forEach(k=>delete S.claims[k]);
- save();if(R.win&&R.first&&B.mode==="stage")G.walk={from:st.id};G.res=R;go("result")}
+ save();if(R.win&&R.first&&B.mode==="stage")G.walk={from:st.id};checkPets();G.res=R;go("result")}
 VIEWS.result=()=>{const R=G.res,st=B.st,boss=st.boss&&B.mode==="stage";if(R.ups.length)later(()=>sfx("lv"),900);else if(R.win)sfx("win");
  const ns=nextStage(),t=R.win?(boss?(st.lv==="N3"?"嵐の船長を討伐！":"忘れ霧の魔女を討伐！"):"VICTORY"):"DEFEAT";
  return{html:shell(`<div class="c" style="padding:14px"><div style="width:120px;margin:0 auto">${heroSVG({state:R.win?"win":"sleep"})}</div><h2 style="color:${R.win?"#ffd878":"#ff9a8a"}">${t}</h2>${R.win&&B.mode==="stage"?`<div style="font-size:42px;color:#ffc83a" class="pop">${"★".repeat(R.stars)}<span style="color:#555">${"★".repeat(3-R.stars)}</span></div>`:""}
@@ -250,7 +258,7 @@ VIEWS.result=()=>{const R=G.res,st=B.st,boss=st.boss&&B.mode==="stage";if(R.ups.
  ${R.notes.map(n=>`<div class="tag" style="margin:2px">${n}</div>`).join("")}
  ${!R.win?`<p class="mute small">錯題已加入錯題本，複習後再挑戰會更穩。</p>`:""}
  <div class="row" style="justify-content:center;margin-top:10px">${B.mode==="stage"?`<button class="btn sm sec" data-a="fight" data-v="${st.id}">${R.win?"再挑戰":"重新挑戰"}</button>`:""}${!R.win||S.wrong.length?`<button class="btn sm sec" data-a="nav" data-v="train">錯題複習</button>`:""}<button class="btn sm" data-a="${R.win&&ns&&B.mode==="stage"?"fight":"nav"}" data-v="${R.win&&ns&&B.mode==="stage"?ns.id:"adv"}">${R.win&&ns&&B.mode==="stage"?"下一關 ▶":"回到地圖"}</button></div></div>`),
- after:()=>{if(!(R.win&&B.mode==="stage"))return;later(()=>{const c=$("#chx");if(c)c.innerHTML=ART.chest(true);sfx("open");const d=$("#drp");if(d)d.innerHTML=Object.entries(R.drops).map(([k,n])=>`<span class="mat pop">${ART.mat(k)} ${MATS[k].n} ×${n}</span>`).join("")||'<span class="mute small">這次沒有素材掉落</span>';if(boss)later(()=>unlockN3(st.lv),1800)},700)}}};
+ after:()=>{if(!(R.win&&B.mode==="stage"))return;later(()=>{const c=$("#chx");if(c)c.innerHTML=ART.chest(true);sfx("open");const d=$("#drp");if(d)d.innerHTML=Object.entries(R.drops).map(([k,n])=>`<span class="mat pop ${MATS[k].rar!=="N"?"rare-"+MATS[k].rar:""}">${ART.mat(k)} ${MATS[k].n} ×${n}</span>`).join("")||'<span class="mute small">這次沒有素材掉落</span>';if(boss)later(()=>unlockN3(st.lv),1800)},700)}}};
 function unlockN3(lv){const n3=lv!=="N3";const h=`<div class="unlock" id="un"><h2 style="color:#ffd878">新しい道が開いた…</h2><p>${n3?"風の港町（N3）が解放された！":"月影の都（N2）へ続く道が見える。"}</p><p class="mute small">${n3?"在「冒險」地圖上方切換區域即可前往。":"※ N2 區域還在建置中，目前開放四季の森（N4）與風の港町（N3）。"}</p><button class="btn sm" data-a="closeun">OK</button></div>`;$("#game").insertAdjacentHTML("beforeend",h);sfx("win")}
 /* ---------- 動作 ---------- */
 document.addEventListener("click",e=>{const el=e.target.closest("[data-a]");if(!el)return;const a=el.dataset.a,v=el.dataset.v;
@@ -263,6 +271,8 @@ document.addEventListener("click",e=>{const el=e.target.closest("[data-a]");if(!
  case"region":{if(v==="N3"&&!(S.cleared[10]>0)){toast("先打倒四季の森的 Boss");break}G.region=v;go("adv");break}
  case"cont":{const st=nextStage()||STAGES[0];G.region=st.lv;go("adv");later(()=>stageSheet(st.id),50);break}
  case"closesheet":if(e.target===el||el.classList.contains("btn")||el.tagName==="BUTTON")document.querySelectorAll(".modal").forEach(m=>m.remove());break;
+ case"petok":document.querySelectorAll(".modal").forEach(m=>m.remove());if(G.petPop&&G.petPop.length)showPetPop();break;
+ case"pet":{S.pets.active=S.pets.active===v?null:v;save();render();break}
  case"closeun":$("#un")?.remove();break;
  case"zin":case"zout":case"zhome":{const m=G.map,w=$("#mw");if(a==="zhome"){centerMap();break}const nz=m.z*(a==="zin"?1.25:.8),cx=w.clientWidth/2,cy=w.clientHeight/2;m.tx=cx-(cx-m.tx)*nz/m.z;m.ty=cy-(cy-m.ty)*nz/m.z;m.z=nz;applyMap();break}
  case"learn":learnSheet(+v);break;
@@ -280,9 +290,9 @@ document.addEventListener("click",e=>{const el=e.target.closest("[data-a]");if(!
  case"skup":{const L=S.skillLv[v];if(L>=5){toast("已達上限");break}if((S.mats.stone||0)<L){toast("文法の石不足（需要 "+L+"）");break}S.mats.stone-=L;S.skillLv[v]++;save();sfx("skill");toast(SKILLS[v].n+" → Lv."+S.skillLv[v]);render();break}
  case"title":break;
  case"qclaim":{const q=QUESTS.find(x=>x.id===v);if(!q||S.quest[v]||!q.chk(S)||S.claims["q"+v])break;S.claims["q"+v]=1;S.quest[v]=1;for(const k in q.r)addMat(k,q.r[k]);if(q.title&&!S.titles.includes(q.title))S.titles.push(q.title);save();sfx("open");toast("獎勵已領取");render();break}
- case"craft":{const g=GEAR[v];if(S.gear.owned[v]!==undefined||!Object.entries(g.rec).every(([k,n])=>(S.mats[k]||0)>=n))break;for(const k in g.rec)S.mats[k]-=g.rec[k];S.gear.owned[v]=0;S.st.crafted++;save();sfx("skill");toast("製作完成：「"+g.n+"」");render();break}
+ case"craft":{const g=GEAR[v];if(S.gear.owned[v]!==undefined||!Object.entries(g.rec).every(([k,n])=>(S.mats[k]||0)>=n))break;for(const k in g.rec)S.mats[k]-=g.rec[k];S.gear.owned[v]=0;S.st.crafted++;save();sfx("skill");fxOverlay("⚒","製作完成：「"+g.n+"」");render();break}
  case"craftp":if((S.mats.leaf||0)>=3){S.mats.leaf-=3;S.items.potion=(S.items.potion||0)+1;save();sfx("good");toast("製作了回復藥");render()}break;
- case"upgrade":{const u=upg(v),sh=u+1,gd=40*(u+1);if(u>=5||(S.mats.shard||0)<sh||S.mats.gold<gd)break;S.mats.shard-=sh;S.mats.gold-=gd;S.gear.owned[v]=u+1;save();sfx("skill");toast("強化成功 +"+(u+1));render();break}
+ case"upgrade":{const u=upg(v),sh=u+1,gd=40*(u+1);if(u>=5||(S.mats.shard||0)<sh||S.mats.gold<gd)break;S.mats.shard-=sh;S.mats.gold-=gd;S.gear.owned[v]=u+1;save();sfx("skill");fxOverlay("✨","強化成功 +"+(u+1));render();break}
  case"buy":{const[k,p]=v.split("|");if(S.mats.gold<+p)break;S.mats.gold-=+p;addMat(k,1);save();sfx("good");render();break}
  case"xchg":if((S.mats.crystal||0)>=5){S.mats.crystal-=5;S.mats.stone++;save();sfx("good");render()}break;
  case"crys":{const n=S.mats.crystal||0;if(n<1)break;S.mats.crystal=0;const ups=gainXP(25*n);save();sfx(ups.length?"lv":"good");toast("經驗值 +"+25*n+(ups.length?"　Lv."+S.lv+"！":""));render();break}
@@ -298,5 +308,5 @@ document.addEventListener("change",e=>{if(e.target.dataset.a==="title"){S.title=
 /* ---------- 啟動 ---------- */
 (async()=>{load();try{await loadData()}catch(e){$("#game").innerHTML='<div class="card">無法載入教材資料（'+esc(e.message)+'）。請用 http 伺服器或 GitHub Pages 開啟。</div>';return}
  document.addEventListener("pointerdown",()=>{if(!S.set.mute&&S.set.bgm&&!bgmT)bgm(true)},{once:true});
- window.__rpg={get S(){return S},get B(){return B},go,startBattle,answer,nextStep,STAGES};
+ checkPets();window.__rpg={renderBattle:()=>renderBattle(),get S(){return S},get B(){return B},go,startBattle,answer,nextStep,STAGES};
  render()})();
