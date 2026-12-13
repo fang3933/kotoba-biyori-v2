@@ -1,0 +1,58 @@
+{
+ "batch": "batch23-fix",
+ "created": "2026-12-13",
+ "generator": "claude",
+ "request": "修正振假名",
+ "items": [
+  {
+   "word": "何気ない",
+   "reading": "なにげない",
+   "meaning": "不經意的、無心的",
+   "pos": "い形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[何気|なにげ]ない[一言|ひとこと]が、[彼女|かのじょ]を[傷|きず]つけた。",
+   "example_zh": "不經意的一句話傷了她。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "written",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布單字清單，非官方分級）；讀音與詞性以 JMdict 校驗，例句為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創例句"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01305",
+   "exercise": {
+    "type": "reading",
+    "question": "「何気ない」的讀音是？",
+    "options": [
+     "なにけない",
+     "なにげない",
+     "ちしき",
+     "もうしあげる"
+    ],
+    "answer": 1,
+    "explanation": "何気ない（なにげない）：不經意的、無心的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-13",
+   "kind": "vocab"
+  }
+ ]
+}
