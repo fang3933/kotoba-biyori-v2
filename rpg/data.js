@@ -21,6 +21,9 @@ const GEAR={
  s_boots:{n:"旅人の靴",slot:"shoes",col:"#8a5a33",def:1,hp:6,rec:{ore:2,cloth:1,gold:30}},
  w_moon:{n:"月影の杖",slot:"weapon",kind:"staff",col:"#cbb8ff",atk:26,rec:{ore:8,shard:6,book:1,gold:400}},
  c_moon:{n:"月影のマント",slot:"cape",col:"#4a3a8a",def:9,hp:25,rec:{cloth:8,shard:3,gold:300}},
+ w_dragon:{n:"竜牙の剣",slot:"weapon",kind:"sword",col:"#ff9a6a",atk:36,rec:{ore:10,shard:8,book:2,gold:700}},
+ c_star:{n:"星空のマント",slot:"cape",col:"#2a3a8a",def:12,hp:35,rec:{cloth:10,shard:5,gold:500}},
+ a_dragon:{n:"竜の護符",slot:"acc",col:"#ff7a4a",atk:5,def:5,hp:20,rec:{shard:4,book:1,gold:400}},
  w_wave:{n:"波紋の剣",slot:"weapon",kind:"silver",col:"#8ad0ff",atk:18,rec:{ore:6,shard:4,gold:250}},
  h_cap:{n:"船乗りの帽子",slot:"hat",col:"#3a5a9a",def:4,hp:6,rec:{cloth:4,gold:100}},
  c_sea:{n:"港町の外套",slot:"cape",col:"#2f6a9a",def:6,hp:15,rec:{cloth:6,shard:2,gold:150}},
@@ -53,6 +56,11 @@ const ENEMIES={
  garg:{art:"golem",n:"ガーゴイル",hp:78,atk:14,col:"#7a7f9a",drops:{ore:.5,stone:.3,shard:.3,crystal:.5}},
  bat2:{art:"bat",n:"月夜のコウモリ",hp:46,atk:12,col:"#5a4a9a",drops:{cloth:.5,crystal:.4}},
  sage:{art:"witch",n:"月影の賢者",hp:100,atk:17,col:"#5a3a9a",drops:{}},
+ yeti:{art:"golem",n:"雪の巨人",hp:85,atk:15,col:"#e6f0fa",drops:{ore:.5,stone:.3,shard:.3,crystal:.5}},
+ fbat:{art:"bat",n:"吹雪コウモリ",hp:55,atk:14,col:"#bfe0ff",drops:{cloth:.5,crystal:.4}},
+ sknight:{art:"skeleton",n:"天空の騎士",hp:72,atk:17,col:"#ffe27a",drops:{ore:.45,shard:.35,crystal:.5}},
+ stard:{art:"ghost",n:"星屑の精",hp:58,atk:14,col:"#fff2a8",drops:{stone:.4,shard:.3,crystal:.45}},
+ rmimic:{art:"mimic",n:"古代の宝箱竜",hp:80,atk:16,col:"#3a8ad8",drops:{book:.15,shard:.5,stone:.35,crystal:.6}},
  sslime:{art:"slime",n:"海スライム",hp:30,atk:7,col:"#5ab0e0",drops:{leaf:.5,crystal:.4,cloth:.2}},
  gull:{art:"bat",n:"港のカモメ",hp:32,atk:8,col:"#9ad0f0",drops:{cloth:.45,crystal:.4}},
  crab:{art:"golem",n:"岩ガニ",hp:60,atk:12,col:"#e07a5a",drops:{ore:.5,shard:.3,stone:.3,crystal:.5}},
@@ -122,3 +130,21 @@ QUESTS.push(
  {id:"q12",n:"月影の都の旅人",d:"通過月影の都第 5 關（魔導図書館）",chk:s=>(s.cleared[205]||0)>0,r:{shard:3,gold:250},title:"月影の旅人"},
  {id:"q13",n:"月光の試練",d:"擊敗 Boss「月影の賢者」",chk:s=>(s.cleared[210]||0)>0,r:{book:2,gold:500},title:"月影の導き手"},
  {id:"q14",n:"月影の杖",d:"製作「月影の杖」",chk:s=>!!(s.gear.owned.w_moon!==undefined),r:{stone:3}});
+
+const N1S=[
+ {lv:"N1",id:301,n:"雪原の入口",th:"winter",w:["fbat","stard"],q:["mean","read"],x:400,y:1380,lore:"白い雪原の果て。吹く風が、難しいことばを運んでくる。"},
+ {lv:"N1",id:302,n:"凍てつく峠",th:"winter",w:["fbat","yeti"],q:["read","mean"],x:260,y:1290,lore:"凍った峠道。足元の氷に、古い文字が刻まれている。"},
+ {lv:"N1",id:303,n:"氷の洞窟",th:"winter",w:["yeti","stard","fbat"],q:["fill","read"],x:540,y:1200,chest:true,lore:"青く光る洞窟。氷の奥に宝箱が見える。"},
+ {lv:"N1",id:304,n:"山小屋",th:"winter",w:["stard","yeti"],q:["conn","mean"],x:300,y:1090,npc:"登山家のユキ",lore:"吹雪で動けない登山家が、小屋で助けを待っている。"},
+ {lv:"N1",id:305,n:"雪山の頂",th:"winter",w:["yeti","sknight","fbat"],q:["mean","fill","conn"],x:540,y:980,lore:"雲の上にそびえる頂。空の道がここから始まる。"},
+ {lv:"N1",id:306,n:"天空の橋",th:"spring",w:["sknight","stard","sknight"],q:["gmean","fill","read"],x:280,y:870,chest:true,lore:"雲の上にかかる光の橋。落ちないように、正しく答えよう。"},
+ {lv:"N1",id:307,n:"空の神殿",th:"spring",w:["sknight","rmimic"],q:["conn","gmean","mean"],x:520,y:760,npc:"星読みのソラ",lore:"星を読む神官が、古い言葉の意味を尋ねている。"},
+ {lv:"N1",id:308,n:"浮遊庭園",th:"spring",w:["rmimic","stard","rmimic"],q:["fill","conn","read","mean"],x:300,y:650,chest:true,lore:"空に浮かぶ庭園。宝を守る竜の宝箱が潜んでいる。"},
+ {lv:"N1",id:309,n:"竜の遺跡",th:"winter",w:["sknight","yeti","rmimic"],q:["fill","conn","gmean","read","mean"],x:520,y:540,lore:"巨大な竜の骨が眠る遺跡。空気が震えている。"},
+ {lv:"N1",id:310,n:"ドラゴン",th:"winter",w:["dragon","dragon","dragon"],q:["fill","conn","gmean","read","mean"],x:400,y:380,boss:true,lore:"星の果てに棲む古の竜。ことばの力を試される最後の戦い。"}];
+STAGES.push(...N1S);
+REG.N1={n:"星の果て",base:3.6,mul:3.5,short:"竜",title:"星を超えし者",bossGold:800,win:"ドラゴンを討伐！ 星の果てに到達した！"};
+QUESTS.push(
+ {id:"q15",n:"雪山を越えて",d:"通過星の果て第 5 關（雪山の頂）",chk:s=>(s.cleared[305]||0)>0,r:{shard:4,gold:350},title:"雪山の旅人"},
+ {id:"q16",n:"星の果ての主",d:"擊敗 Boss「ドラゴン」",chk:s=>(s.cleared[310]||0)>0,r:{book:3,gold:800},title:"星を超えし者"},
+ {id:"q17",n:"竜牙の剣",d:"製作「竜牙の剣」",chk:s=>!!(s.gear.owned.w_dragon!==undefined),r:{stone:4}});
