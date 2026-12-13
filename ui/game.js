@@ -2,7 +2,10 @@
 /* ことば日和 新版介面層：探索地圖／關卡答題／通關畫面。
    - 教材來自 data/app/*.json（D.g/D.v/D.ex/D.r/D.t），不改教材 ID；學習紀錄寫入同一份 localStorage「kotoba7」（新增 S.gp / S.glv / S.gtime，舊欄位不動）。
    - 不含金幣、鑽石、體力、道具；成果＝關卡完成度、正確率、學習時間、單字／文法數、連續天數、錯題複習。 */
-const GLV=["N5","N4","N3","N2","N1"],NODES=8,QMAX=8;
+const GLV=["N5","N4","N3","N2","N1"],CH=8,QMAX=8;
+/* 關卡總數依教材量計算：每關約 5 個單字、2 項文法，讓全部單字與文法都排進關卡；每 8 關為一章 */
+function gN(lv){const P=gPools(lv);return Math.max(1,Math.ceil(P.V.length/5),Math.ceil(P.G.length/2))}
+const gChN=lv=>Math.ceil(gN(lv)/CH);
 const GI={N5:{ch:"第1章",t:"はじまりの町",s:"櫻花小鎮",c:"#e8668a"},N4:{ch:"第2章",t:"にぎやかな商店街",s:"日式商店街",c:"#e0873a"},N3:{ch:"第3章",t:"古都をあるく",s:"京都古都",c:"#b9553f"},N2:{ch:"第4章",t:"東京の街で",s:"東京城市生活",c:"#4a7fc0"},N1:{ch:"第5章",t:"日本文化の旅",s:"日本文化探索",c:"#7a5ab0"}};
 const NPOS=[[105,810],[265,718],[122,624],[262,530],[116,436],[268,342],[126,248],[254,154]];
 const QL={mean:"単語・意味",read:"単語・読み方",match:"単語配對",listen:"聴解",fill:"文法填空",order:"句子重組",err:"錯誤辨識",trans:"日中翻譯",comp:"閱讀理解",convo:"情境會話"};
@@ -23,15 +26,18 @@ function gPools(lv){D._gp??={};if(D._gp[lv])return D._gp[lv];
   const R=D.r.filter(r=>r.level===lv&&(r.qs||[]).length);
   const T=lv==="N4"?D.t:[];
   return D._gp[lv]={V,G,X,R,T}}
-function gSpec(lv,n){const P=gPools(lv),take=(a,k,off)=>{const r=[];for(let i=0;i<Math.min(k,a.length);i++)r.push(a[(off+i)%a.length]);return r};
-  return{lv,n,id:lv+"-"+(n+1),V:take(P.V,5,n*5),G:take(P.G,2,n*2)}}
-function gTitle(s){const g=s.G[0],v=s.V[0];return g?plain(g.name).replace(/^助詞・/,"助詞 "):v?plain(v.word)+" など":"ことば"}
+function gSpec(lv,n){const P=gPools(lv),L=gN(lv),take=(a,k,off)=>{const r=[];for(let i=0;i<Math.min(k,a.length);i++)r.push(a[(off+i)%a.length]);return r};
+  const vs=Math.floor(n*P.V.length/L),gs=Math.floor(n*P.G.length/L),gk=Math.max(2,Math.ceil(P.G.length/L));
+  return{lv,n,id:lv+"-"+(n+1),V:take(P.V,5,vs),G:take(P.G,gk,gs)}}
+function gTitle(s){const g=s.G[0],v=s.V[0],prev=s.n>0?gSpec(s.lv,s.n-1).G[0]:null;
+  if(g&&(!prev||prev.id!==g.id))return plain(g.name).replace(/^助詞・/,"助詞 ");
+  return v?plain(v.word)+" など":(g?plain(g.name):"ことば")}
 function gStatus(s){const items=[...s.V,...s.G],bad=items.filter(x=>x.proof==="未校對"||/待/.test(x.status||"")).length;return bad?`教材狀態：${items.some(x=>x.proof==="未校對")?"未校對":"待確認"}`:"教材狀態：已校對"}
 function gNodeState(lv,n){const r=gp(lv,n),cur=gCur(lv);
   if(r){const s=gSpec(lv,n),dueN=[...s.V,...s.G].filter(x=>{const i=S.it[x.id];return i&&i.n<=TODAY()&&i.ng>0&&i.b<=2}).length;return dueN?"review":"done"}
   return n===cur?"cur":"todo"}
-function gCur(lv){for(let n=0;n<NODES;n++)if(!gp(lv,n))return n;return NODES-1}
-function gLvDone(lv){let c=0;for(let n=0;n<NODES;n++)if(gp(lv,n))c++;return c}
+function gCur(lv){const N=gN(lv);for(let n=0;n<N;n++)if(!gp(lv,n))return n;return N-1}
+function gLvDone(lv){let c=0;const N=gN(lv);for(let n=0;n<N;n++)if(gp(lv,n))c++;return c}
 
 /* ---------- 題目產生 ---------- */
 const nearLen=(arr,t,k)=>arr.filter(x=>x!==t).sort((a,b)=>Math.abs(Array.from(a).length-Array.from(t).length)-Math.abs(Array.from(b).length-Array.from(t).length)||(Math.random()-.5)).slice(0,k);
@@ -86,30 +92,33 @@ const starsOf=a=>a>=.9?3:a>=.7?2:1;
 const petals=n=>`<div class="ptl" aria-hidden="true">${[...Array(n)].map((_,i)=>`<i style="left:${(i*37+11)%100}%;animation-delay:${-(i*1.7)%9}s;animation-duration:${8+(i*3)%6}s;--s:${.6+(i%4)*.25}"></i>`).join("")}</div>`;
 
 /* ---------- 探索地圖 ---------- */
-let GW=null;const mpos=n=>{const[x,y]=NPOS[n],side=x<200?1:-1;return[((x+side*52)/3.9).toFixed(2),((y+8)/9).toFixed(2)]};
+let GW=null;const mpos=n=>{const[x,y]=NPOS[n%CH],side=x<200?1:-1;return[((x+side*52)/3.9).toFixed(2),((y+8)/9).toFixed(2)]};
 VIEWS.diary=VIEWS.home;
-VIEWS.gmap=()=>{const lv=gLv(),I=GI[lv],done=gLvDone(lv),cur=gCur(lv),sel=st.sel??cur,sp=gSpec(lv,sel),pd=gp(lv,sel);
-  const pts=NPOS.map(([x,y])=>[x,y]);
-  const seg=(i)=>{const[a,b]=[pts[i],pts[i+1]],my=(a[1]+b[1])/2;return`M${a[0]} ${a[1]} C${a[0]} ${my} ${b[0]} ${my} ${b[0]} ${b[1]}`};
-  const path=pts.slice(0,-1).map((_,i)=>`<path d="${seg(i)}" class="pb"/><path d="${seg(i)}" class="pd ${gp(lv,i)?"on":""}"/>`).join("");
-  const nodes=NPOS.map(([x,y],n)=>{const s=gNodeState(lv,n),r=gp(lv,n),g=gSpec(lv,n),lab=gTitle(g).slice(0,9);
+VIEWS.gmap=()=>{const lv=gLv(),I=GI[lv],N=gN(lv),done=gLvDone(lv),cur=gCur(lv),C=gChN(lv),ch=Math.min(C-1,st.ch??Math.floor(cur/CH)),b0=ch*CH,cnt=Math.min(CH,N-b0);
+  const sel=(st.sel!=null&&st.sel>=b0&&st.sel<b0+cnt)?st.sel:(cur>=b0&&cur<b0+cnt?cur:b0),sp=gSpec(lv,sel),pd=gp(lv,sel);
+  const pts=NPOS.slice(0,cnt);
+  const seg=i=>{const[a,b]=[pts[i],pts[i+1]],my=(a[1]+b[1])/2;return`M${a[0]} ${a[1]} C${a[0]} ${my} ${b[0]} ${my} ${b[0]} ${b[1]}`};
+  const path=pts.slice(0,-1).map((_,i)=>`<path d="${seg(i)}" class="pb"/><path d="${seg(i)}" class="pd ${gp(lv,b0+i)?"on":""}"/>`).join("");
+  const nodes=pts.map(([x,y],k)=>{const n=b0+k,s=gNodeState(lv,n),r=gp(lv,n),g=gSpec(lv,n),lab=gTitle(g).slice(0,9);
     const ic=s==="done"||s==="review"?IC.check:s==="cur"?IC.play:`<b>${n+1}</b>`;
     return`<button class="node ${s} ${n===sel?"sel":""}" style="left:${x/3.9}%;top:${y/9}%" data-a="gsel" data-v="${n}" aria-label="第${n+1}話 ${esc(lab)}"><span class="nb">${ic}</span>${s==="review"?'<em class="rv">復習</em>':""}<span class="nl">${esc(lab)}</span>${r?`<span class="ns">${gstars(r.stars)}</span>`:""}</button>`}).join("");
-  const mp=mpos(cur);
-  const pct=Math.round(done/NODES*100);
+  const mp=mpos(cur),pet=cur>=b0&&cur<b0+cnt?`<div class="mpet" style="left:${mp[0]}%;top:${mp[1]}%">${MASCOT("welcome")}<div class="say">${done?"つぎはここだよ！":"やっほー！いっしょに日本語の旅へ！"}</div></div>`:"";
+  const pct=Math.round(done/N*100);
+  const chn=`<div class="chrow"><button class="chb" data-a="gch" data-v="-1" ${ch<=0?"disabled":""} aria-label="前の章">‹</button><div class="chn"><b>第${ch+1}章</b> ／ 全${C}章<small>第${b0+1}〜${b0+cnt}話</small></div><button class="chb" data-a="gch" data-v="1" ${ch>=C-1?"disabled":""} aria-label="次の章">›</button></div>`;
   const lvp=GLV.map(l=>`<button class="lvp ${l===lv?"on":""}" data-a="glv" data-v="${l}">${l}</button>`).join("");
   const words=sp.V.slice(0,3).map(v=>plain(v.word)).join("・"),gn=sp.G[0]?plain(sp.G[0].name):"";
-  return`<div class="gm gl-${lv}"><div class="hud"><div class="hud-l"><div class="hud-av">${MASCOT("happy")}</div><div class="hud-t"><small>${I.ch}・${I.s}</small><b>${I.t}</b><div class="hbar"><i style="width:${pct}%"></i></div></div></div>
+  return`<div class="gm gl-${lv}"><div class="hud"><div class="hud-l"><div class="hud-av">${MASCOT("happy")}</div><div class="hud-t"><small>${lv}・${I.s}</small><b>${I.t}</b><div class="hbar"><i style="width:${pct}%"></i></div></div></div>
    <div class="hud-r"><button class="ib" data-a="gsnd" aria-label="音效">${S.mute?IC.mute:IC.snd}</button><button class="ib" data-a="go2" data-v="set" aria-label="設定">${IC.gear}</button></div></div>
-   <div class="lvrow">${lvp}<button class="lvp diag" data-a="ptgo">程度診斷</button></div>
+   <div class="lvrow">${lvp}<button class="lvp diag" data-a="ptgo">程度診斷</button></div>${chn}
    <div class="mapscroll" id="ms"><div class="mapw">${SCENE(lv)}${petals(10)}<svg class="mpath" viewBox="0 0 390 900" preserveAspectRatio="none" aria-hidden="true">${path}</svg>${nodes}
-    <div class="mpet" style="left:${mp[0]}%;top:${mp[1]}%">${MASCOT("welcome")}<div class="say">${done?"つぎはここだよ！":"やっほー！いっしょに日本語の旅へ！"}</div></div></div></div>
-   <div class="lcard"><div class="lc-h"><span class="lc-k">${pd?"もういちど":"いまのレッスン"}</span><span class="lc-n">第${sel+1}話</span><span class="lc-p">${done}／${NODES}</span></div>
+    ${pet}</div></div>
+   <div class="lcard"><div class="lc-h"><span class="lc-k">${pd?"もういちど":"いまのレッスン"}</span><span class="lc-n">第${sel+1}話</span><span class="lc-p">${done}／${N}</span></div>
     <div class="lc-t">${esc(gTitle(sp))}</div><div class="lc-l"><span>単語：${esc(words)}</span><span>${gn?"文法："+esc(gn):""}</span></div>
     <div class="lc-f"><small class="stat">${esc(gStatus(sp))}${pd?`・前回 ${Math.round(pd.best*100)}%`:""}</small><button class="go" data-a="gstart" data-v="${sel}">${pd?"もう一度":"レッスンをはじめる"}</button></div></div></div>`};
 VIEWS.home=VIEWS.gmap;VIEWS.cover=VIEWS.gmap;
 Object.assign(A,{
  glv:v=>{S.glv=v;S.set.level=v;st={};save();render()},
+ gch:v=>{const lv=gLv(),C=gChN(lv),c=Math.max(0,Math.min(C-1,(st.ch??Math.floor(gCur(lv)/CH))+(+v)));st={ch:c};render()},
  gsel:v=>{const m=$("ms");st.mst=m?m.scrollTop:null;st.sel=+v;render()},
  gsnd:()=>{S.mute=!S.mute;save();if(!S.mute)sfx("tap",true);render()},
  gstart:v=>{const lv=gLv();GQ=gBuild(lv,+v);GQ.n=+v;GQ.i=0;GQ.ok=0;GQ.t0=Date.now();GQ.log=[];GQ.res=null;GQ.sel=null;go("play")},
@@ -167,15 +176,15 @@ Object.assign(A,{
  gexp:()=>{st.exp=!st.exp;render()},gquit:()=>{st.quit=!st.quit;render()},gquit2:()=>{GQ=null;H=[];tab("gmap")},
  gnext:()=>{st.exp=false;if(GQ.i+1>=GQ.qs.length){gFinish();return}GQ.i++;GQ.res=null;GQ.sel=null;GQ.ok1=null;render();const m=document.querySelector(".qm");m&&(m.scrollTop=0)},
  gmap:()=>{GQ=null;H=[];tab("gmap")},
- gnextlv:()=>{const lv=gLv();let n=GQ.n+1,l=lv;if(n>=NODES){const i=GLV.indexOf(lv);if(i<GLV.length-1){l=GLV[i+1];n=0;S.glv=l;S.set.level=l}else return A.gmap()}A.gstart(n);},
+ gnextlv:()=>{const lv=gLv();let n=GQ.n+1,l=lv;if(n>=gN(lv)){const i=GLV.indexOf(lv);if(i<GLV.length-1){l=GLV[i+1];n=0;S.glv=l;S.set.level=l}else return A.gmap()}A.gstart(n);},
 });
 /* ---------- 通關 ---------- */
-function gFinish(){const lv=GQ.s.lv,n=GQ.n;{const m=mpos(gCur(lv));GW={lv,l:m[0]+'%',t:m[1]+'%'}}const tot=GQ.qs.length,acc=GQ.ok/tot,secs=Math.max(1,Math.round((Date.now()-GQ.t0)/1000)),prev=gp(lv,n);
+function gFinish(){const lv=GQ.s.lv,n=GQ.n;{const m=mpos(gCur(lv));GW={lv,ch:Math.floor(gCur(lv)/CH),l:m[0]+'%',t:m[1]+'%'}}const tot=GQ.qs.length,acc=GQ.ok/tot,secs=Math.max(1,Math.round((Date.now()-GQ.t0)/1000)),prev=gp(lv,n);
   const vids=uniq(GQ.qs.flatMap(q=>q.refs||[]));const nv=vids.filter(i=>i[0]==="V").length,ng=vids.filter(i=>i[0]==="G").length;
   S.gp??={};const best=prev?Math.max(prev.best,acc):acc;S.gp[lv+"-"+(n+1)]={best,stars:starsOf(best),plays:(prev?.plays||0)+1,last:TODAY(),ok:GQ.ok,tot};
   (S.gtime??={})[TODAY()]=(S.gtime[TODAY()]||0)+secs;const d=S.days[TODAY()]??={n:0,ok:0,tot:0};d.n++;S.glast={lv,n};S.xp=(S.xp||0)+20;save();
   GQ.out={lv,n,tot,ok:GQ.ok,acc,secs,nv,ng,streak:streak(),stars:starsOf(acc),first:!prev};st={};sfx("done");V={v:"clear",p:{}};render(1)}
-VIEWS.clear=()=>{const o=GQ?.out;if(!o)return VIEWS.gmap();const mm=Math.floor(o.secs/60),ss=o.secs%60,last=o.lv===GLV[4]&&o.n===NODES-1;
+VIEWS.clear=()=>{const o=GQ?.out;if(!o)return VIEWS.gmap();const mm=Math.floor(o.secs/60),ss=o.secs%60,last=o.lv===GLV[4]&&o.n===gN(o.lv)-1;
   const conf=[...Array(40)].map((_,i)=>`<i style="left:${(i*29+7)%100}%;--d:${(i*0.13)%2.4}s;--c:${["#ff8fa8","#ffd34d","#7ad0a0","#8ab8ff","#fff"][i%5]};--r:${(i*47)%360}deg"></i>`).join("");
   const cell=(ico,k,v)=>`<div class="rc"><span class="ri">${ico}</span><small>${k}</small><b>${v}</b></div>`;
   return`<div class="gc gl-${o.lv}"><div class="qbg">${SCENE(o.lv)}</div><div class="qwash lite"></div>${petals(14)}<div class="conf">${conf}</div>
@@ -199,7 +208,7 @@ render=function(a){if(V.v==='cover'||V.v==='home'){V={v:'gmap',p:{}};H=[]}_rende
   if(v==="play"||v==="clear"){$("top").innerHTML="";$("bot").innerHTML=""}
   else if(v==="gmap")$("top").innerHTML="";
   const g=GRP[v]||v;if(!(v==="play"||v==="clear")&&NAV.some(n=>n[0]===g)&&!FOCUS.has(v))$("bot").innerHTML=`<nav class="gnav">${NAV.map(([k,t])=>`<button class="${g===k?"on":""}" data-a="tab" data-v="${k}" aria-label="${t}"><span class="gi">${NAVI[k]}</span><em>${t}</em></button>`).join("")}</nav>`;
-  if(v==="gmap"){const pe=document.querySelector(".mpet");if(GW&&pe){const f=GW;GW=null;if(f.lv===gLv()){const tl=pe.style.left,tt=pe.style.top;pe.style.transition="none";pe.style.left=f.l;pe.style.top=f.t;void pe.offsetWidth;pe.style.transition="";requestAnimationFrame(()=>{pe.style.left=tl;pe.style.top=tt})}}const m=$("ms");if(m){requestAnimationFrame(()=>{const cur=gCur(gLv()),y=NPOS[cur][1]/900*m.scrollHeight;m.scrollTop=st.mst!=null?st.mst:Math.max(0,y-m.clientHeight*.5)})}}
+  if(v==="gmap"){const pe=document.querySelector(".mpet");if(GW&&pe){const f=GW;GW=null;if(f.lv===gLv()&&f.ch===Math.floor(gCur(gLv())/CH)){const tl=pe.style.left,tt=pe.style.top;pe.style.transition="none";pe.style.left=f.l;pe.style.top=f.t;void pe.offsetWidth;pe.style.transition="";requestAnimationFrame(()=>{pe.style.left=tl;pe.style.top=tt})}}const m=$("ms");if(m){requestAnimationFrame(()=>{const cur=gCur(gLv()),cc=Math.floor(cur/CH),sc=st.ch??cc,y=(sc===cc?NPOS[cur%CH][1]:810)/900*m.scrollHeight;m.scrollTop=st.mst!=null?st.mst:Math.max(0,y-m.clientHeight*.5)})}}
   if(v==="clear")requestAnimationFrame(gCount)};
 /* 我的：加入「今日の手帳」入口（保留舊版每日任務） */
 const _meV=VIEWS.me;VIEWS.me=()=>`<div class="mylink"><button class="btn" data-a="go2" data-v="diary">今日の手帳（每日任務・學習計畫）</button></div>`+_meV();
