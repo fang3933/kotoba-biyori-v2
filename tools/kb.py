@@ -33,8 +33,8 @@ REJECTED = STAGING / "rejected"
 REPORTS = ROOT / "reports"
 INDEX = ROOT / "index.html"
 
-KINDS = {"lesson": "lessons.json", "vocab": "vocab.json", "business": "business.json", "reading": "reading.json"}
-PREFIX = {"lesson": "L", "vocab": "V", "business": "B", "reading": "R"}
+KINDS = {"lesson": "lessons.json", "vocab": "vocab.json", "business": "business.json", "reading": "reading.json", "convo": "convo.json"}
+PREFIX = {"lesson": "L", "vocab": "V", "business": "B", "reading": "R", "convo": "C"}
 LEVELS = ["N5", "N4", "N3", "N2", "N1", "商業"]
 REVIEW_STATES = ["legacy", "draft", "auto_checked", "needs_review", "human_reviewed"]
 TODAY = datetime.date.today().isoformat()
@@ -49,6 +49,7 @@ RUBY_FIELDS = {
     "vocab": ["example"],
     "business": ["answer"],
     "reading": ["title", "passage"],
+    "convo": [],
 }
 REQUIRED = {
     "lesson": ["id", "day", "level", "title", "meaning", "before", "after", "usage", "example",
@@ -56,6 +57,7 @@ REQUIRED = {
     "vocab": ["id", "word", "reading", "meaning", "pos", "level"],
     "business": ["id", "prompt", "answer", "level"],
     "reading": ["id", "level", "title", "passage", "translation", "questions"],
+    "convo": ["id", "level", "scene", "lines"],
 }
 META_REQUIRED = ["version", "created", "updated", "review_status", "level_basis", "sources", "license"]
 
@@ -119,6 +121,8 @@ def dedupe_key(kind, it):
         return ("lesson", norm(it.get("title")), norm(it.get("example")))
     if kind == "reading":
         return ("reading", norm(it.get("passage"))[:80])
+    if kind == "convo":
+        return ("convo", norm(it.get("scene")), norm((it.get("lines") or [{}])[0].get("ja")))
     return ("business", norm(it.get("answer")))
 
 
@@ -356,6 +360,21 @@ def validate_item(kind, it, cfg, strict=True):
                 if KANJI.search(RUBY.sub("", t)):
                     E.append(f"閱讀第 {i + 1} 題有漢字缺振假名")
                     break
+    if kind == "convo":
+        Ls = it.get("lines") or []
+        if len(Ls) < 4:
+            E.append("會話至少需要 4 句")
+        for i, l in enumerate(Ls):
+            if not l.get("ja") or not l.get("zh") or not l.get("ruby"):
+                E.append(f"會話第 {i + 1} 句缺 ja／ruby／zh")
+                continue
+            if plain(l["ruby"]) != l["ja"]:
+                E.append(f"會話第 {i + 1} 句 ruby 與 ja 文字不一致")
+            if KANJI.search(RUBY.sub("", l["ruby"])):
+                E.append(f"會話第 {i + 1} 句有漢字缺振假名")
+            for base, rd in RUBY.findall(l["ruby"]):
+                if not KANA_ONLY.match(rd):
+                    E.append(f"會話第 {i + 1} 句振假名不是假名：[{base}|{rd}]")
     if kind == "business" and not it.get("prompt"):
         E.append("缺少中文情境說明")
     if it.get("review_status") in ("legacy", "needs_review"):

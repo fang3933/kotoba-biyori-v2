@@ -24,7 +24,7 @@ function gPools(lv){D._gp??={};if(D._gp[lv])return D._gp[lv];
   const G=D.g.filter(g=>g.level===lv&&(g.examples||[]).some(e=>e.ja)).sort(cmp);
   const X=D.ex.filter(e=>e.level===lv&&e.kind==="g"&&e.mode==="fixed"&&e.a0&&!e.orphan&&Array.from(e.a0).length<=8);
   const R=D.r.filter(r=>r.level===lv&&(r.qs||[]).length);
-  const T=lv==="N4"?D.t:[];
+  const T=D.t.filter(t=>t.level===lv);
   return D._gp[lv]={V,G,X,R,T}}
 function gSpec(lv,n){const P=gPools(lv),L=gN(lv),take=(a,k,off)=>{const r=[];for(let i=0;i<Math.min(k,a.length);i++)r.push(a[(off+i)%a.length]);return r};
   const vs=Math.floor(n*P.V.length/L),gs=Math.floor(n*P.G.length/L),gk=Math.max(2,Math.ceil(P.G.length/L));

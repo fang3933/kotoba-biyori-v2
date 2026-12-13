@@ -116,7 +116,7 @@ def build():
     # 商務句 → 練習題與瀏覽清單
     phr = [{"id": b["id"], "prompt": b["prompt"], "answer": b["answer"]} for b in B]
     out = {"grammar": G, "vocabulary": Vo, "exercises": EX, "reading": Ro, "phrases": phr,
-           "travel": jl(EXTRA / "travel.json"), "business": jl(EXTRA / "business.json"), "conj": jl(EXTRA / "conj.json")}
+           "travel": jl(EXTRA / "travel.json") + [{k: v for k, v in c.items() if k in ("id","scene","level","intro","goal","roles","lines","words","notes","practice","status","proof")} for c in jl(DATA / "convo.json")["items"]], "business": jl(EXTRA / "business.json"), "conj": jl(EXTRA / "conj.json")}
     for k, v in out.items():
         (OUT / f"{k}.json").write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")), "utf-8")
     return {k: len(v) for k, v in out.items()}
