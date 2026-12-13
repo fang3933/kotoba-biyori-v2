@@ -1,0 +1,194 @@
+{
+ "batch": "batch29-fix-ruby",
+ "created": "2026-12-13",
+ "generator": "claude",
+ "request": "修正振假名",
+ "items": [
+  {
+   "day": null,
+   "level": "N3",
+   "title": "くらい／ぐらい",
+   "meaning": "大約；到……的程度",
+   "before": "數量詞・名詞・普通形＋くらい／ぐらい",
+   "after": "接數量表示大約，接動作或狀態表示程度。",
+   "usage": "表示大概的數量、時間長度，或舉出程度的例子。",
+   "example": "[駅|えき]まで[歩|ある]いて[十分|じゅっぷん]ぐらいかかります。",
+   "translation": "走到車站大約要十分鐘。",
+   "wrong": "[三十分|さんじゅっぷん]ごろ[歩|ある]きました。",
+   "correct": "[三十分|さんじゅっぷん]ぐらい[歩|ある]きました。",
+   "reason": "時間的「長度」用ぐらい／くらい，「時刻」才用ごろ。",
+   "question": "このくらい（　）、[私|わたし]にもできます。",
+   "options": [
+    "なら",
+    "から",
+    "まで",
+    "ので"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[泣|な]きたいくらい、うれしかった。",
+     "zh": "高興到想哭的程度。"
+    },
+    {
+     "ruby": "[日本|にほん][語|ご]を[二|に][年|ねん]ぐらい[勉強|べんきょう]しました。",
+     "zh": "學了大約兩年日語。"
+    }
+   ],
+   "similar_note": "ごろ（只接時刻）、ほど（程度，較書面）、くらい／ぐらい（數量與程度）",
+   "scene": "數量估計、舉例說明程度",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-139",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "とはいっても",
+   "meaning": "雖說……但是……",
+   "before": "名詞・普通形＋とはいっても",
+   "after": "前面承認事實，後面補充相反或保留的情況。",
+   "usage": "表示雖然前述如此，但實際情況略有不同。",
+   "example": "[春|はる]とはいっても、まだ[寒|さむ]い[日|ひ]が[続|つづ]いている。",
+   "translation": "雖說是春天，還是持續寒冷。",
+   "wrong": "[春|はる]とはいっても、[暖|あたた]かいです。",
+   "correct": "[日本|にほん][語|ご]が[話|はな]せるとはいっても、[簡単|かんたん]な[会話|かいわ]だけです。",
+   "reason": "前後要是「保留／相反」關係，不能順接。",
+   "question": "[勉強|べんきょう]した（　）[言|い]っても、[一日|いちにち][三十分|さんじゅっぷん]だけだ。",
+   "options": [
+    "とは",
+    "に",
+    "を",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[安|やす]いとはいっても、[毎日|まいにち]は[買|か]えない。",
+     "zh": "雖說便宜，但也不能每天買。"
+    },
+    {
+     "ruby": "[休|やす]みとはいっても、[仕事|しごと]の[連絡|れんらく]は[来|く]る。",
+     "zh": "雖說是休假，工作上的聯絡還是會來。"
+    }
+   ],
+   "similar_note": "といっても（口語）、とはいえ（書面）、とはいっても（強調保留）",
+   "scene": "補充說明、修正印象",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-168",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ところだった",
+   "meaning": "差點……（但沒有）",
+   "before": "動詞辞書形＋ところだった",
+   "after": "常與「危うく」「もう少しで」連用。",
+   "usage": "表示差一點就發生某事，但實際沒有發生。",
+   "example": "[危|あや]うく[電車|でんしゃ]に[乗|の]り[遅|おく]れるところだった。",
+   "translation": "差點沒趕上電車。",
+   "wrong": "もう[少|すこ]しで[事故|じこ]になったところだ。",
+   "correct": "もう[少|すこ]しで、[財布|さいふ]を[忘|わす]れるところだった。",
+   "reason": "要表示「沒有發生」的過去；用「ところだ」則是進行中。",
+   "question": "ぼんやりして、[転|ころ]ぶ（　）だった。",
+   "options": [
+    "ところ",
+    "はず",
+    "つもり",
+    "ために"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "あと[一分|いっぷん][遅|おそ]かったら、[間に合|まにあ]わないところだった。",
+     "zh": "再晚一分鐘就來不及了。"
+    },
+    {
+     "ruby": "[危|あや]うく[大|おお]きな[失敗|しっぱい]をするところだった。",
+     "zh": "差點犯下大錯。"
+    }
+   ],
+   "similar_note": "〜そうになる（快要）、〜ところだった（差點）、〜かけた（做到一半）",
+   "scene": "慶幸、驚險",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-171",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  }
+ ]
+}

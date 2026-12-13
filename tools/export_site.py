@@ -14,7 +14,7 @@ lv = lambda x: LVMAP.get(x, x)
 LVO = ["N5", "N4", "N3", "N2", "N1", "商務"]
 STAT = lambda s: "待確認" if s in ("legacy", "draft", "needs_review", "") else ("已完成" if s == "verified" else "待確認")
 jl = lambda p: json.loads(p.read_text("utf-8"))
-nname = lambda t: re.sub(r"^[〜～]+", "", plain(t)).strip()
+nname = lambda t: {"代わりに": "かわりに"}.get(re.sub(r"^[〜～]+", "", plain(t).replace("～", "〜")).strip(), re.sub(r"^[〜～]+", "", plain(t).replace("～", "〜")).strip())
 
 
 def build():

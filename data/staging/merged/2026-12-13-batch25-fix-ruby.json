@@ -1,0 +1,132 @@
+{
+ "batch": "batch25-fix-ruby",
+ "created": "2026-12-13",
+ "generator": "claude",
+ "request": "修正振假名",
+ "items": [
+  {
+   "day": null,
+   "level": "N3",
+   "title": "くらい／ぐらい",
+   "meaning": "大約；到……的程度",
+   "before": "數量詞・名詞・普通形＋くらい／ぐらい",
+   "after": "接數量表示大約，接動作或狀態表示程度。",
+   "usage": "表示大概的數量、時間長度，或舉出程度的例子。",
+   "example": "[駅|えき]まで[歩|ある]いて[十|じゅう][分|ふん]ぐらいかかります。",
+   "translation": "走到車站大約要十分鐘。",
+   "wrong": "[三十分|さんじゅっぷん]ごろ[歩|ある]きました。",
+   "correct": "[三十分|さんじゅっぷん]ぐらい[歩|ある]きました。",
+   "reason": "時間的「長度」用ぐらい／くらい，「時刻」才用ごろ。",
+   "question": "このくらい（　）、[私|わたし]にもできます。",
+   "options": [
+    "なら",
+    "から",
+    "まで",
+    "ので"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[泣|な]きたいくらい、うれしかった。",
+     "zh": "高興到想哭的程度。"
+    },
+    {
+     "ruby": "[日本|にほん][語|ご]を[二|に][年|ねん]ぐらい[勉強|べんきょう]しました。",
+     "zh": "學了大約兩年日語。"
+    }
+   ],
+   "similar_note": "ごろ（只接時刻）、ほど（程度，較書面）、くらい／ぐらい（數量與程度）",
+   "scene": "數量估計、舉例說明程度",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-139",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "っけ",
+   "meaning": "是……來著？（確認記憶）",
+   "before": "普通形＋っけ",
+   "after": "口語，確認自己不確定的事，常用於自言自語。",
+   "usage": "表示想不起來而詢問，或想起過去的事。",
+   "example": "[会議|かいぎ]は[何時|なんじ]からだったっけ。",
+   "translation": "會議是幾點開始來著？",
+   "wrong": "[会議|かいぎ]は[何時|なんじ]だったっけですか。",
+   "correct": "[明日|あした]の[集合|しゅうごう][場所|ばしょ]は、[駅|えき]だったっけ。",
+   "reason": "「っけ」是口語，不能與「です」直接連接。",
+   "question": "あの[人|ひと]の[名前|なまえ]、なんていったっ（　）。",
+   "options": [
+    "け",
+    "か",
+    "ね",
+    "よ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[今日|きょう]って、[何曜日|なんようび]だっけ。",
+     "zh": "今天是星期幾來著？"
+    },
+    {
+     "ruby": "この[店|みせ]、[前|まえ]にも[来|き]たっけ。",
+     "zh": "這家店以前來過嗎？"
+    }
+   ],
+   "similar_note": "かな（自言自語）、っけ（確認遺忘）、でしょうか（禮貌疑問）",
+   "scene": "朋友間、自言自語",
+   "tone": "口語、親近",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-153",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  }
+ ]
+}

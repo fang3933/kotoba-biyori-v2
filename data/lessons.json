@@ -3,7 +3,7 @@
   "schema": 1,
   "kind": "lesson",
   "updated": "2026-12-13",
-  "count": 136
+  "count": 222
  },
  "items": [
   {
@@ -7130,6 +7130,5454 @@
    "created": "2026-12-13",
    "updated": "2026-12-13",
    "version": 2
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "からいうと",
+   "meaning": "從……的角度來說（判斷的立場或依據）",
+   "before": "名詞＋からいうと／からいえば／から言って",
+   "after": "常接經驗、立場、健康、規模等名詞，後面接判斷或評價。",
+   "usage": "表示站在某個立場或依據某個面向來下判斷。",
+   "example": "[経験|けいけん]からいうと、この[方法|ほうほう]がいちばん[確実|かくじつ]だ。",
+   "translation": "從經驗來說，這個方法最確實。",
+   "wrong": "[来週|らいしゅう]からいうと、[旅行|りょこう]に[行|い]きます。",
+   "correct": "[味|あじ]からいうと、この[店|みせ]のほうがおいしい。",
+   "reason": "「からいうと」表示判斷的角度；從某時間開始是「来週から」，兩者不同。",
+   "question": "[立場|たちば]（　）いうと、その[意見|いけん]には[賛成|さんせい]できない。",
+   "options": [
+    "から",
+    "まで",
+    "より",
+    "ので"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[立場|たちば]からいうと、その[意見|いけん]には[賛成|さんせい]できない。",
+     "zh": "從我的立場來說，無法贊成那個意見。"
+    },
+    {
+     "ruby": "[健康|けんこう]の[面|めん]からいって、[毎日|まいにち]の[運動|うんどう]は[必要|ひつよう]だ。",
+     "zh": "從健康方面來說，每天運動是必要的。"
+    }
+   ],
+   "similar_note": "〜として（以某身分）、〜から見ると（從某處看）、〜からいうと（依某面向判斷）",
+   "scene": "表達意見、評論、說明理由",
+   "tone": "書面、口語皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-137",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "きる",
+   "meaning": "做完、徹底……；極度……",
+   "before": "動詞ます形（去ます）＋きる",
+   "after": "「読みきる」「使いきる」「疲れきる」等，常以過去式表示結果。",
+   "usage": "表示把事情做到最後、全部做完，或狀態達到極限。",
+   "example": "[長|なが]い[小説|しょうせつ]を[一|いち][晩|ばん]で[読|よ]みきった。",
+   "translation": "一個晚上就把長篇小說讀完了。",
+   "wrong": "[毎日|まいにち][走|はし]るきって、[疲|つか]れた。",
+   "correct": "[全力|ぜんりょく]を[出|だ]しきって、[試合|しあい]に[負|ま]けた。",
+   "reason": "「きる」要接動詞ます形去掉ます（走りきる），不能接辭書形。",
+   "question": "[全部|ぜんぶ]の[力|ちから]を[出|だ]し（　）、[試合|しあい]に[負|ま]けた。",
+   "options": [
+    "きって",
+    "きらず",
+    "きれて",
+    "きる"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[給料|きゅうりょう]を[一|いち][週間|しゅうかん]で[使|つか]いきってしまった。",
+     "zh": "薪水一個星期就用光了。"
+    },
+    {
+     "ruby": "[彼|かれ]は[疲|つか]れきった[顔|かお]で[帰|かえ]ってきた。",
+     "zh": "他帶著筋疲力盡的臉回來了。"
+    }
+   ],
+   "similar_note": "〜終わる（單純做完）、〜きる（做到徹底／極限）、〜きれない（無法做完）",
+   "scene": "日常敘述、完成與耗盡",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-138",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "くらい／ぐらい",
+   "meaning": "大約；到……的程度",
+   "before": "數量詞・名詞・普通形＋くらい／ぐらい",
+   "after": "接數量表示大約，接動作或狀態表示程度。",
+   "usage": "表示大概的數量、時間長度，或舉出程度的例子。",
+   "example": "[駅|えき]まで[歩|ある]いて[十分|じゅっぷん]ぐらいかかります。",
+   "translation": "走到車站大約要十分鐘。",
+   "wrong": "[三十分|さんじゅっぷん]ごろ[歩|ある]きました。",
+   "correct": "[三十分|さんじゅっぷん]ぐらい[歩|ある]きました。",
+   "reason": "時間的「長度」用ぐらい／くらい，「時刻」才用ごろ。",
+   "question": "このくらい（　）、[私|わたし]にもできます。",
+   "options": [
+    "なら",
+    "から",
+    "まで",
+    "ので"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[泣|な]きたいくらい、うれしかった。",
+     "zh": "高興到想哭的程度。"
+    },
+    {
+     "ruby": "[日本|にほん][語|ご]を[二|に][年|ねん]ぐらい[勉強|べんきょう]しました。",
+     "zh": "學了大約兩年日語。"
+    }
+   ],
+   "similar_note": "ごろ（只接時刻）、ほど（程度，較書面）、くらい／ぐらい（數量與程度）",
+   "scene": "數量估計、舉例說明程度",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-139",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 3
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "が／けど",
+   "meaning": "但是（轉折）",
+   "before": "普通形／丁寧形＋が／けど",
+   "after": "「が」較書面、禮貌，「けど」較口語。",
+   "usage": "連接前後相反或對比的內容，也可用於委婉的開場。",
+   "example": "このラーメンは[安|やす]いけど、おいしい。",
+   "translation": "這個拉麵很便宜，而且好吃。",
+   "wrong": "[値段|ねだん]は[高|たか]いが、[安|やす]いです。",
+   "correct": "[値段|ねだん]は[高|たか]いですが、[品質|ひんしつ]はいいです。",
+   "reason": "轉折前後要是相反或對比的內容，不能前後自相矛盾。",
+   "question": "この[店|みせ]は[安|やす]い（　）、[味|あじ]もいい。",
+   "options": [
+    "し",
+    "が",
+    "のに",
+    "から"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "すみませんが、[道|みち]を[教|おし]えていただけませんか。",
+     "zh": "不好意思，可以請您告訴我路嗎？"
+    },
+    {
+     "ruby": "[行|い]きたいけど、[時間|じかん]がない。",
+     "zh": "我想去，但是沒有時間。"
+    }
+   ],
+   "similar_note": "でも（句首）、のに（帶有不滿）、が／けど（單純對比，較中性）",
+   "scene": "對比、委婉請求",
+   "tone": "「が」較正式，「けど」口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-140",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "こそ",
+   "meaning": "正是……、才……（強調）",
+   "before": "名詞＋こそ",
+   "after": "常取代「が」「を」；與「ばこそ」「からこそ」相關。",
+   "usage": "強調特定的人事物才是最適合或最重要的。",
+   "example": "[今度|こんど]こそ[合格|ごうかく]したい。",
+   "translation": "這次一定要合格。",
+   "wrong": "[私|わたし]がこそ[行|い]きます。",
+   "correct": "こちらこそ、よろしくお[願|ねが]いします。",
+   "reason": "「こそ」直接接在名詞後，通常不與「が／を」並用。",
+   "question": "[今年|ことし]（　）、[旅行|りょこう]に[行|い]こう。",
+   "options": [
+    "こそ",
+    "さえ",
+    "しか",
+    "まで"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "あなたこそ、この[仕事|しごと]にふさわしい[人|ひと]だ。",
+     "zh": "你才是最適合這份工作的人。"
+    },
+    {
+     "ruby": "[努力|どりょく]してこそ、[成長|せいちょう]できる。",
+     "zh": "正因為努力，才能成長。"
+    }
+   ],
+   "similar_note": "さえ（連…也）、こそ（正是…）、だけ（只有…）",
+   "scene": "自我介紹的回應、強調決心",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-141",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ことか",
+   "meaning": "多麼……啊（感嘆）",
+   "before": "疑問詞＋普通形（な形容詞：〜な）＋ことか",
+   "after": "常與「どんなに」「どれだけ」「何度」等連用。",
+   "usage": "表示感情強烈到難以言喻的感嘆。",
+   "example": "[合格|ごうかく]の[知|し]らせを[聞|き]いて、どれだけうれしかったことか。",
+   "translation": "聽到合格的消息，是多麼高興啊。",
+   "wrong": "どんなに[楽|たの]しいですか。",
+   "correct": "どんなに[心配|しんぱい]したことか。",
+   "reason": "「ことか」用於感嘆，常與疑問詞連用，不是一般疑問句。",
+   "question": "[彼女|かのじょ]がどんなに[心配|しんぱい]した（　）。",
+   "options": [
+    "ことか",
+    "ことだ",
+    "ことに",
+    "こと"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "あの[人|ひと]にいくら[説明|せつめい]したことか。",
+     "zh": "我對他說明過多少次啊。"
+    },
+    {
+     "ruby": "この[日|ひ]をどんなに[待|ま]ったことか。",
+     "zh": "我多麼期盼這一天啊。"
+    }
+   ],
+   "similar_note": "なんて〜んだろう（口語感嘆）、ことか（書面味，感慨）",
+   "scene": "感慨、回憶往事",
+   "tone": "偏書面、感情強烈",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-142",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ことにしている",
+   "meaning": "習慣上決定……",
+   "before": "動詞辞書形／ない形＋ことにしている",
+   "after": "表示自己訂下的習慣或原則，是持續的。",
+   "usage": "表示自己決定的習慣或規則，並一直遵守。",
+   "example": "[毎朝|まいあさ]、ジョギングをすることにしている。",
+   "translation": "我習慣每天早上慢跑。",
+   "wrong": "[明日|あした]、[旅行|りょこう]に[行|い]くことにしている。",
+   "correct": "[夜|よる]は[甘|あま]いものを[食|た]べないことにしている。",
+   "reason": "「ことにしている」表習慣，單次決定要用「ことにした」。",
+   "question": "[健康|けんこう]のために、[毎日|まいにち][野菜|やさい]を[食|た]べる（　）。",
+   "options": [
+    "ことにしている",
+    "ことになっている",
+    "ことにする",
+    "ことだ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[夜|よる][十|じゅう][時|じ][以降|いこう]はコーヒーを[飲|の]まないことにしている。",
+     "zh": "我習慣晚上十點後不喝咖啡。"
+    },
+    {
+     "ruby": "[週|しゅう]に[一|いち][回|かい]、[掃除|そうじ]をすることにしています。",
+     "zh": "我習慣每週打掃一次。"
+    }
+   ],
+   "similar_note": "ことにする（決定）、ことにしている（決定後的習慣）、ことになっている（規定或安排）",
+   "scene": "自我介紹、說明生活習慣",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-143",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ことになっている",
+   "meaning": "按規定／預定……",
+   "before": "動詞辞書形／ない形＋ことになっている",
+   "after": "主詞多為團體、規則；也可表示已安排的預定。",
+   "usage": "表示規則、慣例或已決定的預定行程。",
+   "example": "[学校|がっこう]では、[制服|せいふく]を[着|き]ることになっている。",
+   "translation": "學校規定要穿制服。",
+   "wrong": "[自分|じぶん]で[決|き]めて、[留学|りゅうがく]することになっている。",
+   "correct": "[会議|かいぎ]は[十|じゅう][時|じ]に[始|はじ]まることになっている。",
+   "reason": "「ことになっている」是外部的規定或安排，不是自己的決定。",
+   "question": "この[寮|りょう]では、[夜|よる][十|じゅう][時|じ]までに[帰|かえ]る（　）。",
+   "options": [
+    "ことになっている",
+    "ことにしている",
+    "ことにする",
+    "ことがある"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[日本|にほん]では、[家|いえ]に[入|はい]るとき[靴|くつ]を[脱|ぬ]ぐことになっている。",
+     "zh": "在[日本|にほん]，進家門要脫鞋。"
+    },
+    {
+     "ruby": "[来月|らいげつ]、[東京|とうきょう]に[出張|しゅっちょう]することになっています。",
+     "zh": "下個月預定去東京出差。"
+    }
+   ],
+   "similar_note": "ことにしている（自己的習慣）、ことになっている（規定與安排）",
+   "scene": "規則說明、行程確認",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-144",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "[際|さい]",
+   "meaning": "在……的時候（較正式）",
+   "before": "動詞辞書形／た形・名詞の＋際（に）",
+   "after": "常用於公告、通知、較禮貌的說明。",
+   "usage": "表示在某個時機、場合，比「とき」更正式。",
+   "example": "[入国|にゅうこく]の[際|さい]は、パスポートを[見|み]せてください。",
+   "translation": "入境時，請出示護照。",
+   "wrong": "[食|た]べるの[際|さい]に、[手|て]を[洗|あら]います。",
+   "correct": "お[帰|かえ]りの[際|さい]は、お[忘れ物|わすれもの]にご[注意|ちゅうい]ください。",
+   "reason": "「際」前接動詞辞書形／た形或名詞の，不加「の」在動詞後。",
+   "question": "ご[利用|りよう]の（　）は、カードをお[持|も]ちください。",
+   "options": [
+    "[際|さい]",
+    "ため",
+    "まま",
+    "うち"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "お[降|ふ]りの[際|さい]は、[足元|あしもと]にご[注意|ちゅうい]ください。",
+     "zh": "下車時請注意腳下。"
+    },
+    {
+     "ruby": "この[機会|きかい]に、[申し込|もうしこ]みの[際|さい]の[注意|ちゅうい][点|てん]を[確認|かくにん]してください。",
+     "zh": "請趁此機會確認申請時的注意事項。"
+    }
+   ],
+   "similar_note": "とき（一般）、際（正式、通知）、に際して（以…為契機，更書面）",
+   "scene": "公告、客服、正式說明",
+   "tone": "書面、正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-145",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "さえ",
+   "meaning": "連……都（極端的例子）",
+   "before": "名詞（＋助詞）＋さえ",
+   "after": "常與否定連用；也可「でさえ」。",
+   "usage": "舉出極端的例子，暗示其他更不用說。",
+   "example": "[忙|いそが]しくて、[食事|しょくじ]をする[時間|じかん]さえない。",
+   "translation": "忙到連吃飯的時間都沒有。",
+   "wrong": "[彼|かれ]は[自分|じぶん]の[名前|なまえ]さえ[書|か]ける、でも[読|よ]めない。",
+   "correct": "[簡単|かんたん]な[漢字|かんじ]さえ[読|よ]めない。",
+   "reason": "要用最極端、最低程度的事來舉例，不能自相矛盾。",
+   "question": "[疲|つか]れていて、[水|みず]（　）[飲|の]みたくない。",
+   "options": [
+    "さえ",
+    "ばかり",
+    "ほど",
+    "くらい"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[子|こ]どもでさえ[知|し]っていることを、[彼|かれ]は[知|し]らなかった。",
+     "zh": "連小孩都知道的事，他卻不知道。"
+    },
+    {
+     "ruby": "お[金|かね]さえあれば、[何|なん]でもできると[思|おも]っていた。",
+     "zh": "我以為只要有錢，什麼都能做。"
+    }
+   ],
+   "similar_note": "でも（舉例）、さえ（連…也，極端）、すら（更書面）",
+   "scene": "抱怨、強調程度",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-146",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "させてあげる／させてください／させてもらえませんか",
+   "meaning": "使役＋授受：讓我……／請讓我……",
+   "before": "動詞使役形（させ）＋てあげる／てください／てもらえませんか",
+   "after": "「させてください」是請求許可；「させてあげる」是准許對方做。",
+   "usage": "表示請求對方允許自己做某事，或自己允許對方做某事。",
+   "example": "この[仕事|しごと]を[私|わたし]にやらせてください。",
+   "translation": "請讓我來做這份工作。",
+   "wrong": "[明日|あした]、[休|やす]ませて、ください。",
+   "correct": "[明日|あした]、お[休|やす]みさせてもらえませんか。",
+   "reason": "請求許可時，使役形需完整（休ませて），並要留意敬語。",
+   "question": "[来週|らいしゅう]の[会議|かいぎ]に、[私|わたし]も[参加|さんか]（　）ください。",
+   "options": [
+    "させて",
+    "されて",
+    "して",
+    "され"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "お[先|さき]に[帰|かえ]らせてもらえませんか。",
+     "zh": "可以讓我先回去嗎？"
+    },
+    {
+     "ruby": "[子|こ]どもにゲームをさせてあげた。",
+     "zh": "我讓孩子玩了遊戲。"
+    }
+   ],
+   "similar_note": "〜てください（請對方做）、〜させてください（請對方允許我做）",
+   "scene": "請求許可、工作場合",
+   "tone": "禮貌",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-147",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "させられる",
+   "meaning": "被迫做……（使役被動）",
+   "before": "動詞使役形（させ）＋られる／〜される",
+   "after": "五段動詞常縮為「〜される」。",
+   "usage": "表示被迫做不想做的事，含有不情願的心情。",
+   "example": "[子|こ]どものころ、[毎日|まいにち]ピアノを[練習|れんしゅう]させられた。",
+   "translation": "小時候被迫每天練習鋼琴。",
+   "wrong": "[先生|せんせい]に[宿題|しゅくだい]をさせられたいです。",
+   "correct": "[上司|じょうし]に[残業|ざんぎょう]をさせられた。",
+   "reason": "使役被動表達不情願，不能用於希望的事。",
+   "question": "[母|はは]に[部屋|へや]の[掃除|そうじ]を（　）。",
+   "options": [
+    "させられた",
+    "させた",
+    "された",
+    "した"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[会議|かいぎ]で、[意見|いけん]を[言|い]わされた。",
+     "zh": "在會議上被迫發表意見。"
+    },
+    {
+     "ruby": "[嫌|きら]いな[野菜|やさい]を[食|た]べさせられた。",
+     "zh": "被迫吃了討厭的蔬菜。"
+    }
+   ],
+   "similar_note": "〜られる（單純被動）、〜させる（使役）、〜させられる（被迫，含不滿）",
+   "scene": "抱怨、回憶",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-148",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "せいか",
+   "meaning": "也許是因為……的關係（不確定的原因）",
+   "before": "普通形（名詞：の／な形容詞：な）＋せいか",
+   "after": "後面接結果，多為負面。",
+   "usage": "表示說話者推測的原因，不一定確定。",
+   "example": "[寝|ね][不足|ふそく]のせいか、[頭|あたま]が[痛|いた]い。",
+   "translation": "也許是睡眠不足，頭很痛。",
+   "wrong": "[雨|あめ]が[降|ふ]ったせいか、[試合|しあい]は[中止|ちゅうし]だ。",
+   "correct": "[年|ねん]のせいか、[最近|さいきん][疲|つか]れやすい。",
+   "reason": "「せいか」表示不確定的推測，確定的原因要用「せいで」。",
+   "question": "[忙|いそが]しい（　）、[最近|さいきん]よく[風邪|かぜ]をひく。",
+   "options": [
+    "せいか",
+    "おかげか",
+    "ものか",
+    "わけか"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[疲|つか]れているせいか、[集中|しゅうちゅう]できない。",
+     "zh": "也許是累了，無法集中。"
+    },
+    {
+     "ruby": "[寒|さむ]いせいか、[体|からだ]が[重|おも]く[感|かん]じる。",
+     "zh": "也許是天氣冷，覺得身體沉重。"
+    }
+   ],
+   "similar_note": "せいで（確定的負面原因）、せいか（不確定的負面原因）、おかげで（正面原因）",
+   "scene": "推測原因、自我觀察",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-149",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "だけで",
+   "meaning": "光是……就……",
+   "before": "名詞／動詞辞書形／動詞た形＋だけで",
+   "after": "常接想像、看、聽等動詞，後句多為感情反應。",
+   "usage": "表示只要做某件事，就足以出現後面的結果。",
+   "example": "[話|はなし]を[聞|き]くだけで、[疲|つか]れてしまう。",
+   "translation": "光聽就累了。",
+   "wrong": "[食|た]べるだけでおいしいです。",
+   "correct": "[考|かんが]えるだけで、わくわくする。",
+   "reason": "「だけで」後句通常是感情、反應；單純說明狀態不需要。",
+   "question": "[彼|かれ]の[声|こえ]を[聞|き]いた（　）、[安心|あんしん]した。",
+   "options": [
+    "だけで",
+    "ばかりで",
+    "ほどで",
+    "くらいで"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[写真|しゃしん]を[見|み]ただけで、[行|い]ってみたくなった。",
+     "zh": "光看照片就想去了。"
+    },
+    {
+     "ruby": "[名前|なまえ]を[聞|き]いただけで、[緊張|きんちょう]する。",
+     "zh": "光聽到名字就緊張。"
+    }
+   ],
+   "similar_note": "だけ（只）、だけで（光是……就……）、だけでなく（不只）",
+   "scene": "表達感想、誇張",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-150",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "たことにする",
+   "meaning": "當作已經……、假裝……了",
+   "before": "動詞た形＋ことにする",
+   "after": "表示不管實際如何，把事情當作已發生。",
+   "usage": "表示把沒做過的事當作做過，或把做過的事當作沒做過。",
+   "example": "[今日|きょう]の[失敗|しっぱい]は、なかったことにしよう。",
+   "translation": "把今天的失敗當作沒發生過吧。",
+   "wrong": "[明日|あした][行|い]ったことにする。",
+   "correct": "[聞|き]いていないことにするから、[安心|あんしん]して。",
+   "reason": "「たことにする」是假設性的處理，並不是事實；用「ことにする」是決定。",
+   "question": "この[話|はなし]は、[聞|き]かなかった（　）。",
+   "options": [
+    "ことにする",
+    "ことにした",
+    "ことがある",
+    "ことだ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[宿題|しゅくだい]は、やったことにして[出|だ]した。",
+     "zh": "把作業當作做過了就交了。"
+    },
+    {
+     "ruby": "みんな、[見|み]なかったことにしてください。",
+     "zh": "請大家當作沒看到。"
+    }
+   ],
+   "similar_note": "ふりをする（裝出樣子）、たことにする（當作…，口頭約定）",
+   "scene": "掩飾、互相約定",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-151",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "だろうと[思|おも]う",
+   "meaning": "我想大概……吧（推測）",
+   "before": "普通形＋だろうと思う／だろうと思います",
+   "after": "是「だろう」與「と思う」的組合，語氣較含蓄。",
+   "usage": "表示說話者的推測，比「と思う」更不確定。",
+   "example": "[明日|あした]は[雨|あめ]が[降|ふ]るだろうと[思|おも]う。",
+   "translation": "我想明天大概會下雨吧。",
+   "wrong": "[私|わたし]は[学生|がくせい]だろうと[思|おも]う。",
+   "correct": "[彼|かれ]はもう[帰|かえ]っただろうと[思|おも]います。",
+   "reason": "推測別人或狀況；說自己的身分等事實，不需要推測。",
+   "question": "この[問題|もんだい]は、[彼|かれ]ならできる（　）と[思|おも]う。",
+   "options": [
+    "だろう",
+    "ように",
+    "そう",
+    "らしい"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[今年|ことし]の[冬|ふゆ]は[寒|さむ]くなるだろうと[思|おも]います。",
+     "zh": "我想[今年|ことし]冬天會變冷吧。"
+    },
+    {
+     "ruby": "[田中|たなか]さんは、もう[着|つ]いているだろうと[思|おも]う。",
+     "zh": "我想田中先生大概已經到了吧。"
+    }
+   ],
+   "similar_note": "と思う（個人判斷）、だろうと思う（含蓄的推測）、かもしれない（可能性）",
+   "scene": "含蓄推測",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-152",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "っけ",
+   "meaning": "是……來著？（確認記憶）",
+   "before": "普通形＋っけ",
+   "after": "口語，確認自己不確定的事，常用於自言自語。",
+   "usage": "表示想不起來而詢問，或想起過去的事。",
+   "example": "[会議|かいぎ]は[何時|なんじ]からだったっけ。",
+   "translation": "會議是幾點開始來著？",
+   "wrong": "[会議|かいぎ]は[何時|なんじ]だったっけですか。",
+   "correct": "[明日|あした]の[集合|しゅうごう][場所|ばしょ]は、[駅|えき]だったっけ。",
+   "reason": "「っけ」是口語，不能與「です」直接連接。",
+   "question": "あの[人|ひと]の[名前|なまえ]、なんていったっ（　）。",
+   "options": [
+    "け",
+    "か",
+    "ね",
+    "よ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[今日|きょう]って、[何曜日|なんようび]だっけ。",
+     "zh": "今天是星期幾來著？"
+    },
+    {
+     "ruby": "この[店|みせ]、[前|まえ]にも[来|き]たっけ。",
+     "zh": "這家店以前來過嗎？"
+    }
+   ],
+   "similar_note": "かな（自言自語）、っけ（確認遺忘）、でしょうか（禮貌疑問）",
+   "scene": "朋友間、自言自語",
+   "tone": "口語、親近",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-153",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 2
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "って",
+   "meaning": "所謂……；聽說……；……啊（口語）",
+   "before": "名詞・普通形＋って",
+   "after": "是「という／と」的口語；也可表示話題。",
+   "usage": "口語中表示引用、話題、傳聞或轉述。",
+   "example": "[田中|たなか]さんって、[面白|おもしろ]い[人|ひと]ですね。",
+   "translation": "田中先生真是個有趣的人呢。",
+   "wrong": "レポートに「[調査|ちょうさ]の[結果|けっか]だって」と[書|か]いた。",
+   "correct": "[友達|ともだち]に「[明日|あした]は[雨|あめ]だって」と[言|い]った。",
+   "reason": "「って」是口語，在報告等書面與正式場合要改為「という」「と」。",
+   "question": "[天気|てんき][予報|よほう]（　）、[明日|あした]は[雪|ゆき]だそうだ。",
+   "options": [
+    "では",
+    "って",
+    "とは",
+    "でも"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "「ありがとう」って、[英語|えいご]でなんて[言|い]うの。",
+     "zh": "「謝謝」用英語怎麼說？"
+    },
+    {
+     "ruby": "[彼|かれ]、[来月|らいげつ][結婚|けっこん]するんだって。",
+     "zh": "聽說他下個月要結婚。"
+    }
+   ],
+   "similar_note": "という（書面）、と（引用）、って（口語）",
+   "scene": "日常聊天、傳聞",
+   "tone": "口語、非正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-154",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "つもりだ",
+   "meaning": "打算……",
+   "before": "動詞辞書形／ない形＋つもりだ",
+   "after": "表示說話者的意志，已有想法但未必實現。",
+   "usage": "表示自己的打算或計畫。",
+   "example": "[来年|らいねん]、[日本|にほん]に[留学|りゅうがく]するつもりだ。",
+   "translation": "我打算明年去[日本|にほん]留學。",
+   "wrong": "[彼|かれ]は[来月|らいげつ][結婚|けっこん]するつもりだ。",
+   "correct": "[卒業|そつぎょう]したら、[日本|にほん]で[働|はたら]くつもりです。",
+   "reason": "第三者的打算要用「つもりだ」搭配推測，主要用於第[一人|ひとり]稱。",
+   "question": "[夏休|なつやす]みに、[国|くに]へ[帰|かえ]る（　）です。",
+   "options": [
+    "つもり",
+    "よう",
+    "はず",
+    "ため"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[今日|きょう]は[残業|ざんぎょう]しないつもりだ。",
+     "zh": "今天打算不加班。"
+    },
+    {
+     "ruby": "[友達|ともだち]に[相談|そうだん]するつもりはない。",
+     "zh": "我沒有打算找朋友商量。"
+    }
+   ],
+   "similar_note": "予定（客觀安排）、つもり（個人想法）、〜ようと思う（意志）",
+   "scene": "說明計畫、自我介紹",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-155",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "てからでないと",
+   "meaning": "如果不先……就不能……",
+   "before": "動詞て形＋からでないと＋否定表達",
+   "after": "後句為否定（できない、だめ）。",
+   "usage": "表示不先做某事，就無法進行下一步。",
+   "example": "[親|おや]に[相談|そうだん]してからでないと、[決|き]められません。",
+   "translation": "不先跟父母商量，就無法決定。",
+   "wrong": "[食事|しょくじ]をしてからでないと、[薬|くすり]を[飲|の]んでもいい。",
+   "correct": "[連絡|れんらく]をもらってからでないと、[出発|しゅっぱつ]できない。",
+   "reason": "後句要是否定表達，且前項是必要的先決條件。",
+   "question": "[宿題|しゅくだい]を[終|お]わらせて（　）、[遊|あそ]びに[行|い]けない。",
+   "options": [
+    "からでないと",
+    "ながらでも",
+    "てもいい",
+    "たばかりで"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[上司|じょうし]に[確認|かくにん]してからでないと、お[返事|へんじ]できません。",
+     "zh": "不先向上司確認，無法回覆。"
+    },
+    {
+     "ruby": "[薬|くすり]を[飲|の]んでからでないと、[運転|うんてん]してはいけない。",
+     "zh": "不先吃藥，就不能開車。"
+    }
+   ],
+   "similar_note": "〜てから（先後）、〜てからでないと（先決條件，後接否定）",
+   "scene": "手續、約束、條件說明",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-156",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "てくれ",
+   "meaning": "請你……（命令、請求，男性口語）",
+   "before": "動詞て形＋くれ",
+   "after": "對平輩或晚輩的口語請求，語氣較強。",
+   "usage": "男性口語的命令或請求，語氣直接。",
+   "example": "ちょっと[手伝|てつだ]ってくれ。",
+   "translation": "幫我一下。",
+   "wrong": "[先生|せんせい]に、これを[手伝|てつだ]ってくれ。",
+   "correct": "[悪|わる]いけど、この[荷物|にもつ]を[持|も]ってくれ。",
+   "reason": "對長輩或上司不能用「てくれ」，要用「てください」。",
+   "question": "すまない、もう[少|すこ]し[待|ま]って（　）。",
+   "options": [
+    "くれ",
+    "ください",
+    "あげて",
+    "もらう"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[明日|あした]、[早|はや]く[来|き]てくれ。",
+     "zh": "明天早點來。"
+    },
+    {
+     "ruby": "そこの[窓|まど]を[開|あ]けてくれ。",
+     "zh": "把那邊的窗戶打開。"
+    }
+   ],
+   "similar_note": "〜てください（禮貌）、〜てくれ（直接）、〜てくれる？（較柔和）",
+   "scene": "朋友之間、同輩",
+   "tone": "口語、男性用語較多",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-157",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "てごらん",
+   "meaning": "試試看……吧",
+   "before": "動詞て形＋ごらん",
+   "after": "對孩子或晚輩，語氣溫和。",
+   "usage": "溫和地勸對方試試看。",
+   "example": "このボタンを[押|お]してごらん。",
+   "translation": "按按看這個按鈕。",
+   "wrong": "[社長|しゃちょう]、この[料理|りょうり]を[食|た]べてごらん。",
+   "correct": "ほら、[自分|じぶん]で[歩|ある]いてごらん。",
+   "reason": "對長輩不能使用；也不用於強制。",
+   "question": "まず、やって（　）。できるよ。",
+   "options": [
+    "ごらん",
+    "ください",
+    "みせて",
+    "あげて"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "この[絵|え]を[見|み]てごらん。きれいだよ。",
+     "zh": "看看這幅畫，很漂亮喔。"
+    },
+    {
+     "ruby": "ゆっくり、[大|おお]きく[息|いき]をしてごらん。",
+     "zh": "慢慢地大口呼吸看看。"
+    }
+   ],
+   "similar_note": "〜てみて（口語）、〜てごらん（對晚輩，溫和）、〜てみてください（禮貌）",
+   "scene": "對孩子說話、鼓勵",
+   "tone": "口語、親切",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-158",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "て[済|す]む／で[済|す]む",
+   "meaning": "只要……就解決了、不必……",
+   "before": "動詞て形／名詞＋で済む",
+   "after": "常接「だけ」「ないで」，表示以較輕的方式解決。",
+   "usage": "表示用不太麻煩或不太嚴重的方式就能解決。",
+   "example": "[電話|でんわ][一|いち][本|ぽん]で[済|す]むので、[行|い]かなくていい。",
+   "translation": "一通電話就解決了，不用去。",
+   "wrong": "[高|たか]いのに、メールで[済|す]みました。",
+   "correct": "[大|おお]きな[怪我|けが]にならず、[軽|かる]い[手当|てあ]てで[済|す]んだ。",
+   "reason": "「で済む」表示以輕的方式了事；前後要有程度的對比。",
+   "question": "このくらいの[傷|きず]なら、[薬|くすり]を[塗|ぬ]る（　）[済|す]みそうだ。",
+   "options": [
+    "だけで",
+    "ばかりで",
+    "ほどで",
+    "くらいで"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[謝|あやま]るだけで[済|す]む[問題|もんだい]ではない。",
+     "zh": "這不是光道歉就能了事的問題。"
+    },
+    {
+     "ruby": "[今月|こんげつ]は、[食費|しょくひ]を[一|いち][万|まん][円|えん]で[済|す]ませた。",
+     "zh": "這個月的伙食費只花了一萬日圓。"
+    }
+   ],
+   "similar_note": "〜てすむ（可以解決）、〜なくてすむ（不必…）、〜ですます（把事情解決）",
+   "scene": "節省、輕鬆解決、事故後的結果",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-159",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "てちょうだい",
+   "meaning": "請……（女性、對親近的人）",
+   "before": "動詞て形＋ちょうだい",
+   "after": "口語，多為女性或親近關係，語氣親切。",
+   "usage": "對親近的人表示請求，語氣柔和。",
+   "example": "ちょっと、これを[持|も]ってちょうだい。",
+   "translation": "幫我拿一下這個。",
+   "wrong": "[部長|ぶちょう]、この[書類|しょるい]を[見|み]てちょうだい。",
+   "correct": "お[母|はは]さんにも、よろしく[伝|つた]えてちょうだい。",
+   "reason": "對上司、長輩不能用，要用「てください」「ていただけませんか」。",
+   "question": "[悪|わる]いけど、[窓|まど]を[閉|し]めて（　）。",
+   "options": [
+    "ちょうだい",
+    "ください",
+    "くれ",
+    "あげる"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[明日|あした]、[必|かなら]ず[連絡|れんらく]してちょうだい。",
+     "zh": "明天請一定要聯絡我。"
+    },
+    {
+     "ruby": "そこにあるペンを[取|と]ってちょうだい。",
+     "zh": "幫我拿一下那裡的筆。"
+    }
+   ],
+   "similar_note": "〜てください（禮貌）、〜てくれ（男性口語）、〜てちょうだい（女性、親切）",
+   "scene": "家人、朋友之間",
+   "tone": "口語、親近",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-160",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "てほしい",
+   "meaning": "希望（對方）……",
+   "before": "動詞て形＋ほしい（對方的行為）",
+   "after": "「ほしい」前是對方的行動，希望他人做某事。",
+   "usage": "表示希望他人做某事或讓某事發生。",
+   "example": "もっと[私|わたし]の[話|はなし]を[聞|き]いてほしい。",
+   "translation": "希望你多聽我說話。",
+   "wrong": "[私|わたし]は[友達|ともだち]と[遊|あそ]んでほしい。",
+   "correct": "[先生|せんせい]に、もう[一|いち][度|ど][説明|せつめい]してほしい。",
+   "reason": "「てほしい」是希望「別人」做，自己的願望用「たい」。",
+   "question": "この[件|けん]は、[誰|だれ]にも[言|い]わないで（　）。",
+   "options": [
+    "ほしい",
+    "ほしがる",
+    "いい",
+    "たい"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[早|はや]く[元気|げんき]になってほしい。",
+     "zh": "希望你早點恢復精神。"
+    },
+    {
+     "ruby": "もっと[家族|かぞく]が[仲良|なかよ]くしてほしいと[思|おも]う。",
+     "zh": "希望家人能更和睦相處。"
+    }
+   ],
+   "similar_note": "〜たい（自己想做）、〜てほしい（希望他人做）、〜てもらいたい（較禮貌）",
+   "scene": "表達期待、請求",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-161",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "てみせる",
+   "meaning": "做給……看；一定要做到",
+   "before": "動詞て形＋みせる",
+   "after": "兩種用法：示範給人看／表達決心「必ず〜てみせる」。",
+   "usage": "表示做出來給別人看，或強烈表達一定要做到的決心。",
+   "example": "[今度|こんど]の[試験|しけん]で、[必|かなら]ず[合格|ごうかく]してみせる。",
+   "translation": "這次考試我一定要考給你看。",
+   "wrong": "[私|わたし]は[先生|せんせい]にこの[料理|りょうり]を[作|つく]ってみせる。",
+   "correct": "[父|ちち]は、やり[方|かた]を[実際|じっさい]にやってみせてくれた。",
+   "reason": "決心用法常與「必ず」連用；示範用法的對象是別人，要能實際觀察。",
+   "question": "いつか[世界|せかい][一|いち]になって（　）。",
+   "options": [
+    "みせる",
+    "みる",
+    "おく",
+    "しまう"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[見|み]ていてね。[上手|じょうず]に[歌|うた]ってみせるよ。",
+     "zh": "你看著，我會唱得很好給你看。"
+    },
+    {
+     "ruby": "[先生|せんせい]が、[実験|じっけん]をやってみせてくれた。",
+     "zh": "老師做了實驗給我們看。"
+    }
+   ],
+   "similar_note": "〜てみる（嘗試）、〜てみせる（做給人看／下決心）",
+   "scene": "示範、立志",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-162",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "てよかった",
+   "meaning": "幸好……、……太好了",
+   "before": "動詞て形／ない形＋てよかった",
+   "after": "後面常接「と思う」。",
+   "usage": "表示對已發生的事感到慶幸或滿意。",
+   "example": "[日本|にほん]に[来|き]てよかった。",
+   "translation": "來[日本|にほん]真是太好了。",
+   "wrong": "[明日|あした]、[日本|にほん]に[行|い]ってよかった。",
+   "correct": "[早|はや]めに[出発|しゅっぱつ]して、よかった。",
+   "reason": "「てよかった」用於已發生的事，未來的事不能用。",
+   "question": "この[映画|えいが]を[見|み]て（　）。",
+   "options": [
+    "よかった",
+    "よくなる",
+    "いい",
+    "ほしい"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "あなたに[会|あ]えてよかった。",
+     "zh": "能遇見你真是太好了。"
+    },
+    {
+     "ruby": "[雨|あめ]に[降|ふ]られなくてよかったね。",
+     "zh": "沒被雨淋到真是太好了。"
+    }
+   ],
+   "similar_note": "〜でよかった（滿意）、〜ばよかった（後悔）、〜てよかった（慶幸）",
+   "scene": "表達感想、慶幸",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-163",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "と（[引用|いんよう]）",
+   "meaning": "引用：……說、……想",
+   "before": "文（普通形／丁寧形）＋と＋言う／思う／聞く",
+   "after": "直接或間接引用，直接引用用「」。",
+   "usage": "引用他人的話或自己的想法。",
+   "example": "[彼|かれ]は、[明日|あした][来|く]ると[言|い]った。",
+   "translation": "他說明天會來。",
+   "wrong": "[彼|かれ]は、[明日|あした][来|く]るに[言|い]った。",
+   "correct": "[先生|せんせい]は、「[明日|あした]はテストです」と[言|い]いました。",
+   "reason": "引用要用「と」，不能用「に」。",
+   "question": "[田中|たなか]さんは、[明日|あした][休|やす]む（　）[言|い]っていた。",
+   "options": [
+    "と",
+    "に",
+    "を",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[母|はは]は、[早|はや]く[寝|ね]なさいと[言|い]った。",
+     "zh": "媽媽說了要我早點睡。"
+    },
+    {
+     "ruby": "[私|わたし]は、この[問題|もんだい]は[難|むずか]しいと[思|おも]う。",
+     "zh": "我覺得這個問題很難。"
+    }
+   ],
+   "similar_note": "と（直接引用）、という（常用於名稱說明）、って（口語）",
+   "scene": "轉述、報告",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-164",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "といい",
+   "meaning": "要是……就好了（希望）",
+   "before": "動詞辞書形／た形・名詞＋といい",
+   "after": "希望事情如此發展；也可作建議「〜といいよ」。",
+   "usage": "表示說話者的期望，或對他人的建議。",
+   "example": "[明日|あした]、[晴|は]れるといいですね。",
+   "translation": "明天要是放晴就好了。",
+   "wrong": "[明日|あした]、[雨|あめ]が[降|ふ]るといいです。",
+   "correct": "[試験|しけん]に[合格|ごうかく]するといいね。",
+   "reason": "希望要是說話者期望的、好的結果。",
+   "question": "[彼|かれ]がまた[元気|げんき]になる（　）ね。",
+   "options": [
+    "といい",
+    "ばかり",
+    "ように",
+    "らしく"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "この[仕事|しごと]が[早|はや]く[終|お]わるといい。",
+     "zh": "希望這份工作能早點結束。"
+    },
+    {
+     "ruby": "[風邪|かぜ]のときは、よく[寝|ね]るといいですよ。",
+     "zh": "感冒的時候，好好睡覺比較好喔。"
+    }
+   ],
+   "similar_note": "〜ばいい（建議）、〜といい（期望／建議）、〜たらいい（建議）",
+   "scene": "表達期望、給予建議",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-165",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ということだ",
+   "meaning": "聽說……；也就是說……",
+   "before": "普通形＋ということだ",
+   "after": "傳聞或總結說明，較書面。",
+   "usage": "表示轉述聽到的消息，或總結前面的內容。",
+   "example": "[田中|たなか]さんは[来月|らいげつ][退職|たいしょく]するということだ。",
+   "translation": "聽說田中先生下個月要離職。",
+   "wrong": "[私|わたし]は、[明日|あした][行|い]くということだ。",
+   "correct": "つまり、[計画|けいかく]は[変更|へんこう]になるということだ。",
+   "reason": "「ということだ」用於傳聞或總結，不能用於自己的明確意志。",
+   "question": "この[店|みせ]は[来月|らいげつ][閉店|へいてん]する（　）。",
+   "options": [
+    "ということだ",
+    "つもりだ",
+    "ようだ",
+    "ばかりだ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[調査|ちょうさ]の[結果|けっか]、[売上|うりあげ]が[減|へ]っているということだ。",
+     "zh": "調查結果，也就是營業額在減少。"
+    },
+    {
+     "ruby": "[先生|せんせい]は[今日|きょう]、お[休|やす]みだということです。",
+     "zh": "聽說老師今天請假。"
+    }
+   ],
+   "similar_note": "そうだ（傳聞）、ということだ（傳聞與總結）、というのは（說明定義）",
+   "scene": "轉述、總結",
+   "tone": "書面、稍正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-166",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "というのは",
+   "meaning": "所謂……是指；因為……",
+   "before": "名詞＋というのは／普通形＋というのは",
+   "after": "說明名詞的意思，或接理由。",
+   "usage": "說明定義、解釋，或提出理由。",
+   "example": "「ボランティア」というのは、[無料|むりょう]で[手伝|てつだ]う[人|ひと]のことです。",
+   "translation": "「志工」是指無償幫忙的人。",
+   "wrong": "[私|わたし]は、というのは、[行|い]きます。",
+   "correct": "というのは、[昨日|きのう]は[忙|いそが]しかったからです。",
+   "reason": "「というのは」需有前文，說明或理由，不能獨立使用。",
+   "question": "「[花見|はなみ]」（　）、[桜|さくら]を[見|み]ながら[楽|たの]しむことだ。",
+   "options": [
+    "というのは",
+    "ということは",
+    "といっても",
+    "とすれば"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "「[出張|しゅっちょう]」というのは、[仕事|しごと]で[他|ほか]の[場所|ばしょ]へ[行|い]くことだ。",
+     "zh": "「出差」是指為了工作前往別處。"
+    },
+    {
+     "ruby": "[遅|おく]れました。というのは、[電車|でんしゃ]が[止|と]まったからです。",
+     "zh": "我遲到了。因為電車停了。"
+    }
+   ],
+   "similar_note": "というのは（定義、理由）、ということは（推論）、とは（定義，更簡潔）",
+   "scene": "說明、解釋、道歉的理由",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-167",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "とはいっても",
+   "meaning": "雖說……但是……",
+   "before": "名詞・普通形＋とはいっても",
+   "after": "前面承認事實，後面補充相反或保留的情況。",
+   "usage": "表示雖然前述如此，但實際情況略有不同。",
+   "example": "[春|はる]とはいっても、まだ[寒|さむ]い[日|ひ]が[続|つづ]いている。",
+   "translation": "雖說是春天，還是持續寒冷。",
+   "wrong": "[春|はる]とはいっても、[暖|あたた]かいです。",
+   "correct": "[日本|にほん][語|ご]が[話|はな]せるとはいっても、[簡単|かんたん]な[会話|かいわ]だけです。",
+   "reason": "前後要是「保留／相反」關係，不能順接。",
+   "question": "[勉強|べんきょう]した（　）[言|い]っても、[一日|いちにち][三十分|さんじゅっぷん]だけだ。",
+   "options": [
+    "とは",
+    "に",
+    "を",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[安|やす]いとはいっても、[毎日|まいにち]は[買|か]えない。",
+     "zh": "雖說便宜，但也不能每天買。"
+    },
+    {
+     "ruby": "[休|やす]みとはいっても、[仕事|しごと]の[連絡|れんらく]は[来|く]る。",
+     "zh": "雖說是休假，工作上的聯絡還是會來。"
+    }
+   ],
+   "similar_note": "といっても（口語）、とはいえ（書面）、とはいっても（強調保留）",
+   "scene": "補充說明、修正印象",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-168",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 2
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "どおり／とおり",
+   "meaning": "按照……",
+   "before": "名詞＋どおり／動詞辞書形・た形＋とおり",
+   "after": "名詞用「どおり」，動詞用「とおり」。",
+   "usage": "表示依照既定內容、指示或預期。",
+   "example": "[説明|せつめい][書|しょ]のとおりに、[組み立|くみた]ててください。",
+   "translation": "請依照說明書來組裝。",
+   "wrong": "[説明|せつめい][書|しょ]とおりに、[作|つく]ってください。",
+   "correct": "[予想|よそう]どおり、[試合|しあい]は[引き分|ひきわ]けだった。",
+   "reason": "名詞用「どおり」不加「の」，動詞後用「とおり」；「の＋とおり」形式為名詞接「の」。",
+   "question": "[計画|けいかく]（　）に、[進|すす]めてください。",
+   "options": [
+    "どおり",
+    "とおり",
+    "ごとに",
+    "ほどに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[約束|やくそく]の[時間|じかん]どおりに、[彼|かれ]は[来|き]た。",
+     "zh": "他照約定的時間來了。"
+    },
+    {
+     "ruby": "[先生|せんせい]に[言|い]われたとおり、やってみた。",
+     "zh": "照老師說的試著做了。"
+    }
+   ],
+   "similar_note": "〜に沿って（沿著）、〜に従って（遵循）、どおり／とおり（照樣）",
+   "scene": "按指示操作、預期",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-169",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "とか",
+   "meaning": "……啦……啦（舉例）；聽說……",
+   "before": "名詞・動詞・普通形＋とか",
+   "after": "「AとかB」舉例；「〜とか」也可表示不確定的傳聞。",
+   "usage": "口語中列舉例子，或表示不太確定的傳聞。",
+   "example": "[週末|しゅうまつ]は、[映画|えいが]を[見|み]るとか、[買い物|かいもの]に[行|い]くとかしている。",
+   "translation": "週末我會看電影、逛街之類的。",
+   "wrong": "[映画|えいが]とか、[見|み]ます。",
+   "correct": "[田中|たなか]さんは、[来月|らいげつ][結婚|けっこん]するとか[言|い]っていた。",
+   "reason": "舉例時若只舉一個，語氣較不完整；正式場合改用「や」「など」。",
+   "question": "お[寿司|すし]（　）てんぷらが[好|す]きです。",
+   "options": [
+    "とか",
+    "から",
+    "まで",
+    "ほど"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "コーヒーとか[紅茶|こうちゃ]とか、[飲み物|のみもの]は[自由|じゆう]です。",
+     "zh": "咖啡啦紅茶啦，飲料可以自由選擇。"
+    },
+    {
+     "ruby": "[社長|しゃちょう]はお[疲|つか]れだとか[聞|き]きましたが。",
+     "zh": "聽說社長很累，不過……"
+    }
+   ],
+   "similar_note": "や（書面舉例）、とか（口語舉例）、など（書面列舉）",
+   "scene": "聊天、舉例、傳聞",
+   "tone": "口語、非正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-170",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ところだった",
+   "meaning": "差點……（但沒有）",
+   "before": "動詞辞書形＋ところだった",
+   "after": "常與「危うく」「もう少しで」連用。",
+   "usage": "表示差一點就發生某事，但實際沒有發生。",
+   "example": "[危|あや]うく[電車|でんしゃ]に[乗|の]り[遅|おく]れるところだった。",
+   "translation": "差點沒趕上電車。",
+   "wrong": "もう[少|すこ]しで[事故|じこ]になったところだ。",
+   "correct": "もう[少|すこ]しで、[財布|さいふ]を[忘|わす]れるところだった。",
+   "reason": "要表示「沒有發生」的過去；用「ところだ」則是進行中。",
+   "question": "ぼんやりして、[転|ころ]ぶ（　）だった。",
+   "options": [
+    "ところ",
+    "はず",
+    "つもり",
+    "ために"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "あと[一分|いっぷん][遅|おそ]かったら、[間に合|まにあ]わないところだった。",
+     "zh": "再晚一分鐘就來不及了。"
+    },
+    {
+     "ruby": "[危|あや]うく[大|おお]きな[失敗|しっぱい]をするところだった。",
+     "zh": "差點犯下大錯。"
+    }
+   ],
+   "similar_note": "〜そうになる（快要）、〜ところだった（差點）、〜かけた（做到一半）",
+   "scene": "慶幸、驚險",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-171",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 2
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ところに／ところへ／ところを",
+   "meaning": "正在……的時候（時機）",
+   "before": "動詞（辞書形／ている／た形）＋ところに／ところへ／ところを",
+   "after": "前句描述時機，後句為突然發生的事。",
+   "usage": "表示在某個狀態中，出現了另一件事。",
+   "example": "[出|で]かけようとしたところに、[電話|でんわ]がかかってきた。",
+   "translation": "正要出門時，電話來了。",
+   "wrong": "[彼|かれ]が[話|はな]しているところ、[私|わたし]も[来|き]た。",
+   "correct": "[食事|しょくじ]をしているところへ、[友達|ともだち]が[訪|たず]ねてきた。",
+   "reason": "「ところへ」多接來訪、出現；「ところを」多接被看見、被阻止等。",
+   "question": "[帰|かえ]ろうとした（　）、[部長|ぶちょう]に[呼|よ]ばれた。",
+   "options": [
+    "ところに",
+    "ところが",
+    "ところで",
+    "ところは"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[勉強|べんきょう]しているところを、[母|はは]に[見|み]られた。",
+     "zh": "讀書的時候被媽媽看到了。"
+    },
+    {
+     "ruby": "[困|こま]っているところに、[友達|ともだち]が[助|たす]けてくれた。",
+     "zh": "正困擾的時候，朋友幫了我。"
+    }
+   ],
+   "similar_note": "〜ているとき（單純時間）、〜ところに（時機突然出現）、〜ところを（被…）",
+   "scene": "描述意外事件",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-172",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "として",
+   "meaning": "作為……、以……的身分",
+   "before": "名詞＋として",
+   "after": "表示立場、資格、種類。",
+   "usage": "表示以某種身分、資格或立場做某事。",
+   "example": "[私|わたし]は[留学|りゅうがく][生|せい]として、[日本|にほん]に[来|き]た。",
+   "translation": "我以留學生的身分來到[日本|にほん]。",
+   "wrong": "[私|わたし]は[学生|がくせい]として、[日本|にほん][人|ひと]です。",
+   "correct": "この[町|まち]は、[観光|かんこう][地|ち]として[有名|ゆうめい]だ。",
+   "reason": "「として」表示身分或資格；國籍等屬性不用「として」。",
+   "question": "[彼|かれ]は、チームの[代表|だいひょう]（　）、[大会|たいかい]に[参加|さんか]した。",
+   "options": [
+    "として",
+    "にとって",
+    "に[対|たい]して",
+    "によって"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[医者|いしゃ]として、[患者|かんじゃ]さんの[話|はなし]をよく[聞|き]く。",
+     "zh": "身為醫生，認真聽病人說話。"
+    },
+    {
+     "ruby": "お[土産|みやげ]として、お[菓子|かし]を[買|か]った。",
+     "zh": "買了點心當伴手禮。"
+    }
+   ],
+   "similar_note": "にとって（對…而言）、として（身分）、とみなす（視為）",
+   "scene": "自我介紹、工作",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-173",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "としたら／とすると／とすれば",
+   "meaning": "假如……的話",
+   "before": "普通形＋としたら／とすると／とすれば",
+   "after": "假設事實為真，後面接推論或判斷。",
+   "usage": "表示假設前述為真，進而提出推論。",
+   "example": "[合格|ごうかく]するとしたら、どの[大学|だいがく]がいいですか。",
+   "translation": "如果要考上的話，哪所大學比較好？",
+   "wrong": "[雨|あめ]が[降|ふ]るとしたら、[私|わたし]は[行|い]きます。",
+   "correct": "もし[彼|かれ]が[犯人|はんにん]だとすれば、[動機|どうき]は[何|なん]だろう。",
+   "reason": "「としたら」用於認真假設，後句是推論或判斷。",
+   "question": "[今|いま]から[出発|しゅっぱつ]（　）、[九|きゅう][時|じ]ごろ[着|つ]くだろう。",
+   "options": [
+    "するとしたら",
+    "しないとして",
+    "するからには",
+    "したからには"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[三日|みっか][後|あと]に[会|あ]うとすると、[場所|ばしょ]はここがいい。",
+     "zh": "如果三天後見面的話，地點這裡比較好。"
+    },
+    {
+     "ruby": "もし[来月|らいげつ][引っ越|ひっこ]すとすれば、[早|はや]めに[探|さが]したほうがいい。",
+     "zh": "如果下個月要搬家，最好早點找。"
+    }
+   ],
+   "similar_note": "たら（一般假設）、としたら（認真的假設與推論）、とすれば（較書面）",
+   "scene": "假設、討論",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-174",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ないこともない／ないことはない",
+   "meaning": "不是不……（委婉肯定）",
+   "before": "動詞ない形・い形容詞く＋ない＋こともない",
+   "after": "雙重否定，表示「有可能」「也不是不行」。",
+   "usage": "委婉地表示「也不是不可以」。",
+   "example": "[行|い]けないこともないが、[時間|じかん]がかかる。",
+   "translation": "也不是不能去，但是很花時間。",
+   "wrong": "[行|い]かないこともないです、[行|い]きます。",
+   "correct": "[彼|かれ]の[気持|きも]ちも、わからないことはない。",
+   "reason": "雙重否定表示保留的肯定，不是斷然的肯定。",
+   "question": "この[味|あじ]、おいしくない（　）。",
+   "options": [
+    "こともない",
+    "わけがない",
+    "はずがない",
+    "ものか"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[食|た]べられないこともないけど、あまり[好|す]きではない。",
+     "zh": "也不是不能吃，但不太喜歡。"
+    },
+    {
+     "ruby": "できないことはないが、[簡単|かんたん]ではない。",
+     "zh": "也不是不能做，但不簡單。"
+    }
+   ],
+   "similar_note": "〜わけではない（部分否定）、〜ないこともない（委婉肯定）、〜かもしれない（可能）",
+   "scene": "婉拒、保留態度",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-175",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ないで",
+   "meaning": "不……（就）",
+   "before": "動詞ない形＋ないで",
+   "after": "表示不做前項，直接做後項；也可作請求。",
+   "usage": "表示不做前一動作而做後一動作，或「請不要」。",
+   "example": "[朝|あさ]ごはんを[食|た]べないで、[学校|がっこう]へ[行|い]った。",
+   "translation": "沒吃早餐就去學校了。",
+   "wrong": "[宿題|しゅくだい]をしないで、ください。",
+   "correct": "[傘|かさ]を[持|も]たないで、[出|で]かけた。",
+   "reason": "「ないで」前後動作相關連，後項實際發生；請求時要加「ください」。",
+   "question": "[電気|でんき]を[消|け]さ（　）、[寝|ね]てしまった。",
+   "options": [
+    "ないで",
+    "なくて",
+    "ずに",
+    "ないと"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[何|なん]も[言|い]わないで、[部屋|へや]を[出|で]ていった。",
+     "zh": "什麼也沒說就走出了房間。"
+    },
+    {
+     "ruby": "[心配|しんぱい]しないで。[大丈夫|だいじょうぶ]だから。",
+     "zh": "不要擔心，沒事的。"
+    }
+   ],
+   "similar_note": "なくて（原因）、ないで（方式或請求）、ずに（書面）",
+   "scene": "日常敘述、制止",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-176",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ないでおく",
+   "meaning": "不先……、暫時不……",
+   "before": "動詞ない形＋ないでおく",
+   "after": "與「ておく」相反，是為了某目的而不做。",
+   "usage": "表示為了預備或避免，故意不做某事。",
+   "example": "[大事|だいじ]なことなので、まだ[言|い]わないでおく。",
+   "translation": "因為很重要，所以先不說。",
+   "wrong": "[準備|じゅんび]をしないでおいて、[全部|ぜんぶ]やった。",
+   "correct": "お[客|きゃく][様|さま]が[来|く]るので、[部屋|へや]を[片|かた]づけないでおいてください。",
+   "reason": "「ないでおく」是為了某目的故意不做，前後不能自相矛盾。",
+   "question": "[彼|かれ]には、このことをまだ[話|はな]さ（　）おこう。",
+   "options": [
+    "ないで",
+    "なくて",
+    "ずに",
+    "ないと"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "かぜ[気味|きみ]なので、[今日|きょう]は[運動|うんどう]しないでおく。",
+     "zh": "因為有點感冒，今天先不運動。"
+    },
+    {
+     "ruby": "まだ[決|き]まっていないから、[発表|はっぴょう]しないでおこう。",
+     "zh": "還沒決定，所以先不發表吧。"
+    }
+   ],
+   "similar_note": "〜ておく（預先做）、〜ないでおく（預先不做）",
+   "scene": "準備、保留",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-177",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ないと",
+   "meaning": "不……的話就不行",
+   "before": "動詞ない形＋ないと（いけない／だめ）",
+   "after": "口語常省略後半。",
+   "usage": "表示必須要做某事，不做會有麻煩。",
+   "example": "もう[帰|かえ]らないと、[電車|でんしゃ]がなくなる。",
+   "translation": "再不回去，電車就沒有了。",
+   "wrong": "[明日|あした]は[早|はや]く[起|お]きないと、いいです。",
+   "correct": "[宿題|しゅくだい]を[出|だ]さないと、[先生|せんせい]に[怒|おこ]られる。",
+   "reason": "口語常省略「いけない」，後面接後果或需要。",
+   "question": "[早|はや]く[行|い]か（　）、[遅|おく]れてしまう。",
+   "options": [
+    "ないと",
+    "なくて",
+    "ずに",
+    "ないで"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[薬|くすり]を[飲|の]まないと、[治|なお]らないよ。",
+     "zh": "不吃藥就不會好喔。"
+    },
+    {
+     "ruby": "そろそろ[出|で]かけないと。",
+     "zh": "差不多該出門了。"
+    }
+   ],
+   "similar_note": "〜なければならない（義務）、〜ないといけない（必須）、〜ないと（口語縮略）",
+   "scene": "催促、提醒",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-178",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "なんか",
+   "meaning": "之類的；……什麼的（口語）",
+   "before": "名詞＋なんか",
+   "after": "口語，表示舉例，或帶輕視、謙遜的語氣。",
+   "usage": "口語中舉例，或表示輕視、不在意，也可表示謙遜。",
+   "example": "[私|わたし]なんか、まだまだです。",
+   "translation": "我還差得遠呢。",
+   "wrong": "[先生|せんせい]になんか、[会|あ]いたいです。",
+   "correct": "お[茶|ちゃ]なんか、いかがですか。",
+   "reason": "「なんか」帶輕視語氣，對尊敬的對象不能用。",
+   "question": "コーヒー（　）、[飲|の]みに[行|い]かない？",
+   "options": [
+    "なんか",
+    "なんで",
+    "なんに",
+    "なんと"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[彼|かれ]なんか、いなくても[困|こま]らない。",
+     "zh": "像他那種人，不在也不會有困擾。"
+    },
+    {
+     "ruby": "[勉強|べんきょう]なんか、したくない。",
+     "zh": "念書什麼的，我才不想做。"
+    }
+   ],
+   "similar_note": "など（書面）、なんて（口語，帶感嘆）、なんか（口語，帶輕視或舉例）",
+   "scene": "日常聊天、謙遜",
+   "tone": "口語、非正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-179",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "に[代|か]わって",
+   "meaning": "代替……",
+   "before": "名詞＋に代わって",
+   "after": "表示替某人做事，多用於正式場合。",
+   "usage": "表示代替別人處理或執行。",
+   "example": "[社長|しゃちょう]に[代|か]わって、[私|わたし]があいさつします。",
+   "translation": "我代替社長致詞。",
+   "wrong": "[彼|かれ]に[代|か]わって、[私|わたし]は[行|い]きたいです。",
+   "correct": "[部長|ぶちょう]に[代|か]わって、[課長|かちょう]が[会議|かいぎ]に[出席|しゅっせき]した。",
+   "reason": "「に代わって」表示代理，主詞要是做事的人。",
+   "question": "[母|はは]（　）[代|か]わって、[私|わたし]が[料理|りょうり]を[作|つく]った。",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[病気|びょうき]の[先生|せんせい]に[代|か]わって、[別|べつ]の[先生|せんせい]が[授業|じゅぎょう]をした。",
+     "zh": "代替生病的老師，另一位老師上課。"
+    },
+    {
+     "ruby": "[父|ちち]に[代|か]わって、お[礼|れい]を[申し上|もうしあ]げます。",
+     "zh": "我代替父親向您道謝。"
+    }
+   ],
+   "similar_note": "かわりに（交換、補償）、に代わって（替代）、にかわり（更書面）",
+   "scene": "代理發言、處理事務",
+   "tone": "正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-180",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "に[比|くら]べて",
+   "meaning": "與……相比",
+   "before": "名詞＋に比べて／に比べ",
+   "after": "常用於比較兩者的差異。",
+   "usage": "表示拿前者與後者作比較。",
+   "example": "[去年|きょねん]に[比|くら]べて、[今年|ことし]は[暑|あつ]い。",
+   "translation": "與去年相比，[今年|ことし]比較熱。",
+   "wrong": "[私|わたし]は[兄|あに]に[比|くら]べて、[背|せ]が[高|たか]いです、[低|ひく]いです。",
+   "correct": "[東京|とうきょう]は[田舎|いなか]に[比|くら]べて、[物価|ぶっか]が[高|たか]い。",
+   "reason": "比較的對象要放在「に」前，主題放後。",
+   "question": "[昨年|さくねん]（　）[比|くら]べて、[売上|うりあげ]が[増|ふ]えた。",
+   "options": [
+    "に",
+    "を",
+    "で",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[昔|むかし]に[比|くら]べて、[街|まち]はずっと[便利|べんり]になった。",
+     "zh": "和以前相比，街道便利多了。"
+    },
+    {
+     "ruby": "[姉|あね]に[比|くら]べて、[私|わたし]は[運動|うんどう]が[苦手|にがて]だ。",
+     "zh": "和姊姊相比，我不擅長運動。"
+    }
+   ],
+   "similar_note": "より（簡短比較）、に比べて（正式比較）、に対して（對比）",
+   "scene": "比較、說明差異",
+   "tone": "書面、口語皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-181",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "にしたがって",
+   "meaning": "隨著……、依照……",
+   "before": "名詞／動詞辞書形＋にしたがって",
+   "after": "兩個意思：隨著變化／遵照指示。",
+   "usage": "表示隨著前項變化，後項也跟著變化；或依照規則、指示。",
+   "example": "[年|とし]をとるにしたがって、[体力|たいりょく]が[落|お]ちてきた。",
+   "translation": "隨著年紀增長，體力下降了。",
+   "wrong": "[私|わたし]にしたがって、[彼|かれ]が[来|き]た。",
+   "correct": "[先生|せんせい]の[指示|しじ]にしたがって、[実験|じっけん]を[進|すす]めた。",
+   "reason": "兩種用法皆要有「變化」或「遵循」的關係。",
+   "question": "[人口|じんこう]が[増|ふ]える（　）、[物価|ぶっか]も[上|あ]がった。",
+   "options": [
+    "にしたがって",
+    "にもかかわらず",
+    "にしては",
+    "にしても"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[経験|けいけん]を[積|つ]むにしたがって、[仕事|しごと]が[楽|らく]になった。",
+     "zh": "隨著累積經驗，工作變輕鬆了。"
+    },
+    {
+     "ruby": "ルールにしたがって、[行動|こうどう]してください。",
+     "zh": "請依照規則行動。"
+    }
+   ],
+   "similar_note": "につれて（自然變化）、にしたがって（變化或遵循）、とともに（同時）",
+   "scene": "說明變化、遵循規則",
+   "tone": "書面、口語皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-182",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "には",
+   "meaning": "對於……來說；為了……",
+   "before": "名詞＋には／動詞辞書形＋には",
+   "after": "表示對象、目的或條件，可強調。",
+   "usage": "表示動作的目的、條件，或對某人而言。",
+   "example": "[日本|にほん][語|ご]を[勉強|べんきょう]するには、[毎日|まいにち][続|つづ]けることが[大切|たいせつ]だ。",
+   "translation": "要學日語，每天持續很重要。",
+   "wrong": "[日本|にほん][語|ご]を[勉強|べんきょう]したには、[毎日|まいにち][続|つづ]ける。",
+   "correct": "[駅|えき]に[行|い]くには、この[道|みち]が[近|ちか]い。",
+   "reason": "表示目的時，前接動詞辞書形。",
+   "question": "このスープを[作|つく]る（　）、[時間|じかん]がかかる。",
+   "options": [
+    "には",
+    "のに",
+    "ために",
+    "ほど"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[空港|くうこう]まで[行|い]くには、[電車|でんしゃ]が[便利|べんり]だ。",
+     "zh": "要去機場，搭電車很方便。"
+    },
+    {
+     "ruby": "[私|わたし]には、その[問題|もんだい]は[難|むずか]しすぎる。",
+     "zh": "對我來說，這個問題太難了。"
+    }
+   ],
+   "similar_note": "のに（目的）、には（目的與條件）、ために（目的）",
+   "scene": "說明方法、條件",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-183",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "の[上|うえ]で",
+   "meaning": "在……方面；從……上來看",
+   "before": "名詞の＋上で",
+   "after": "常見「計算上」「理論上」「法律上」。",
+   "usage": "表示在某個面向、範圍或理論上。",
+   "example": "[計算|けいさん]の[上|うえ]では、[問題|もんだい]ない。",
+   "translation": "在計算上沒有問題。",
+   "wrong": "[彼|かれ]の[上|うえ]で、[仕事|しごと]をしている。",
+   "correct": "[地図|ちず]の[上|うえ]で[見|み]ると、[駅|えき]はすぐ[近|ちか]くだ。",
+   "reason": "「の上で」前接表示領域的名詞，不接人。",
+   "question": "[理論|りろん]（　）[上|じょう]では、[可能|かのう]だ。",
+   "options": [
+    "の",
+    "が",
+    "を",
+    "に"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[契約|けいやく]の[上|うえ]では、[支払|しはら]いは[来月|らいげつ]だ。",
+     "zh": "就合約來看，付款是下個月。"
+    },
+    {
+     "ruby": "[数字|すうじ]の[上|うえ]では、[去年|きょねん]より[増|ふ]えている。",
+     "zh": "從數字上看，比去年增加了。"
+    }
+   ],
+   "similar_note": "〜上（表示面向）、〜において（在…場合）、〜の上では（從…來看）",
+   "scene": "說明理論與現實的差別",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-184",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "のでしょうか",
+   "meaning": "請問……嗎？（委婉詢問）",
+   "before": "普通形（名詞・な形容詞：な）＋のでしょうか",
+   "after": "比「のですか」更委婉、禮貌。",
+   "usage": "禮貌地詢問理由、情況或確認。",
+   "example": "この[荷物|にもつ]は、いつ[届|とど]くのでしょうか。",
+   "translation": "請問這個行李什麼時候會到呢？",
+   "wrong": "これは[何|なん]のでしょうか。",
+   "correct": "お[支払|しはら]いは、[現金|げんきん]でもよろしいのでしょうか。",
+   "reason": "名詞、な形容詞前要用「な」，如「これは何なのでしょうか」。",
+   "question": "この[件|けん]は、どなたに[相談|そうだん]すれば（　）。",
+   "options": [
+    "いいのでしょうか",
+    "いいのだろう",
+    "いいんだ",
+    "いいから"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[次|つぎ]の[会議|かいぎ]は、いつ[開|ひら]かれるのでしょうか。",
+     "zh": "請問下次會議什麼時候舉行呢？"
+    },
+    {
+     "ruby": "このやり[方|かた]で、よろしいのでしょうか。",
+     "zh": "請問這樣做可以嗎？"
+    }
+   ],
+   "similar_note": "のですか（直接）、のでしょうか（委婉）、でしょうか（更簡短）",
+   "scene": "客服、詢問上司",
+   "tone": "禮貌",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-185",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "のではないだろうか",
+   "meaning": "是不是……呢（委婉推測）",
+   "before": "普通形＋のではないだろうか",
+   "after": "委婉表達自己的看法或疑問。",
+   "usage": "委婉地表達自己的想法，語氣不強硬。",
+   "example": "この[計画|けいかく]は、[少|すこ]し[無理|むり]があるのではないだろうか。",
+   "translation": "這個計畫是不是有點勉強呢？",
+   "wrong": "[明日|あした]は、[行|い]くのではないだろうか、[行|い]きます。",
+   "correct": "もう[少|すこ]し、[考|かんが]えたほうがいいのではないだろうか。",
+   "reason": "此句表達個人看法的委婉語氣，不用於事實陳述。",
+   "question": "[彼|かれ]の[考|かんが]えは、[正|ただ]しい（　）だろうか。",
+   "options": [
+    "のではない",
+    "わけではない",
+    "ものではない",
+    "ことではない"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[今回|こんかい]の[件|けん]は、[彼|かれ]の[責任|せきにん]ではないだろうか。",
+     "zh": "這次的事，是不是他的責任呢？"
+    },
+    {
+     "ruby": "もっと[早|はや]く[言|ゆ]うべきだったのではないだろうか。",
+     "zh": "是不是應該早點說才對呢？"
+    }
+   ],
+   "similar_note": "のではないか（較直接）、のではないだろうか（較委婉）、かもしれない（可能性）",
+   "scene": "意見表達、討論",
+   "tone": "書面、稍禮貌",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-186",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ば～ほど",
+   "meaning": "越……越……",
+   "before": "動詞假定形＋ば＋動詞辞書形＋ほど／い形容詞ければ＋い形容詞＋ほど",
+   "after": "相同的詞重複，強調比例變化。",
+   "usage": "表示隨著前項程度增加，後項程度也隨之增加。",
+   "example": "[練習|れんしゅう]すればするほど、[上手|じょうず]になる。",
+   "translation": "越練習就越[上手|じょうず]。",
+   "wrong": "[練習|れんしゅう]すれば、[上手|じょうず]になるほど。",
+   "correct": "このお[茶|ちゃ]は、[飲|の]めば[飲|の]むほど[味|あじ]が[出|で]る。",
+   "reason": "要重複同一詞，並以「ほど」收尾。",
+   "question": "[聞|き]け（　）[聞|き]くほど、おもしろい[話|はなし]だ。",
+   "options": [
+    "ば",
+    "と",
+    "から",
+    "まで"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[考|かんが]えれば[考|かんが]えるほど、わからなくなる。",
+     "zh": "越想越不明白。"
+    },
+    {
+     "ruby": "[安|やす]ければ[安|やす]いほど、[人気|にんき]がある。",
+     "zh": "越便宜就越受歡迎。"
+    }
+   ],
+   "similar_note": "〜ほど（程度）、〜につれて（變化）、〜ば〜ほど（比例）",
+   "scene": "表達變化、經驗談",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-187",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ばいい",
+   "meaning": "……就好了（建議）",
+   "before": "動詞假定形＋いい",
+   "after": "給予建議，常搭配疑問詞。",
+   "usage": "表示建議對方怎麼做才好。",
+   "example": "わからなければ、[先生|せんせい]に[聞|き]けばいい。",
+   "translation": "不懂的話，問老師就好。",
+   "wrong": "[私|わたし]が[行|い]ければいいです。",
+   "correct": "[荷物|にもつ]が[重|おも]ければ、[宅配|たくはい]で[送|おく]ればいい。",
+   "reason": "「ばいい」用於建議，對長輩建議時要小心用法。",
+   "question": "どうすれば（　）か、[教|おし]えてください。",
+   "options": [
+    "いい",
+    "よい",
+    "いけない",
+    "だめ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[疲|つか]れたら、[少|すこ]し[休|やす]めばいいよ。",
+     "zh": "累了的話，稍微休息就好了。"
+    },
+    {
+     "ruby": "この[書類|しょるい]は、[明日|あした][出|だ]せばいい。",
+     "zh": "這份文件明天交就好。"
+    }
+   ],
+   "similar_note": "〜たらいい（建議）、〜ばいい（建議、讓人放心）、〜ほうがいい（較強的建議）",
+   "scene": "給建議、安慰",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-188",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "はもちろん／はもとより",
+   "meaning": "……當然不用說，連……也",
+   "before": "名詞＋はもちろん／はもとより",
+   "after": "「はもとより」較書面。",
+   "usage": "表示前者是理所當然，後者也一樣。",
+   "example": "[彼|かれ]は[英語|えいご]はもちろん、[中国|ちゅうごく][語|ご]も[話|はな]せる。",
+   "translation": "他英語不用說，連中文也會說。",
+   "wrong": "[彼|かれ]は[英語|えいご]はもちろん、できません。",
+   "correct": "この[店|みせ]は、[味|あじ]はもとより、サービスも[最高|さいこう]だ。",
+   "reason": "後項要是程度更進一步或同樣的事。",
+   "question": "[日本|にほん]では、[東京|とうきょう]（　）もちろん、[地方|ちほう][都市|とし]も[人気|にんき]だ。",
+   "options": [
+    "は",
+    "を",
+    "が",
+    "に"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[彼女|かのじょ]は、[国内|こくない]はもちろん、[海外|かいがい]でも[有名|ゆうめい]だ。",
+     "zh": "她國內不用說，海外也很有名。"
+    },
+    {
+     "ruby": "[子|こ]どもはもちろん、[大人|おとな]も[楽|たの]しめる。",
+     "zh": "小孩不用說，[大人|おとな]也能享受。"
+    }
+   ],
+   "similar_note": "〜だけでなく（不只）、〜はもちろん（理所當然）、〜はもとより（書面）",
+   "scene": "介紹、稱讚",
+   "tone": "書面、口語皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-189",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "[反面|はんめん]",
+   "meaning": "另一方面……",
+   "before": "普通形（な形容詞：な／である）＋反面",
+   "after": "前後為相反的兩面。",
+   "usage": "表示同一事物同時有相反的兩面。",
+   "example": "この[仕事|しごと]は[給料|きゅうりょう]が[高|たか]い[反面|はんめん]、[残業|ざんぎょう]が[多|おお]い。",
+   "translation": "這份工作薪水高，另一方面加班多。",
+   "wrong": "この[仕事|しごと]は[給料|きゅうりょう]が[高|たか]い[反面|はんめん]、[給料|きゅうりょう]が[高|たか]い。",
+   "correct": "[便利|べんり]な[反面|はんめん]、[危険|きけん]もある。",
+   "reason": "前後要是對立的優缺點，並且是同一對象。",
+   "question": "[彼|かれ]は[優|やさ]しい（　）、[決断|けつだん][力|りょく]に[欠|か]ける。",
+   "options": [
+    "[反面|はんめん]",
+    "うえに",
+    "ばかりか",
+    "おかげで"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[都会|とかい]の[生活|せいかつ]は[便利|べんり]な[反面|はんめん]、[人間|にんげん][関係|かんけい]が[薄|うす]い。",
+     "zh": "都市生活方便，另一方面人際關係淡薄。"
+    },
+    {
+     "ruby": "[収入|しゅうにゅう]が[増|ふ]えた[反面|はんめん]、[時間|じかん]がなくなった。",
+     "zh": "收入增加了，另一方面時間變少了。"
+    }
+   ],
+   "similar_note": "一方で（對比）、反面（同一事物的兩面）、が／けど（單純轉折）",
+   "scene": "評論、優缺點分析",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-190",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ぶり",
+   "meaning": "……的樣子；隔了……（時間）",
+   "before": "動詞ます形・名詞＋ぶり",
+   "after": "兩種用法：樣子（働きぶり）／時間經過（久しぶり）。",
+   "usage": "表示樣子、態度，或相隔一段時間再度發生。",
+   "example": "[三|さん][年|ねん]ぶりに、[故郷|こきょう]へ[帰|かえ]った。",
+   "translation": "隔了三年回到故鄉。",
+   "wrong": "[三|さん][年|ねん]ぶりに、[毎日|まいにち][会|あ]っている。",
+   "correct": "[彼女|かのじょ]の[仕事|しごと]ぶりは、とても[丁寧|ていねい]だ。",
+   "reason": "「〜ぶり」表示間隔後第一次，需要是「久違」的情境。",
+   "question": "[十|じゅう][年|ねん]（　）に、[友達|ともだち]に[会|あ]った。",
+   "options": [
+    "ぶり",
+    "ごと",
+    "おき",
+    "ずつ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[一|いち][週間|しゅうかん]ぶりに、[晴|は]れた。",
+     "zh": "隔了一週，終於放晴了。"
+    },
+    {
+     "ruby": "[彼|かれ]の[話|はな]しぶりは、[自信|じしん]にあふれていた。",
+     "zh": "他說話的樣子充滿自信。"
+    }
+   ],
+   "similar_note": "ずつ（每次分配）、おき（間隔）、ぶり（相隔）",
+   "scene": "重逢、描述樣子",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-191",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ふりをする",
+   "meaning": "假裝……",
+   "before": "動詞普通形・名詞の＋ふりをする",
+   "after": "假裝、做出樣子，內心並非如此。",
+   "usage": "表示故意裝出某種樣子。",
+   "example": "[眠|ねむ]いふりをして、[会議|かいぎ]を[早|はや]く[抜|ぬ]けた。",
+   "translation": "假裝想睡，早點離開了會議。",
+   "wrong": "[私|わたし]は[知|し]らないふりをした、[全部|ぜんぶ][知|し]っていた、と[言|い]った。",
+   "correct": "[彼|かれ]は[忙|いそが]しいふりをして、[話|はなし]を[聞|き]かなかった。",
+   "reason": "「ふりをする」是故意的表現，與實際狀態不同。",
+   "question": "[知|し]っているのに、[知|し]らない（　）をした。",
+   "options": [
+    "ふり",
+    "まま",
+    "よう",
+    "つもり"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[病気|びょうき]のふりをして、[学校|がっこう]を[休|やす]んだ。",
+     "zh": "假裝生病而向學校請假。"
+    },
+    {
+     "ruby": "[聞|き]こえないふりをして、そのまま[歩|ある]いた。",
+     "zh": "假裝沒聽到，就這樣繼續走。"
+    }
+   ],
+   "similar_note": "〜ようだ（看起來）、〜つもり（自以為）、〜ふりをする（故意假裝）",
+   "scene": "揭露、描述行為",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-192",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "べき",
+   "meaning": "應該……",
+   "before": "動詞辞書形＋べきだ／べきではない",
+   "after": "する→すべき；較強、帶道德與義務的語氣。",
+   "usage": "表示當然應該如此，或不應該那麼做。",
+   "example": "[約束|やくそく]は[守|まも]るべきだ。",
+   "translation": "應該要遵守約定。",
+   "wrong": "[学生|がくせい]は[勉強|べんきょう]する、べきです。",
+   "correct": "[人|ひと]の[悪口|わるぐち]を[言|ゆ]うべきではない。",
+   "reason": "「べき」前接動詞辞書形，語氣強烈，有「道德上應當」的意味。",
+   "question": "[困|こま]っている[人|ひと]を[助|たす]ける（　）だ。",
+   "options": [
+    "べき",
+    "はず",
+    "つもり",
+    "わけ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "ここでは、[静|しず]かにするべきだ。",
+     "zh": "在這裡應該要保持安靜。"
+    },
+    {
+     "ruby": "[嘘|うそ]をつくべきではないと[思|おも]う。",
+     "zh": "我覺得不應該說謊。"
+    }
+   ],
+   "similar_note": "〜なければならない（義務）、〜べき（道德上應該）、〜ほうがいい（建議）",
+   "scene": "提醒、評論",
+   "tone": "書面、語氣較強",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-193",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "[別|べつ]に／[別|べつ]で",
+   "meaning": "另外；（並）沒有特別",
+   "before": "別に（副詞）＋否定／名詞＋別で",
+   "after": "「別に〜ない」表示沒什麼特別；「別で」表示另外。",
+   "usage": "表示「並無特別」或「另外分開」。",
+   "example": "[別|べつ]に、[困|こま]っていることはありません。",
+   "translation": "沒有什麼特別困擾的事。",
+   "wrong": "[別|べつ]に[行|い]きたいです。",
+   "correct": "[会計|かいけい]は[別|べつ]でお[願|ねが]いします。",
+   "reason": "「別に」當副詞常搭配否定，表示並無特別；肯定句用於「另外」時才行。",
+   "question": "お[金|かね]は、[別|べつ]（　）[払|はら]ってください。",
+   "options": [
+    "で",
+    "に",
+    "を",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[別|べつ]に[怒|おこ]っていませんよ。",
+     "zh": "我並沒有在生氣喔。"
+    },
+    {
+     "ruby": "[荷物|にもつ]は[別|べつ]に[送|おく]っておきます。",
+     "zh": "行李我會另外寄送。"
+    }
+   ],
+   "similar_note": "特に（特別）、別に（不特別／另外）、他に（另外還有）",
+   "scene": "對話、結帳、拒絕客氣",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-194",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ほうが／ほうがいい",
+   "meaning": "……比較好",
+   "before": "動詞た形／ない形＋ほうがいい",
+   "after": "建議對方採取某行動。",
+   "usage": "表示建議或勸告。",
+   "example": "[風邪|かぜ]のときは、[早|はや]く[寝|ね]たほうがいい。",
+   "translation": "感冒時，早點睡比較好。",
+   "wrong": "[先生|せんせい]に、もっと[勉強|べんきょう]したほうがいいですよ。",
+   "correct": "[夜|よる][遅|おそ]くコーヒーは[飲|の]まないほうがいい。",
+   "reason": "對長輩、上司不宜直接使用，需要較委婉的說法。",
+   "question": "[熱|ねつ]がある（　）、[休|やす]んだほうがいい。",
+   "options": [
+    "なら",
+    "から",
+    "ので",
+    "のに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[傘|かさ]を[持|も]っていったほうがいいよ。",
+     "zh": "帶傘去比較好喔。"
+    },
+    {
+     "ruby": "[無理|むり]をしないほうがいい。",
+     "zh": "不要勉強比較好。"
+    }
+   ],
+   "similar_note": "〜ばいい（建議）、〜たらいい（建議）、〜ほうがいい（較強的建議）",
+   "scene": "建議、勸告",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-195",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ほかない／しかない",
+   "meaning": "只能……、只好……",
+   "before": "動詞辞書形＋ほかない／しかない",
+   "after": "沒有其他選擇，只能這樣。",
+   "usage": "表示沒有別的辦法，只能如此。",
+   "example": "バスがないから、[歩|ある]くしかない。",
+   "translation": "因為沒有公車，只能走路。",
+   "wrong": "[他|ほか]に[方法|ほうほう]があるから、[行|い]くしかない。",
+   "correct": "[電車|でんしゃ]が[止|と]まったので、タクシーで[行|い]くほかない。",
+   "reason": "「しかない」表示無其他選擇，需要搭配否定的背景。",
+   "question": "[時間|じかん]がないので、[今|いま]やる（　）。",
+   "options": [
+    "しかない",
+    "わけにはいかない",
+    "ことはない",
+    "ばかりだ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "ここまで[来|き]たら、やるしかない。",
+     "zh": "事到如今，只能做了。"
+    },
+    {
+     "ruby": "[借金|しゃっきん]を[返|かえ]すには、[働|はたら]くほかない。",
+     "zh": "要還債，只能工作。"
+    }
+   ],
+   "similar_note": "〜ざるを得ない（書面）、〜しかない（口語）、〜ほかない（較書面）",
+   "scene": "無奈的選擇",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-196",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ほど／ほど～ない",
+   "meaning": "到……的程度；不像……那麼……",
+   "before": "名詞・動詞＋ほど／名詞＋ほど＋否定",
+   "after": "表示程度，或否定的比較。",
+   "usage": "表示程度的大小，或比較時「沒有那麼」。",
+   "example": "[昨日|きのう]ほど[暑|あつ]くないです。",
+   "translation": "沒有昨天那麼熱。",
+   "wrong": "[昨日|きのう]ほど[暑|あつ]いです。",
+   "correct": "[今日|きょう]は[昨日|きのう]ほど[寒|さむ]くない。",
+   "reason": "「ほど」用於否定比較時，後面要是否定表達。",
+   "question": "この[問題|もんだい]は、[思|おも]った（　）[難|むずか]しくなかった。",
+   "options": [
+    "ほど",
+    "ばかり",
+    "くらい",
+    "だけ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[泣|な]きたいほど、[悲|かな]しかった。",
+     "zh": "悲傷到想哭的程度。"
+    },
+    {
+     "ruby": "[彼|かれ]ほど[親切|しんせつ]な[人|ひと]はいない。",
+     "zh": "沒有人比他更親切。"
+    }
+   ],
+   "similar_note": "くらい（程度）、ほど（程度，較書面）、より（比較）",
+   "scene": "比較、描述程度",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-197",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "まったく",
+   "meaning": "完全；真是（受不了）",
+   "before": "まったく＋否定／まったく＋名詞",
+   "after": "與否定連用表示「完全不」；也可作感嘆。",
+   "usage": "表示完全、徹底，也用於無奈的感嘆。",
+   "example": "[彼|かれ]の[話|はなし]は、まったくわからない。",
+   "translation": "他的話我完全聽不懂。",
+   "wrong": "まったく、おいしいです。",
+   "correct": "この[問題|もんだい]は、まったく[解|と]けなかった。",
+   "reason": "多與否定連用；肯定句要用「とても」「全然」不行。",
+   "question": "[私|わたし]は、そのことを（　）[知|し]らなかった。",
+   "options": [
+    "まったく",
+    "たいてい",
+    "ときどき",
+    "あまり"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "この[説明|せつめい]では、まったく[足|た]りない。",
+     "zh": "這個說明完全不夠。"
+    },
+    {
+     "ruby": "まったく、また[遅刻|ちこく]したのか。",
+     "zh": "真是的，你又遲到了嗎？"
+    }
+   ],
+   "similar_note": "全然（口語否定）、まったく（強調）、ぜんぜん（口語）",
+   "scene": "強調、抱怨",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-198",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "まま",
+   "meaning": "保持……的狀態",
+   "before": "動詞た形／ない形・名詞の＋まま",
+   "after": "表示維持同樣的狀態不變。",
+   "usage": "表示保持原本狀態，沒有改變。",
+   "example": "[窓|まど]を[開|あ]けたまま、[寝|ね]てしまった。",
+   "translation": "開著窗戶就睡著了。",
+   "wrong": "[窓|まど]を[開|あ]けるまま、[寝|ね]た。",
+   "correct": "[靴|くつ]を[履|は]いたまま、[家|いえ]に[入|はい]らないでください。",
+   "reason": "「まま」前面接た形或名詞の，表示維持不變的狀態。",
+   "question": "[昨日|きのう]のカレーは、[冷蔵|れいぞう][庫|こ]に[入|い]れた（　）だ。",
+   "options": [
+    "まま",
+    "うち",
+    "ばかり",
+    "ところ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "テレビをつけたまま、[出|で]かけた。",
+     "zh": "開著電視就出門了。"
+    },
+    {
+     "ruby": "[昔|むかし]のままの[町並|まちな]みが[残|のこ]っている。",
+     "zh": "保留著從前原貌的街景。"
+    }
+   ],
+   "similar_note": "〜ながら（同時進行）、〜ままだ（維持原樣）、〜っぱなし（放置）",
+   "scene": "描述狀態",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-199",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "[回|まわ]る",
+   "meaning": "到處……、繞著……",
+   "before": "名詞を＋回る／動詞ます形＋回る",
+   "after": "表示到處走動，或複合動詞「走り回る」。",
+   "usage": "表示在範圍內到處移動，或繞一圈。",
+   "example": "[週末|しゅうまつ]、[友達|ともだち]と[町|まち]を[歩き回|あるきまわ]った。",
+   "translation": "週末和朋友在城鎮裡到處走。",
+   "wrong": "[私|わたし]は[走|はし]るまわった。",
+   "correct": "[子|こ]どもたちは、[庭|にわ]を[走り回|はしりまわ]っている。",
+   "reason": "要用ます形去ます加「回る」（走り回る），不能接辭書形。",
+   "question": "[彼女|かのじょ]は、[一日|いちにち][中|なか]、[荷物|にもつ]を[探|さが]して（　）。",
+   "options": [
+    "[回|まわ]った",
+    "[回|まわ]る",
+    "[回|まわ]して",
+    "[回|まわ]れる"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[一日|いちにち]で、[有名|ゆうめい]な[店|みせ]を[見|み]て[回|まわ]った。",
+     "zh": "一天內逛了知名的店。"
+    },
+    {
+     "ruby": "[犬|いぬ]が[部屋|へや]の[中|なか]を[駆け回|かけまわ]る。",
+     "zh": "狗在房間裡到處奔跑。"
+    }
+   ],
+   "similar_note": "〜回る（四處）、〜まわす（旋轉、轉動）、〜周る（繞一圈，另一個漢字）",
+   "scene": "描述移動、旅行",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-200",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "[形容|けいよう][詞|し]＋み",
+   "meaning": "……的程度、……感（名詞化）",
+   "before": "い形容詞語幹／な形容詞語幹＋み",
+   "after": "把形容詞變成名詞，如「深み」「重み」「甘み」。",
+   "usage": "將形容詞名詞化，表示該性質的程度或感受。",
+   "example": "この[曲|きょく]には、[深|ふか]みがある。",
+   "translation": "這首曲子有深度。",
+   "wrong": "おいしいみがある。",
+   "correct": "[彼|かれ]の[言葉|ことば]には、[重|おも]みがある。",
+   "reason": "「み」只能接部分形容詞，如深い、重い、甘い、強い、弱い；不能接所有形容詞。",
+   "question": "この[料理|りょうり]は、[甘|かん]（　）が[足|た]りない。",
+   "options": [
+    "み",
+    "さ",
+    "け",
+    "ぶり"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "この[映画|えいが]には、[悲|かな]しみと[温|あたた]かみが[感|かん]じられる。",
+     "zh": "這部電影能感受到悲傷與溫暖。"
+    },
+    {
+     "ruby": "[人|ひと]の[痛|いた]みがわかる[人|ひと]になりたい。",
+     "zh": "我想成為能體會他人痛苦的人。"
+    }
+   ],
+   "similar_note": "〜さ（程度、客觀測量）、〜み（感覺、主觀感受）、〜け（氣息）",
+   "scene": "描述感受、文學性表達",
+   "tone": "書面、文章",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-201",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "[向|む]き",
+   "meaning": "適合……、面向……",
+   "before": "名詞＋向き（だ）／名詞＋向けの＋名詞",
+   "after": "「向き」表示適合，「向け」表示以…為對象。",
+   "usage": "表示適合某對象或某用途。",
+   "example": "この[本|ほん]は、[子|こ]ども[向|む]きだ。",
+   "translation": "這本書適合小孩。",
+   "wrong": "この[本|ほん]は、[私|わたし][向|む]けの[学生|がくせい]が[読|よ]む。",
+   "correct": "この[部屋|へや]は、[南向|みなみむ]きで、[明|あか]るい。",
+   "reason": "「向き」表示適合；「向け」表示以…為對象製作，兩者略有不同。",
+   "question": "この[料理|りょうり]は、お[年寄|としよ]り（　）だ。",
+   "options": [
+    "[向|む]き",
+    "[向|む]かい",
+    "[向|む]く",
+    "[向|む]ける"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "このカレーは、[辛|つら]くないので、[子|こ]ども[向|む]きだ。",
+     "zh": "這個咖哩不辣，適合小孩。"
+    },
+    {
+     "ruby": "[外国|がいこく][人|にん][向|む]けの[日本|にほん][語|ご][教室|きょうしつ]に[通|かよ]っている。",
+     "zh": "我在上以外國人為對象的日語課。"
+    }
+   ],
+   "similar_note": "向け（針對）、向き（適合）、〜に向かって（朝向）",
+   "scene": "商品介紹、房屋說明",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-202",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "めったに～ない",
+   "meaning": "很少……、幾乎不……",
+   "before": "めったに＋否定形",
+   "after": "常與ない形連用，表示頻率極低。",
+   "usage": "表示很少發生，頻率非常低。",
+   "example": "[彼|かれ]は、めったに[怒|おこ]らない。",
+   "translation": "他很少生氣。",
+   "wrong": "[彼|かれ]は、めったに[怒|おこ]る。",
+   "correct": "この[辺|あた]りでは、[雪|ゆき]はめったに[降|ふ]らない。",
+   "reason": "「めったに」必須與否定連用；肯定句不能用。",
+   "question": "[私|わたし]は、お[酒|さけ]を（　）[飲|の]まない。",
+   "options": [
+    "めったに",
+    "よく",
+    "いつも",
+    "だいたい"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[最近|さいきん]は、めったに[友達|ともだち]と[会|あ]わなくなった。",
+     "zh": "最近很少和朋友見面了。"
+    },
+    {
+     "ruby": "[彼女|かのじょ]は、めったに[冗談|じょうだん]を[言|い]わない[人|ひと]だ。",
+     "zh": "她是很少開玩笑的人。"
+    }
+   ],
+   "similar_note": "あまり〜ない（不太）、めったに〜ない（極少）、全然〜ない（完全不）",
+   "scene": "描述頻率、個性",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-203",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "もの／もん",
+   "meaning": "因為……嘛（口語理由）",
+   "before": "普通形＋もの／もん",
+   "after": "口語，向親近的人說明理由，多為孩子或女性。",
+   "usage": "表示撒嬌或辯解的理由，語氣帶不滿。",
+   "example": "だって、まだ[眠|ねむ]いんだもの。",
+   "translation": "因為人家還想睡嘛。",
+   "wrong": "[部長|ぶちょう]に、まだ[眠|ねむ]いもんです。",
+   "correct": "しかたないよ。だって、[知|し]らなかったんだもん。",
+   "reason": "對上司、長輩不能用「もん」，語氣太幼稚。",
+   "question": "だって、わからなかった（　）。",
+   "options": [
+    "もん",
+    "もの",
+    "ものか",
+    "ものだ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "もう[帰|かえ]りたいもん。",
+     "zh": "人家想回去嘛。"
+    },
+    {
+     "ruby": "だって、[道|みち]が[込|こ]んでいたんだもの。",
+     "zh": "因為路上塞車嘛。"
+    }
+   ],
+   "similar_note": "から（理由）、ので（客觀理由）、もの（撒嬌、辯解）",
+   "scene": "對家人、朋友撒嬌",
+   "tone": "口語、親近",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-204",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ものか",
+   "meaning": "哪有……、才不會……",
+   "before": "普通形＋ものか",
+   "after": "強烈否定或反駁，語氣強。",
+   "usage": "表示強烈否定，「絕對不會」。",
+   "example": "あんな[人|ひと]の[言|い]うことなんか、[信|しん]じるものか。",
+   "translation": "才不會相信那種人說的話。",
+   "wrong": "あなたの[話|はなし]を、[聞|き]くものですか、[聞|き]きます。",
+   "correct": "もう[二|に][度|ど]と、あの[店|みせ]に[行|い]くものか。",
+   "reason": "「ものか」帶強烈情緒，不用於一般提問。",
+   "question": "こんなまずい[店|みせ]、[二|に][度|ど]と[来|く]る（　）。",
+   "options": [
+    "ものか",
+    "ものだ",
+    "わけだ",
+    "はずだ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "あんな[失礼|しつれい]な[人|ひと]に、[謝|あやま]るものか。",
+     "zh": "才不會向那種沒禮貌的人道歉。"
+    },
+    {
+     "ruby": "こんなに[難|むずか]しい[試験|しけん]に、[受|う]かるものか。",
+     "zh": "這麼難的考試，怎麼可能考上。"
+    }
+   ],
+   "similar_note": "〜わけがない（沒有道理）、〜ものか（情緒強烈）、〜はずがない（不可能）",
+   "scene": "憤怒、反駁",
+   "tone": "口語、情緒激動",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思已與 国際交流基金 [日本|にほん]語教育通信 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    },
+    {
+     "source_id": "jpf-tsushin",
+     "url": "https://www.jpf.go.jp/j/project/japanese/teach/tsushin/grammar/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-205",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ものだ",
+   "meaning": "本來就會……；真是……啊（感慨）",
+   "before": "普通形＋ものだ",
+   "after": "表示一般道理、感嘆，或回憶「〜たものだ」。",
+   "usage": "表示常理、感嘆，也可表示過去經常如此的懷念。",
+   "example": "[人|ひと]は、[年|とし]をとると[体|からだ]が[弱|よわ]くなるものだ。",
+   "translation": "人上了年紀，身體本來就會變弱。",
+   "wrong": "[私|わたし]は、[毎日|まいにち][学校|がっこう]へ[行|い]くものだ。",
+   "correct": "[子|こ]どものころは、よくここで[遊|あそ]んだものだ。",
+   "reason": "「ものだ」表示常理或感慨，不用於說明單次的事。",
+   "question": "[時間|じかん]が[経|た]つのは、[早|はや]い（　）だ。",
+   "options": [
+    "ものだ",
+    "ものか",
+    "ものの",
+    "ものに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[若|わか]いころは、よく[夜|よる][遅|おそ]くまで[遊|あそ]んだものだ。",
+     "zh": "年輕時經常玩到深夜。"
+    },
+    {
+     "ruby": "[人|ひと]の[気持|きも]ちは、[変|か]わりやすいものだ。",
+     "zh": "人的心情本來就容易改變。"
+    }
+   ],
+   "similar_note": "ものだ（一般道理／感慨）、ものではない（不應該）、ことだ（建議）",
+   "scene": "感慨、回憶、說明道理",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思已與 Bunpro 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-206",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ものだから",
+   "meaning": "因為……所以（不得已）",
+   "before": "普通形＋ものだから",
+   "after": "表示辯解，口語；後句多為不得已的結果。",
+   "usage": "表示因為某個原因而不得已產生後面的結果，常帶辯解。",
+   "example": "バスが[遅|おく]れたものだから、[遅刻|ちこく]してしまった。",
+   "translation": "因為公車誤點，所以遲到了。",
+   "wrong": "[今日|きょう]は[暑|あつ]いものだから、プールに[行|い]きます。",
+   "correct": "[寝坊|ねぼう]したものですから、[遅|おく]れてしまいました。",
+   "reason": "「ものだから」用於辯解的理由，後面不接命令或意志。",
+   "question": "[急|いそ]いでいた（　）、[忘れ物|わすれもの]をしてしまった。",
+   "options": [
+    "ものだから",
+    "ものか",
+    "ものの",
+    "ものなら"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "あまりに[安|やす]かったものだから、つい[買|か]ってしまった。",
+     "zh": "因為太便宜了，忍不住買了。"
+    },
+    {
+     "ruby": "[道|みち]が[込|こ]んでいたものですから、[遅|おそ]くなりました。",
+     "zh": "因為路上塞車，所以晚了。"
+    }
+   ],
+   "similar_note": "ので（客觀）、から（一般理由）、ものだから（辯解、不得已）",
+   "scene": "道歉、辯解",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思已與 Bunpro、国際交流基金 [日本|にほん]語教育通信 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/",
+     "note": "接續／意思比對（reference-only）"
+    },
+    {
+     "source_id": "jpf-tsushin",
+     "url": "https://www.jpf.go.jp/j/project/japanese/teach/tsushin/grammar/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-207",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ものではない",
+   "meaning": "不應該……；不是……的東西",
+   "before": "動詞辞書形＋ものではない",
+   "after": "勸告、教導，或表示「不是…就能…」。",
+   "usage": "表示一般常理上不應該，或不該那樣做。",
+   "example": "[人|ひと]の[悪口|わるぐち]を[言|い]うものではない。",
+   "translation": "不應該說別人的壞話。",
+   "wrong": "[学生|がくせい]は[勉強|べんきょう]するものではないです、しなければ。",
+   "correct": "[他人|たにん]の[失敗|しっぱい]を[笑|わら]うものではない。",
+   "reason": "「ものではない」帶有教訓與道德勸告的語氣。",
+   "question": "[人|ひと]の[話|はなし]は、[途中|とちゅう]で[遮|さえぎ]る（　）。",
+   "options": [
+    "ものではない",
+    "ものだ",
+    "わけではない",
+    "ことだ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "こんな[大事|だいじ]なことを、[軽|かる]く[言|い]うものではない。",
+     "zh": "不應該這麼輕易說出如此重要的事。"
+    },
+    {
+     "ruby": "[人|ひと]の[気持|きも]ちは、お[金|かね]で[買|か]えるものではない。",
+     "zh": "人的心情不是用錢可以買到的。"
+    }
+   ],
+   "similar_note": "べきではない（應該不要）、ものではない（常理上不該）、ことはない（不必）",
+   "scene": "勸告、說教",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思已與 国際交流基金 [日本|にほん]語教育通信 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    },
+    {
+     "source_id": "jpf-tsushin",
+     "url": "https://www.jpf.go.jp/j/project/japanese/teach/tsushin/grammar/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-208",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ようがない",
+   "meaning": "沒辦法……、無從……",
+   "before": "動詞ます形（去ます）＋ようがない",
+   "after": "表示「不知如何做」，因為方法不存在。",
+   "usage": "表示即使想做也沒有方法。",
+   "example": "[連絡|れんらく][先|さき]がわからないので、[知|し]らせようがない。",
+   "translation": "因為不知道聯絡方式，沒辦法通知。",
+   "wrong": "ご[連絡|れんらく]ようがありません、できます。",
+   "correct": "[直|なお]しようがないほど、[壊|こわ]れてしまった。",
+   "reason": "「ようがない」前接動詞ます形去ます，表示沒有方法。",
+   "question": "[住所|じゅうしょ]がわからないので、[送|おく]り（　）ない。",
+   "options": [
+    "ようが",
+    "やすく",
+    "にくい",
+    "すぎて"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[謝|あやま]りようがないほど、ひどいことをした。",
+     "zh": "做了糟糕到無從道歉的事。"
+    },
+    {
+     "ruby": "これでは、[助|たす]けようがない。",
+     "zh": "這樣的話，沒辦法幫忙。"
+    }
+   ],
+   "similar_note": "〜わけがない（不可能）、〜ようがない（沒方法）、〜ない（單純否定）",
+   "scene": "解釋沒辦法",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-209",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ようなら／ようだったら",
+   "meaning": "如果……的話（假設，較客氣）",
+   "before": "普通形＋ようなら／ようだったら",
+   "after": "表示假設某狀況成立；語氣客氣、委婉。",
+   "usage": "表示在某情況成立時，建議或提出條件。",
+   "example": "[具合|ぐあい]が[悪|わる]いようなら、[帰|かえ]ってもいいですよ。",
+   "translation": "如果不舒服的話，可以回去喔。",
+   "wrong": "[明日|あした]は[雨|あめ]のようなら、[行|い]きます、[行|い]きません。",
+   "correct": "[熱|ねつ]が[下|さ]がらないようなら、[病院|びょういん]へ[行|い]ってください。",
+   "reason": "此句型用於假設情況，委婉建議；一般假設可用「なら」。",
+   "question": "[時間|じかん]がかかる（　）、[先|さき]に[帰|かえ]ってください。",
+   "options": [
+    "ようなら",
+    "ように",
+    "ほどに",
+    "ことに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "お[時間|じかん]があるようなら、[少|すこ]しお[手伝|てつだ]いください。",
+     "zh": "如果您有時間，請稍微幫個忙。"
+    },
+    {
+     "ruby": "[来週|らいしゅう]も[忙|いそが]しいようなら、[予定|よてい]を[変|か]えましょう。",
+     "zh": "如果下週也很忙，就改變預定吧。"
+    }
+   ],
+   "similar_note": "〜なら（一般假設）、〜ようなら（看狀況的委婉假設）、〜としたら（認真假設）",
+   "scene": "建議、客氣的條件",
+   "tone": "口語、禮貌",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-210",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "よりない／よりほかない",
+   "meaning": "只好……、除此之外沒有",
+   "before": "動詞辞書形＋よりない／よりほかない",
+   "after": "與「しかない」同義，較書面。",
+   "usage": "表示沒有其他辦法，只能這樣。",
+   "example": "[約束|やくそく]したのだから、[行|い]くよりほかない。",
+   "translation": "既然約好了，只能去了。",
+   "wrong": "[他|ほか]の[方法|ほうほう]があるので、[行|い]くよりほかない。",
+   "correct": "[治療|ちりょう]を[続|つづ]けるよりほかない。",
+   "reason": "此句型表示別無選擇，不能用於有其他選項時。",
+   "question": "[相手|あいて]が[来|こ]ないなら、あきらめる（　）。",
+   "options": [
+    "よりほかない",
+    "わけにはいかない",
+    "ことはない",
+    "ばかりだ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "こうなったら、[最後|さいご]までやるよりほかない。",
+     "zh": "事已至此，只能做到最後。"
+    },
+    {
+     "ruby": "[電車|でんしゃ]が[動|うご]かないなら、[歩|ある]くよりほかない。",
+     "zh": "電車不動的話，只能走路。"
+    }
+   ],
+   "similar_note": "〜しかない（口語）、〜よりほかない（書面）、〜ざるを得ない（被迫）",
+   "scene": "無奈的結論",
+   "tone": "書面、稍硬",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-211",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ばよかった",
+   "meaning": "要是……就好了（後悔）",
+   "before": "動詞假定形＋よかった",
+   "after": "表示後悔過去沒有做，或做了不該做的事。",
+   "usage": "表示對已發生的事感到後悔。",
+   "example": "もっと[勉強|べんきょう]しておけばよかった。",
+   "translation": "要是事先多念點書就好了。",
+   "wrong": "[明日|あした]、[勉強|べんきょう]すればよかった。",
+   "correct": "[昨日|きのう]のうちに、[準備|じゅんび]しておけばよかった。",
+   "reason": "「ばよかった」用於過去的後悔，不能用於未來。",
+   "question": "もっと[早|はや]く[出発|しゅっぱつ]すれ（　）よかった。",
+   "options": [
+    "ば",
+    "と",
+    "の",
+    "に"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[傘|かさ]を[持|も]ってくればよかった。",
+     "zh": "要是有帶傘來就好了。"
+    },
+    {
+     "ruby": "あんなこと、[言|い]わなければよかった。",
+     "zh": "要是沒說那種話就好了。"
+    }
+   ],
+   "similar_note": "〜てよかった（慶幸）、〜ばよかった（後悔）、〜ばいい（建議）",
+   "scene": "後悔、反省",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-212",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "わけだ",
+   "meaning": "難怪……；也就是說……",
+   "before": "普通形＋わけだ",
+   "after": "表示理所當然的結論，或換句話說明。",
+   "usage": "表示根據前述情況得到的必然結論，或總結說明。",
+   "example": "[毎日|まいにち][練習|れんしゅう]しているのか。[上手|じょうず]なわけだ。",
+   "translation": "每天練習啊，難怪這麼厲害。",
+   "wrong": "[彼|かれ]は[日本|にほん][人|ひと]のわけだ、[私|わたし]も。",
+   "correct": "[三|さん][年|ねん][住|す]んでいたのか。[日本|にほん][語|ご]が[上手|じょうず]なわけだ。",
+   "reason": "「わけだ」是根據理由導出的結論，不能無理由使用。",
+   "question": "つまり、[来週|らいしゅう]が[締め切|しめき]りという（　）ですね。",
+   "options": [
+    "わけ",
+    "はず",
+    "つもり",
+    "ところ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[三|さん][月|がつ]だから、[桜|さくら]が[咲|さ]くわけだ。",
+     "zh": "因為是三月，難怪櫻花開了。"
+    },
+    {
+     "ruby": "[彼|かれ]は[十|じゅう][年|ねん][日本|にほん]にいた。[日本|にほん][語|ご]が[上手|じょうず]なわけだ。",
+     "zh": "他在[日本|にほん]待了十年，難怪日語很好。"
+    }
+   ],
+   "similar_note": "はずだ（推測）、わけだ（納得）、からだ（理由）",
+   "scene": "納得、換句話說",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思已與 Bunpro 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-213",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "わりに",
+   "meaning": "相對於……來說算是……",
+   "before": "普通形（名詞：の／な形容詞：な）＋わりに（は）",
+   "after": "前後有「不符預期」的落差。",
+   "usage": "表示後項的程度與前項的預期不一致。",
+   "example": "このレストランは、[安|やす]いわりにおいしい。",
+   "translation": "這家餐廳以價格來說算好吃。",
+   "wrong": "[安|やす]いわりに、[安|やす]いです。",
+   "correct": "[彼|かれ]は[若|わか]いわりに、しっかりしている。",
+   "reason": "前後要是有落差的內容；同方向的事不能用。",
+   "question": "[勉強|べんきょう]した（　）、[点|てん]が[悪|わる]かった。",
+   "options": [
+    "わりに",
+    "おかげで",
+    "せいで",
+    "うえに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[値段|ねだん]のわりに、[品質|ひんしつ]がいい。",
+     "zh": "以價格來說，品質不錯。"
+    },
+    {
+     "ruby": "この[道|みち]は、[細|ほそ]いわりに[車|くるま]が[多|おお]い。",
+     "zh": "這條路雖然窄，車卻很多。"
+    }
+   ],
+   "similar_note": "のに（不滿）、にしては（預期不符）、わりに（程度上的落差）",
+   "scene": "評價、比較",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-214",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "を[込|こ]めて",
+   "meaning": "懷著……（心情）",
+   "before": "名詞＋を込めて",
+   "after": "常接感謝、愛、祈願等心情的名詞。",
+   "usage": "表示將心意、感情投注在行為上。",
+   "example": "[感謝|かんしゃ]の[気持|きも]ちを[込|こ]めて、[手紙|てがみ]を[書|か]いた。",
+   "translation": "懷著感謝之情寫了信。",
+   "wrong": "[食|た]べものを[込|こ]めて、[作|つく]った。",
+   "correct": "[心|こころ]を[込|こ]めて、お[客|きゃく][様|さま]をお[迎|むか]えします。",
+   "reason": "接感情名詞，不接具體的物品。",
+   "question": "[愛情|あいじょう]（　）[込|こ]めて、[料理|りょうり]を[作|つく]った。",
+   "options": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[願|ねが]いを[込|こ]めて、[神社|じんじゃ]でお[参|まい]りした。",
+     "zh": "懷著願望，在神社參拜。"
+    },
+    {
+     "ruby": "[母|はは]は、[思|おも]いを[込|こ]めて、セーターを[編|あ]んだ。",
+     "zh": "媽媽懷著心意織了毛衣。"
+    }
+   ],
+   "similar_note": "〜を込めて（投入心意）、〜を持って（持有）、〜こめる（動詞）",
+   "scene": "賀卡、致謝、宣言",
+   "tone": "書面、文章",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-215",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "をしている",
+   "meaning": "有著……的樣子",
+   "before": "名詞＋をしている",
+   "after": "描述外貌、表情或特徵。",
+   "usage": "描述人或物的外觀、特徵。",
+   "example": "[彼女|かのじょ]は、きれいな[目|め]をしている。",
+   "translation": "她有一雙漂亮的眼睛。",
+   "wrong": "[彼|かれ]は、[背|せ]をしている。",
+   "correct": "あの[人|ひと]は、やさしい[顔|かお]をしている。",
+   "reason": "「をしている」搭配表示外觀特徵的名詞（目、顔、色、形）。",
+   "question": "この[花|はな]は、[赤|あか]い[色|いろ]（　）している。",
+   "options": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[父|ちち]は、いつも[厳|きび]しい[顔|かお]をしている。",
+     "zh": "父親總是一臉嚴肅。"
+    },
+    {
+     "ruby": "このボールは、[丸|まる]い[形|かたち]をしている。",
+     "zh": "這個球是圓形的。"
+    }
+   ],
+   "similar_note": "〜ている（狀態）、〜をしている（外觀、特徵）、〜という（名稱）",
+   "scene": "描述外觀",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-216",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "を[中心|ちゅうしん]に",
+   "meaning": "以……為中心",
+   "before": "名詞＋を中心に（して）",
+   "after": "表示事物圍繞某個中心展開。",
+   "usage": "表示以某人、事物或地點為核心來進行。",
+   "example": "[駅|えき]を[中心|ちゅうしん]に、[店|みせ]が[集|あつ]まっている。",
+   "translation": "以車站為中心，店家聚集。",
+   "wrong": "[私|わたし]を[中心|ちゅうしん]に、[行|い]きます。",
+   "correct": "この[町|まち]は、[駅|えき]を[中心|ちゅうしん]に[発展|はってん]してきた。",
+   "reason": "要是具體的中心對象，並且有周圍的分布或活動。",
+   "question": "[彼|かれ]を（　）に、サークルが[作|つく]られた。",
+   "options": [
+    "[中心|ちゅうしん]",
+    "[中身|なかみ]",
+    "[中止|ちゅうし]",
+    "[中間|ちゅうかん]"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[関東|かんとう]を[中心|ちゅうしん]に、[強|つよ]い[雨|あめ]が[降|ふ]るでしょう。",
+     "zh": "以關東為中心，會下大雨。"
+    },
+    {
+     "ruby": "[子|こ]どもを[中心|ちゅうしん]に[考|かんが]えた[企画|きかく]だ。",
+     "zh": "這是以孩子為中心設想的企劃。"
+    }
+   ],
+   "similar_note": "〜をはじめ（舉例）、〜を中心に（圍繞）、〜を通じて（透過）",
+   "scene": "新聞、介紹",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-217",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "をもとに",
+   "meaning": "以……為基礎",
+   "before": "名詞＋をもとに（して）",
+   "after": "「もと」是基礎、材料。",
+   "usage": "表示以某資料、經驗為基礎創作或判斷。",
+   "example": "この[映画|えいが]は、[実話|じつわ]をもとに[作|つく]られた。",
+   "translation": "這部電影是依據真實故事製作的。",
+   "wrong": "[私|わたし]をもとに、[彼|かれ]は[先生|せんせい]だ。",
+   "correct": "[集|あつ]めたデータをもとに、[報告|ほうこく][書|しょ]を[書|か]いた。",
+   "reason": "以材料或資料為基礎進行創作、判斷。",
+   "question": "[経験|けいけん]（　）もとに、アドバイスをした。",
+   "options": [
+    "を",
+    "に",
+    "で",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[昔話|むかしばなし]をもとにした[絵本|えほん]を[読|よ]んだ。",
+     "zh": "我讀了以童話為基礎的繪本。"
+    },
+    {
+     "ruby": "アンケートの[結果|けっか]をもとに、[新|しん][商品|しょうひん]を[開発|かいはつ]した。",
+     "zh": "依據問卷結果開發了新商品。"
+    }
+   ],
+   "similar_note": "〜に基づいて（依據基準）、〜をもとに（以材料為基礎）、〜によって（根據）",
+   "scene": "創作、分析、報告",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-218",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "んじゃない／んじゃないか",
+   "meaning": "是不是……（委婉推測）",
+   "before": "普通形＋んじゃない／んじゃないか",
+   "after": "口語「のではないか」，表示委婉意見或推測。",
+   "usage": "口語中委婉提出看法，或勸誘、提醒。",
+   "example": "この[道|みち]で、[合|あ]ってるんじゃない？",
+   "translation": "這條路是不是對的？",
+   "wrong": "[私|わたし]は[学生|がくせい]んじゃないですか。",
+   "correct": "[明日|あした]は、[雨|あめ]が[降|ふ]るんじゃないかな。",
+   "reason": "口語表達，上對下語氣較強；對長輩要改用「のではないでしょうか」。",
+   "question": "[彼|かれ]、もう[帰|かえ]った（　）か。",
+   "options": [
+    "んじゃない",
+    "んじゃなくて",
+    "ものじゃない",
+    "わけじゃない"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "それ、ちょっと[高|たか]すぎるんじゃない？",
+     "zh": "那個是不是太貴了？"
+    },
+    {
+     "ruby": "[田中|たなか]さん、もう[帰|かえ]ったんじゃないかな。",
+     "zh": "田中先生是不是已經回去了。"
+    }
+   ],
+   "similar_note": "のではないか（書面）、んじゃない（口語）、かもしれない（可能）",
+   "scene": "朋友間的意見",
+   "tone": "口語、非正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-219",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "んだって",
+   "meaning": "聽說……（口語傳聞）",
+   "before": "普通形＋んだって",
+   "after": "口語，轉述聽到的消息，帶有「聽說」的意思。",
+   "usage": "口語中轉述從他人聽來的消息。",
+   "example": "[山田|やまだ]さん、[来月|らいげつ][結婚|けっこん]するんだって。",
+   "translation": "聽說山田先生下個月要結婚。",
+   "wrong": "[私|わたし]は、[明日|あした][行|い]くんだって。",
+   "correct": "[明日|あした]は、[台風|たいふう]が[来|く]るんだって。",
+   "reason": "傳聞是「聽說」，不是自己的意見，也不用於親眼所見的事。",
+   "question": "この[店|みせ]、すごくおいしい（　）。",
+   "options": [
+    "んだって",
+    "んだから",
+    "んだもの",
+    "んですが"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "あの[映画|えいが]、すごく[面白|おもしろ]いんだって。",
+     "zh": "聽說那部電影很有趣。"
+    },
+    {
+     "ruby": "[彼|かれ]、[来月|らいげつ]から[海外|かいがい]に[行|い]くんだって。",
+     "zh": "聽說他下個月開始要去國外。"
+    }
+   ],
+   "similar_note": "そうだ（傳聞）、って（口語）、んだって（口語傳聞）",
+   "scene": "聊天、轉述消息",
+   "tone": "口語、非正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-220",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "んだもん",
+   "meaning": "因為……嘛（任性、辯解）",
+   "before": "普通形＋んだもん",
+   "after": "比「もん」更口語、更帶撒嬌感。",
+   "usage": "表示撒嬌或辯解的理由，語氣孩子氣。",
+   "example": "だって、[行|い]きたくないんだもん。",
+   "translation": "因為人家就是不想去嘛。",
+   "wrong": "[先生|せんせい]、[遅|おく]れたんだもん、すみません。",
+   "correct": "まだ[遊|あそ]びたいんだもん。",
+   "reason": "對上司、長輩不能使用，語氣太幼稚。",
+   "question": "だって、わからなかった（　）。",
+   "options": [
+    "んだもん",
+    "んだから",
+    "んだって",
+    "んですが"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "だって、[疲|つか]れたんだもん。",
+     "zh": "因為人家累了嘛。"
+    },
+    {
+     "ruby": "[知|し]らなかったんだもん。",
+     "zh": "因為人家不知道嘛。"
+    }
+   ],
+   "similar_note": "から（理由）、んだもん（辯解、撒嬌）、もの（口語理由）",
+   "scene": "對朋友、家人撒嬌",
+   "tone": "口語、非常親近",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-221",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
+  },
+  {
+   "day": null,
+   "level": "N3",
+   "title": "んですが",
+   "meaning": "……，不過……（鋪陳、說明狀況）",
+   "before": "普通形＋んですが",
+   "after": "用於開場，說明情況後再提出請求或問題。",
+   "usage": "表示先說明情況，再提出下文（請求、疑問）。",
+   "example": "ちょっとお[願|ねが]いがあるんですが。",
+   "translation": "有點事想請你幫忙……。",
+   "wrong": "[昨日|きのう]、[買|か]ったんですが、それは、[安|やす]いです。",
+   "correct": "すみません、[道|みち]を[聞|き]きたいんですが。",
+   "reason": "「んですが」是鋪陳語氣，後面通常接請求或問題。",
+   "question": "[実|じつ]は、[相談|そうだん]したいことが（　）が。",
+   "options": [
+    "あるんです",
+    "あります",
+    "あるから",
+    "あるので"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[来週|らいしゅう]、[休|やす]みたいんですが、よろしいでしょうか。",
+     "zh": "我下週想請假，可以嗎？"
+    },
+    {
+     "ruby": "この[荷物|にもつ]を[送|おく]りたいんですが。",
+     "zh": "我想寄這個包裹。"
+    }
+   ],
+   "similar_note": "けど（口語）、んですが（禮貌鋪陳）、が（書面）",
+   "scene": "請求、問路、商量",
+   "tone": "口語、禮貌",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-222",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1
   }
  ]
 }
