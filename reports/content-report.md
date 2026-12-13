@@ -10,7 +10,7 @@
 | N4 | 5 | 64 / 300 ⚠ | 0 / 10 ⚠ | 0 |
 | N3 | 122 | 564 / 400 | 18 / 15 | 0 |
 | N2 | 37 | 463 / 400 | 20 / 20 | 0 |
-| N1 | 231 | 100 / 400 ⚠ | 0 / 20 ⚠ | 0 |
+| N1 | 231 | 100 / 400 ⚠ | 8 / 20 ⚠ | 0 |
 | 商業 | 15 | 72 / 300 ⚠ | 0 / 10 ⚠ | 60 / 60 |
 
 ## 2. 90 天課程完整度
@@ -87,7 +87,7 @@
 - lesson：legacy 86、needs_review 315、auto_checked 14
 - vocab：legacy 30、needs_review 1025、auto_checked 262
 - business：legacy 6、needs_review 54
-- reading：needs_review 38
+- reading：needs_review 38、auto_checked 8
 
 ## 6. 待驗證區
 
