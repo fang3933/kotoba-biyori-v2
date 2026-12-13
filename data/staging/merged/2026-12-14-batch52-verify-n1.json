@@ -1,0 +1,318 @@
+{
+ "batch": "batch52-verify-n1",
+ "created": "2026-12-14",
+ "generator": "claude",
+ "request": "精修：第二來源查證",
+ "items": [
+  {
+   "day": null,
+   "level": "N1",
+   "title": "ではあるまいし",
+   "meaning": "又不是……（所以不必）",
+   "before": "名詞＋ではあるまいし",
+   "after": "表示「又不是……」，帶有責備或諷刺。",
+   "usage": "用於指責對方做出不合理的事，因為又不是……。",
+   "example": "[子|こ]どもではあるまいし、そんなことで[泣|な]くな。",
+   "translation": "又不是小孩子，別為那種事哭。",
+   "wrong": "[子|こ]どもではあるまいし、[遊|あそ]びたい。",
+   "correct": "[子|こ]どもではあるまいし、[泣|な]くな。",
+   "reason": "「ではあるまいし」後面接責備、勸告的內容；「遊びたい」這類願望不自然。",
+   "question": "[学生|がくせい]（　）あるまいし、[毎日|まいにち][遊|あそ]んでいられない。",
+   "options": [
+    "では",
+    "には",
+    "とは",
+    "でも"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[初心|しょしん][者|しゃ]ではあるまいし、こんな[間違|まちが]いをするな。",
+     "zh": "又不是新手，別犯這種錯。"
+    },
+    {
+     "ruby": "[遠足|えんそく]ではあるまいし、そんなに[荷物|にもつ]はいらない。",
+     "zh": "又不是遠足，不需要那麼多行李。"
+    }
+   ],
+   "similar_note": "〜じゃあるまいし（口語）、〜ではあるまいし（書面）、〜のに（不滿）",
+   "scene": "責備、勸告",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/743",
+     "note": "意思與接續比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-292",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "ともなく／ともなしに",
+   "meaning": "無意識地……",
+   "before": "動詞辞書形＋ともなく／ともなしに",
+   "after": "表示無明確目的，漫不經心地做某事。",
+   "usage": "表示並非有意，無意識地做了某動作。另有「疑問詞＋ともなく」的用法，如「どこからともなく」（不知從哪裡）。",
+   "example": "[見|み]るともなく、テレビを[見|み]ていた。",
+   "translation": "漫不經心地看著電視。",
+   "wrong": "[見|み]るともなく、じっくり[見|み]た。",
+   "correct": "[聞|き]くともなしに、[隣|となり]の[話|はなし]が[耳|みみ]に[入|はい]った。",
+   "reason": "「ともなく」表示無意識，不能接「仔細地看」。",
+   "question": "[彼女|かのじょ]は、[見|み]る（　）なく、[窓|まど]の[外|そと]を[眺|なが]めていた。",
+   "options": [
+    "とも",
+    "とか",
+    "とは",
+    "ほど"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[考|かんが]えるともなく、[昔|むかし]のことを[思い出|おもいだ]していた。",
+     "zh": "無意識地想起了往事。"
+    },
+    {
+     "ruby": "[歩|ある]くともなしに、[駅|えき]のほうへ[向|む]かっていた。",
+     "zh": "不知不覺地往車站走去。"
+    }
+   ],
+   "similar_note": "〜ながら（同時）、〜ともなく（無意識）、〜つもりなしに（無意圖）",
+   "scene": "文學性描述",
+   "tone": "書面、文章",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/745",
+     "note": "意思與接續比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-316",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "にたえない",
+   "meaning": "不堪……；令人無法……",
+   "before": "名詞＋にたえない",
+   "after": "兩種：不堪（負面）與不勝（感情）。",
+   "usage": "表示因程度之甚，無法承受或不勝。",
+   "example": "この[映画|えいが]は、[見|み]るにたえない。",
+   "translation": "這部電影令人看不下去。",
+   "wrong": "この[映画|えいが]は、[見|み]るにたえなかったことがある。",
+   "correct": "[彼|かれ]の[言葉|ことば]には、[感謝|かんしゃ]にたえません。",
+   "reason": "「にたえない」是固定形，不能加「ことがある」。",
+   "question": "あの[事件|じけん]は、[聞|き]く（　）たえない[内容|ないよう]だった。",
+   "options": [
+    "に",
+    "を",
+    "で",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[彼|かれ]の[差別|さべつ][発言|はつげん]は、[聞|き]くにたえない。",
+     "zh": "他的歧視發言令人聽不下去。"
+    },
+    {
+     "ruby": "ご[支援|しえん]に、[感謝|かんしゃ]にたえません。",
+     "zh": "對您的支持，不勝感激。"
+    }
+   ],
+   "similar_note": "〜にたえる（值得）、〜にたえない（不堪／不勝）、〜に値する（值得）",
+   "scene": "批評、致謝",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/939",
+     "note": "意思與接續比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-340",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "にたえる",
+   "meaning": "經得起；值得……",
+   "before": "名詞／動詞辞書形＋にたえる",
+   "after": "表示可以承受或值得。",
+   "usage": "表示足以承受，或值得做。",
+   "example": "この[作品|さくひん]は、[鑑賞|かんしょう]にたえる。",
+   "translation": "這件作品值得欣賞。",
+   "wrong": "この[作品|さくひん]は、[鑑賞|かんしょう]にたえないものだ。",
+   "correct": "[批評|ひひょう]にたえる[作品|さくひん]を[作|つく]りたい。",
+   "reason": "要表示「值得」須用肯定的「にたえる」。",
+   "question": "この[道具|どうぐ]は、[長年|ながねん]の[使用|しよう]（　）たえる。",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "この[本|ほん]は、[何|なん][度|ど]でも[読|よ]むにたえる[名作|めいさく]だ。",
+     "zh": "這本書是值得反覆閱讀的名作。"
+    },
+    {
+     "ruby": "[彼女|かのじょ]の[作品|さくひん]は、[厳|きび]しい[批判|ひはん]にたえる。",
+     "zh": "她的作品經得起嚴厲批評。"
+    }
+   ],
+   "similar_note": "〜にたえない（不堪）、〜にたえる（值得）、〜に値する（值得）",
+   "scene": "評價",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/learn-japanese-grammar/に耐える-に耐えない-にたえる-にたえない-ni-taeru-ni-taenai-meaning/",
+     "note": "意思與接續比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-341",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "ものを",
+   "meaning": "明明……（卻）",
+   "before": "普通形（な形容詞：な）＋ものを",
+   "after": "表示明明可以那樣卻沒有，帶有遺憾、不滿。",
+   "usage": "表示不滿、惋惜，明明本可以避免。",
+   "example": "[言|い]ってくれればいいものを、[黙|だま]っていた。",
+   "translation": "明明說一聲就好，他卻沉默。",
+   "wrong": "[言|い]ってくれればいいものを、[言|い]ってくれた。",
+   "correct": "[早|はや]く[来|く]ればいいものを、[遅|おく]れてきた。",
+   "reason": "「ものを」表示可惜或不滿，後項要是不理想的結果。",
+   "question": "[素直|すなお]に[謝|あやま]れば[許|ゆる]される（　）を、[意地|いじ]を[張|は]った。",
+   "options": [
+    "もの",
+    "こと",
+    "はず",
+    "わけ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[黙|だま]っていればいいものを、[余計|よけい]なことを[言|い]った。",
+     "zh": "保持沉默就好，卻多嘴了。"
+    },
+    {
+     "ruby": "[言|い]えば[助|たす]けたものを、[彼|かれ]は[何|なん]も[言|い]わなかった。",
+     "zh": "他開口的話我會幫忙，他卻什麼都沒說。"
+    }
+   ],
+   "similar_note": "〜のに（一般不滿）、〜ものを（更強遺憾）、〜けれど（逆接）",
+   "scene": "遺憾、責備",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "mlc-japanese",
+     "url": "https://www.mlcjapanese.co.jp/n1_04_27.html",
+     "note": "意思與接續比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-390",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  }
+ ]
+}

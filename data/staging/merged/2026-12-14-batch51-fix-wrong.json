@@ -1,0 +1,70 @@
+{
+ "batch": "batch51-fix-wrong",
+ "created": "2026-12-14",
+ "generator": "claude",
+ "request": "精修",
+ "items": [
+  {
+   "day": null,
+   "level": "N3",
+   "title": "ないと",
+   "meaning": "不……的話就不行",
+   "before": "動詞ない形＋ないと（いけない／だめ）",
+   "after": "口語常省略後半。",
+   "usage": "表示必須要做某事，不做會有麻煩。",
+   "example": "もう[帰|かえ]らないと、[電車|でんしゃ]がなくなる。",
+   "translation": "再不回去，電車就沒有了。",
+   "wrong": "[早|はや]く[行|い]かなと、[遅|おく]れてしまう。",
+   "correct": "[早|はや]く[行|い]かないと、[遅|おく]れてしまう。",
+   "reason": "「ないと」要接動詞ない形（行かない＋と），不能缺少「い」。口語中常省略後面的「いけない」，後面接後果。",
+   "question": "[早|はや]く[行|い]か（　）、[遅|おく]れてしまう。",
+   "options": [
+    "ないと",
+    "なくて",
+    "ずに",
+    "ないで"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[薬|くすり]を[飲|の]まないと、[治|なお]らないよ。",
+     "zh": "不吃藥就不會好喔。"
+    },
+    {
+     "ruby": "そろそろ[出|で]かけないと。",
+     "zh": "差不多該出門了。"
+    }
+   ],
+   "similar_note": "〜なければならない（義務）、〜ないといけない（必須）、〜ないと（口語縮略）",
+   "scene": "催促、提醒",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-178",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  }
+ ]
+}

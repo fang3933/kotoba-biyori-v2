@@ -2,7 +2,7 @@
  "meta": {
   "schema": 1,
   "kind": "lesson",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "count": 415
  },
  "items": [
@@ -9724,9 +9724,9 @@
    "usage": "表示必須要做某事，不做會有麻煩。",
    "example": "もう[帰|かえ]らないと、[電車|でんしゃ]がなくなる。",
    "translation": "再不回去，電車就沒有了。",
-   "wrong": "[明日|あした]は[早|はや]く[起|お]きないと、いいです。",
-   "correct": "[宿題|しゅくだい]を[出|だ]さないと、[先生|せんせい]に[怒|おこ]られる。",
-   "reason": "口語常省略「いけない」，後面接後果或需要。",
+   "wrong": "[早|はや]く[行|い]かなと、[遅|おく]れてしまう。",
+   "correct": "[早|はや]く[行|い]かないと、[遅|おく]れてしまう。",
+   "reason": "「ないと」要接動詞ない形（行かない＋と），不能缺少「い」。口語中常省略後面的「いけない」，後面接後果。",
    "question": "[早|はや]く[行|い]か（　）、[遅|おく]れてしまう。",
    "options": [
     "ないと",
@@ -9774,8 +9774,8 @@
    "license": "ことば日和 原創教材",
    "id": "L-178",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
@@ -14653,19 +14653,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "mlc-japanese",
+     "url": "https://www.mlcjapanese.co.jp/n1_04_06.html",
+     "note": "意思與接續比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-258",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 2
+   "updated": "2026-12-14",
+   "version": 3
   },
   {
    "day": null,
@@ -14827,19 +14832,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/938",
+     "note": "意思與接續比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-261",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 2
+   "updated": "2026-12-14",
+   "version": 3
   },
   {
    "day": null,
@@ -15407,19 +15417,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "nihongokyoshi-net",
+     "url": "https://nihongokyoshi-net.com/2019/06/18/jlptn1-grammar-tarumono/",
+     "note": "意思與接續比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-271",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 3
+   "updated": "2026-12-14",
+   "version": 4
   },
   {
    "day": null,
@@ -15622,8 +15637,8 @@
      "zh": "薪水雖低，但有工作已經算好了。"
     },
     {
-     "ruby": "[雨|あめ]だったが、[雪|ゆき]よりはまだましだ。",
-     "zh": "雖然下雨，但比下雪還好。"
+     "ruby": "[遅|おく]れたが、[間|ま]に[合|あ]っただけましだ。",
+     "zh": "雖然遲到了，但趕上了就已經算好了。"
     }
    ],
    "similar_note": "〜だけよい（同義）、だけましだ（慰藉）、〜よりはまし（比較）",
@@ -15650,8 +15665,8 @@
    "license": "ことば日和 原創教材",
    "id": "L-275",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
@@ -16492,8 +16507,8 @@
      "zh": "無論理由是什麼，暴力都不被允許。"
     },
     {
-     "ruby": "どんなに[忙|いそが]しかろうと、[約束|やくそく]は[守|まも]る。",
-     "zh": "無論多忙，約定都要遵守。"
+     "ruby": "[相手|あいて]が[誰|だれ]であろうと、[約束|やくそく]は[守|まも]る。",
+     "zh": "無論對方是誰，約定都要遵守。"
     }
    ],
    "similar_note": "〜でも（口語）、〜であれ（書面）、〜であろうと（強調）",
@@ -16520,8 +16535,8 @@
    "license": "ことば日和 原創教材",
    "id": "L-290",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
@@ -16625,19 +16640,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/743",
+     "note": "意思與接續比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-292",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
@@ -17959,19 +17979,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/990",
+     "note": "意思與接續比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-315",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 2
+   "updated": "2026-12-14",
+   "version": 3
   },
   {
    "day": null,
@@ -17980,7 +18005,7 @@
    "meaning": "無意識地……",
    "before": "動詞辞書形＋ともなく／ともなしに",
    "after": "表示無明確目的，漫不經心地做某事。",
-   "usage": "表示並非有意，無意識地做了某動作。",
+   "usage": "表示並非有意，無意識地做了某動作。另有「疑問詞＋ともなく」的用法，如「どこからともなく」（不知從哪裡）。",
    "example": "[見|み]るともなく、テレビを[見|み]ていた。",
    "translation": "漫不經心地看著電視。",
    "wrong": "[見|み]るともなく、じっくり[見|み]た。",
@@ -18017,19 +18042,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/745",
+     "note": "意思與接續比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-316",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 2
+   "updated": "2026-12-14",
+   "version": 3
   },
   {
    "day": null,
@@ -19409,19 +19439,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/939",
+     "note": "意思與接續比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-340",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
@@ -19467,19 +19502,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/learn-japanese-grammar/に耐える-に耐えない-にたえる-にたえない-ni-taeru-ni-taenai-meaning/",
+     "note": "意思與接續比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-341",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
@@ -21439,19 +21479,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/821",
+     "note": "意思與接續比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-375",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
@@ -22309,19 +22354,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "mlc-japanese",
+     "url": "https://www.mlcjapanese.co.jp/n1_04_27.html",
+     "note": "意思與接續比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-390",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
