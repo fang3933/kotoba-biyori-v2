@@ -88,7 +88,7 @@
 - vocab：legacy 30、needs_review 1025、auto_checked 262
 - business：legacy 6、needs_review 54
 - reading：needs_review 38、auto_checked 8
-- convo：auto_checked 12
+- convo：auto_checked 20
 
 ## 6. 待驗證區
 
