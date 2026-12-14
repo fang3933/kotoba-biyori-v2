@@ -1,8 +1,13 @@
-const V='kotoba-v15',SHELL=['./','index.html','styles.css','app.js','ui/game.js','ui/game.css','ui/mascot.js','ui/scenes.js','manifest.json','icon.svg'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+/* ことば日和 Service Worker：版本管理 + 離線快取。更新網站時只需改 V（或由 kb.py build 之後手動遞增） */
+const V='kotoba-v17',ART='kotoba-art-v1';
+const SHELL=['./','index.html','styles.css','app.js','ui/game.js','ui/game.css','ui/mascot.js','ui/scenes.js','manifest.json','icon.svg'];
+const ARTS=["assets/effects/clear_banner.webp", "assets/effects/confetti.webp", "assets/effects/correct.webp", "assets/effects/ring.webp", "assets/effects/warning.webp", "assets/effects/wrong.webp", "assets/mantou/celebrate.webp", "assets/mantou/cheer.webp", "assets/mantou/encourage.webp", "assets/mantou/greeting.webp", "assets/mantou/idle.webp", "assets/mantou/jump.webp", "assets/mantou/point.webp", "assets/mantou/sleep.webp", "assets/mantou/study.webp", "assets/mantou/surprised.webp", "assets/mantou/thinking.webp", "assets/mantou/wave.webp", "assets/ui/apple-touch-icon.png", "assets/ui/button_confirm.webp", "assets/ui/button_next.webp", "assets/ui/button_resume.webp", "assets/ui/button_start.webp", "assets/ui/icon-192.png", "assets/ui/icon-512.png", "assets/ui/icon-maskable-512.png", "assets/ui/logo.webp", "assets/ui/nav_explore.webp", "assets/ui/nav_practice.webp", "assets/ui/nav_profile.webp", "assets/ui/nav_reading.webp", "assets/ui/nav_review.webp", "assets/worlds/n5_sakura.webp"];
+const DATA=["data/app/business.json", "data/app/conj.json", "data/app/exercises.json", "data/app/grammar.json", "data/app/phrases.json", "data/app/reading.json", "data/app/travel.json", "data/app/vocabulary.json"];
+self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(V);await c.addAll(SHELL);const a=await caches.open(ART);await Promise.all(ARTS.map(u=>a.add(u).catch(()=>{})));await Promise.all(DATA.map(u=>c.add(u).catch(()=>{})));self.skipWaiting()})()));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V&&x!==ART).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;const u=new URL(e.request.url);if(u.origin!==location.origin)return;
- // 教材 JSON：網路優先（更新教材後立即生效），離線時用快取；其餘：快取優先
- const net=u.pathname.includes('/data/');
- e.respondWith(net?fetch(e.request).then(r=>{const c=r.clone();caches.open(V).then(x=>x.put(e.request,c));return r}).catch(()=>caches.match(e.request)):caches.match(e.request).then(r=>r||fetch(e.request).then(x=>{const c=x.clone();caches.open(V).then(y=>y.put(e.request,c));return x})))});
+ const isData=u.pathname.includes('/data/'),isArt=u.pathname.includes('/assets/');
+ if(isData){e.respondWith(fetch(e.request).then(r=>{const c=r.clone();caches.open(V).then(x=>x.put(e.request,c));return r}).catch(()=>caches.match(e.request)));return}
+ if(isArt){e.respondWith(caches.open(ART).then(c=>c.match(e.request).then(r=>r||fetch(e.request).then(x=>{if(x.ok)c.put(e.request,x.clone());return x}))));return}
+ e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(x=>{const c=x.clone();caches.open(V).then(y=>y.put(e.request,c));return x})))});
 self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(clients.openWindow('./'))});

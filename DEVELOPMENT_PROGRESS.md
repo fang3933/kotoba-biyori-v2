@@ -198,3 +198,11 @@
 
 ## batch60：N1 續查證（10 筆）
 - L-394 ようにも：接續由「ます形」更正為「意向形」，並修正題目選項（原選項含「にも」，與題幹重複）。L-303/338/355/399 補正接續。
+
+## 2026-12-15 美術素材 V1 整合（Kotoba_Biyori_Art_Assets_V1）
+- 素材已轉為 WebP 放在 `assets/`（worlds 5、mantou 12、ui 導覽/按鈕/圖示/LOGO、effects 6）；原始 PNG/參考圖/素材表保留在開發環境，未部署。
+- 探索地圖：五張 16:9 場景圖不裁切、不變形，節點依圖上預繪圓盤位置疊加（`NODES`，百分比座標）。每章關卡數 = 該圖圓盤數（N5 6／N4 7／N3 8／N2 6／N1 9），關卡總數仍由真實教材決定，以「章」分頁。手機版橫向平移並自動置中目前關卡；平板直式完整顯示；平板橫式左地圖＋右關卡卡。
+- 饅頭：`MASCOT(state)` 改為 PNG（對應 greeting/idle/thinking/study/cheer/encourage/point/celebrate/jump/sleep）＋ CSS 呼吸／晃動／跳躍動畫；減少動畫設定生效。
+- 答題：對錯回饋特效 correct/wrong；通關：clear_banner + ring + confetti + 饅頭 jump。導覽改用 nav_*.webp。
+- PWA：manifest（192/512/maskable 圖示）、sw.js（版本 kotoba-v17；教材 JSON 網路優先、美術素材快取優先）。
+- 尚未完成：文法／單字／閱讀頁的平板橫式雙欄；9:16 直式場景；獨立面板／進度條素材；實機測試。

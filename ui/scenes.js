@@ -39,4 +39,5 @@ N1:()=>`<defs>${sky("sk","#2d3a6a","#6a5a9a","#f0a98a")}</defs><rect width="390"
 ${[0,1,2,3].map(i=>torii(300-i*6,800-i*80,1.05-i*.15)).join("")}${blos(40,300,40,"#e8503a","#f08a3a")}${blos(350,330,42,"#f08a3a","#e8503a")}${blos(30,760,52,"#d8402e","#f0a03a")}${blos(360,720,48,"#f0a03a","#d8402e")}
 ${lantern(80,640,"#ffd27a")}${lantern(310,600,"#ffd27a")}<path d="M120 900 Q190 740 160 600" stroke="#c9d4e6" stroke-width="46" fill="none" opacity=".45"/>`
 };
-const SCENE=lv=>`<svg class="scn" viewBox="0 0 390 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${(SCN[lv]||SCN.N5)()}<rect width="390" height="900" fill="url(#vg)"/><defs><radialGradient id="vg" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#2a1a30" stop-opacity=".22"/></radialGradient></defs></svg>`;
+const WORLD={N5:"n5_sakura",N4:"n4_shopping",N3:"n3_kyoto",N2:"n2_tokyo",N1:"n1_culture"};const WSRC=lv=>"assets/worlds/"+(WORLD[lv]||WORLD.N5)+".webp";
+const SCENE=lv=>`<img class="scn" src="${WSRC(lv)}" alt="" decoding="async" draggable="false">`;

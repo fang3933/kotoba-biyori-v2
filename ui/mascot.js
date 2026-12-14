@@ -8,7 +8,7 @@ function fluff(cx,cy,rx,ry,n,amp,rot){const P=[],C=[];rot=rot||0;
   for(let i=0;i<n;i++){const q=P[(i+1)%n],c=C[i];d+=" Q"+c[0].toFixed(1)+" "+c[1].toFixed(1)+" "+q[0].toFixed(1)+" "+q[1].toFixed(1)}
   return d+"Z"}
 const MC_PATHS={tail:fluff(160,128,24,28,9,7,.3),body:fluff(100,142,48,38,12,6),head:fluff(100,84,60,48,16,7,.2),ear:"M0 0"};
-function MASCOT(state,size){state=state||"blink";const ink="#3a2a24",W="#fffdf8",S="#e9e1d2",G="#5fae6e",Gd="#3f8a52";
+function MASCOT_OLD(state,size){state=state||"blink";const ink="#3a2a24",W="#fffdf8",S="#e9e1d2",G="#5fae6e",Gd="#3f8a52";
   const happy=["happy","cheer","celebrate","jump","welcome"].includes(state),sleep=state==="sleep",think=state==="think",wait=state==="wait";
   let eyes;
   if(sleep)eyes=`<path d="M70 88 Q78 95 86 88 M114 88 Q122 95 130 88" stroke="${ink}" stroke-width="3.4" fill="none" stroke-linecap="round"/>`;
@@ -44,3 +44,11 @@ ${paws}
 <path d="M104 148 l-8 26 q9 5 16 -2 l1 -26Z" fill="${G}" stroke="${Gd}" stroke-width="2" stroke-linejoin="round"/><circle cx="108" cy="146" r="8" fill="${G}" stroke="${Gd}" stroke-width="2"/>
 <g class="mc-bell"><circle cx="92" cy="156" r="6.6" fill="#ffd34d" stroke="#c99a1c" stroke-width="1.6"/><path d="M86 157 H98" stroke="#c99a1c" stroke-width="1.4"/><circle cx="90" cy="153.6" r="1.8" fill="#fff" opacity=".8"/></g>
 </g>${deco}</svg>`}
+
+/* 饅頭立繪（實際美術素材 assets/mantou/*.webp）。狀態名稱即檔名；舊名稱自動對應。
+   情境：greeting 首頁／idle 等待／thinking 思考／study 學習／cheer 答對／encourage 答錯／point 提示／celebrate 完成／jump 通關／sleep 休息 */
+const MC_MAP={welcome:"greeting",blink:"idle",wait:"idle",wag:"wave",think:"thinking",happy:"cheer",hello:"greeting",sad:"encourage"};
+const MC_SIZE={greeting:[316,314],idle:[293,320],thinking:[310,324],study:[359,282],cheer:[320,318],encourage:[350,313],point:[331,309],celebrate:[355,334],jump:[314,327],sleep:[398,257],surprised:[281,334],wave:[324,331]};
+function MASCOT(state,size,eager){const f=MC_MAP[state]||state||"idle",d=MC_SIZE[f]||[320,320];
+  const w=size?Math.round(size*d[0]/Math.max(d[0],d[1])):"",h=size?Math.round(size*d[1]/Math.max(d[0],d[1])):"";
+  return`<span class="mc mc-${f}"><img class="mc-img" src="assets/mantou/${f}.webp" width="${w||d[0]}" height="${h||d[1]}" alt="饅頭" ${eager?"":'loading="lazy" '}decoding="async" draggable="false"></span>`}
