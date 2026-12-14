@@ -143,10 +143,10 @@ gdet(){const g=D.G[V.p.id],n=(D.EX[g.id]||[]).length;S.last={k:"g",id:g.id};
 vdet(){const v=D.V[V.p.id],n=(D.EX[v.id]||[]).length,fl=st.flip,j=st.m==="cj";S.last={k:"v",id:v.id};
   const front=j?esc(v.meaning):`<ruby>${esc(v.word)}<rt>${esc(v.kana)}</rt></ruby>`,bk=j?`<ruby>${esc(v.word)}<rt>${esc(v.kana)}</rt></ruby>`:esc(v.meaning);
   return`<div class="enter"><span class="k">${v.level} / ${v.id}</span><span class="badge">${v.tier==="core"?"例句待補":"完成"}</span><div class="seg"><button class="${!j?"on":""}" data-a="vm" data-v="jc">日→中</button><button class="${j?"on":""}" data-a="vm" data-v="cj">中→日</button></div>
-  <div class="flash" data-a="flip"><div>${fl?bk:front}</div>${fl?`<p class="mute" style="font-size:14px">${esc(v.pos)||"詞性：（待補）"}${v.collocation?"｜搭配："+esc(v.collocation):""}</p>`:'<p class="mute" style="font-size:13px">點擊翻面</p>'}</div>
-  <div class="bar fit">${b("say2",v.word,"▶ 朗讀")}${fav(v.id)}</div>${v.example?`<div class="ex">${rb(v.example)}<p class="mute" style="font-size:15px">${esc(v.zh)}</p></div>`:""}
+  <div class="two"><div class="cA"><div class="flash" data-a="flip"><div>${fl?bk:front}</div>${fl?`<p class="mute" style="font-size:14px">${esc(v.pos)||"詞性：（待補）"}${v.collocation?"｜搭配："+esc(v.collocation):""}</p>`:'<p class="mute" style="font-size:13px">點擊翻面</p>'}</div>
+  <div class="bar fit">${b("say2",v.word,"▶ 朗讀")}${fav(v.id)}</div></div><div class="cB">${v.example?`<div class="ex">${rb(v.example)}<p class="mute" style="font-size:15px">${esc(v.zh)}</p></div>`:""}
   ${v.col?.length?`<div class="card"><h3>常見搭配</h3>${v.col.map(c=>`<p>${rb(c.ruby.replace(/[{}]/g,""))}<span class="mute small">　${esc(c.zh)}</span></p>`).join("")}</div>`:""}${v.sim?`<div class="card"><h3>相似詞辨析</h3><p>${esc(v.similar)}</p></div>`:""}
-  ${n?nv(`讀音測驗（${n}）`,"quiz",{list:D.EX[v.id],title:v.word,ref:v.id}):""}${mark3(v.id)}${seqPager()}</div>`},
+  ${n?nv(`讀音測驗（${n}）`,"quiz",{list:D.EX[v.id],title:v.word,ref:v.id}):""}</div></div>${mark3(v.id)}${seqPager()}</div>`},
 rdet(){const r=D.R[V.p.id],zh=S.zh;S.last={k:"r",id:r.id};
   return`<div class="enter"><span class="k">${r.level} / ${r.id}</span><span class="badge">${esc(r.status)}</span><h2>${esc(r.title)}</h2>${tts(r.text)}<div class="ex">${rb(r.text)}</div>${b("zh","",zh?"隱藏中文翻譯":"顯示中文翻譯")}${zh?`<p class="mute">${esc(r.zh)}</p>`:""}
   <div class="card"><h3>重點單字／文法</h3><p>${esc(r.vocab)||"（待補）"}</p><p>${esc(r.grammar)||"（文法解析待補）"}</p></div>${b("fav",r.id,S.favs[r.id]?"★ 已收藏":"☆ 收藏")}
@@ -372,8 +372,11 @@ function gTab(g,T){
     return`<h3>點擊詞語，排成完整句子</h3><p class="mute">${esc(o.zh)}</p><div class="ans">${o.ans.map((k,j)=>`<button class="ck on" data-a="orm" data-v="${j}">${esc(o.pool.find(x=>x.i===k).t)}</button>`).join("")||'<span class="mute small">（點下方詞語）</span>'}</div><div class="bank">${o.pool.map(x=>`<button class="ck" data-a="oadd" data-v="${x.i}" ${o.ans.includes(x.i)||o.res?"disabled":""}>${esc(x.t)}</button>`).join("")}</div>${o.res?`<div class="fb ${o.res==="y"?"good":"bad"} pop">${o.res==="y"?"○ 正確":"✕ 與原句不同"}　原句：${esc(o.ja)}</div>`:""}<p class="mute small">詞語切分為自動切分，語序可能不只一種；此處以原句為準。</p>`}
   return"";
 }
-VIEWS.gdet=function(){const g=D.G[V.p.id];S.last={k:"g",id:g.id};const T=st.gt||"解說";seqPager();
-  return`<div class="enter gram"><span class="k">${g.level} / ${g.id}</span> ${tier(g)}<h2 class="gname">${esc(g.name)}</h2><p>${esc(g.meaning)}　${fav(g.id)}</p><div class="seg">${["解說","例句","比較","應用","練習"].map(t=>`<button class="${T===t?"on":""}" data-a="gt" data-v="${t}">${t}</button>`).join("")}</div>${gTab(g,T)}${sheet()}</div>`};
+const WIDE=()=>matchMedia("(min-width:900px) and (orientation:landscape)").matches;
+VIEWS.gdet=function(){const g=D.G[V.p.id];S.last={k:"g",id:g.id};const w=WIDE(),T0=st.gt||"解說",T=w&&T0==="解說"?"例句":T0;seqPager();
+  const tabs=(w?["例句","比較","應用","練習"]:["解說","例句","比較","應用","練習"]).map(t=>`<button class="${T===t?"on":""}" data-a="gt" data-v="${t}">${t}</button>`).join("");
+  return`<div class="enter gram"><span class="k">${g.level} / ${g.id}</span> ${tier(g)}<h2 class="gname">${esc(g.name)}</h2><p>${esc(g.meaning)}　${fav(g.id)}</p>${w?`<div class="two"><div class="cA"><h3 class="pane">解說</h3>${gTab(g,"解說")}</div><div class="cB"><div class="seg">${tabs}</div>${gTab(g,T)}</div></div>`:`<div class="seg">${tabs}</div>${gTab(g,T)}`}${sheet()}</div>`};
+{let _w=WIDE();addEventListener("resize",()=>{const w=WIDE();if(w!==_w){_w=w;if(["gdet","rdet","vdet"].includes(V.v)&&typeof render==="function")render()}})}
 /* ---------- 単語ゲーム ---------- */
 const vpool=()=>{let p=D.v.filter(v=>v.level===S.set.level&&v.kana&&v.meaning);if(p.length<8)p=D.v.filter(v=>v.kana&&v.meaning);return p};
 const vopts=(v,key)=>shuf([v,...shuf(vpool().filter(x=>x.id!==v.id&&x[key]!==v[key])).slice(0,3)]);
@@ -402,10 +405,10 @@ VIEWS.rdet=function(){const r=D.R[V.p.id];S.last={k:"r",id:r.id};seqPager();cons
   const ss=r.text.split("。").filter(x=>x.trim()).map(x=>x+"。"),pp=r.text.includes("\n")?r.text.split(/\n+/).filter(Boolean):ss.reduce((a,s,i)=>{if(i%2===0)a.push(s);else a[a.length-1]+=s;return a},[]);
   const gs=D.g.filter(x=>x.tier!=="index"&&gcore(x).length>=2&&tx.includes(gcore(x))).slice(0,6);
   const list=r.qs.map(q=>({id:q.id,ref:r.id,kind:"r",type:"読解",q:q.q,a0:q.a,alts:[],mode:"self",why:q.why}));
-  return`<div class="enter mag"><div class="magcover"><span class="k">NO.${esc(r.id)} · ${r.level} · 約 ${Math.max(1,Math.round(tx.length/350))} 分鐘</span><h2>${esc(r.title)}</h2></div><div class="bar fit">${b("fs","-1","A−")}${b("fs","1","A＋")}${b("zh","",zh?"隱藏翻譯":"顯示翻譯")}${tts(r.text)}</div><div class="article" style="font-size:${fs}px">${pp.map(p=>`<p>${rbw(p)} ${b("gsay",p,"▶","ghost","style='min-height:30px;padding:0 8px'")}</p>`).join("")}</div>${zh?`<p class="mute">${esc(r.zh)}</p>`:""}
-  ${gs.length?`<h3>文中文法</h3><div>${gs.map(x=>`<button class="pill" data-a="gpop" data-v="${x.id}">${esc(x.name)}</button>`).join("")}</div>`:""}
+  const L1=`<div class="magcover"><span class="k">NO.${esc(r.id)} · ${r.level} · 約 ${Math.max(1,Math.round(tx.length/350))} 分鐘</span><h2>${esc(r.title)}</h2></div><div class="bar fit">${b("fs","-1","A−")}${b("fs","1","A＋")}${b("zh","",zh?"隱藏翻譯":"顯示翻譯")}${tts(r.text)}</div><div class="article" style="font-size:${fs}px">${pp.map(p=>`<p>${rbw(p)} ${b("gsay",p,"▶","ghost","style='min-height:30px;padding:0 8px'")}</p>`).join("")}</div>${zh?`<p class="mute">${esc(r.zh)}</p>`:""}`,R1=`  ${gs.length?`<h3>文中文法</h3><div>${gs.map(x=>`<button class="pill" data-a="gpop" data-v="${x.id}">${esc(x.name)}</button>`).join("")}</div>`:""}
   <div class="card"><h3>重點單字／文法</h3><p>${esc(r.vocab)||"（待補）"}</p><p>${esc(r.grammar)||"（文法解析待補）"}</p><div class="bar fit">${b("addall","","＋ 全文單字加入複習")}${b("fav",r.id,S.favs[r.id]?"★ 已收藏":"☆ 收藏")}</div></div>
-  ${nv("閱讀理解題（"+list.length+"）","quiz",{list,title:r.title,ref:r.id,read:r.id},"pri")}${sheet()}</div>`};
+  ${nv("閱讀理解題（"+list.length+"）","quiz",{list,title:r.title,ref:r.id,read:r.id},"pri")}`;
+  return`<div class="enter mag">${WIDE()?`<div class="two"><div class="cA rtext">${L1}</div><div class="cB">${R1}</div></div>`:L1+R1}${sheet()}</div>`};
 /* ---------- 会話ロールプレイ ---------- */
 const cparse=c=>c.lines.map(l=>{const m=l.ja.match(/^([^：:]+)[：:]/),sp=m?m[1]:"",rm=(l.ruby||"").replace(/^[^：:]+[：:]/,"");return{sp,ja:l.ja.replace(/^[^：:]+[：:]/,""),ru:rm||l.ja.replace(/^[^：:]+[：:]/,""),zh:(l.zh||"").replace(/^[^：:]+[：:]/,"")}});
 function cadv(c,L,i){let k=i;const H=c.hist;while(k<L.length&&L[k].sp!==L[c.role].sp){H.push(k);k++}
