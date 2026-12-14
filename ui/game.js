@@ -105,7 +105,7 @@ VIEWS.gmap=()=>{const lv=gLv(),I=GI[lv],N=gN(lv),done=gLvDone(lv),cur=gCur(lv),C
   return`<div class="gm gl-${lv}"><div class="hud"><div class="hud-l"><img class="hud-logo" src="assets/ui/logo.webp" alt="ことば日和" width="72" height="54" decoding="async"><div class="hud-t"><small>${lv}・${I.s}</small><b>${I.t}</b><div class="hbar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div></div></div>
    <div class="hud-r"><button class="ib" data-a="gsnd" aria-label="音效">${S.mute?IC.mute:IC.snd}</button><button class="ib" data-a="go2" data-v="set" aria-label="設定">${IC.gear}</button></div></div>
    <div class="lvrow">${lvp}<button class="lvp diag" data-a="ptgo">程度診斷（選用）</button></div>${chn}
-   <div class="gm-body"><div class="mapscroll" id="ms"><div class="mapw"><img class="mimg" src="${WSRC(lv)}" alt="${lv}の地図：${I.t}" width="1672" height="941" decoding="async" draggable="false">${petals(8)}${nodes}</div></div>
+   <div class="gm-body"><div class="maphint" aria-hidden="true">← 滑動地圖，點關卡進入 →</div><div class="mapscroll" id="ms"><div class="mapw"><img class="mimg" src="${WSRC(lv)}" alt="${lv}の地図：${I.t}" width="1672" height="941" decoding="async" draggable="false">${petals(8)}${nodes}</div></div>
    <aside class="gm-side">${card}</aside></div></div>`};
 VIEWS.home=VIEWS.gmap;VIEWS.cover=VIEWS.gmap;
 Object.assign(A,{
@@ -209,3 +209,8 @@ const _lrn=VIEWS.learn;VIEWS.learn=()=>_lrn()+`<div class="mylink"><button class
 
 /* 修正舊版文法頁「句子重組」：原 chunkA(ja) 少了切分長度，整句只會變成一個字塊 */
 orderInit=function(g){const e=g.examples[(st.oi||0)%g.examples.length],ja=plain(e.ja),ch=gChunk(ja);st.or={ja,zh:e.zh,pool:shuf(ch.map((t,i)=>({t,i}))),ans:[],res:null}};
+
+/* 地圖拖曳平移（滑鼠／觸控筆；觸控用原生捲動） */
+(()=>{let d=null;document.addEventListener("pointerdown",e=>{const m=e.target.closest&&e.target.closest(".mapscroll");if(!m||e.pointerType==="touch"||e.target.closest(".node"))return;d={m,x:e.clientX,y:e.clientY,l:m.scrollLeft,t:m.scrollTop};m.classList.add("drag")});
+addEventListener("pointermove",e=>{if(!d)return;d.m.scrollLeft=d.l-(e.clientX-d.x);d.m.scrollTop=d.t-(e.clientY-d.y)});
+addEventListener("pointerup",()=>{if(d){d.m.classList.remove("drag");d=null}})})();
