@@ -1,0 +1,647 @@
+{
+ "batch": "batch54-verify-n1c",
+ "created": "2026-12-14",
+ "generator": "claude",
+ "request": "繼續核對尚未查證項目",
+ "items": [
+  {
+   "day": null,
+   "level": "N1",
+   "title": "に[如|し]くはない",
+   "meaning": "沒有比……更好",
+   "before": "動詞辞書形／名詞＋に如くはない（如＝し）",
+   "after": "「如く」＝及（讀作しく），表示沒有比……更好的，常見於諺語，如「百聞は一見に如かず」。",
+   "usage": "表示沒有比前項更好的了，文語；前接動詞辭書形或名詞，常與否定連用。",
+   "example": "[疑|うたが]わしいときは、[自分|じぶん]で[確|たし]かめるに[如|し]くはない。",
+   "translation": "有疑問的時候，沒有比自己確認更好的了。",
+   "wrong": "[備|そな]えるに[如|し]くはない、[備|そな]えない。",
+   "correct": "[健康|けんこう]は、[日頃|ひごろ]の[注意|ちゅうい]に[如|し]くはない。",
+   "reason": "「に如くはない」意思是最好做前項，後面不能否定。",
+   "question": "[安全|あんぜん]は、[確認|かくにん]する（　）[如|し]くはない。",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[風邪|かぜ]を[防|ふせ]ぐには、[手|て]を[洗|あら]うに[如|し]くはない。",
+     "zh": "要預防感冒，沒有比洗手更好的。"
+    },
+    {
+     "ruby": "[勉強|べんきょう]は、[基礎|きそ]を[固|かた]めるに[如|し]くはない。",
+     "zh": "學習沒有比打穩基礎更好的。"
+    },
+    {
+     "ruby": "[病気|びょうき]は、[治療|ちりょう]より[予防|よぼう]に[如|し]くはない。",
+     "zh": "比起治療，生病沒有比預防更好的。"
+    }
+   ],
+   "similar_note": "〜に越したことはない（最好）、〜に如くはない（文語）、〜に限る（最好）",
+   "scene": "格言",
+   "tone": "書面、文語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "「如くは無し」讀作しくはなし，讀音校驗"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/en/grammar/web/583.php",
+     "note": "接續（動詞辭書形／名詞＋に）與意思比對；該頁自動標音為ごとく，與辭典讀音不同，本站採し"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-361",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "[如|ごと]き／[如|ごと]く／[如|ごと]し",
+   "meaning": "如同……",
+   "before": "名詞＋の／動詞辞書形＋が＋如き／如く／如し",
+   "after": "文語表達，同「〜のような／〜ように」。",
+   "usage": "用於比喻，書面文語。",
+   "example": "[矢|や]の[如|ごと]く、[時間|じかん]が[過|す]ぎていく。",
+   "translation": "時間如箭般流逝。",
+   "wrong": "[矢|や]の[如|ごと]くです、[早|はや]いです。",
+   "correct": "[彼|かれ]は、まるで[鬼|おに]の[如|ごと]く[怒|おこ]った。",
+   "reason": "「如し」是文語，要接在名詞後構成比喻，句子不能混用口語。",
+   "question": "[光陰|こういん]、[矢|や]の（　）し。",
+   "options": [
+    "ごと",
+    "よう",
+    "みたい",
+    "ため"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[雷|かみなり]の[如|ごと]き[音|おと]が[響|ひび]いた。",
+     "zh": "響起如雷般的聲音。"
+    },
+    {
+     "ruby": "[彼|かれ]の[言葉|ことば]は、[氷|こおり]の[如|ごと]く[冷|つめ]たかった。",
+     "zh": "他的話像冰一樣冷。"
+    }
+   ],
+   "similar_note": "〜のようだ（口語）、〜如し（文語）、〜かのようだ（彷彿）",
+   "scene": "文章、格言",
+   "tone": "書面、文語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/732",
+     "note": "接續（名詞＋の／動詞＋が）與ごとし／ごとく／ごとき活用比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-256",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "ごとき",
+   "meaning": "像……那樣的",
+   "before": "名詞＋ごとき（輕視、自謙）／名詞＋のごとき（比喻）",
+   "after": "「如き」的書面語，表示比喻或自謙、輕視。",
+   "usage": "表示比喻，或用「[私|わたし]ごとき」自謙、「お前ごとき」輕視。",
+   "example": "[私|わたし]ごときが、[意見|いけん]を[申し上|もうしあ]げるのは[失礼|しつれい]ですが。",
+   "translation": "像我這樣的人說意見很失禮……",
+   "wrong": "[私|わたくし]ごとき、[頑張|がんば]ります。",
+   "correct": "お[前|まえ]ごときに、[負|ま]けるものか。",
+   "reason": "「私ごとき」是自謙，後面要接「が〜するのは失礼ですが」等謙遜表達。",
+   "question": "[彼|かれ]（　）きに、この[問題|もんだい]が[解|と]けるはずがない。",
+   "options": [
+    "ごと",
+    "ごろ",
+    "ほど",
+    "ばかり"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[子|こ]どもごときに、この[難|むずか]しさが[分|わ]かるものか。",
+     "zh": "像小孩那種人，哪裡懂得這個難處。"
+    },
+    {
+     "ruby": "[彼|かれ]のごとき[優秀|ゆうしゅう]な[人|ひと]は、めったにいない。",
+     "zh": "像他那麼優秀的人，非常少見。"
+    }
+   ],
+   "similar_note": "〜のような（口語）、〜ごとき（書面）、〜のごとく（如同）",
+   "scene": "自謙、輕視",
+   "tone": "書面、文語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/learn-japanese-grammar/ごとき-ごとく-ごとし-gotoki-gotoku-gotoshi-meaning/",
+     "note": "比喻與「〜なんか」兩種用法比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-255",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "べからず",
+   "meaning": "不可……",
+   "before": "動詞辞書形＋べからず（する→すべからず）",
+   "after": "文語禁止形，用於告示牌。",
+   "usage": "用於標語、告示，表示禁止。",
+   "example": "[芝生|しばふ]に[入|はい]るべからず。",
+   "translation": "禁止進入草坪。",
+   "wrong": "[芝生|しばふ]に[入|はい]るべからずです。",
+   "correct": "ここに[車|くるま]を[止|と]めるべからず。",
+   "reason": "「べからず」用於告示，不加「です」。",
+   "question": "[立ち入|たちい]る（　）からず。",
+   "options": [
+    "べ",
+    "べき",
+    "べし",
+    "べく"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[廃棄|はいき][物|ぶつ]を[捨|す]てるべからず。",
+     "zh": "不可丟棄廢棄物。"
+    },
+    {
+     "ruby": "ここでは、[喫煙|きつえん]すべからず。",
+     "zh": "此處禁止吸菸。"
+    }
+   ],
+   "similar_note": "〜てはいけない（口語）、〜べからず（告示）、〜べきではない（一般）",
+   "scene": "告示牌",
+   "tone": "書面、告示",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/855",
+     "note": "接續與用於告示的比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-374",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "べからざる",
+   "meaning": "不可……的",
+   "before": "動詞辞書形＋べからざる＋名詞",
+   "after": "「べからず」連體形，表示不可做的。",
+   "usage": "表示不應該有或不應該做的事物，文語；實際上多限於「許すべからざる」「欠くべからざる」「ありうべからざる」等慣用說法。",
+   "example": "これは、[許|ゆる]すべからざる[行為|こうい]だ。",
+   "translation": "這是不可饒恕的行為。",
+   "wrong": "これは、[許|ゆる]すべからざるです。",
+   "correct": "[欠|か]くべからざる[存在|そんざい]だ。",
+   "reason": "「べからざる」是連體形，後面必須接名詞。",
+   "question": "[彼|かれ]は、チームに[欠|か]く（　）からざる[存在|そんざい]だ。",
+   "options": [
+    "べ",
+    "べき",
+    "べし",
+    "べく"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "それは、あってはならぬ、[許|ゆる]すべからざる[行為|こうい]だ。",
+     "zh": "那是不應有、不可原諒的行為。"
+    },
+    {
+     "ruby": "[彼|かれ]は、[組織|そしき]に[欠|か]くべからざる[人物|じんぶつ]だ。",
+     "zh": "他是組織不可缺少的人物。"
+    }
+   ],
+   "similar_note": "〜べきではない（口語）、〜べからざる（文語連體）、〜べからず（文語禁止）",
+   "scene": "文語",
+   "tone": "書面、文語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/855",
+     "note": "接續與慣用範圍比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-373",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "だに",
+   "meaning": "連……都……",
+   "before": "名詞／動詞辞書形＋だに",
+   "after": "古語形式，常用於「想像するだに恐ろしい」。",
+   "usage": "接動詞辭書形：光是……就已經……（想像するだに）；接名詞後多搭配否定：連……都不……（微動だにしない、予想だにしなかった）。現代只留在固定表現。",
+   "example": "[想像|そうぞう]するだに[恐|おそ]ろしい。",
+   "translation": "光是想像就覺得可怕。",
+   "wrong": "[彼|かれ]の[話|はなし]を[聞|き]くだに[楽|たの]しい。",
+   "correct": "[彼|かれ]の[話|はなし]を[想像|そうぞう]するだに[恐|おそ]ろしい。",
+   "reason": "「だに」多用於「想像するだに」「考えるだに」等固定表達，後面常接恐怖、不快等強烈感受。",
+   "question": "[地震|じしん]のことは、[考|かんが]える（　）に[恐|おそ]ろしい。",
+   "options": [
+    "だ",
+    "な",
+    "の",
+    "は"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "その[事故|じこ]は、[思い出|おもいだ]すだに[身震|みぶる]いがする。",
+     "zh": "那場事故光是想起就會發抖。"
+    },
+    {
+     "ruby": "[彼|かれ]は、[微動|びどう]だにしなかった。",
+     "zh": "他連動都沒動一下。"
+    }
+   ],
+   "similar_note": "さえ（口語）、すら（書面）、だに（古語）",
+   "scene": "固定表現",
+   "tone": "書面、文語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/835",
+     "note": "だに＋否定／動詞＋だに 兩種用法比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-276",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "たりとも～ない",
+   "meaning": "連……也不（可以）",
+   "before": "一＋助數詞＋たりとも＋否定",
+   "after": "「たりとも」強調極小的數量也不可。",
+   "usage": "表示連一點點都不能、不容許。",
+   "example": "[一|いち][秒|びょう]たりとも、[無駄|むだ]にできない。",
+   "translation": "連一秒都不能浪費。",
+   "wrong": "[一|いち][秒|びょう]たりとも、[無駄|むだ]にする。",
+   "correct": "[一|いち][円|えん]たりとも、[無駄|むだ]にはできない。",
+   "reason": "「たりとも」一定要與否定連用。",
+   "question": "[試験|しけん][中|ちゅう]は、[一瞬|いっしゅん]（　）りとも[気|き]を[抜|ぬ]けない。",
+   "options": [
+    "た",
+    "か",
+    "わ",
+    "な"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[敵|てき]に[一|いち][歩|ほ]たりとも[譲|ゆず]れない。",
+     "zh": "連一步都不能讓給敵人。"
+    },
+    {
+     "ruby": "[一人|ひとり]たりとも、[遅|おく]れてはならない。",
+     "zh": "連一個人都不許遲到。"
+    }
+   ],
+   "similar_note": "〜も〜ない（口語強調）、一〜たりとも（書面）、〜さえ〜ない（強調）",
+   "scene": "宣言、規定",
+   "tone": "書面、強調",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/learn-japanese-grammar/たりとも～ない-tari-tomo-nai-meaning/",
+     "note": "意思與搭配否定比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-270",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "とて",
+   "meaning": "即使……也（逆接）",
+   "before": "名詞＋とて／普通形（終止形）＋とて",
+   "after": "古語，「といっても」「としても」的意思。",
+   "usage": "表示即使如此也不……；接名詞時表示「連……也不例外」（私とて）。另有「〜こととて」表原因，是不同文型，請勿混淆。",
+   "example": "いくら[悔|く]やむとて、[過去|かこ]は[変|か]えられない。",
+   "translation": "即使再怎麼後悔，過去也無法改變。",
+   "wrong": "いくら[悔|く]やむとて、[過去|かこ]が[変|か]わる。",
+   "correct": "[専門家|せんもんか]とて、[間違|まちが]えることはある。",
+   "reason": "「とて」是逆接（即使……也）。後項要與前項預期相反；「いくら悔やむ」後面接「過去が変わる」並不構成逆接。正確例：連專家也會出錯。",
+   "question": "[今|いま]さら[悔|く]やん（　）とて、[遅|おそ]い。",
+   "options": [
+    "だ",
+    "で",
+    "に",
+    "は"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[急|いそ]ぐとて、[間に合|まにあ]わないだろう。",
+     "zh": "即使趕也來不及吧。"
+    },
+    {
+     "ruby": "[私|わたし]とて、[知|し]らないことはある。",
+     "zh": "我也有不知道的事。"
+    }
+   ],
+   "similar_note": "〜ても（口語）、〜とて（古語）、〜といっても（但是）",
+   "scene": "文章",
+   "tone": "書面、古語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/learn-japanese-grammar/とて-tote-particle-meaning/",
+     "note": "名詞＋とて與「いくら＋とて」用法比對（reference-only）"
+    },
+    {
+     "source_id": "nihongokyoshi-net",
+     "url": "https://nihongokyoshi-net.com/2019/09/12/jlptn1-grammar-kototote/",
+     "note": "區分「こととて」為另一文型（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-310",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "ことなしに",
+   "meaning": "不……就……",
+   "before": "動詞辞書形＋ことなしに",
+   "after": "「〜することなく」的書面語，表示不做前項（或沒有前項）而做後項。",
+   "usage": "表示不做前項（或沒有前項）就進行後項。",
+   "example": "[彼|かれ]は、[休|やす]むことなしに[働|はたら]き[続|つづ]けた。",
+   "translation": "他不休息地持續工作。",
+   "wrong": "[彼|かれ]は、[休|やす]むことなしに[休|やす]んだ。",
+   "correct": "[努力|どりょく]することなしに、[成功|せいこう]はありえない。",
+   "reason": "「ことなしに」是「不做前項」，後項與前項矛盾。",
+   "question": "[誰|だれ]にも[相談|そうだん]する（　）なしに、[一人|ひとり]で[決|き]めた。",
+   "options": [
+    "こと",
+    "もの",
+    "の",
+    "ところ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[許可|きょか]を[得|え]ることなしに、[中|なか]に[入|はい]ってはいけない。",
+     "zh": "不經許可，不可進入。"
+    },
+    {
+     "ruby": "[挫折|ざせつ]を[経験|けいけん]することなしに、[人|ひと]は[成長|せいちょう]しない。",
+     "zh": "不經歷挫折，人是不會成長的。"
+    }
+   ],
+   "similar_note": "〜ないで（口語）、〜ことなく（一般書面）、〜ことなしに（更書面）",
+   "scene": "論述、規定",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/428",
+     "note": "ことなく（ことなしに的同義書面形）意思與接續比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-250",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "んがために",
+   "meaning": "為了……（目的）",
+   "before": "動詞ない形（去ない）＋んがために",
+   "after": "文語，表示為了達成目的。",
+   "usage": "表示為了達成某目的，不惜付出努力，文語；可接「んがための＋名詞」，する→せんがため，前面須是可由說話者控制的意志動詞。",
+   "example": "[生|い]きんがために、[働|はたら]く。",
+   "translation": "為了活下去而工作。",
+   "wrong": "[生|い]きんがために、[生|い]きない。",
+   "correct": "[勝|か]たんがために、あらゆる[手|て]を[尽|つ]くした。",
+   "reason": "「んがために」是為了達成目的，前後不能矛盾。",
+   "question": "[彼|かれ]は、[合格|ごうかく]せ（　）がために、[努力|どりょく]した。",
+   "options": [
+    "ん",
+    "ぬ",
+    "な",
+    "ず"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[成功|せいこう]せんがために、[努力|どりょく]を[重|かさ]ねた。",
+     "zh": "為了成功，不斷努力。"
+    },
+    {
+     "ruby": "[家族|かぞく]を[守|まも]らんがために、[戦|たたか]った。",
+     "zh": "為了保護家人而戰。"
+    }
+   ],
+   "similar_note": "〜ために（口語）、〜んがために（文語）、〜よう（目的）",
+   "scene": "文語、決心",
+   "tone": "書面、文語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "bunpro",
+     "url": "https://bunpro.jp/grammar_points/837",
+     "note": "接續（ない形去ない＋ん＋が＋ため）與する→せん比對（reference-only）"
+    },
+    {
+     "source_id": "nihongokyoshi-net",
+     "url": "https://nihongokyoshi-net.com/2019/08/02/jlptn1-grammar-ngatameni",
+     "note": "接續與文語性質比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-414",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  }
+ ]
+}
