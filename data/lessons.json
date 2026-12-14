@@ -17524,7 +17524,7 @@
    "level": "N1",
    "title": "といったらありはしない",
    "meaning": "……得不得了",
-   "before": "名詞／い形容詞辞書形＋といったらありはしない",
+   "before": "名詞／動詞・形容詞辞書形＋と言ったら＋ありはしない（ありゃしない／ない）",
    "after": "「といったら」＋反問，表示極端程度。",
    "usage": "表示程度極端，無法形容。",
    "example": "あの[時|とき]の[恥|は]ずかしさといったらありはしない。",
@@ -17563,19 +17563,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/551.php",
+     "note": "接續與意思比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-303",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 2
+   "updated": "2026-12-14",
+   "version": 3
   },
   {
    "day": null,
@@ -19669,7 +19674,7 @@
    "level": "N1",
    "title": "にして",
    "meaning": "既是……又是……；在……時才",
-   "before": "名詞＋にして",
+   "before": "名詞＋にして（既是……又是……／在……之時才）",
    "after": "多種用法：同時、時間點、即使。",
    "usage": "表示前項同時具備兩項，或在前項時才。",
    "example": "[彼|かれ]は、[教師|きょうし]にして[作家|さっか]でもある。",
@@ -19708,19 +19713,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/584.php",
+     "note": "接續與意思比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-338",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
@@ -20139,19 +20149,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/653.php",
+     "note": "接續與意思比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-345",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
@@ -20700,7 +20715,7 @@
    "level": "N1",
    "title": "に[限|かぎ]らない",
    "meaning": "不限於……",
-   "before": "名詞＋に限らない",
+   "before": "名詞＋に限らず（に限らない）",
    "after": "表示不僅限於前項。",
    "usage": "表示不只限於前項，其他也一樣。",
    "example": "この[問題|もんだい]は、[日本|にほん]に[限|かぎ]らない。",
@@ -20739,19 +20754,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/358.php",
+     "note": "接續與意思比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-355",
    "created": "2026-12-13",
    "updated": "2026-12-14",
-   "version": 2
+   "version": 3
   },
   {
    "day": null,
@@ -21673,19 +21693,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/667.php",
+     "note": "接續與意思比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-370",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 2
+   "updated": "2026-12-14",
+   "version": 3
   },
   {
    "day": null,
@@ -22099,19 +22124,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/760.php",
+     "note": "接續與意思比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-377",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
@@ -22157,19 +22187,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/721.php",
+     "note": "接續與意思比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-378",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 2
+   "updated": "2026-12-14",
+   "version": 3
   },
   {
    "day": null,
@@ -23071,7 +23106,7 @@
    "level": "N1",
    "title": "ようにも～ない",
    "meaning": "想……也無法",
-   "before": "動詞ます形＋ようにも＋可能否定",
+   "before": "動詞意向形（よう）＋にも＋可能否定／ない形",
    "after": "表示想做也做不到。",
    "usage": "表示即使想做，也因某原因而無法做。",
    "example": "[忙|いそが]しくて、[休|やす]もうにも[休|やす]めない。",
@@ -23081,7 +23116,7 @@
    "reason": "後項必須是可能否定形（休めない）。",
    "question": "[連絡|れんらく]し（　）にも、[連絡|れんらく][先|さき]がわからない。",
    "options": [
-    "ようにも",
+    "よう",
     "ように",
     "ようと",
     "ような"
@@ -23110,19 +23145,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/520.php",
+     "note": "接續與意思比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-394",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
@@ -23361,7 +23401,7 @@
    "level": "N1",
    "title": "わ～わ",
    "meaning": "又……又……（多）",
-   "before": "動詞辞書形＋わ＋動詞辞書形＋わ",
+   "before": "動詞・形容詞辞書形＋わ＋同類＋わ（で）",
    "after": "口語，表示多得不得了。",
    "usage": "口語中表示又……又……，連續的狀況。",
    "example": "[出|で]るわ[出|で]るわ、ゴミが[山|やま]のように[出|で]てきた。",
@@ -23400,19 +23440,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/717.php",
+     "note": "接續與意思比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-399",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
@@ -23521,19 +23566,24 @@
     "similar": []
    },
    "review_status": "needs_review",
-   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思依一般 N1 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
    "sources": [
     {
      "source_id": "claude-original",
      "url": "",
      "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/695.php",
+     "note": "接續與意思比對（reference-only）"
     }
    ],
    "license": "ことば日和 原創教材",
    "id": "L-401",
    "created": "2026-12-13",
-   "updated": "2026-12-13",
-   "version": 1
+   "updated": "2026-12-14",
+   "version": 2
   },
   {
    "day": null,
