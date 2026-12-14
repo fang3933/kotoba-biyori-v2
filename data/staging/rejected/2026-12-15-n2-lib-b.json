@@ -1,0 +1,75 @@
+{
+ "batch": "n2-lib-b",
+ "created": "2026-12-15",
+ "generator": "claude",
+ "request": "N2 文法庫補齊（依標題清單補寫說明、例句與題目）",
+ "items": [
+  {
+   "day": null,
+   "level": "N2",
+   "title": "てならない",
+   "meaning": "……得不得了；忍不住",
+   "before": "動詞て形／い形容詞て／な形容詞で＋ならない",
+   "after": "常用：気になる、不安、残念、思われる等感情或感覺詞。",
+   "usage": "表示某種感情、感覺自然湧現，難以抑制。",
+   "example": "[試験|しけん]の[結果|けっか]が[気|き]になってならない。",
+   "translation": "非常在意考試結果。",
+   "wrong": "[勉強|べんきょう]してならない。",
+   "correct": "[将来|しょうらい]が[不安|ふあん]でならない。",
+   "reason": "「てならない」接感情、感覺類詞；不接一般動作。",
+   "question": "[彼|かれ]のことが[心配|しんぱい]（　）ならない。",
+   "options": [
+    "で",
+    "に",
+    "が",
+    "を"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[昔|むかし]のことが[思い出|おもいだ]されてならない。",
+     "zh": "忍不住一直想起往事。"
+    },
+    {
+     "ruby": "あの[失敗|しっぱい]が[悔|くや]しくてならない。",
+     "zh": "對那次失敗悔恨不已。"
+    }
+   ],
+   "similar_note": "〜てたまらない（口語）、〜てならない（書面、自然湧現）、〜ずにはいられない（忍不住）",
+   "scene": "描寫心情",
+   "tone": "書面、偏正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-459",
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "version": 1,
+   "kind": "lesson",
+   "_reason": [
+    "與現有教材重複：L-100"
+   ]
+  }
+ ]
+}

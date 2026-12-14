@@ -1,0 +1,392 @@
+{
+ "batch": "n2-furigana-fix",
+ "created": "2026-12-15",
+ "generator": "claude",
+ "request": "振假名修正",
+ "items": [
+  {
+   "day": null,
+   "level": "N3",
+   "title": "[向|む]き",
+   "meaning": "適合……、面向……",
+   "before": "名詞＋向き（だ）／名詞＋向けの＋名詞",
+   "after": "「向き」表示適合，「向け」表示以…為對象。",
+   "usage": "表示適合某對象或某用途。",
+   "example": "この[本|ほん]は、[子|こ]ども[向|む]きだ。",
+   "translation": "這本書適合小孩。",
+   "wrong": "この[本|ほん]は、[私|わたし][向|む]けの[学生|がくせい]が[読|よ]む。",
+   "correct": "この[部屋|へや]は、[南向|みなみむ]きで、[明|あか]るい。",
+   "reason": "「向き」表示適合；「向け」表示以…為對象製作，兩者略有不同。",
+   "question": "この[料理|りょうり]は、お[年寄|としよ]り（　）だ。",
+   "options": [
+    "[向|む]き",
+    "[向|む]かい",
+    "[向|む]く",
+    "[向|む]ける"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "このカレーは、[辛|つら]くないので、[子|こ]ども[向|む]きだ。",
+     "zh": "這個咖哩不辣，適合小孩。"
+    },
+    {
+     "ruby": "[外国人|がいこくじん][向|む]けの[日本|にほん][語|ご][教室|きょうしつ]に[通|かよ]っている。",
+     "zh": "我在上以外國人為對象的日語課。"
+    }
+   ],
+   "similar_note": "向け（針對）、向き（適合）、〜に向かって（朝向）",
+   "scene": "商品介紹、房屋說明",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N3 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自標題清單，接續與意思依一般 N3 教材知識撰寫，尚未逐項查證第二來源（待查證）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "sigure",
+     "url": "https://www.sigure.tw/learn-japanese/grammar/n3/?showAll=1",
+     "note": "標題清單來源（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-202",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "version": 1,
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "ならいざしらず",
+   "meaning": "若是……另當別論（但）",
+   "before": "名詞＋ならいざしらず",
+   "after": "表示前項另當別論，但後項不行。",
+   "usage": "表示前項的情況可以理解，但後項就說不過去。",
+   "example": "[子|こ]どもならいざしらず、[大人|おとな]がそんなことをするとは。",
+   "translation": "小孩也就罷了，大人竟然做那種事。",
+   "wrong": "[子|こ]どもならいざしらず、かわいいです。",
+   "correct": "[素人|しろうと]ならいざしらず、プロがこの[失敗|しっぱい]はひどい。",
+   "reason": "「ならいざしらず」後項是批評性的說法，不是單純的描寫。",
+   "question": "[学生|がくせい]（　）いざしらず、[社会人|しゃかいじん]がこれでは[困|こま]る。",
+   "options": [
+    "なら",
+    "には",
+    "とは",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[初心|しょしん][者|しゃ]ならいざしらず、[経験|けいけん][者|しゃ]がこの[間違|まちが]いをするとは。",
+     "zh": "新手也就罷了，有經驗的人竟犯這種錯。"
+    },
+    {
+     "ruby": "[冗談|じょうだん]ならいざしらず、[本気|ほんき]で[言|い]っているのか。",
+     "zh": "開玩笑也就算了，你是認真說的嗎？"
+    }
+   ],
+   "similar_note": "〜ならともかく（同義）、〜ならいざしらず（較書面）、〜はともかく（姑且不論）",
+   "scene": "批評",
+   "tone": "書面、批評",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/647.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-325",
+   "created": "2026-12-13",
+   "updated": "2026-12-14",
+   "version": 3,
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N2",
+   "title": "[以上|いじょう]は",
+   "meaning": "既然……就……（要負起責任）",
+   "before": "動詞普通形＋以上は／以上",
+   "after": "後句多為決心、義務、當然的判斷。",
+   "usage": "表示在前項已成立的前提下，後項理所當然要這樣做。",
+   "example": "[約束|やくそく]した[以上|いじょう]は、[守|まも]らなければならない。",
+   "translation": "既然答應了，就必須遵守。",
+   "wrong": "[約束|やくそく]した[以上|いじょう]は、[忘|わす]れてもいい。",
+   "correct": "[引き受|ひきう]けた[以上|いじょう]、[最後|さいご]までやるしかない。",
+   "reason": "「以上は」後面接義務、決心或當然的判斷，不接『可以不做』這類內容。",
+   "question": "プロになった（　）、[結果|けっか]で[評価|ひょうか]される。",
+   "options": [
+    "[以上|いじょう]は",
+    "ばかりに",
+    "おかげで",
+    "うえに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[留学|りゅうがく]する[以上|いじょう]は、しっかり[勉強|べんきょう]したい。",
+     "zh": "既然要留學，就想好好讀書。"
+    },
+    {
+     "ruby": "[社会人|しゃかいじん]になった[以上|いじょう]、[自分|じぶん]で[責任|せきにん]を[取|と]るべきだ。",
+     "zh": "既然成了社會人士，就該自己負責。"
+    }
+   ],
+   "similar_note": "〜からには（更強調決心）、〜以上は（說明理所當然的前提）",
+   "scene": "決心、責任、道理",
+   "tone": "偏書面、正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-421",
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "version": 1,
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N2",
+   "title": "にしては",
+   "meaning": "就……來說算是……（與預期不符）",
+   "before": "動詞・形容詞普通形／名詞＋にしては",
+   "after": "後項評價與前項身分、條件的一般期待不一致。",
+   "usage": "表示以前項的條件來看，後項顯得意外、不相稱。",
+   "example": "[子|こ]どもにしては、[字|じ]がとてもきれいだ。",
+   "translation": "以孩子來說，字寫得很漂亮。",
+   "wrong": "[初心|しょしん][者|しゃ]にしては、[上手|じょうず]だと[思|おも]わない。",
+   "correct": "[新人|しんじん]にしては、[落ち着|おちつ]いて[対応|たいおう]している。",
+   "reason": "「にしては」是『以……來說，結果出乎預期』，說『不覺得』會使句意脫節。",
+   "question": "[外国人|がいこくじん]（　）、[日本|にほん][語|ご]がとても[自然|しぜん]だ。",
+   "options": [
+    "にしては",
+    "にとって",
+    "にわたって",
+    "について"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[初|はじ]めて[作|つく]ったにしては、よくできている。",
+     "zh": "以第一次做來說，做得很好。"
+    },
+    {
+     "ruby": "[海外|かいがい]に[十|じゅう][年|ねん][住|す]んでいたにしては、[英語|えいご]が[苦手|にがて]だ。",
+     "zh": "以住過國外十年來說，英文卻不太行。"
+    }
+   ],
+   "similar_note": "〜わりに（客觀的落差）、〜にしては（以前項為基準的意外）",
+   "scene": "評價、意外",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-431",
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "version": 1,
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N2",
+   "title": "にとって",
+   "meaning": "對……來說",
+   "before": "名詞＋にとって",
+   "after": "後句是評價或價值判斷，不接動作。",
+   "usage": "表示站在某人（或某物）的立場來看，如何評價。",
+   "example": "[私|わたし]にとって、[家族|かぞく]は[一番|いちばん][大切|たいせつ]な[存在|そんざい]だ。",
+   "translation": "對我來說，家人是最重要的存在。",
+   "wrong": "[私|わたくし]に[対|たい]して、[家族|かぞく]は[一番|いちばん][大切|たいせつ]な[存在|そんざい]だ。",
+   "correct": "[私|わたくし]にとって、[家族|かぞく]は[一番|いちばん][大切|たいせつ]な[存在|そんざい]だ。",
+   "reason": "『站在我的立場來評價』用「にとって」；「に対して」是對象或對比。",
+   "question": "[外国人|がいこくじん]（　）、[日本|にほん][語|ご]の[敬語|けいご]は[難|むずか]しい。",
+   "options": [
+    "にとって",
+    "に[対|たい]して",
+    "について",
+    "にわたって"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[子|こ]どもにとって、[遊|あそ]びは[大切|たいせつ]な[学|まな]びだ。",
+     "zh": "對孩子而言，遊戲是重要的學習。"
+    },
+    {
+     "ruby": "この[問題|もんだい]は、[私|わたし]にとって[他人事|ひとごと]ではない。",
+     "zh": "這個問題對我來說並非事不關己。"
+    }
+   ],
+   "similar_note": "〜にとって（立場的評價）、〜に対して（對象）、〜としては（資格）",
+   "scene": "表達觀點",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-442",
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "version": 2,
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N2",
+   "title": "[末|すえ]に",
+   "meaning": "經過……之後（終於）",
+   "before": "動詞た形／名詞の＋末（に）",
+   "after": "前項是長時間的辛苦過程，結果可好可壞。",
+   "usage": "表示經過長時間的過程之後，終於得到某個結果。",
+   "example": "[三|さん][年間|ねんかん][考|かんが]えた[末|すえ]に、[留学|りゅうがく]を[決|き]めた。",
+   "translation": "思考了三年後，決定留學。",
+   "wrong": "[一分|いっぷん][考|かんが]えた[末|すえ]に、[決|き]めた。",
+   "correct": "[話し合|はなしあ]いの[末|すえ]、[新|あたら]しい[計画|けいかく]がまとまった。",
+   "reason": "「末に」前項要是長時間或辛苦的過程，一分鐘太短。",
+   "question": "[悩|なや]んだ（　）、ついに[結論|けつろん]を[出|だ]した。",
+   "options": [
+    "[末|すえ]に",
+    "うちに",
+    "ついでに",
+    "ばかりに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[苦労|くろう]の[末|すえ]に、[夢|ゆめ]を[叶|かな]えた。",
+     "zh": "歷經辛苦，終於實現了夢想。"
+    },
+    {
+     "ruby": "[長|なが]い[交渉|こうしょう]の[末|すえ]、[合意|ごうい]に[至|いた]った。",
+     "zh": "經過漫長的談判，終於達成協議。"
+    }
+   ],
+   "similar_note": "〜あげく（負面結果）、〜末に（好壞皆可）",
+   "scene": "描述結果",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-448",
+   "created": "2026-12-15",
+   "updated": "2026-12-15",
+   "version": 1,
+   "kind": "lesson"
+  }
+ ]
+}

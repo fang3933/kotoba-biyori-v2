@@ -1,0 +1,1620 @@
+{
+ "batch": "n2-lib-b",
+ "created": "2026-12-15",
+ "generator": "claude",
+ "request": "N2 文法庫補齊（依標題清單補寫說明、例句與題目）",
+ "items": [
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "〜ば〜ほど（N2[用法|ようほう]）／につれて",
+   "meaning": "隨著……（逐漸……）",
+   "before": "動詞辞書形／名詞＋につれて",
+   "after": "前後項都是會逐漸變化的事；後項不接說話者的意志。",
+   "usage": "表示前項慢慢變化，後項也跟著同步慢慢變化。",
+   "example": "[年|とし]を[取|と]るにつれて、[体力|たいりょく]が[落|お]ちてきた。",
+   "translation": "隨著年紀增長，體力下降了。",
+   "wrong": "[年|とし]を[取|と]るにつれて、[旅行|りょこう]に[行|い]きたい。",
+   "correct": "[時間|じかん]が[経|た]つにつれて、[悲|かな]しみも[薄|うす]れていった。",
+   "reason": "「につれて」前後要是同步變化的現象，不接意志或願望。",
+   "question": "[町|まち]が[発展|はってん]する（　）、[人口|じんこう]も[増|ふ]えた。",
+   "options": [
+    "につれて",
+    "にあたって",
+    "にもかかわらず",
+    "にしては"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[経験|けいけん]を[積|つ]むにつれて、[仕事|しごと]が[楽|たの]しくなった。",
+     "zh": "隨著經驗累積，工作變得有趣了。"
+    },
+    {
+     "ruby": "[日|ひ]が[暮|く]れるにつれて、[風|かぜ]が[冷|つめ]たくなってきた。",
+     "zh": "隨著天色變暗，風變冷了。"
+    }
+   ],
+   "similar_note": "〜にしたがって（較正式）、〜とともに（同時變化）、〜につれて（自然的漸進變化）",
+   "scene": "描述變化趨勢",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-439",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "とともに",
+   "meaning": "與……一起；隨著……同時",
+   "before": "名詞／動詞辞書形＋とともに",
+   "after": "可表示「一起做」，也可表示前後同時發生、同步變化。",
+   "usage": "表示和某人一起做，或隨著前項變化，後項也同時變化。",
+   "example": "[時代|じだい]の[変化|へんか]とともに、[人々|ひとびと]の[考|かんが]え[方|かた]も[変|か]わった。",
+   "translation": "隨著時代的變化，人們的想法也改變了。",
+   "wrong": "[時代|じだい]の[変化|へんか]とともに、[旅行|りょこう]に[行|い]く。",
+   "correct": "[卒業|そつぎょう]と[同時|どうじ]に、[就職|しゅうしょく]した。（[同時|どうじ]に）",
+   "reason": "「とともに」前後要有同步變化或共同行動的關係。",
+   "question": "[年齢|ねんれい]が[上|あ]がる（　）、[責任|せきにん]も[重|おも]くなる。",
+   "options": [
+    "とともに",
+    "にしては",
+    "ものの",
+    "くせに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[家族|かぞく]とともに、[新年|しんねん]を[迎|むか]えた。",
+     "zh": "與家人一起迎接新年。"
+    },
+    {
+     "ruby": "[技術|ぎじゅつ]の[進歩|しんぽ]とともに、[生活|せいかつ]が[便利|べんり]になった。",
+     "zh": "隨著技術進步，生活變方便了。"
+    }
+   ],
+   "similar_note": "〜につれて（逐漸的連動）、〜とともに（同時、同行）",
+   "scene": "書面、演講",
+   "tone": "偏正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-440",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "に[対|たい]して",
+   "meaning": "對於……；與……相對",
+   "before": "名詞＋に対して",
+   "after": "可表示動作的對象，或兩者之間的對比。",
+   "usage": "表示動作、感情針對的對象，或拿前後兩者做對比。",
+   "example": "[客|きゃく]に[対|たい]して、[失礼|しつれい]な[態度|たいど]を[取|と]ってはいけない。",
+   "translation": "不可以對客人做出失禮的態度。",
+   "wrong": "[客|きゃく]に[対|たい]して、[私|わたし]は[昼ご飯|ひるごはん]を[食|た]べた。",
+   "correct": "[兄|あに]が[社交|しゃこう][的|てき]なのに[対|たい]して、[弟|おとうと]は[内気|うちき]だ。",
+   "reason": "「に対して」用於對象或對比；不是『為了』的意思。",
+   "question": "[目上|めうえ]の[人|ひと]（　）、[丁寧|ていねい]な[言葉|ことば]を[使|つか]う。",
+   "options": [
+    "に[対|たい]して",
+    "にとって",
+    "について",
+    "によって"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[質問|しつもん]に[対|たい]して、[先生|せんせい]は[丁寧|ていねい]に[答|こた]えた。",
+     "zh": "針對提問，老師仔細地回答了。"
+    },
+    {
+     "ruby": "[昨年|さくねん]に[対|たい]して、[今年|ことし]は[売り上|うりあ]げが[伸|の]びた。",
+     "zh": "相較於去年，[今年|ことし]業績成長了。"
+    }
+   ],
+   "similar_note": "〜に対して（對象或對比）、〜にとって（立場、觀點）、〜について（主題）",
+   "scene": "說明對象、對照",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-441",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "にとって",
+   "meaning": "對……來說",
+   "before": "名詞＋にとって",
+   "after": "後句是評價或價值判斷，不接動作。",
+   "usage": "表示站在某人（或某物）的立場來看，如何評價。",
+   "example": "[私|わたし]にとって、[家族|かぞく]は[一番|いちばん][大切|たいせつ]な[存在|そんざい]だ。",
+   "translation": "對我來說，家人是最重要的存在。",
+   "wrong": "[私|わたし]にとって、[駅|えき]まで[走|はし]った。",
+   "correct": "[学生|がくせい]にとって、[時間|じかん]は[貴重|きちょう]な[財産|ざいさん]だ。",
+   "reason": "「にとって」後面接評價（重要、難しい），不接具體動作。",
+   "question": "[外国|がいこく][人|にん]（　）、[日本|にほん][語|ご]の[敬語|けいご]は[難|むずか]しい。",
+   "options": [
+    "にとって",
+    "に[対|たい]して",
+    "について",
+    "にわたって"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[子|こ]どもにとって、[遊|あそ]びは[大切|たいせつ]な[学|まな]びだ。",
+     "zh": "對孩子而言，遊戲是重要的學習。"
+    },
+    {
+     "ruby": "この[問題|もんだい]は、[私|わたし]にとって[他人事|ひとごと]ではない。",
+     "zh": "這個問題對我來說並非事不關己。"
+    }
+   ],
+   "similar_note": "〜にとって（立場的評價）、〜に対して（對象）、〜としては（資格）",
+   "scene": "表達觀點",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-442",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "について",
+   "meaning": "關於……",
+   "before": "名詞＋について",
+   "after": "後接說明、調查、討論、思考等動詞。",
+   "usage": "表示談論或思考的主題。",
+   "example": "[日本|にほん]の[文化|ぶんか]について[調|しら]べている。",
+   "translation": "正在調查關於[日本|にほん]文化的事。",
+   "wrong": "[日本|にほん]の[文化|ぶんか]についての[食|た]べた。",
+   "correct": "[環境|かんきょう][問題|もんだい]について、[意見|いけん]を[述|の]べてください。",
+   "reason": "「について」後面接與資訊相關的動詞；接『食べる』不自然。",
+   "question": "[新|あたら]しい[制度|せいど]（　）、[説明|せつめい][会|かい]が[開|ひら]かれる。",
+   "options": [
+    "について",
+    "によって",
+    "にとって",
+    "にあたって"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[旅行|りょこう]の[計画|けいかく]について[相談|そうだん]した。",
+     "zh": "商量了關於旅行的計畫。"
+    },
+    {
+     "ruby": "[彼|かれ]は[自分|じぶん]の[過去|かこ]についてあまり[話|はな]さない。",
+     "zh": "他不太談論自己的過去。"
+    }
+   ],
+   "similar_note": "〜に関して（較正式）、〜について（一般）、〜をめぐって（爭議點）",
+   "scene": "討論、報告",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-443",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "によって",
+   "meaning": "依……而異／因……／由……",
+   "before": "名詞＋によって",
+   "after": "可表示手段、原因、被動句的施事者，或『依情況而定』。",
+   "usage": "表示依前項的不同而有不同結果，或手段、原因、被動的主體。",
+   "example": "[人|ひと]によって、[考|かんが]え[方|かた]はそれぞれ[違|ちが]う。",
+   "translation": "因人而異，想法各不相同。",
+   "wrong": "[人|ひと]によって、[行|い]きます。",
+   "correct": "この[橋|はし]は[有名|ゆうめい]な[建築|けんちく][家|か]によって[設計|せっけい]された。",
+   "reason": "「によって」常見用法：依情況而異、手段、被動的作者；要看上下文選擇意思。",
+   "question": "[国|くに]（　）、[習慣|しゅうかん]が[違|ちが]う。",
+   "options": [
+    "によって",
+    "に[対|たい]して",
+    "にとって",
+    "について"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[季節|きせつ]によって、[売|う]れる[商品|しょうひん]が[変|か]わる。",
+     "zh": "依季節不同，暢銷商品也不同。"
+    },
+    {
+     "ruby": "[地震|じしん]によって、[多|おお]くの[建物|たてもの]が[壊|こわ]れた。",
+     "zh": "因地震，許多建築物損毀了。"
+    }
+   ],
+   "similar_note": "〜に応じて（配合變化）、〜によって（依……而不同／原因／手段）",
+   "scene": "說明差異、原因",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-444",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "によると／によれば",
+   "meaning": "根據……（傳聞的出處）",
+   "before": "名詞＋によると／によれば",
+   "after": "句尾常配合「そうだ」「らしい」「ということだ」。",
+   "usage": "表示傳聞、資訊的出處。",
+   "example": "[天気|てんき][予報|よほう]によると、[明日|あした]は[雨|あめ]だそうだ。",
+   "translation": "根據氣象預報，明天會下雨。",
+   "wrong": "[私|わたし]の[意見|いけん]によると、[彼|かれ]は[来|く]るそうだ。",
+   "correct": "[新聞|しんぶん]によれば、[来月|らいげつ]から[値上|ねあ]げされるらしい。",
+   "reason": "「によると」引用的是他人的資訊，後面常搭配傳聞表達。",
+   "question": "[友人|ゆうじん]の[話|はなし]（　）、あの[店|みせ]は[閉店|へいてん]したそうだ。",
+   "options": [
+    "によると",
+    "によって",
+    "にとって",
+    "に[対|たい]して"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[先生|せんせい]の[話|はなし]によると、[試験|しけん]は[来週|らいしゅう]だ。",
+     "zh": "根據老師的說法，考試在下週。"
+    },
+    {
+     "ruby": "[調査|ちょうさ]によれば、[若者|わかもの]の[読書|どくしょ][量|りょう]が[減|へ]っている。",
+     "zh": "根據調查，年輕人的閱讀量在減少。"
+    }
+   ],
+   "similar_note": "〜によると（傳聞出處）、〜にとって（立場）",
+   "scene": "新聞、傳聞",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-445",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "[最中|さいちゅう]",
+   "meaning": "正在……的時候",
+   "before": "名詞の／動詞ている＋最中（に）",
+   "after": "後項多為突發事件或打擾。",
+   "usage": "表示某事正在進行當中，這時突然發生了別的事。",
+   "example": "[会議|かいぎ]の[最中|さいちゅう]に、[携帯|けいたい][電話|でんわ]が[鳴|な]った。",
+   "translation": "開會正在進行時，手機響了。",
+   "wrong": "[食事|しょくじ]の[最中|さいちゅう]に、ゆっくり[食|た]べた。",
+   "correct": "[電話|でんわ]で[話|はな]している[最中|さいちゅう]に、[電池|でんち]が[切|き]れてしまった。",
+   "reason": "「最中に」後面接突發的事件；描述同一動作的樣子不適用。",
+   "question": "[試合|しあい]の（　）に、[雨|あめ]が[降|ふ]り[出|だ]した。",
+   "options": [
+    "[最中|さいちゅう]",
+    "[間|ま]",
+    "うち",
+    "[際|さい]"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[授業|じゅぎょう]の[最中|さいちゅう]に、[地震|じしん]が[起|お]きた。",
+     "zh": "上課正在進行時發生了地震。"
+    },
+    {
+     "ruby": "[説明|せつめい]している[最中|さいちゅう]に、[質問|しつもん]をされて[困|こま]った。",
+     "zh": "正在說明時被發問，覺得為難。"
+    }
+   ],
+   "similar_note": "〜ているところ（正在進行）、〜最中に（進行當中的突發）",
+   "scene": "描述突發狀況",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-446",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "うちに",
+   "meaning": "趁著……；在……的期間",
+   "before": "動詞辞書形／ない形／い形容詞／名詞の＋うちに",
+   "after": "後項是說話者想做的事，或隨時間自然發生的變化。",
+   "usage": "表示趁著前項狀態還沒改變的時候，做某件事。",
+   "example": "[若|わか]いうちに、いろいろな[経験|けいけん]をしたい。",
+   "translation": "想趁年輕時多累積各種經驗。",
+   "wrong": "[若|わか]いうちに、[年|とし]を[取|と]った。",
+   "correct": "[忘|わす]れないうちに、メモしておこう。",
+   "reason": "「うちに」前接尚未改變的狀態，後項是希望趁此時做的事。",
+   "question": "[冷|さ]めない（　）、[召し上|めしあ]がってください。",
+   "options": [
+    "うちに",
+    "あとで",
+    "ばかりに",
+    "ながら"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[日本|にほん]にいるうちに、[京都|きょうと]に[行|い]きたい。",
+     "zh": "想趁在[日本|にほん]時去京都。"
+    },
+    {
+     "ruby": "[気|き]がつかないうちに、[夜|よる]になっていた。",
+     "zh": "不知不覺間天黑了。"
+    }
+   ],
+   "similar_note": "〜間に（期間內做某事）、〜うちに（趁著、不知不覺）",
+   "scene": "提醒、建議",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-447",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "[末|すえ]に",
+   "meaning": "經過……之後（終於）",
+   "before": "動詞た形／名詞の＋末（に）",
+   "after": "前項是長時間的辛苦過程，結果可好可壞。",
+   "usage": "表示經過長時間的過程之後，終於得到某個結果。",
+   "example": "[三|さん][年間|ねんかん][考|かんが]えた[末|すえ]に、[留学|りゅうがく]を[決|き]めた。",
+   "translation": "思考了三年後，決定留學。",
+   "wrong": "[一|いち][分|ふん][考|かんが]えた[末|すえ]に、[決|き]めた。",
+   "correct": "[話し合|はなしあ]いの[末|すえ]、[新|あたら]しい[計画|けいかく]がまとまった。",
+   "reason": "「末に」前項要是長時間或辛苦的過程，一分鐘太短。",
+   "question": "[悩|なや]んだ（　）、ついに[結論|けつろん]を[出|だ]した。",
+   "options": [
+    "[末|すえ]に",
+    "うちに",
+    "ついでに",
+    "ばかりに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[苦労|くろう]の[末|すえ]に、[夢|ゆめ]を[叶|かな]えた。",
+     "zh": "歷經辛苦，終於實現了夢想。"
+    },
+    {
+     "ruby": "[長|なが]い[交渉|こうしょう]の[末|すえ]、[合意|ごうい]に[至|いた]った。",
+     "zh": "經過漫長的談判，終於達成協議。"
+    }
+   ],
+   "similar_note": "〜あげく（負面結果）、〜末に（好壞皆可）",
+   "scene": "描述結果",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-448",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "たところで",
+   "meaning": "即使……也（沒有用）",
+   "before": "動詞た形＋ところで",
+   "after": "後句多為否定、無效的結論。",
+   "usage": "表示即使做了前項，也不會有後項期待的效果。",
+   "example": "[今|いま]さら[謝|あやま]ったところで、[許|ゆる]してもらえない。",
+   "translation": "事到如今才道歉，也得不到原諒。",
+   "wrong": "[謝|あやま]ったところで、[許|ゆる]してもらえた。",
+   "correct": "[急|いそ]いだところで、もう[間に合|まにあ]わない。",
+   "reason": "「たところで」後面是無效、否定的結論。",
+   "question": "[今|いま]から[勉強|べんきょう]した（　）、[間に合|まにあ]わない。",
+   "options": [
+    "ところで",
+    "ところが",
+    "ところを",
+    "ところに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[反対|はんたい]したところで、[決定|けってい]は[変|か]わらない。",
+     "zh": "就算反對，決定也不會改變。"
+    },
+    {
+     "ruby": "[彼|かれ]に[聞|き]いたところで、[答|こた]えは[出|で]ないだろう。",
+     "zh": "就算問他，也不會有答案吧。"
+    }
+   ],
+   "similar_note": "〜としても（假設的讓步）、〜たところで（做了也白費）",
+   "scene": "表達無力感",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-449",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "ついでに",
+   "meaning": "順便……",
+   "before": "動詞辞書形／た形／名詞の＋ついでに",
+   "after": "後項是比較次要的小事，不能是主要目的。",
+   "usage": "表示做某事的同時，順便也做另一件事。",
+   "example": "[散歩|さんぽ]のついでに、[郵便|ゆうびん][局|きょく]に[寄|よ]った。",
+   "translation": "散步順便繞去了郵局。",
+   "wrong": "[散歩|さんぽ]のついでに、[毎日|まいにち][一|いち][時間|じかん][歩|ある]く。",
+   "correct": "[買い物|かいもの]に[行|い]くついでに、[手紙|てがみ]を[出|だ]してきて。",
+   "reason": "「ついでに」的後項是順便的小事，不是主要目的。",
+   "question": "[駅|えき]に[行|い]く（　）、この[荷物|にもつ]を[出|だ]してくれない？",
+   "options": [
+    "ついでに",
+    "うえで",
+    "かわりに",
+    "ばかりに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[出張|しゅっちょう]のついでに、[友人|ゆうじん]に[会|あ]ってきた。",
+     "zh": "出差順便去見了朋友。"
+    },
+    {
+     "ruby": "[掃除|そうじ]するついでに、[窓|まど]も[拭|ふ]いた。",
+     "zh": "打掃順便也擦了窗戶。"
+    }
+   ],
+   "similar_note": "〜がてら（書面的順便）、〜かたがた（客套）、〜ついでに（一般）",
+   "scene": "日常生活",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-450",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "くせに",
+   "meaning": "明明……卻……",
+   "before": "動詞・形容詞普通形／な形容詞な／名詞の＋くせに",
+   "after": "帶有責備、不滿的語氣；主語前後相同。",
+   "usage": "表示明明具備前項的條件，後項卻是不相稱的事，語氣帶責備。",
+   "example": "[知|し]っているくせに、[教|おし]えてくれない。",
+   "translation": "明明知道，卻不告訴我。",
+   "wrong": "[知|し]っているくせに、[先生|せんせい]に[感謝|かんしゃ]している。",
+   "correct": "[子|こ]どものくせに、[大人|おとな]のようなことを[言|ゆ]う。",
+   "reason": "「くせに」帶有責備、輕蔑的語氣，不用於正面評價或對長輩。",
+   "question": "[自分|じぶん]で[言|い]った（　）、もう[忘|わす]れたの？",
+   "options": [
+    "くせに",
+    "ばかりに",
+    "おかげで",
+    "かわりに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "お[金|かね]がないくせに、[高|たか]い[物|もの]を[買|か]う。",
+     "zh": "明明沒錢，卻買貴的東西。"
+    },
+    {
+     "ruby": "[彼|かれ]は[下手|へた]なくせに、[自慢|じまん]ばかりする。",
+     "zh": "他明明不擅長，卻老是自誇。"
+    }
+   ],
+   "similar_note": "〜のに（一般的不滿）、〜くせに（強烈責備、輕蔑）",
+   "scene": "口語、責備",
+   "tone": "口語（失禮，注意對象）",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-451",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "わりに（は）",
+   "meaning": "以……來說算是……；相對而言",
+   "before": "動詞・形容詞普通形／な形容詞な／名詞の＋わりに（は）",
+   "after": "後項與前項的標準有落差，可好可壞。",
+   "usage": "表示和前項的一般標準相比，結果出乎預期。",
+   "example": "[値段|ねだん]が[安|やす]いわりに、[品質|ひんしつ]がいい。",
+   "translation": "以價格來說，品質算好。",
+   "wrong": "[値段|ねだん]が[安|やす]いわりに、とても[安|やす]い。",
+   "correct": "[勉強|べんきょう]したわりには、[成績|せいせき]が[上|あ]がらなかった。",
+   "reason": "「わりに」前後項要有落差，重複同樣意思不成立。",
+   "question": "[年|ねん]の（　）[若|わか]く[見|み]える。",
+   "options": [
+    "わりに",
+    "ばかりに",
+    "ほどに",
+    "ように"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[小|ちい]さいわりに、[重|おも]い[荷物|にもつ]だ。",
+     "zh": "以大小來說，這件行李很重。"
+    },
+    {
+     "ruby": "[忙|いそが]しいわりには、よく[趣味|しゅみ]の[時間|じかん]を[作|つく]っている。",
+     "zh": "雖然忙，卻常常擠出興趣的時間。"
+    }
+   ],
+   "similar_note": "〜にしては（以身分、條件而論）、〜わりに（與標準的落差）",
+   "scene": "評價、比較",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-452",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "からといって",
+   "meaning": "不能因為……就……",
+   "before": "動詞・形容詞普通形／名詞（だ）＋からといって",
+   "after": "後句多為否定，如『とは限らない』『わけではない』。",
+   "usage": "表示不能僅憑前項的理由，就斷定或採取後項。",
+   "example": "[高|たか]いからといって、[必|かなら]ずしもいい[物|もの]だとは[限|かぎ]らない。",
+   "translation": "不能因為貴，就一定是好東西。",
+   "wrong": "[高|たか]いからといって、[買|か]いました。",
+   "correct": "[勉強|べんきょう]ができるからといって、[性格|せいかく]がいいとは[限|かぎ]らない。",
+   "reason": "「からといって」後面要接否定或部分否定，不接肯定結論。",
+   "question": "[日本|にほん][人|ひと]だ（　）、みんな[寿司|すし]が[好|す]きなわけではない。",
+   "options": [
+    "からといって",
+    "おかげで",
+    "うえに",
+    "ばかりに"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "お[金|かね]があるからといって、[幸|しあわ]せになれるわけではない。",
+     "zh": "不能因為有錢就一定幸福。"
+    },
+    {
+     "ruby": "[子|こ]どもだからといって、[甘|あま]やかしてはいけない。",
+     "zh": "不能因為是孩子就寵溺。"
+    }
+   ],
+   "similar_note": "〜から（單純理由）、〜からといって（否定單方面推論）",
+   "scene": "反駁、提醒",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-453",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "とは[限|かぎ]らない",
+   "meaning": "不一定……",
+   "before": "普通形＋とは限らない",
+   "after": "常與「必ずしも」「からといって」連用。",
+   "usage": "表示一般認為如此，但並非全都是，有例外。",
+   "example": "[高|たか]い[物|もの]がいい[物|もの]とは[限|かぎ]らない。",
+   "translation": "貴的東西不一定是好東西。",
+   "wrong": "[高|たか]い[物|もの]がいい[物|もの]とは[限|かぎ]らない。[必|かなら]ずそうだ。",
+   "correct": "[日本|にほん][人|ひと]だからといって、[敬語|けいご]が[完璧|かんぺき]とは[限|かぎ]らない。",
+   "reason": "「とは限らない」是部分否定，不能再說『一定是這樣』。",
+   "question": "お[金持|かねも]ちが[幸|しあわ]せ（　）[限|かぎ]らない。",
+   "options": [
+    "とは",
+    "には",
+    "では",
+    "とも"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[有名|ゆうめい]な[店|みせ]がおいしいとは[限|かぎ]らない。",
+     "zh": "有名的店不一定好吃。"
+    },
+    {
+     "ruby": "[努力|どりょく]すれば[必|かなら]ず[成功|せいこう]するとは[限|かぎ]らない。",
+     "zh": "努力不一定就會成功。"
+    }
+   ],
+   "similar_note": "〜わけではない（部分否定的說明）、〜とは限らない（一般認知的例外）",
+   "scene": "指出例外",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 おにぎり君の[日本|にほん]語発音教室 N2「〜とは限らない」 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/360.php",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-454",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "という わけではない",
+   "meaning": "並不是說……",
+   "before": "普通形＋というわけではない／わけではない",
+   "after": "用來否定常見的誤解或過度推論。",
+   "usage": "表示並非全部如此，部分否定或消除誤會。",
+   "example": "[嫌|きら]いというわけではないが、あまり[食|た]べない。",
+   "translation": "並不是討厭，只是不太吃。",
+   "wrong": "[嫌|きら]いというわけではないので、[大嫌|だいきら]いだ。",
+   "correct": "お[金|かね]がないわけではないが、[無駄遣|むだづか]いはしたくない。",
+   "reason": "「わけではない」用於部分否定；與『大嫌い』互相矛盾。",
+   "question": "[行|い]きたくない（　）わけではないが、[時間|じかん]がない。",
+   "options": [
+    "という",
+    "から",
+    "ので",
+    "よう"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[毎日|まいにち][運動|うんどう]しているわけではないが、[健康|けんこう]だ。",
+     "zh": "並不是每天運動，但很健康。"
+    },
+    {
+     "ruby": "[彼|かれ]のことを[信用|しんよう]していないわけではない。",
+     "zh": "並不是不信任他。"
+    }
+   ],
+   "similar_note": "〜とは限らない（一般認知）、〜わけではない（說明個人狀況）",
+   "scene": "解釋、澄清",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-455",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "ずにはいられない",
+   "meaning": "忍不住要……",
+   "before": "動詞ない形（ず）＋にはいられない",
+   "after": "する→せずにはいられない；表示忍不住的衝動。",
+   "usage": "表示說話者壓抑不住，自然而然想要做某件事。",
+   "example": "あの[映画|えいが]を[見|み]たら、[泣|な]かずにはいられなかった。",
+   "translation": "看了那部電影，忍不住哭了。",
+   "wrong": "[泣|な]かずにはいられなかったので、[泣|な]いた。（[自然|しぜん]）→[泣|な]かずにいる",
+   "correct": "[面白|おもしろ]くて、[笑|わら]わずにはいられない。",
+   "reason": "「ずにはいられない」是不由自主；不能表示刻意的行為。",
+   "question": "[彼|かれ]の[話|はなし]を[聞|き]いて、[感動|かんどう]せ（　）はいられなかった。",
+   "options": [
+    "ずに",
+    "ないで",
+    "なくて",
+    "ぬで"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "かわいい[犬|いぬ]を[見|み]ると、[触|さわ]らずにはいられない。",
+     "zh": "一看到可愛的狗就忍不住想摸。"
+    },
+    {
+     "ruby": "おいしそうな[匂|にお]いがして、[食|た]べずにはいられなかった。",
+     "zh": "聞到好吃的香味，忍不住吃了。"
+    }
+   ],
+   "similar_note": "〜ないではいられない（口語）、〜ずにはいられない（書面）",
+   "scene": "描寫情感衝動",
+   "tone": "書面、口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-456",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "ようがない",
+   "meaning": "沒有辦法……（無從做起）",
+   "before": "動詞ます形＋ようがない",
+   "after": "「どうしようもない」多用；表示客觀上做不到。",
+   "usage": "表示因為沒有方法，想做也做不到。",
+   "example": "[連絡|れんらく][先|さき]がわからないので、[連絡|れんらく]しようがない。",
+   "translation": "因為不知道聯絡方式，所以無從聯絡。",
+   "wrong": "[連絡|れんらく][先|さき]がわからないので、[連絡|れんらく]できるようがない。",
+   "correct": "[証拠|しょうこ]がなくて、[調|しら]べようがない。",
+   "reason": "「ようがない」接動詞ます形；是方法上不可能，而不是能力不足。",
+   "question": "[住所|じゅうしょ]がわからなくて、[手紙|てがみ]の[出|だ]し（　）がない。",
+   "options": [
+    "よう",
+    "[方|ほう]",
+    "[様|よう]",
+    "ように"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "パスワードを[忘|わす]れて、ログインしようがない。",
+     "zh": "忘了密碼，無法登入。"
+    },
+    {
+     "ruby": "[原因|げんいん]がわからず、[直|なお]しようがない。",
+     "zh": "不知道原因，無從修理。"
+    }
+   ],
+   "similar_note": "〜わけにはいかない（道理上不行）、〜ようがない（沒有方法）",
+   "scene": "描述束手無策",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-457",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "おそれがある",
+   "meaning": "恐怕會……；有……之虞",
+   "before": "動詞辞書形／名詞の＋おそれがある",
+   "after": "多用於負面的事，書面、新聞常見。",
+   "usage": "表示有發生壞事的可能性。",
+   "example": "[台風|たいふう]が[近|ちか]づいており、[大雨|おおあめ]のおそれがある。",
+   "translation": "颱風接近，有大雨之虞。",
+   "wrong": "[明日|あした]は[晴|は]れるおそれがある。",
+   "correct": "このまま[放置|ほうち]すると、[感染|かんせん]が[広|ひろ]がるおそれがある。",
+   "reason": "「おそれがある」只用在負面可能；『晴れる』不是負面。",
+   "question": "[地震|じしん]の（　）があるので、[注意|ちゅうい]してください。",
+   "options": [
+    "おそれ",
+    "ところ",
+    "はず",
+    "わけ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "この[薬|くすり]は、[副|ふく][作用|さよう]が[出|で]るおそれがある。",
+     "zh": "這個藥可能會產生副作用。"
+    },
+    {
+     "ruby": "[今夜|こんや]は[霜|しも]が[降|お]りるおそれがあります。",
+     "zh": "今晚恐怕會降霜。"
+    }
+   ],
+   "similar_note": "〜かもしれない（口語的可能）、〜おそれがある（書面的負面可能）",
+   "scene": "新聞、公告",
+   "tone": "書面、正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-458",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "てならない",
+   "meaning": "……得不得了；忍不住",
+   "before": "動詞て形／い形容詞て／な形容詞で＋ならない",
+   "after": "常用：気になる、不安、残念、思われる等感情或感覺詞。",
+   "usage": "表示某種感情、感覺自然湧現，難以抑制。",
+   "example": "[試験|しけん]の[結果|けっか]が[気|き]になってならない。",
+   "translation": "非常在意考試結果。",
+   "wrong": "[勉強|べんきょう]してならない。",
+   "correct": "[将来|しょうらい]が[不安|ふあん]でならない。",
+   "reason": "「てならない」接感情、感覺類詞；不接一般動作。",
+   "question": "[彼|かれ]のことが[心配|しんぱい]（　）ならない。",
+   "options": [
+    "で",
+    "に",
+    "が",
+    "を"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[昔|むかし]のことが[思い出|おもいだ]されてならない。",
+     "zh": "忍不住一直想起往事。"
+    },
+    {
+     "ruby": "あの[失敗|しっぱい]が[悔|くや]しくてならない。",
+     "zh": "對那次失敗悔恨不已。"
+    }
+   ],
+   "similar_note": "〜てたまらない（口語）、〜てならない（書面、自然湧現）、〜ずにはいられない（忍不住）",
+   "scene": "描寫心情",
+   "tone": "書面、偏正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-459",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "てたまらない",
+   "meaning": "……得受不了",
+   "before": "動詞て形／い形容詞て／な形容詞で＋たまらない",
+   "after": "描述說話者本人的感覺，第三人稱要加「ようだ」。",
+   "usage": "表示感情或身體感覺強烈，難以忍受。",
+   "example": "[眠|ねむ]くてたまらない。",
+   "translation": "睏得不得了。",
+   "wrong": "[勉強|べんきょう]してたまらない。",
+   "correct": "[会|あ]いたくてたまらない。",
+   "reason": "「てたまらない」多用於生理、心理的強烈感覺。",
+   "question": "[暑|あつ]くて（　）ない。",
+   "options": [
+    "たまら",
+    "しかた",
+    "ならない",
+    "いけ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "のどが[渇|かわ]いてたまらない。",
+     "zh": "渴得受不了。"
+    },
+    {
+     "ruby": "[結果|けっか]が[気|き]になってたまらない。",
+     "zh": "非常在意結果。"
+    }
+   ],
+   "similar_note": "〜てしかたがない（同義，較口語）、〜てならない（自然湧現）、〜てたまらない（強烈忍不住）",
+   "scene": "日常口語",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-460",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "というものではない",
+   "meaning": "並非……（不見得如此）",
+   "before": "普通形＋というものではない／というものでもない",
+   "after": "否定一般的看法或過於簡單的想法。",
+   "usage": "表示不能簡單地說就是那樣。",
+   "example": "[安|やす]ければいいというものではない。",
+   "translation": "不能說便宜就好。",
+   "wrong": "[安|やす]ければいいというものではない。[安|やす]いほうがいいです。",
+   "correct": "[長|なが]く[働|はたら]けば[成果|せいか]が[出|で]るというものではない。",
+   "reason": "「というものではない」是否定單純化的看法。",
+   "question": "お[金|かね]があれば[幸|しあわ]せ（　）ものではない。",
+   "options": [
+    "という",
+    "とは",
+    "には",
+    "から"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[勉強|べんきょう][時間|じかん]が[長|なが]ければいいというものでもない。",
+     "zh": "也不是讀書時間長就好。"
+    },
+    {
+     "ruby": "[大声|おおごえ]を[出|だ]せば[伝|つた]わるというものではない。",
+     "zh": "並不是大聲就能傳達。"
+    }
+   ],
+   "similar_note": "〜とは限らない（可能有例外）、〜というものではない（反駁單純想法）",
+   "scene": "批評、主張",
+   "tone": "書面、口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-461",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "ことはない",
+   "meaning": "不必……",
+   "before": "動詞辞書形＋ことはない",
+   "after": "常對對方說，是提醒或安慰。",
+   "usage": "表示沒有必要這樣做。",
+   "example": "そんなに[心配|しんぱい]することはない。",
+   "translation": "不用那麼擔心。",
+   "wrong": "そんなに[心配|しんぱい]することはないから、[必|かなら]ず[心配|しんぱい]してください。",
+   "correct": "[電話|でんわ]すれば[済|す]むから、[行|い]くことはない。",
+   "reason": "「ことはない」表示不需要；不能和『必ず』連用。",
+   "question": "わざわざ[来|く]る（　）はない。",
+   "options": [
+    "こと",
+    "もの",
+    "はず",
+    "わけ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[謝|あやま]ることはありません。あなたは[悪|わる]くない。",
+     "zh": "不用道歉，你沒有錯。"
+    },
+    {
+     "ruby": "[焦|あせ]ることはない。[時間|じかん]はたっぷりある。",
+     "zh": "不用著急，時間很充裕。"
+    }
+   ],
+   "similar_note": "〜必要はない（直接說明沒必要）、〜ことはない（勸慰、建議）",
+   "scene": "安慰、建議",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-462",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "ものか",
+   "meaning": "才不會……呢（強烈否定）",
+   "before": "動詞・形容詞普通形＋ものか",
+   "after": "語氣強烈，口語用「もんか」；是反問式的強烈否定。",
+   "usage": "表示強烈否定，態度堅決或憤怒。",
+   "example": "あんな[店|みせ]、[二|に][度|ど]と[行|い]くものか。",
+   "translation": "那種店，我再也不去了！",
+   "wrong": "あんな[店|みせ]、[二|に][度|ど]と[行|い]くものかもしれない。",
+   "correct": "あの[人|ひと]に[負|ま]けてたまるものか。",
+   "reason": "「ものか」是強烈的反問否定，通常不和其他表示推測的語尾連用。",
+   "question": "こんなまずい[料理|りょうり]、[食|た]べられる（　）か。",
+   "options": [
+    "もの",
+    "わけ",
+    "はず",
+    "こと"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[彼|かれ]に[頼|たの]むものか。[自分|じぶん]でやる。",
+     "zh": "才不會拜託他，我自己來。"
+    },
+    {
+     "ruby": "そんな[簡単|かんたん]に[諦|あきら]めるものか。",
+     "zh": "才不會那麼輕易放棄。"
+    }
+   ],
+   "similar_note": "〜わけがない（理由上不可能）、〜ものか（情感強烈的否定）",
+   "scene": "口語、情緒化",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-463",
+   "_new": true
+  },
+  {
+   "kind": "lesson",
+   "day": null,
+   "level": "N2",
+   "title": "というより",
+   "meaning": "與其說……不如說……",
+   "before": "名詞／動詞・形容詞普通形＋というより",
+   "after": "後項是更貼切的說法。",
+   "usage": "表示和前項的說法相比，後項更適當。",
+   "example": "[彼|かれ]は[先生|せんせい]というより、[友|とも]だちのような[存在|そんざい]だ。",
+   "translation": "與其說他是老師，不如說像朋友。",
+   "wrong": "[彼|かれ]は[先生|せんせい]というより、[先生|せんせい]だ。",
+   "correct": "[暑|あつ]いというより、[熱|あつ]い。",
+   "reason": "「というより」前後是同一事物的不同說法，且後項較貼切。",
+   "question": "[寒|さむ]い（　）、[痛|いた]いくらい[冷|つめ]たい。",
+   "options": [
+    "というより",
+    "というのは",
+    "というと",
+    "ということ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "この[部屋|へや]は、[静|しず]かというより、[寂|さび]しい[感|かん]じがする。",
+     "zh": "這個房間與其說安靜，不如說有點寂寞。"
+    },
+    {
+     "ruby": "[彼女|かのじょ]は[優|やさ]しいというより、[甘|あま]いだけだ。",
+     "zh": "與其說她溫柔，不如說只是太寵。"
+    }
+   ],
+   "similar_note": "〜というか（口語、含糊）、〜というより（較明確比較）",
+   "scene": "評價、說明",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N2 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱參考 JLPT Sensei N2 清單（僅名稱），接續與意思已與 JLPT Sensei N2 文法清單 交叉比對（僅比對，未複製其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "jlptsensei",
+     "url": "https://jlptsensei.com/jlpt-n2-grammar-list/",
+     "note": "接續／意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-464",
+   "_new": true
+  }
+ ]
+}
