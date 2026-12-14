@@ -1,0 +1,1558 @@
+{
+ "batch": "batch59-verify-n1g",
+ "created": "2026-12-14",
+ "generator": "claude",
+ "request": "繼續核對尚未查證項目",
+ "items": [
+  {
+   "day": null,
+   "level": "N1",
+   "title": "た[弾|はず]みに／た[拍子|ひょうし]に",
+   "meaning": "在……的瞬間",
+   "before": "動詞た形＋拍子に／弾みに",
+   "after": "表示在某動作發生的瞬間，偶然發生了其他事。",
+   "usage": "表示偶然在某動作的瞬間，發生了意外。",
+   "example": "[転|ころ]んだ[拍子|ひょうし]に、メガネが[割|わ]れた。",
+   "translation": "跌倒的瞬間，眼鏡破了。",
+   "wrong": "[転|ころ]んだ[拍子|ひょうし]に、[立ち上|たちあ]がりました。",
+   "correct": "ぶつかった[弾|はず]みに、[花瓶|かびん]が[落|お]ちた。",
+   "reason": "「た拍子に」後項是意外發生的事，不是自己主動的動作。",
+   "question": "つまずいた（　）[子|こ]に、[財布|さいふ]を[落|お]とした。",
+   "options": [
+    "[拍|はく]",
+    "[白|しろ]",
+    "[百|ひゃく]",
+    "[八|はち]"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[立ち上|たちあ]がった[拍子|ひょうし]に、[頭|あたま]をぶつけた。",
+     "zh": "站起來的瞬間，撞到了頭。"
+    },
+    {
+     "ruby": "ドアを[開|あ]けた[弾|はず]みに、[荷物|にもつ]が[落|お]ちた。",
+     "zh": "開門的瞬間，行李掉了。"
+    }
+   ],
+   "similar_note": "〜はずみに（同義）、〜たとたん（一…就）、〜際に（時候）",
+   "scene": "事故、意外",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/715.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-272",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "に～を[重|かさ]ねて",
+   "meaning": "反覆……",
+   "before": "名詞＋に＋名詞＋を重ねて",
+   "after": "表示反覆多次，如「議論に議論を重ねて」。",
+   "usage": "表示相同的行為一再重複。",
+   "example": "[議論|ぎろん]に[議論|ぎろん]を[重|かさ]ねて、[結論|けつろん]が[出|で]た。",
+   "translation": "一再討論，得出了結論。",
+   "wrong": "[議論|ぎろん]に[練習|れんしゅう]を[重|かさ]ねて、[結論|けつろん]が[出|で]た。",
+   "correct": "[苦労|くろう]に[苦労|くろう]を[重|かさ]ねて、ようやく[成功|せいこう]した。",
+   "reason": "「に〜を重ねて」前後要是相同名詞。",
+   "question": "（　）に[研究|けんきゅう]を[重|かさ]ねて、[新|しん][技術|ぎじゅつ]を[開発|かいはつ]した。",
+   "options": [
+    "[研究|けんきゅう]",
+    "[努力|どりょく]",
+    "[練習|れんしゅう]",
+    "[議論|ぎろん]"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[練習|れんしゅう]に[練習|れんしゅう]を[重|かさ]ねて、[本番|ほんばん]に[臨|のぞ]んだ。",
+     "zh": "反覆練習後上場。"
+    },
+    {
+     "ruby": "[検討|けんとう]に[検討|けんとう]を[重|かさ]ねた[結果|けっか]、[中止|ちゅうし]になった。",
+     "zh": "一再檢討之後，決定中止。"
+    }
+   ],
+   "similar_note": "〜を重ねて（累積）、〜に〜を重ねて（一再重複）、〜て〜て（反覆）",
+   "scene": "強調努力",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/567.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-333",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "にかこつけて",
+   "meaning": "藉口……",
+   "before": "名詞／普通形＋にかこつけて",
+   "after": "表示以前項為藉口，做別的事。",
+   "usage": "表示借用前項作為理由，其實是為了別的目的。",
+   "example": "[出張|しゅっちょう]にかこつけて、[旅行|りょこう]を[楽|たの]しんだ。",
+   "translation": "藉出差之名享受旅行。",
+   "wrong": "[出張|しゅっちょう]にかこつけて、[出張|しゅっちょう]に[行|い]きました。",
+   "correct": "[仕事|しごと]にかこつけて、[遊|あそ]びに[行|い]った。",
+   "reason": "「にかこつけて」是借藉口做別的事，前後不能是同一件事。",
+   "question": "[病気|びょうき]（　）かこつけて、[学校|がっこう]を[休|やす]んだ。",
+   "options": [
+    "に",
+    "を",
+    "で",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[忙|いそが]しさにかこつけて、[約束|やくそく]を[破|やぶ]った。",
+     "zh": "藉口忙而違背了約定。"
+    },
+    {
+     "ruby": "[引っ越|ひっこ]しにかこつけて、いらない[物|もの]を[捨|す]てた。",
+     "zh": "藉搬家之名丟掉了不要的東西。"
+    }
+   ],
+   "similar_note": "〜を口実に（藉口）、〜にかこつけて（貶義）、〜をいいことに（利用）",
+   "scene": "批評",
+   "tone": "書面、貶義",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/580.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-335",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "にかまけて",
+   "meaning": "忙於……而疏忽了",
+   "before": "名詞＋にかまけて",
+   "after": "表示專注於前項，而疏於他事。",
+   "usage": "表示沉迷或忙於前項，結果疏忽了其他事。",
+   "example": "[仕事|しごと]にかまけて、[家族|かぞく]をおろそかにしている。",
+   "translation": "忙於工作而疏忽了家人。",
+   "wrong": "[仕事|しごと]にかまけて、[家族|かぞく]を[大切|たいせつ]にしている。",
+   "correct": "[遊|あそ]びにかまけて、[宿題|しゅくだい]を[忘|わす]れた。",
+   "reason": "「にかまけて」後面是被疏忽的事，不能接珍惜。",
+   "question": "[子育|こそだ]て（　）かまけて、[自分|じぶん]の[時間|じかん]がない。",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[研究|けんきゅう]にかまけて、[食事|しょくじ]を[抜|ぬ]いてしまった。",
+     "zh": "忙於研究而沒吃飯。"
+    },
+    {
+     "ruby": "[日々|ひび]の[雑事|ざつじ]にかまけて、[手紙|てがみ]を[書|か]けなかった。",
+     "zh": "忙於日常瑣事而沒能寫信。"
+    }
+   ],
+   "similar_note": "〜にかまける（沉迷）、〜に追われて（被…追趕）、〜にかまけて（疏忽他事）",
+   "scene": "自責、反省",
+   "tone": "書面、口語皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/581.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-336",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "にとどまらず",
+   "meaning": "不僅……還",
+   "before": "名詞＋にとどまらず",
+   "after": "表示範圍不限於前項，還擴展到其他。",
+   "usage": "表示影響或範圍不僅限於前項，還更廣。",
+   "example": "この[問題|もんだい]は、[国内|こくない]にとどまらず、[海外|かいがい]にも[広|ひろ]がっている。",
+   "translation": "這個問題不僅限於國內，還擴及海外。",
+   "wrong": "この[問題|もんだい]は、[国内|こくない]にとどまらず、[国内|こくない]だけだ。",
+   "correct": "[彼|かれ]の[人気|にんき]は、[日本|にほん]にとどまらず、[世界|せかい][中|ちゅう]に[広|ひろ]がった。",
+   "reason": "「にとどまらず」後項是更廣的範圍，不能重複。",
+   "question": "[効果|こうか]は、[国内|こくない]（　）とどまらず、[海外|かいがい]にも[及|およ]ぶ。",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[被害|ひがい]は、[地元|じもと]にとどまらず、[全国|ぜんこく]に[及|およ]んだ。",
+     "zh": "受害不僅限於當地，擴及全國。"
+    },
+    {
+     "ruby": "[彼|かれ]の[活躍|かつやく]は、スポーツにとどまらない。",
+     "zh": "他的活躍不僅限於運動。"
+    }
+   ],
+   "similar_note": "〜だけでなく（口語）、〜にとどまらず（書面）、〜に限らず（不限）",
+   "scene": "報導、論述",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/592.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-342",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "に[準|じゅん]じて",
+   "meaning": "依照……",
+   "before": "名詞＋に準じて",
+   "after": "表示按照某標準或規定處理。",
+   "usage": "表示以前項為準則進行處理。",
+   "example": "[規定|きてい]に[準|じゅん]じて、[処理|しょり]を[行|おこな]う。",
+   "translation": "依照規定處理。",
+   "wrong": "[規定|きてい]に[準|じゅん]じて、[無視|むし]する。",
+   "correct": "[前例|ぜんれい]に[準|じゅん]じて、[手続|てつづ]きを[進|すす]めた。",
+   "reason": "「に準じて」是依照規定辦理，不能接無視。",
+   "question": "[会社|かいしゃ]の[規則|きそく]（　）[準|じゅん]じて、[休暇|きゅうか]を[取|と]る。",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[正|せい][社員|しゃいん]に[準|じゅん]じて、[給与|きゅうよ]が[支払|しはら]われる。",
+     "zh": "比照正式員工發放薪資。"
+    },
+    {
+     "ruby": "[国|くに]の[基準|きじゅん]に[準|じゅん]じて、[検査|けんさ]を[行|おこな]った。",
+     "zh": "依照國家標準進行檢查。"
+    }
+   ],
+   "similar_note": "〜に基づいて（根據）、〜に準じて（比照）、〜に従って（遵照）",
+   "scene": "規定、手續",
+   "tone": "書面、公文",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/586.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-358",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "に[則|のっと]って",
+   "meaning": "依照……（規則、方針）",
+   "before": "名詞＋に則って",
+   "after": "「則る」＝遵循。表示遵照規則進行。",
+   "usage": "表示遵守某規則、方針或手續。",
+   "example": "[法律|ほうりつ]に[則|のっと]って、[判断|はんだん]された。",
+   "translation": "依照法律作出判斷。",
+   "wrong": "[法律|ほうりつ]に[則|のっと]って、[無視|むし]した。",
+   "correct": "[伝統|でんとう]に[則|のっと]って、[式|しき]を[行|おこな]った。",
+   "reason": "「に則って」是遵守規則，與「無視」矛盾。",
+   "question": "ルール（　）[則|のっと]って、[試合|しあい]を[進|すす]める。",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[手順|てじゅん]に[則|のっと]って、[作業|さぎょう]を[進|すす]める。",
+     "zh": "依照步驟進行作業。"
+    },
+    {
+     "ruby": "[憲法|けんぽう]に[則|のっと]って、[政治|せいじ]が[行|おこな]われる。",
+     "zh": "依憲法進行政治。"
+    }
+   ],
+   "similar_note": "〜に基づいて（根據）、〜に則って（遵守規則）、〜に沿って（沿著）",
+   "scene": "正式程序",
+   "tone": "書面、正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/593.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-359",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "に[負|お]うところが[大|おお]きい",
+   "meaning": "在很大程度上歸功於……",
+   "before": "名詞＋に負うところが大きい",
+   "after": "「負う」＝承擔、蒙受；表示受惠。",
+   "usage": "表示成果在很大程度上依靠前項。",
+   "example": "[今回|こんかい]の[成功|せいこう]は、[彼|かれ]の[努力|どりょく]に[負|お]うところが[大|おお]きい。",
+   "translation": "這次的成功很大程度歸功於他的努力。",
+   "wrong": "[今回|こんかい]の[成功|せいこう]は、[彼|かれ]の[努力|どりょく]に[負|お]うところが[小|ちい]さい。",
+   "correct": "この[発見|はっけん]は、[先人|せんじん]の[研究|けんきゅう]に[負|お]うところが[大|おお]きい。",
+   "reason": "「に負うところが大きい」是固定形，「大きい」不能改成「小さい」。",
+   "question": "この[成果|せいか]は、[皆|みな]さんの[協力|きょうりょく]（　）[負|お]うところが[大|おお]きい。",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[日本|にほん]の[発展|はってん]は、[技術|ぎじゅつ][革新|かくしん]に[負|お]うところが[大|おお]きい。",
+     "zh": "日本的發展，在很大程度上歸功於技術革新。"
+    },
+    {
+     "ruby": "[今日|きょう]の[私|わたし]があるのは、[母|はは]に[負|お]うところが[大|おお]きい。",
+     "zh": "我有今日，很大程度歸功於母親。"
+    }
+   ],
+   "similar_note": "〜に依るところが大きい（取決於）、〜に負うところが大きい（受惠）、〜のおかげで（託…的福）",
+   "scene": "致謝、成果",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/573.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-362",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "の[極|きわ]み",
+   "meaning": "……至極",
+   "before": "名詞＋の極み",
+   "after": "表示程度已經達到極點。",
+   "usage": "表示感情或狀態達到極致。",
+   "example": "[彼|かれ]の[優|やさ]しさは、[感激|かんげき]の[極|きわ]みだ。",
+   "translation": "他的溫柔讓人感激至極。",
+   "wrong": "[彼|かれ]の[優|やさ]しさは、[感激|かんげき]の[極|きわ]みではない。",
+   "correct": "[贅沢|ぜいたく]の[極|きわ]みを[尽|つ]くした[生活|せいかつ]をしていた。",
+   "reason": "「の極み」表示程度達到極點，不能改為否定。",
+   "question": "この[結果|けっか]は、[痛恨|つうこん]（　）[極|きわ]みだ。",
+   "options": [
+    "の",
+    "は",
+    "に",
+    "を"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "ご[親切|しんせつ]、[感激|かんげき]の[極|きわ]みです。",
+     "zh": "您的好意，感激至極。"
+    },
+    {
+     "ruby": "あの[態度|たいど]は、[無礼|ぶれい]の[極|きわ]みだ。",
+     "zh": "那種態度，無禮至極。"
+    }
+   ],
+   "similar_note": "〜極まりない（形容詞性）、〜の極み（名詞）、〜の至り（謙遜）",
+   "scene": "感情強調",
+   "tone": "書面、正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/659.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-365",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "の[至|いた]り",
+   "meaning": "……之至",
+   "before": "名詞＋の至り",
+   "after": "表示謙遜或感激、羞愧之至。",
+   "usage": "表示極為……，多用於謙遜、感謝或羞愧。",
+   "example": "お[褒|ほ]めにあずかり、[光栄|こうえい]の[至|いた]りです。",
+   "translation": "承蒙誇獎，榮幸之至。",
+   "wrong": "お[褒|ほ]めにあずかり、[光栄|こうえい]の[至|いた]りません。",
+   "correct": "[若気|わかげ]の[至|いた]りで、とんでもないことをしてしまった。",
+   "reason": "「の至り」是名詞形，後接「です」，不可變成否定。",
+   "question": "お[招|まね]きいただき、[光栄|こうえい]（　）[至|いた]りです。",
+   "options": [
+    "の",
+    "は",
+    "に",
+    "を"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "ご[丁寧|ていねい]なお[手紙|てがみ]、[恐縮|きょうしゅく]の[至|いた]りです。",
+     "zh": "承蒙您的親切來信，惶恐之至。"
+    },
+    {
+     "ruby": "[若気|わかげ]の[至|いた]りと[思|おも]って、[許|ゆる]してください。",
+     "zh": "請當作年輕氣盛，原諒我。"
+    }
+   ],
+   "similar_note": "〜の極み（程度極端）、〜の至り（謙遜、客套）、〜この上ない（極其）",
+   "scene": "客套、謙遜",
+   "tone": "書面、敬語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/658.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-366",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "はさておき",
+   "meaning": "暫且不論……",
+   "before": "名詞＋はさておき",
+   "after": "表示先擱置前項，先談其他重要的事。",
+   "usage": "表示先不談前項，先談後項。",
+   "example": "[冗談|じょうだん]はさておき、[本題|ほんだい]に[入|はい]ろう。",
+   "translation": "玩笑先擱一邊，進入正題吧。",
+   "wrong": "[冗談|じょうだん]はさておき、[冗談|じょうだん]を[続|つづ]けよう。",
+   "correct": "[費用|ひよう]はさておき、まず[場所|ばしょ]を[決|き]めよう。",
+   "reason": "「はさておき」是擱置前項，後項不能繼續前項。",
+   "question": "[食事|しょくじ]（　）さておき、まず[会議|かいぎ]を[始|はじ]めよう。",
+   "options": [
+    "は",
+    "を",
+    "に",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[結果|けっか]はさておき、[努力|どりょく]は[評価|ひょうか]したい。",
+     "zh": "結果先不論，努力值得評價。"
+    },
+    {
+     "ruby": "[値段|ねだん]はさておき、[味|あじ]は[最高|さいこう]だ。",
+     "zh": "價格先不管，味道是最棒的。"
+    }
+   ],
+   "similar_note": "〜はともかく（暫且）、〜はさておき（擱置）、〜は別として（另當別論）",
+   "scene": "轉換話題",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/664.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-368",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "べくもない",
+   "meaning": "根本無法……",
+   "before": "動詞辞書形＋べくもない",
+   "after": "表示完全不可能。",
+   "usage": "表示不可能，無從做到。",
+   "example": "[彼女|かのじょ]の[才能|さいのう]には、[及|およ]ぶべくもない。",
+   "translation": "根本比不上她的才能。",
+   "wrong": "[彼女|かのじょ]の[才能|さいのう]には、[及|およ]ぶべくもあります。",
+   "correct": "[今|いま]さら[取り戻|とりもど]すべくもない。",
+   "reason": "「べくもない」是固定否定形。",
+   "question": "[私|わたし]に、[優勝|ゆうしょう]を[望|のぞ]む（　）くもない。",
+   "options": [
+    "べ",
+    "べき",
+    "べし",
+    "べく"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[今|いま]となっては、[知|し]るべくもない。",
+     "zh": "事到如今，無從得知。"
+    },
+    {
+     "ruby": "[私|わたし]には、[彼|かれ]に[勝|か]つべくもない。",
+     "zh": "我根本不可能贏過他。"
+    }
+   ],
+   "similar_note": "〜ようがない（無法）、〜べくもない（書面）、〜できない（不能）",
+   "scene": "文語",
+   "tone": "書面、文語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/671.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-376",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "やれ～やれ",
+   "meaning": "一會兒……一會兒……（煩）",
+   "before": "やれ＋名詞＋やれ＋名詞",
+   "after": "連續列舉，表示應接不暇、嫌煩。",
+   "usage": "連續列舉事情，表示厭煩、應接不暇。",
+   "example": "やれ[買い物|かいもの]だ、やれ[掃除|そうじ]だと、[休|やす]む[暇|ひま]がない。",
+   "translation": "一會兒購物、一會兒打掃，沒空休息。",
+   "wrong": "やれ[買い物|かいもの]だ、[楽|たの]しい。",
+   "correct": "やれ[会議|かいぎ]だ、やれ[出張|しゅっちょう]だと、[毎日|まいにち][忙|いそが]しい。",
+   "reason": "「やれ〜やれ」要連續列舉兩項以上，帶有煩的語氣。",
+   "question": "（　）れ[宿題|しゅくだい]だ、やれ[試験|しけん]だと、[休|やす]む[暇|ひま]もない。",
+   "options": [
+    "や",
+    "い",
+    "ま",
+    "ほ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "やれ[暑|あつ]い、やれ[寒|さむ]いと、[文句|もんく]ばかり[言|い]っている。",
+     "zh": "一會兒說熱、一會兒說冷，只會抱怨。"
+    },
+    {
+     "ruby": "やれ[引っ越|ひっこ]しだ、やれ[就職|しゅうしょく]だと、[忙|いそが]しい[一|いち][年|ねん]だった。",
+     "zh": "一會兒搬家、一會兒就業，是忙碌的一年。"
+    }
+   ],
+   "similar_note": "〜たり〜たり（列舉）、やれ〜やれ（煩）、あれやこれや（種種）",
+   "scene": "抱怨",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/686.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-392",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "をおいて[他|ほか]にない",
+   "meaning": "除了……沒有其他",
+   "before": "名詞＋をおいて他にない",
+   "after": "表示只有前項最適合。",
+   "usage": "表示除了前項，沒有其他合適的人事物。",
+   "example": "この[仕事|しごと]は、[彼|かれ]をおいて[他|ほか]にいない。",
+   "translation": "這工作除了他沒有別人。",
+   "wrong": "この[仕事|しごと]は、[彼|かれ]をおいて[他|ほか]にもいる。",
+   "correct": "リーダーは、[彼女|かのじょ]をおいて[他|ほか]にない。",
+   "reason": "「をおいて他にない」要接否定，表示唯一。",
+   "question": "[社長|しゃちょう]は、[田中|たなか]さん（　）おいて[他|ほか]にいない。",
+   "options": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "この[大役|たいやく]は、あなたをおいて[他|ほか]にない。",
+     "zh": "這個重責大任，非你莫屬。"
+    },
+    {
+     "ruby": "[理想|りそう]の[場所|ばしょ]は、ここをおいて[他|ほか]にない。",
+     "zh": "理想的地方，除此之外沒有。"
+    }
+   ],
+   "similar_note": "〜しかない（只有）、〜をおいて他にない（唯一）、〜以外にない（除了）",
+   "scene": "推薦",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/689.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-400",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "をものともせずに",
+   "meaning": "不顧……、毫不畏懼",
+   "before": "名詞＋をものともせずに",
+   "after": "表示不把困難、障礙放在眼裡。",
+   "usage": "表示面對困難或障礙，仍然勇往直前。",
+   "example": "[彼|かれ]は、[反対|はんたい]をものともせずに、[計画|けいかく]を[進|すす]めた。",
+   "translation": "他不顧反對，推進計畫。",
+   "wrong": "[彼|かれ]は、[反対|はんたい]をものともせずに、あきらめた。",
+   "correct": "[雨|あめ]をものともせずに、[試合|しあい]を[続|つづ]けた。",
+   "reason": "前項是困難或障礙，後項為克服的行動。",
+   "question": "[彼|かれ]は、[批判|ひはん]（　）ものともせずに、[進|すす]んだ。",
+   "options": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[寒|さむ]さをものともせずに、[山|やま]に[登|のぼ]った。",
+     "zh": "不畏寒冷登了山。"
+    },
+    {
+     "ruby": "[周囲|しゅうい]の[目|め]をものともせずに、[自分|じぶん]の[道|みち]を[進|すす]んだ。",
+     "zh": "不顧旁人眼光，走自己的路。"
+    }
+   ],
+   "similar_note": "〜にもかかわらず（儘管）、〜をものともせず（不畏）、〜を顧みず（不顧）",
+   "scene": "勇氣、讚揚",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/702.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-402",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "を[押|お]して",
+   "meaning": "不顧……（勉強）",
+   "before": "名詞＋を押して",
+   "after": "表示勉強克服困難而行動。",
+   "usage": "表示克服困難或不顧身體不適而做某事。",
+   "example": "[病|やまい]を[押|お]して、[出席|しゅっせき]した。",
+   "translation": "抱病出席了。",
+   "wrong": "[病|やまい]を[押|お]して、[休|やす]んだ。",
+   "correct": "[反対|はんたい]を[押|お]して、[計画|けいかく]を[実行|じっこう]した。",
+   "reason": "前項是障礙或不利條件，後項是勉強做到的事。",
+   "question": "[彼|かれ]は、[病気|びょうき]（　）[押|お]して[出席|しゅっせき]した。",
+   "options": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[疲|つか]れを[押|お]して、[仕事|しごと]を[続|つづ]けた。",
+     "zh": "拖著疲憊繼續工作。"
+    },
+    {
+     "ruby": "[反対|はんたい][意見|いけん]を[押|お]して、[決定|けってい]された。",
+     "zh": "排除反對意見而決定了。"
+    }
+   ],
+   "similar_note": "〜をものともせず（不畏）、〜を押して（勉強克服）、〜を押し切って（硬是）",
+   "scene": "描述克服困難",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/690.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-403",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "を[経|へ]て",
+   "meaning": "經過……",
+   "before": "名詞＋を経て",
+   "after": "表示經過某階段，達到結果。",
+   "usage": "表示經過某階段或過程之後，變成……。",
+   "example": "[長|なが]い[議論|ぎろん]を[経|へ]て、[結論|けつろん]が[出|で]た。",
+   "translation": "經過長時間討論，得出結論。",
+   "wrong": "[長|なが]い[議論|ぎろん]を[経|へ]て、[議論|ぎろん]をしなかった。",
+   "correct": "[三|さん][年|ねん]を[経|へ]て、[完成|かんせい]した。",
+   "reason": "「を経て」表示經過過程後的結果，後項不能否定過程。",
+   "question": "[審査|しんさ]（　）[経|へ]て、[合格|ごうかく]が[決|き]まった。",
+   "options": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[様々|さまざま]な[試練|しれん]を[経|へ]て、[彼|かれ]は[大|おお]きく[成長|せいちょう]した。",
+     "zh": "經過種種考驗，他大幅成長。"
+    },
+    {
+     "ruby": "[面接|めんせつ]を[経|へ]て、[採用|さいよう]が[決定|けってい]した。",
+     "zh": "經過面試，錄用已決定。"
+    }
+   ],
+   "similar_note": "〜を通して（透過）、〜を経て（經過過程）、〜の後で（之後）",
+   "scene": "描述過程",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/700.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-406",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "を[限|かぎ]りに",
+   "meaning": "以……為限（最後）",
+   "before": "名詞＋を限りに",
+   "after": "表示從此時起不再。",
+   "usage": "表示以前項為最後，從此不再。",
+   "example": "[今日|きょう]を[限|かぎ]りに、タバコをやめる。",
+   "translation": "今天起戒菸。",
+   "wrong": "[今日|きょう]を[限|かぎ]りに、タバコを[始|はじ]める。",
+   "correct": "[今月|こんげつ]を[限|かぎ]りに、[店|みせ]を[閉|し]める。",
+   "reason": "「を限りに」表示以此為最後，從此不再，不能接開始。",
+   "question": "[今日|きょう]（　）[限|かぎ]りに、[辞|や]めさせていただきます。",
+   "options": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[今日|きょう]を[限|かぎ]りに、この[仕事|しごと]から[退|しりぞ]く。",
+     "zh": "以今天為限，退出這份工作。"
+    },
+    {
+     "ruby": "[声|こえ]を[限|かぎ]りに、[叫|さけ]んだ。",
+     "zh": "拚盡全力地呼喊。"
+    }
+   ],
+   "similar_note": "〜を最後に（同義）、〜を限りに（書面）、〜以降（之後）",
+   "scene": "宣告",
+   "tone": "書面、正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/691.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-407",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "を[顧|かえり]みず",
+   "meaning": "不顧……",
+   "before": "名詞＋を顧みず",
+   "after": "表示不顧危險、後果而行動。",
+   "usage": "表示不顧慮前項，勇敢地行動。",
+   "example": "[危険|きけん]を[顧|かえり]みず、[彼|かれ]は[川|かわ]に[飛び込|とびこ]んだ。",
+   "translation": "他不顧危險跳進河裡。",
+   "wrong": "[危険|きけん]を[顧|かえり]みず、[彼|かれ]は[逃|に]げた。",
+   "correct": "[自分|じぶん]の[安全|あんぜん]を[顧|かえり]みず、[人|ひと]を[助|たす]けた。",
+   "reason": "「を顧みず」後項是勇敢的行動，不能接逃跑。",
+   "question": "[彼|かれ]は、[命|いのち]（　）[顧|かえり]みず、[子|こ]どもを[助|たす]けた。",
+   "options": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[家族|かぞく]を[顧|かえり]みず、[仕事|しごと]に[没頭|ぼっとう]している。",
+     "zh": "不顧家人，埋首於工作。"
+    },
+    {
+     "ruby": "[危険|きけん]を[顧|かえり]みず、[現場|げんば]に[向|む]かった。",
+     "zh": "不顧危險，前往現場。"
+    }
+   ],
+   "similar_note": "〜をものともせず（不畏）、〜を顧みず（不顧）、〜を構わず（不在乎）",
+   "scene": "描述勇敢",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/678.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-408",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "を[控|ひか]えて",
+   "meaning": "面臨……（即將到來）",
+   "before": "名詞＋を控えて",
+   "after": "表示重要事情即將到來。",
+   "usage": "表示重要事件即將來臨，處於準備階段。",
+   "example": "[試験|しけん]を[控|ひか]えて、[毎日|まいにち][勉強|べんきょう]している。",
+   "translation": "面臨考試，每天都在讀書。",
+   "wrong": "[試験|しけん]を[控|ひか]えて、[毎日|まいにち][遊|あそ]んでいる。",
+   "correct": "[結婚|けっこん][式|しき]を[控|ひか]えて、[準備|じゅんび]に[忙|いそが]しい。",
+   "reason": "「を控えて」後項多為準備或緊張，不能與前項矛盾。",
+   "question": "[大会|たいかい]（　）[控|ひか]えて、[選手|せんしゅ]たちは[練習|れんしゅう]に[励|はげ]んでいる。",
+   "options": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[入試|にゅうし]を[控|ひか]えて、[受験|じゅけん][生|せい]は[緊張|きんちょう]している。",
+     "zh": "面臨入學考試，考生很緊張。"
+    },
+    {
+     "ruby": "[本番|ほんばん]を[控|ひか]えて、[最後|さいご]の[練習|れんしゅう]をした。",
+     "zh": "正式演出在即，做了最後的練習。"
+    }
+   ],
+   "similar_note": "〜を目前にして（臨近）、〜を控えて（即將）、〜を前にして（面前）",
+   "scene": "描述準備",
+   "tone": "書面、口語皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/697.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-409",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "を[皮切|かわき]りにして",
+   "meaning": "以……為開端",
+   "before": "名詞＋を皮切りにして",
+   "after": "表示從前項開始，陸續進行後項。",
+   "usage": "表示以前項為首次，之後連續進行。",
+   "example": "[東京|とうきょう][公演|こうえん]を[皮切|かわき]りにして、[全国|ぜんこく]ツアーが[始|はじ]まる。",
+   "translation": "以東京公演為開端，展開全國巡迴。",
+   "wrong": "[東京|とうきょう][公演|こうえん]を[皮切|かわき]りにして、[一|いち][回|かい]で[終|お]わる。",
+   "correct": "[新|しん][商品|しょうひん]の[発売|はつばい]を[皮切|かわき]りに、キャンペーンが[続|つづ]いた。",
+   "reason": "「を皮切りにして」後項是連續進行的事，不能是只有一次。",
+   "question": "この[店|みせ]（　）[皮切|かわき]りにして、[全国|ぜんこく]に[展開|てんかい]した。",
+   "options": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[今回|こんかい]の[訪問|ほうもん]を[皮切|かわき]りに、[交流|こうりゅう]が[深|ふか]まった。",
+     "zh": "以這次訪問為開端，交流日漸深化。"
+    },
+    {
+     "ruby": "[新|しん][製品|せいひん]の[発表|はっぴょう]を[皮切|かわき]りに、[各社|かくしゃ]が[続|つづ]いた。",
+     "zh": "以新產品發表為開端，各家公司接續而來。"
+    }
+   ],
+   "similar_note": "〜を始めとして（以…為首）、〜を皮切りにして（以…開端）、〜に始まり（由…開始）",
+   "scene": "介紹",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/692.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-411",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "はそっちのけで",
+   "meaning": "把……拋在一旁",
+   "before": "名詞は／を＋そっちのけで",
+   "after": "表示不顧前項，一心做別的事。",
+   "usage": "表示不理會前項，專注在別的事上。",
+   "example": "[彼|かれ]は、[仕事|しごと]はそっちのけで、[遊|あそ]んでいる。",
+   "translation": "他把工作拋在一旁，在玩。",
+   "wrong": "[彼|かれ]は、[仕事|しごと]はそっちのけで、[仕事|しごと]をしている。",
+   "correct": "[宿題|しゅくだい]はそっちのけで、ゲームに[夢中|むちゅう]だ。",
+   "reason": "「はそっちのけで」後項是做別的事，不能與前項相同。",
+   "question": "[勉強|べんきょう]（　）そっちのけで、ゲームをしている。",
+   "options": [
+    "は",
+    "を",
+    "に",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[家事|かじ]はそっちのけで、[趣味|しゅみ]に[没頭|ぼっとう]している。",
+     "zh": "把家事拋在一旁，沉迷於興趣。"
+    },
+    {
+     "ruby": "[本業|ほんぎょう]はそっちのけで、[副業|ふくぎょう]ばかりしている。",
+     "zh": "把本業拋在一旁，只顧著副業。"
+    }
+   ],
+   "similar_note": "〜をよそに（不顧）、〜はそっちのけで（拋在一旁）、〜をおろそかにして（忽視）",
+   "scene": "批評",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/666.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-369",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "めく",
+   "meaning": "帶有……的氣息",
+   "before": "名詞＋めく（めいた＋名詞、めいてきた）",
+   "after": "接尾辭，表示呈現某種樣子。",
+   "usage": "表示帶有或漸漸呈現某種氣息、樣子。",
+   "example": "[春|はる]めいてきて、[暖|あたた]かくなった。",
+   "translation": "春意漸濃，天氣暖和起來。",
+   "wrong": "[春|はる]めくを[感|かん]じる。",
+   "correct": "[皮肉|ひにく]めいた[言|い]い[方|かた]をする。",
+   "reason": "「めく」是接尾辭，要接在名詞後變成動詞（春めく→春めいた）。",
+   "question": "[最近|さいきん]は、だいぶ[春|はる]（　）いてきた。",
+   "options": [
+    "め",
+    "も",
+    "ま",
+    "み"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[彼女|かのじょ]は、[謎|なぞ]めいた[微笑|ほほえ]みを[浮|う]かべた。",
+     "zh": "她露出神祕的微笑。"
+    },
+    {
+     "ruby": "[冗談|じょうだん]めいて[言|い]ったが、[本気|ほんき]だった。",
+     "zh": "雖用開玩笑的口吻說，但是認真的。"
+    }
+   ],
+   "similar_note": "〜っぽい（有…味道）、〜めく（帶有氣息）、〜らしい（像…）",
+   "scene": "文學性描寫",
+   "tone": "書面、固定詞",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/677.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-386",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "も[同然|どうぜん]だ",
+   "meaning": "等同於……",
+   "before": "名詞／動詞た形（の）＋も同然だ",
+   "after": "表示雖非如此，但實質等同。",
+   "usage": "表示實質上與前項相同。",
+   "example": "この[車|くるま]は、[新品|しんぴん]も[同然|どうぜん]だ。",
+   "translation": "這輛車等同新的。",
+   "wrong": "この[車|くるま]は、[新品|しんぴん]も[同然|どうぜん]ではない。",
+   "correct": "[彼|かれ]は、[家族|かぞく]も[同然|どうぜん]の[存在|そんざい]だ。",
+   "reason": "「も同然だ」肯定表達，否定會使意思相反。",
+   "question": "[彼|かれ]は、[私|わたし]にとって[家族|かぞく]（　）[同然|どうぜん]だ。",
+   "options": [
+    "も",
+    "が",
+    "は",
+    "を"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "この[店|みせ]は、もう[潰|つぶ]れたも[同然|どうぜん]だ。",
+     "zh": "這家店等同已經倒閉了。"
+    },
+    {
+     "ruby": "[宿題|しゅくだい]は、[終|お]わったも[同然|どうぜん]だ。",
+     "zh": "作業等同已經完成。"
+    }
+   ],
+   "similar_note": "〜も同じだ（相同）、〜も同然だ（實質上相同）、〜と同じようなものだ（類似）",
+   "scene": "比喻",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/680.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-391",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "[故|ゆえ]に",
+   "meaning": "因此",
+   "before": "接續詞：文。故に、……／名詞・動詞・形容詞辞書形＋（が）ゆえ（に）",
+   "after": "「ゆえに」書面的「だから」。",
+   "usage": "表示因此，常用於論證。",
+   "example": "[我|われ][思|おも]う、[故|ゆえ]に[我|わが]あり。",
+   "translation": "我思故我在。",
+   "wrong": "[彼|かれ]は[努力|どりょく]した。[故|ゆえ]に、[失敗|しっぱい]した。",
+   "correct": "[彼|かれ]は[努力|どりょく]した。[故|ゆえ]に、[成功|せいこう]した。",
+   "reason": "「故に」引導的結果要合邏輯因果；努力與失敗在文脈上不成立。",
+   "question": "[努力|どりょく]を[重|かさ]ねた。（　）に、[結果|けっか]が[出|で]た。",
+   "options": [
+    "[故|こ]",
+    "[為|ため]",
+    "[由|ゆ]",
+    "[因|いん]"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[人間|にんげん]は[社会|しゃかい][的|てき][動物|どうぶつ]である。[故|ゆえ]に、[孤独|こどく]を[恐|おそ]れる。",
+     "zh": "人是社會性動物，因此害怕孤獨。"
+    },
+    {
+     "ruby": "この[商品|しょうひん]は、[品質|ひんしつ]が[高|たか]い。[故|ゆえ]に、[価格|かかく]も[高|たか]い。",
+     "zh": "這商品品質高，因此價格也高。"
+    }
+   ],
+   "similar_note": "だから（口語）、故に（書面）、したがって（論述）",
+   "scene": "論文、演說",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/687.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-393",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  }
+ ]
+}

@@ -1,0 +1,1377 @@
+{
+ "batch": "batch57-verify-n1e",
+ "created": "2026-12-14",
+ "generator": "claude",
+ "request": "繼續核對尚未查證項目",
+ "items": [
+  {
+   "day": null,
+   "level": "N1",
+   "title": "こともあって",
+   "meaning": "也是因為……",
+   "before": "普通形＋こともあって",
+   "after": "列舉理由之一，並暗示還有其他原因。",
+   "usage": "表示後項結果的原因之一，語氣委婉。",
+   "example": "[新人|しんじん]のこともあって、[丁寧|ていねい]に[教|おし]えた。",
+   "translation": "也因為是新人，所以教得很仔細。",
+   "wrong": "[新人|しんじん]のこともあって、[怒|おこ]りました。",
+   "correct": "[休日|きゅうじつ]ということもあって、[街|まち]は[混|こ]んでいた。",
+   "reason": "「こともあって」是理由之一，後項要與理由相符；「生氣」與「新人」不自然。",
+   "question": "[天気|てんき]がいい（　）もあって、[公園|こうえん]は[人|ひと]でいっぱいだった。",
+   "options": [
+    "こと",
+    "もの",
+    "ほど",
+    "わけ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[寒|さむ]いこともあって、[客足|きゃくあし]が[遠|とお]のいた。",
+     "zh": "也因為天冷，客人變少了。"
+    },
+    {
+     "ruby": "[彼|かれ]は[忙|いそが]しかったこともあって、[連絡|れんらく]が[遅|おく]れた。",
+     "zh": "也因為他很忙，所以聯絡晚了。"
+    }
+   ],
+   "similar_note": "ので（單一理由）、こともあって（多種原因之一）、せいで（負面）",
+   "scene": "說明原因",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/607.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-252",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "と[言|い]えなくもない",
+   "meaning": "也不是不能說……",
+   "before": "普通形＋と言えなくもない",
+   "after": "雙重否定，語氣委婉地承認。",
+   "usage": "表示不是完全不能這麼說，委婉地承認。",
+   "example": "この[方法|ほうほう]は、[効率|こうりつ][的|てき]と[言|い]えなくもない。",
+   "translation": "這個方法也不是不能說有效率。",
+   "wrong": "この[方法|ほうほう]は、[効率|こうりつ][的|てき]と[言|い]えなくもありました。",
+   "correct": "[彼|かれ]の[意見|いけん]は、[一理|いちり]あると[言|い]えなくもない。",
+   "reason": "「と言えなくもない」是固定的雙重否定，不能改成「ありました」。",
+   "question": "この[案|あん]も、[悪|わる]くないと（　）なくもない。",
+   "options": [
+    "[言|い]え",
+    "[言|い]わ",
+    "[言|い]い",
+    "[言|い]う"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[今回|こんかい]の[結果|けっか]は、[成功|せいこう]と[言|い]えなくもない。",
+     "zh": "這次結果也不是不能說是成功。"
+    },
+    {
+     "ruby": "[彼|かれ]の[態度|たいど]は、[誠実|せいじつ]と[言|い]えなくもない。",
+     "zh": "他的態度也不是不能說誠懇。"
+    }
+   ],
+   "similar_note": "〜と言える（肯定）、〜と言えなくもない（勉強承認）、〜とも言える（也可以說）",
+   "scene": "評論",
+   "tone": "書面、口語皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/550.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-297",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "というか～というか",
+   "meaning": "與其說是……不如說是……",
+   "before": "普通形＋というか＋普通形＋というか",
+   "after": "表示難以用單一詞形容，列出兩個說法。",
+   "usage": "表示難以定性，列舉兩種說法。",
+   "example": "[彼|かれ]は、[変|か]わっているというか、[個性|こせい][的|てき]というか。",
+   "translation": "他怪怪的，或者該說很有個性。",
+   "wrong": "[彼|かれ]は、[変|か]わっているというか、[普通|ふつう]というか。",
+   "correct": "あの[店|みせ]は、[安|やす]いというか、[質|しつ]が[悪|わる]いというか。",
+   "reason": "兩個說法方向要相近，「怪」與「普通」互相矛盾。",
+   "question": "[彼女|かのじょ]は、おとなしい（　）か、[無口|むくち]というか。",
+   "options": [
+    "という",
+    "といえ",
+    "というと",
+    "といって"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "この[映画|えいが]は、[感動|かんどう][的|てき]というか、[不思議|ふしぎ]というか。",
+     "zh": "這部電影，說感動呢還是奇妙呢。"
+    },
+    {
+     "ruby": "[彼|かれ]の[行動|こうどう]は、[勇気|ゆうき]があるというか、[無謀|むぼう]というか。",
+     "zh": "他的行動，說有勇氣還是魯莽呢。"
+    }
+   ],
+   "similar_note": "〜とも言える（也可說）、〜というか〜というか（難以定性）、〜やら〜やら（混雜）",
+   "scene": "評論、閒聊",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/546.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-301",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "といわず～といわず",
+   "meaning": "不論……還是……都",
+   "before": "名詞＋といわず＋名詞＋といわず",
+   "after": "列舉兩個，表示一概如此。",
+   "usage": "列舉兩個例子，表示全部都如此。",
+   "example": "[手|て]といわず[足|あし]といわず、[蚊|か]に[刺|さ]された。",
+   "translation": "不論是手還是腳，都被蚊子叮了。",
+   "wrong": "[手|て]といわず[足|あし]といわず、[一|ひと]つだけ[刺|さ]された。",
+   "correct": "[昼|ひる]といわず[夜|よる]といわず、[働|はたら]いている。",
+   "reason": "「といわず〜といわず」表示全部如此，與「只有一處」矛盾。",
+   "question": "[彼|かれ]は、[昼|ひる]（　）わず[夜|よる]といわず、ゲームをしている。",
+   "options": [
+    "とい",
+    "とか",
+    "とも",
+    "とは"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[顔|かお]といわず[体|からだ]といわず、[泥|どろ]だらけになった。",
+     "zh": "不論臉還是身體，全沾滿了泥巴。"
+    },
+    {
+     "ruby": "[朝|あさ]といわず[晩|ばん]といわず、[練習|れんしゅう]を[続|つづ]けた。",
+     "zh": "不分早晚持續練習。"
+    }
+   ],
+   "similar_note": "〜も〜も（口語）、〜といわず〜といわず（列舉全部）、〜を問わず（不問）",
+   "scene": "誇張描述",
+   "tone": "書面、文章",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/553.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-304",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "にあって",
+   "meaning": "在……之中",
+   "before": "名詞＋にあって",
+   "after": "表示在某種處境、立場下。",
+   "usage": "表示在某種特殊的處境或立場之下。",
+   "example": "[困難|こんなん]な[状況|じょうきょう]にあっても、[彼|かれ]は[諦|あきら]めなかった。",
+   "translation": "即使處於困難的情況，他也沒放棄。",
+   "wrong": "[困難|こんなん]な[状況|じょうきょう]にあって、[行|い]きました。",
+   "correct": "[社長|しゃちょう]の[立場|たちば]にあって、[軽率|けいそつ]な[発言|はつげん]は[控|ひか]えるべきだ。",
+   "reason": "「にあって」表示處境，後面不能接單純的移動動作。",
+   "question": "[彼女|かのじょ]は、[苦|くる]しい[状況|じょうきょう]（　）あっても、[笑顔|えがお]を[忘|わす]れなかった。",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[非常|ひじょう][時|じ]にあって、[冷静|れいせい]さを[保|たも]つのは[難|むずか]しい。",
+     "zh": "在非常時刻，要保持冷靜很難。"
+    },
+    {
+     "ruby": "その[地位|ちい]にあって、[責任|せきにん]は[重|おも]い。",
+     "zh": "身處那個地位，責任重大。"
+    }
+   ],
+   "similar_note": "〜において（場所、場面）、〜にあって（處境）、〜で（一般）",
+   "scene": "書面敘述",
+   "tone": "書面、正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/570.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-334",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "に[越|こ]したことはない",
+   "meaning": "最好是……",
+   "before": "動詞辞書形／名詞＋に越したことはない",
+   "after": "表示「最好如此」，常用於建議。",
+   "usage": "表示做前項是最好的，沒有比這更好的。",
+   "example": "[早|はや]く[行|い]くに[越|こ]したことはない。",
+   "translation": "早點去最好。",
+   "wrong": "[早|はや]く[行|い]くに[越|こ]したことはありません、[行|い]かない。",
+   "correct": "[準備|じゅんび]は、[早|はや]めにするに[越|こ]したことはない。",
+   "reason": "「に越したことはない」表示「最好」，不能與「行かない」矛盾。",
+   "question": "[安全|あんぜん]は、[確|たし]かめる（　）[越|こ]したことはない。",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "で"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[貯金|ちょきん]は、あるに[越|こ]したことはない。",
+     "zh": "有存款最好。"
+    },
+    {
+     "ruby": "[健康|けんこう]に[気|き]をつけるに[越|こ]したことはない。",
+     "zh": "注意健康最好。"
+    }
+   ],
+   "similar_note": "〜ほうがいい（建議）、〜に越したことはない（最好）、〜に限る（最好）",
+   "scene": "建議",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/582.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-350",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "からある／からいる／からする",
+   "meaning": "足足有……（數量大）",
+   "before": "數量詞＋からある／からいる／からする",
+   "after": "「から」前接數量，表示規模之大。",
+   "usage": "強調數量、重量、金額很大，超出預期。",
+   "example": "[三十|さんじゅう]キロからある[荷物|にもつ]を、[一人|ひとり]で[運|はこ]んだ。",
+   "translation": "一個人搬了足足三十公斤的行李。",
+   "wrong": "[三十|さんじゅう]キロからある[荷物|にもつ]は、[軽|かる]かった。",
+   "correct": "[会場|かいじょう]には[千|せん][人|にん]からいる[観客|かんきゃく]が[集|あつ]まった。",
+   "reason": "「からある」強調分量之大，後項不能接「輕」這種矛盾內容。",
+   "question": "[百|ひゃく][万|まん][円|えん]（　）する[時計|とけい]を[買|か]った。",
+   "options": [
+    "から",
+    "まで",
+    "ほど",
+    "ばかり"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[五|ご]メートルからある[大|おお]きな[魚|さかな]が[釣|つ]れた。",
+     "zh": "釣到了足足有五公尺的大魚。"
+    },
+    {
+     "ruby": "[十|じゅう][万|まん][円|えん]からするバッグを、[迷|まよ]わず[買|か]った。",
+     "zh": "毫不猶豫買了要價十萬日圓以上的包包。"
+    }
+   ],
+   "similar_note": "〜も（口語強調）、〜からある（強調大量）、〜ほど（程度）",
+   "scene": "描述誇張的數量",
+   "tone": "書面、口語皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/601.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-235",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "かれ～かれ",
+   "meaning": "或多或少……",
+   "before": "い形容詞語幹＋かれ＋い形容詞語幹＋かれ",
+   "after": "慣用表達「多かれ少なかれ」。",
+   "usage": "表示不論程度如何，都多少有。",
+   "example": "[人|ひと]は、[多|おお]かれ[少|すく]なかれ[悩|なや]みを[持|も]っている。",
+   "translation": "人或多或少都有煩惱。",
+   "wrong": "[高|たか]かれ[高|たか]かれ、[問題|もんだい]がある。",
+   "correct": "[早|はや]かれ[遅|おそ]かれ、[問題|もんだい]は[表面|ひょうめん][化|か]するだろう。",
+   "reason": "「かれ〜かれ」是固定搭配（多かれ少なかれ、早かれ遅かれ），不能自由組合。",
+   "question": "（　）かれ[少|すく]なかれ、[誰|だれ]でもストレスがある。",
+   "options": [
+    "[多|おお]",
+    "[大|おお]",
+    "[長|なが]",
+    "[良|りょう]"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[早|はや]かれ[遅|おそ]かれ、この[問題|もんだい]は[解決|かいけつ]しなければならない。",
+     "zh": "遲早這個問題都得解決。"
+    },
+    {
+     "ruby": "[良|よ]かれ[悪|あ]しかれ、[彼|かれ]の[決断|けつだん]で[全|すべ]てが[決|き]まった。",
+     "zh": "不論好壞，一切都由他的決斷而定。"
+    }
+   ],
+   "similar_note": "〜にせよ〜にせよ（無論）、〜かれ〜かれ（固定搭配）",
+   "scene": "評論、概論",
+   "tone": "書面、固定表現",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/709.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-236",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "[切|き]りがない",
+   "meaning": "沒完沒了",
+   "before": "動詞た形＋たら／動詞ば形＋きりがない",
+   "after": "「切り」＝終點；沒有終點。",
+   "usage": "表示事情沒有盡頭，無法結束。",
+   "example": "[欲|よく]を[言|い]えば、きりがない。",
+   "translation": "如果要說貪心，那是沒完沒了的。",
+   "wrong": "[細|こま]かいことを[気|き]にしたら、[切|き]りがなくてすぐ[終|お]わる。",
+   "correct": "[細|こま]かいことを[気|き]にしたら、[切|き]りがない。",
+   "reason": "「切りがない」是沒完沒了，與「すぐ終わる」矛盾。",
+   "question": "[文句|もんく]を[言|い]い[始|はじ]めれば、（　）りがない。",
+   "options": [
+    "き",
+    "け",
+    "か",
+    "こ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "あれもこれも[欲|ほ]しがっていては、きりがない。",
+     "zh": "這個那個都想要的話，就沒完沒了。"
+    },
+    {
+     "ruby": "[洗濯|せんたく][物|ぶつ]は、[洗|あら]っても[洗|あら]ってもきりがない。",
+     "zh": "衣服洗了又洗，沒完沒了。"
+    }
+   ],
+   "similar_note": "〜きりがない（沒完沒了）、〜きりだ（之後就沒有）、〜際限がない（無盡）",
+   "scene": "抱怨、無奈",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/621.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-246",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "ことだし",
+   "meaning": "既然……（理由兼提議）",
+   "before": "普通形＋ことだし",
+   "after": "表示理由，並暗示下一步可以如此。",
+   "usage": "提出前項作為理由，建議或決定後項。",
+   "example": "[天気|てんき]もいいことだし、[散歩|さんぽ]に[行|い]こう。",
+   "translation": "天氣也好，去散步吧。",
+   "wrong": "[天気|てんき]がいいことだし、[雨|あめ]が[降|ふ]った。",
+   "correct": "[明日|あした]は[休|やす]みのことだし、ゆっくり[飲|の]もう。",
+   "reason": "「ことだし」後項是建議或決定，不是自然現象。",
+   "question": "[時間|じかん]もある（　）だし、もう[少|すこ]し[話|はな]しましょう。",
+   "options": [
+    "こと",
+    "もの",
+    "はず",
+    "わけ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "みんな[集|あつ]まったことだし、そろそろ[始|はじ]めましょう。",
+     "zh": "大家都到齊了，差不多開始吧。"
+    },
+    {
+     "ruby": "せっかくの[休|やす]みのことだし、[旅行|りょこう]でもしようか。",
+     "zh": "難得的假期，來旅行吧。"
+    }
+   ],
+   "similar_note": "から（理由）、ことだし（理由＋提議）、し（列舉）",
+   "scene": "朋友、同事商量",
+   "tone": "口語、稍書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/603.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-248",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "ことのないように",
+   "meaning": "為了不要……",
+   "before": "動詞辞書形＋ことのないように（ことがないように）",
+   "after": "提醒對方避免發生不好的事。",
+   "usage": "表示叮嚀、注意，避免某事發生。",
+   "example": "[同|おな]じ[過|あやま]ちを[繰り返|くりかえ]すことのないように、[気|き]をつけてください。",
+   "translation": "請小心，不要重蹈覆轍。",
+   "wrong": "ミスをすることのないように、してください。",
+   "correct": "[忘れ物|わすれもの]をすることのないように、[確認|かくにん]してください。",
+   "reason": "「ことのないように」後面接「注意」類動詞，不能只寫「してください」。",
+   "question": "[遅刻|ちこく]する（　）のないように、[早|はや]めに[出発|しゅっぱつ]した。",
+   "options": [
+    "こと",
+    "もの",
+    "わけ",
+    "よう"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[事故|じこ]が[起|お]こることのないように、[点検|てんけん]を[行|おこな]う。",
+     "zh": "為了避免事故發生，進行檢查。"
+    },
+    {
+     "ruby": "[同|おな]じ[失敗|しっぱい]をすることのないよう、[記録|きろく]を[残|のこ]した。",
+     "zh": "為避免重蹈失敗，留下了紀錄。"
+    }
+   ],
+   "similar_note": "ように（目的）、ことのないように（叮嚀防止）、ないように（口語）",
+   "scene": "提醒、公告",
+   "tone": "書面、正式",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/606.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-251",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "そびれる",
+   "meaning": "錯過……的機會",
+   "before": "動詞ます形＋そびれる",
+   "after": "表示想做而沒有成功，錯過機會。",
+   "usage": "表示想做某事，卻錯過了時機。",
+   "example": "[忙|いそが]しくて、[昼|ひる]ごはんを[食|た]べそびれた。",
+   "translation": "太忙了，錯過了吃午餐。",
+   "wrong": "[彼|かれ]に[会|あ]いそびれることを[楽|たの]しみにしている。",
+   "correct": "[彼|かれ]に[謝|あやま]りそびれて、[気|き]まずくなった。",
+   "reason": "「そびれる」是錯過機會，不能用於期待的事。",
+   "question": "[話|はな]しかけ（　）びれて、そのまま[別|わか]れた。",
+   "options": [
+    "そ",
+    "す",
+    "さ",
+    "せ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[寝坊|ねぼう]して、[朝|あさ]ごはんを[食|た]べそびれた。",
+     "zh": "睡過頭，沒吃到早餐。"
+    },
+    {
+     "ruby": "お[礼|れい]を[言|い]いそびれたまま、[別|わか]れてしまった。",
+     "zh": "沒來得及道謝就分別了。"
+    }
+   ],
+   "similar_note": "〜損なう（失敗）、〜そびれる（錯過機會）、〜逃す（錯過）",
+   "scene": "日常",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/615.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-262",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "ただ～あるのみ",
+   "meaning": "只有……而已、唯有……",
+   "before": "ただ＋名詞＋あるのみ／ただ＋動詞辞書形＋のみだ",
+   "after": "強調除此之外別無他法，帶有決心。",
+   "usage": "表示只剩一條路可走，鼓勵或決意的語氣。",
+   "example": "ここまで[来|き]たら、ただ[前進|ぜんしん]あるのみだ。",
+   "translation": "事到如今，只有前進一途。",
+   "wrong": "ただ[努力|どりょく]するあるのみだ。",
+   "correct": "ただ[努力|どりょく]あるのみだ。",
+   "reason": "「あるのみ」接在名詞後（努力あるのみ）；接動詞時直接用「のみだ」（努力するのみだ），不能寫成「するあるのみ」。",
+   "question": "[目標|もくひょう]が[決|き]まった[以上|いじょう]、ただ[突|つ]き[進|すす]む（　）だ。",
+   "options": [
+    "のみ",
+    "あるのみ",
+    "なるのみ",
+    "するのみ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[勝|か]つためには、ただ[練習|れんしゅう]あるのみだ。",
+     "zh": "要贏，只有練習。"
+    },
+    {
+     "ruby": "[今|いま]は、ただ[待|ま]つあるのみだ。",
+     "zh": "現在只能等待。"
+    }
+   ],
+   "similar_note": "〜しかない（口語）、〜あるのみ（書面、決心）、〜のみ（只有）",
+   "scene": "勉勵、決心",
+   "tone": "書面、決意",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/617.php",
+     "note": "ただ〜のみだ（名詞／動詞＋のみ）接續比對"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-273",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "ただでさえ",
+   "meaning": "本來就……，更何況",
+   "before": "ただでさえ＋名詞／形容詞／動詞",
+   "after": "表示原本就已經如此，再加上其他因素更甚。",
+   "usage": "表示本來就如此，又加上其他情況，變得更嚴重。",
+   "example": "ただでさえ[忙|いそが]しいのに、[仕事|しごと]を[追加|ついか]された。",
+   "translation": "本來就很忙，還被追加了工作。",
+   "wrong": "ただで[忙|いそが]しいのに、[仕事|しごと]が[増|ふ]えた。",
+   "correct": "ただでさえ[忙|いそが]しいのに、[仕事|しごと]が[増|ふ]えた。",
+   "reason": "「ただでさえ」是固定說法，不能漏掉「さえ」，否則沒有「本來就」的意思。",
+   "question": "（　）でさえ[忙|いそが]しいのに、これ[以上|いじょう]は[無理|むり]だ。",
+   "options": [
+    "ただ",
+    "いくら",
+    "まさか",
+    "もし"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "ただでさえ[混|こ]んでいるのに、[事故|じこ]で[電車|でんしゃ]が[止|と]まった。",
+     "zh": "本來就很擠，又因事故電車停了。"
+    },
+    {
+     "ruby": "ただでさえ[人手|ひとで][不足|ふそく]なのに、また[一人|ひとり][辞|や]めた。",
+     "zh": "本來就缺人手，又有一個人離職了。"
+    }
+   ],
+   "similar_note": "さえ（連…也）、ただでさえ（本來就…）、ましてや（更何況）",
+   "scene": "抱怨",
+   "tone": "口語、書面皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/745.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-274",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "だけましだ",
+   "meaning": "還算……、已經算好了",
+   "before": "普通形＋だけましだ",
+   "after": "表示雖然不好，但比最糟的情況好。",
+   "usage": "表示與更糟的情況相比，目前還算幸運。",
+   "example": "[車|くるま]は[壊|こわ]れたが、けがをしなかっただけましだ。",
+   "translation": "車壞了，但沒受傷已經算好了。",
+   "wrong": "[車|くるま]は[壊|こわ]れたが、けがを[人|ひと]だけましだ。",
+   "correct": "[車|くるま]は[壊|こわ]れたが、けがをしなかっただけましだ。",
+   "reason": "「だけましだ」表示避免了更糟的情況，前項要寫「沒有發生」的內容（如「しなかった」）。",
+   "question": "[試験|しけん]には[落|お]ちたが、[挑戦|ちょうせん]できた（　）ましだ。",
+   "options": [
+    "だけ",
+    "ほど",
+    "ばかり",
+    "しか"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[給料|きゅうりょう]は[安|やす]いが、[仕事|しごと]があるだけましだ。",
+     "zh": "薪水雖低，但有工作已經算好了。"
+    },
+    {
+     "ruby": "[遅|おく]れたが、[間|ま]に[合|あ]っただけましだ。",
+     "zh": "雖然遲到了，但趕上了就已經算好了。"
+    }
+   ],
+   "similar_note": "〜だけよい（同義）、だけましだ（慰藉）、〜よりはまし（比較）",
+   "scene": "自我安慰",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/616.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-275",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "てからというもの",
+   "meaning": "自從……以來一直",
+   "before": "動詞て形＋からというもの",
+   "after": "表示以前一個時點為界，狀況持續改變。",
+   "usage": "表示從某件事起，狀況持續改變。",
+   "example": "[結婚|けっこん]してからというもの、[夜遊|よあそ]びをしなくなった。",
+   "translation": "自從結婚以後，就不再夜遊了。",
+   "wrong": "[日本|にほん]に[来|く]るからというもの、[毎日|まいにち]が[楽|たの]しい。",
+   "correct": "[日本|にほん]に[来|き]てからというもの、[毎日|まいにち]が[楽|たの]しい。",
+   "reason": "「からというもの」接動詞て形（来て＋からというもの），不接辭書形。",
+   "question": "[引っ越|ひっこ]して（　）らというもの、よく[眠|ねむ]れる。",
+   "options": [
+    "か",
+    "も",
+    "で",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[日本|にほん]に[来|き]てからというもの、[毎日|まいにち]が[楽|たの]しい。",
+     "zh": "自從來到日本以後，每天都很開心。"
+    },
+    {
+     "ruby": "[病気|びょうき]をしてからというもの、[健康|けんこう]に[気|き]をつけている。",
+     "zh": "自從生病以來，一直很注意健康。"
+    }
+   ],
+   "similar_note": "〜て以来（以來）、〜てからというもの（持續改變）、〜てから（之後）",
+   "scene": "描述變化",
+   "tone": "書面、口語皆可",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/623.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-281",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "てしかるべきだ",
+   "meaning": "理應……、應當……",
+   "before": "動詞て形＋しかるべきだ",
+   "after": "「しかるべき」＝適當的；表示當然應該如此。",
+   "usage": "表示按常理應該如此。",
+   "example": "[彼|かれ]の[功績|こうせき]は、もっと[評価|ひょうか]されてしかるべきだ。",
+   "translation": "他的功績理應受到更多評價。",
+   "wrong": "[評価|ひょうか]するしかるべきだ。",
+   "correct": "[評価|ひょうか]されてしかるべきだ。",
+   "reason": "「てしかるべきだ」接動詞て形（評価されて＋しかるべきだ）。",
+   "question": "もっと[感謝|かんしゃ]さ（　）てしかるべきだ。",
+   "options": [
+    "れ",
+    "せ",
+    "け",
+    "べ"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "あの[発言|はつげん]は、[批判|ひはん]されてしかるべきだ。",
+     "zh": "那番發言理應受到批判。"
+    },
+    {
+     "ruby": "[彼|かれ]は、[昇進|しょうしん]してしかるべき[人物|じんぶつ]だ。",
+     "zh": "他是理應升遷的人。"
+    }
+   ],
+   "similar_note": "〜べきだ（應該）、〜てしかるべきだ（理應）、〜て当然だ（理所當然）",
+   "scene": "評論、主張",
+   "tone": "書面",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/624.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-282",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "ては[敵|かな]わない／ては[遣|や]り[切|き]れない",
+   "meaning": "如果……可受不了",
+   "before": "動詞て形＋は敵わない／やりきれない",
+   "after": "表示「如果一直這樣，受不了」。",
+   "usage": "表示持續某狀態，令人難以忍受。",
+   "example": "[毎日|まいにち][残業|ざんぎょう]ばかりでは、やりきれない。",
+   "translation": "天天加班的話，真受不了。",
+   "wrong": "[暑|あつ]いは[敵|かな]わない。",
+   "correct": "こう[暑|あつ]くては[敵|かな]わない。",
+   "reason": "「ては敵わない」前接「て形＋は」；い形容詞要變成「暑くては」。",
+   "question": "[毎日|まいにち]こんなに[忙|いそが]しく（　）は、[体|からだ]が[持|も]たない。",
+   "options": [
+    "て",
+    "に",
+    "を",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[毎晩|まいばん]、[隣|となり]の[音|おと]がうるさくては、[敵|かな]わない。",
+     "zh": "每晚隔壁吵鬧的話，受不了。"
+    },
+    {
+     "ruby": "こう[毎日|まいにち][雨|あめ]ばかりでは、やりきれない。",
+     "zh": "天天這樣下雨，真受不了。"
+    }
+   ],
+   "similar_note": "〜てはたまらない（口語）、〜ては敵わない（書面）、〜てはやりきれない（同）",
+   "scene": "抱怨",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/627.php",
+     "note": "接續與意思比對（reference-only）"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/630.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-284",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "てもどうにもならない",
+   "meaning": "即使……也無濟於事",
+   "before": "動詞て形＋もどうにもならない",
+   "after": "表示即使做了前項，也無法解決。",
+   "usage": "表示光是做前項，事情依然無法解決。",
+   "example": "[今|いま]さら[悔|く]やんでもどうにもならない。",
+   "translation": "事到如今後悔也無濟於事。",
+   "wrong": "[泣|な]くてもどうにもならない。",
+   "correct": "[泣|な]いてもどうにもならない。",
+   "reason": "「ても」前接動詞て形，「泣く」要變成「泣いて」。",
+   "question": "いくら[心配|しんぱい]し（　）もどうにもならない。",
+   "options": [
+    "て",
+    "に",
+    "を",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[今|いま]さら[謝|あやま]ってもどうにもならない。",
+     "zh": "事到如今道歉也無濟於事。"
+    },
+    {
+     "ruby": "[焦|あせ]ってもどうにもならないから、[落ち着|おちつ]こう。",
+     "zh": "著急也沒有用，冷靜下來吧。"
+    }
+   ],
+   "similar_note": "〜てもしかたがない（無可奈何）、〜てもどうにもならない（無濟於事）、〜ても無駄だ（白費）",
+   "scene": "勸慰",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/634.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-285",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "ても[知|し]らない",
+   "meaning": "即使……我也不管",
+   "before": "動詞て形＋も知らない",
+   "after": "表示不負責任，帶有警告。",
+   "usage": "表示若發生後果，不負責任。",
+   "example": "どうなっても[知|し]らないよ。",
+   "translation": "變成怎樣我都不管喔。",
+   "wrong": "[遅|おく]れるても[知|し]らない。",
+   "correct": "[遅|おく]れても[知|し]らない。",
+   "reason": "「ても」前接動詞て形（遅れて＋も），不是辭書形。",
+   "question": "[忠告|ちゅうこく]を[聞|き]かないで[失敗|しっぱい]し（　）も、[知|し]らないよ。",
+   "options": [
+    "て",
+    "に",
+    "を",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[勝手|かって]にやって[失敗|しっぱい]しても、[知|し]らないよ。",
+     "zh": "自作主張而失敗的話，我不管喔。"
+    },
+    {
+     "ruby": "[宿題|しゅくだい]をしなくても[知|し]らないからね。",
+     "zh": "不寫作業的話我可不管喔。"
+    }
+   ],
+   "similar_note": "〜ても責任は取れない（正式）、〜ても知らない（口語警告）、〜ても構わない（沒關係）",
+   "scene": "警告",
+   "tone": "口語",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/632.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-287",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "でなくてなんだろう",
+   "meaning": "這不是……是什麼",
+   "before": "名詞＋でなくてなんだろう",
+   "after": "反問的修辭，表示「這就是……」。",
+   "usage": "用反問表達強烈的主張：這不就是……嗎。",
+   "example": "これが[愛|め]でなくてなんだろう。",
+   "translation": "這不是愛，又是什麼？",
+   "wrong": "これが[愛|め]でなくてなんですか。",
+   "correct": "これが[愛|め]でなくてなんだろう。",
+   "reason": "「でなくてなんだろう」是修辭反問的固定形，改成「なんですか」會削弱反問語氣。",
+   "question": "これが[運命|うんめい]（　）なくてなんだろう。",
+   "options": [
+    "で",
+    "に",
+    "を",
+    "が"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "この[結果|けっか]が[努力|どりょく]のおかげでなくてなんだろう。",
+     "zh": "這個結果不是努力的成果是什麼？"
+    },
+    {
+     "ruby": "これが[奇跡|きせき]でなくてなんだろう。",
+     "zh": "這不是奇蹟是什麼？"
+    }
+   ],
+   "similar_note": "以外の何ものでもない（斷定）、〜でなくてなんだろう（反問強調）",
+   "scene": "文章、演說",
+   "tone": "書面、修辭",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/625.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-291",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  },
+  {
+   "day": null,
+   "level": "N1",
+   "title": "なり",
+   "meaning": "一……就……",
+   "before": "動詞辞書形＋なり",
+   "after": "表示緊接前項動作，立刻發生後項。",
+   "usage": "表示前項動作剛發生，緊接著後項（多為意外）。",
+   "example": "[彼|かれ]は、[部屋|へや]に[入|はい]るなり、[泣|な]き[出|だ]した。",
+   "translation": "他一進房間就哭了出來。",
+   "wrong": "[部屋|へや]に[入|はい]るなり、ご[飯|はん]を[食|た]べたいです。",
+   "correct": "[電話|でんわ]を[切|き]るなり、[彼女|かのじょ]は[泣|な]き[出|だ]した。",
+   "reason": "「なり」後項是已經發生的事，不能接願望。",
+   "question": "[彼|かれ]は、[私|わたし]を[見|み]る（　）、[逃げ出|にげだ]した。",
+   "options": [
+    "なり",
+    "ながら",
+    "つつ",
+    "たら"
+   ],
+   "answer": 0,
+   "examples": [
+    {
+     "ruby": "[家|いえ]に[着|つ]くなり、ソファに[倒れ込|たおれこ]んだ。",
+     "zh": "一到家就倒在沙發上。"
+    },
+    {
+     "ruby": "[席|せき]に[着|つ]くなり、[彼|かれ]は[話|はな]し[始|はじ]めた。",
+     "zh": "一就座，他就開始說話。"
+    }
+   ],
+   "similar_note": "〜とたん（一…就）、〜なり（緊接，書面）、〜が早いか（一…就）",
+   "scene": "描述突發",
+   "tone": "書面、文章",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：依 JLPT N1 常見教材歸類（JLPT 官方未公布文法清單，非官方分級）；項目名稱取自網站既有索引條目（僅名稱），接續與意思已於 2026-12-14 以網路搜尋摘要與該 reference-only 來源交叉比對（僅比對意思與接續，未採用其文字）；說明、例句與題目為原創，仍待人工校對",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": "原創說明、例句與題目"
+    },
+    {
+     "source_id": "onigiri-aiueo",
+     "url": "https://aiueo.cc/pages_v2/ja/grammar/web/649.php",
+     "note": "接續與意思比對（reference-only）"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "L-328",
+   "created": "2026-12-13",
+   "kind": "lesson"
+  }
+ ]
+}
