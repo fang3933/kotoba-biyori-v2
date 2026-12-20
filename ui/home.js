@@ -74,3 +74,9 @@ Object.assign(GRP,{home:"today",today:"today",gmap:"gmap",kana:"learn",kq:"learn
 const _r=render;render=function(a){if(V.v==="cover"||V.v==="home"){V={v:"today",p:{}};H=[]}_r(a);
   if(V.v==="today"){$("shell").classList.add("gmode");$("top").innerHTML=""}};
 })();
+/* 課程完成畫面：顯示「這一集完成，離季終還有幾集」與下一集預告 */
+(()=>{const _c=VIEWS.clear;VIEWS.clear=()=>{let h=_c();const o=GQ&&GQ.out;if(!o)return h;
+  const lv=o.lv,N=gN(lv),d=gLvDone(lv),left=N-d;let nx="";try{if(o.n+1<N)nx=gTitle(gSpec(lv,o.n+1))}catch(e){}
+  const blk=`<div class="gc-ss"><div class="td-sh"><span>${lv} 第 1 季</span><b>${left>0?`完成 ${d} ／ ${N} 集`:"季終：全集完成 🎉"}</b></div><div class="td-pb"><i style="width:${Math.round(d/N*100)}%"></i></div>
+   <p>${left>0?`又前進一集。離季終還有 <b>${left}</b> 集。${nx?`<br>次回予告：第${o.n+2}話「${esc(nx)}」`:""}`:`你把 ${lv} 全部 ${N} 集做完了。`}</p></div>`;
+  return h.replace('<div class="gc-msg">',blk+'<div class="gc-msg">')}})();
