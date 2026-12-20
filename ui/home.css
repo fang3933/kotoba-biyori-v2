@@ -38,3 +38,4 @@
 .td-wk{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;font-weight:700}.td-wk b{width:100%;font-size:12px;color:#8a6a4a}.td-wk span{background:#fff;border:1.5px solid #e2c99a;border-radius:10px;padding:2px 8px}
 .td-ss.fin{border-color:#e0524a;background:linear-gradient(#fff6e0,#ffe2a8)}
 .gc-ss{margin:8px 0;padding:8px 10px;border:2px dashed #d9b878;border-radius:12px;background:#fff8ea;text-align:left}.gc-ss p{margin:6px 0 0;font-size:13px;line-height:1.55}.gc-ss b{color:#e0524a}.gc-ss .td-sh b{color:#4a3426}
+.td-hook{margin:4px 0 2px;padding:4px 12px;border-radius:12px;background:#ffe9e4;border:1.5px solid #f3b3a6;font-size:13px;font-weight:700;line-height:1.5}.td-hook b{color:#e0524a;font-size:15px}

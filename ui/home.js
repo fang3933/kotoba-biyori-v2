@@ -21,6 +21,14 @@ const season=(lv,N,done,today,vl,gl)=>{
    <div class="td-dots">${dots}</div>
    <p class="td-eta">${fin?`你完成了 ${lv} 全部 ${N} 集。可以截圖留念，或進入下一級。`:`照每天 ${DAILY_GOAL} 集，約 <b>${eta}</b> 天後迎來季終集。${today?`今天已推進 <b>${today}</b> 集。`:"今天推進 1 集，就比昨天更接近結局。"}`}</p>
    <div class="td-wk"><b>我的作品集</b><span>會的單字 ${vl}</span><span>會的文法 ${gl}</span><span>助詞題 ${pt}</span><span>故事 ${stories}</span></div></div>`};
+
+const hook=(lv,N,done,today)=>{const left=N-done,s=streak(),y=(S.days[addD(TODAY(),-1)]||{}).n||0;
+  if(left>0&&left<=5)return`只剩 <b>${left}</b> 集，就是 ${lv} 的季終集。`;
+  if(today===1)return`今天已完成 1 課，<b>再 1 課</b>就補滿今日目標。`;
+  if(today===0&&s>=3&&y>0)return`目前連續 <b>${s}</b> 天。今天做 1 課，就能繼續往上疊。`;
+  if(today===0&&s>=3&&!y)return`昨天休息日已用掉；今天學 1 課，連續紀錄才不會斷。`;
+  if(done>0&&done<N)return`下一集：第 ${done+1} 話。做完它，進度格就多亮一格。`;
+  return"";};
 VIEWS.today=()=>{
   const R=recommend(),lv=R.lv,I=GI[lv],today=(S.days[TODAY()]||{}).n||0,goalDone=today>=DAILY_GOAL;
   const vs=D.v.filter(x=>x.level===lv),gs=D.g.filter(x=>x.level===lv&&x.tier!=="index");
@@ -36,7 +44,7 @@ VIEWS.today=()=>{
   <header class="td-hud"><img class="hud-logo" src="assets/ui/logo.webp" alt="ことば日和" width="64" height="48"><div class="td-hl"><small>${greet}</small><b>${lv}・${I.t}</b></div><div class="td-chips"><span>🔥 ${s}</span><span>★ ${S.xp||0}</span></div></header>
   <div class="td-body"><section class="td-hero"><div class="td-mc">${MASCOT(mood,150,1)}</div><div class="td-bub">${msg}</div>
     <p class="td-rec"><small>おすすめ</small>${esc(R.sub)}</p>
-    <button class="td-cta" data-a="tdgo" data-v="${R.kind}">${ctaLabel}<i>›</i></button>
+    ${(()=>{const t=hook(lv,N,done,today);return t?`<p class="td-hook">${t}</p>`:""})()}<button class="td-cta" data-a="tdgo" data-v="${R.kind}">${ctaLabel}<i>›</i></button>
     ${newU?`<div class="td-alt"><button data-a="go2" data-v="kana">50音から始める</button><button data-a="tdskip">N5からはじめる</button></div>`:`<div class="td-alt"><button data-a="tab" data-v="gmap">探索マップ</button><button data-a="tab" data-v="rev">復習する</button></div>`}
   </section>
   <section class="td-side">${season(lv,N,done,today,vl,gl)}<h3>今日の進み具合</h3>
