@@ -45,7 +45,7 @@ VIEWS.today=()=>{
   return`<div class="td" data-lv="${lv}"><img class="td-bg" src="${WSRC(lv)}" alt="" decoding="async" draggable="false">
   <header class="td-hud"><img class="hud-logo" src="assets/ui/logo.webp" alt="ことば日和" width="64" height="48"><div class="td-hl"><small>${greet}</small><b>${lv}・${I.t}</b></div><div class="td-chips"><span>🔥 ${s}</span><span>★ ${S.xp||0}</span></div></header>
   <div class="td-body"><section class="td-hero"><div class="td-mc">${MASCOT(mood,150,1)}</div><div class="td-bub">${msg}</div>
-    <p class="td-rec"><small>おすすめ</small>${esc(R.sub)}</p>
+    <p class="td-rec"><small>おすすめ</small>${esc(R.sub)}</p>${(()=>{const t=TODAY(),ds=Object.keys(S.days||{}).filter(d=>(S.days[d].n||0)>0&&d<t).sort(),ld=ds[ds.length-1],dn=gLvDone(lv);if(!ld||!dn||R.kind==="test"||R.kind==="resume_test")return"";const diff=Math.round((new Date(t)-new Date(ld))/864e5);let ti="";try{ti=gTitle(gSpec(lv,dn-1))}catch(e){}return`<p class="td-last">上次學到：${lv}・第 ${dn} 話${ti?`「${esc(ti)}」`:""}${diff>0?`（${diff} 天前）`:""}</p>`})()}
     ${(()=>{const t=hook(lv,N,done,today);return t?`<p class="td-hook">${t}</p>`:""})()}<button class="td-cta" data-a="tdgo" data-v="${R.kind}">${ctaLabel}<i>›</i></button>
     ${newU?`<div class="td-alt"><button data-a="go2" data-v="kana">50音から始める</button><button data-a="tdskip">N5からはじめる</button></div>`:`<div class="td-alt"><button data-a="tab" data-v="gmap">探索マップ</button><button data-a="tab" data-v="rev">復習する</button></div>`}
   </section>
