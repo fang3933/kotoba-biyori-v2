@@ -10,7 +10,7 @@ const stage=(s,p)=>`<div class="sy-st"><div class="sy-bg" style="background-imag
 VIEWS.sl=()=>{
   if(!ST){load().then(()=>{if(V.v==="sl")render()});return`<div class="kana sy"><p class="mute c">読み込み中…</p></div>`}
   return`<div class="kana sy"><div class="k-hd">${MASCOT("point",84,1)}<div><h2>ストーリーで学ぶ</h2><p>場景故事：跟著主角在日本生活，邊看邊選出自然的日文。</p></div></div>
-  <div class="sy-list">${sts().map(s=>{const g=prog()[s.id];return`<button class="sy-c" data-a="sy" data-v="${s.id}"><span class="sy-lv">${s.level}</span><b>${esc(s.title)}</b><small>學完你能：${esc(s.goal)}</small><em>${g?.done?`✓ 完成・最佳 ${g.best}%`:"未完成"}</em></button>`}).join("")}</div>
+  <div class="sy-list">${sts().map(s=>{const g=prog()[s.id];const lk=s.after&&!(prog()[s.after]||{}).done;return lk?`<div class="sy-c lock"><span class="sy-lv">第 ${sts().indexOf(s)+1} 話</span><b>🔒 ${esc(s.title)}</b><small>先完成上一話，才能看到這一話。</small></div>`:`<button class="sy-c" data-a="sy" data-v="${s.id}"><span class="sy-lv">第 ${sts().indexOf(s)+1} 話・${s.level}</span><b>${esc(s.title)}</b><small>學完你能：${esc(s.goal)}</small><em>${g?.done?`✓ 完成・最佳 ${g.best}%`:"未完成"}</em></button>`}).join("")}</div>
   <p class="mute small">劇本與題目為原創草稿，尚未經母語者校對；插圖製作中。</p></div>`};
 
 VIEWS.sp=()=>{const q=st.sp;if(!q)return VIEWS.sl();const s=q.s,n=s.panels.length;
@@ -18,8 +18,9 @@ VIEWS.sp=()=>{const q=st.sp;if(!q)return VIEWS.sl();const s=q.s,n=s.panels.lengt
     return`<div class="kana sy kr">${MASCOT(pc>=80?"celebrate":"cheer",170,1)}<h2>ストーリー完了！</h2>
     <div class="sy-cd"><small>你現在能</small><b>${esc(s.goal)}</b></div>
     <p>選擇題答對 ${q.ok} / ${tot}（${pc}%）</p>
+    ${s.teaser?`<div class="sy-tz"><small>次回予告</small><p>${rb(s.teaser)}</p></div>`:""}
     ${q.miss.length?`<div class="pt-miss"><h3>再看一次</h3>${q.miss.map(m=>`<div class="pt-m"><p>${rb(m.line)}</p><small>${rb(m.why)}</small></div>`).join("")}</div>`:""}
-    <div class="k-go"><button class="btn pri big" data-a="syagain" data-v="${s.id}">再玩一次</button><button class="btn big" data-a="sylist">回故事清單</button></div></div>`}
+    <div class="k-go">${(()=>{const nx=sts().find(x=>x.after===s.id);return nx?`<button class="btn pri big" data-a="sy" data-v="${nx.id}">下一話：${esc(nx.title)} ▶</button>`:""})()}<button class="btn big" data-a="syagain" data-v="${s.id}">再玩一次</button><button class="btn big" data-a="sylist">回故事清單</button></div></div>`}
   const p=s.panels[q.i],pk=p.pick,done=q.sel!=null,zh=q.zh;
   const blank=pk&&pk.s?pk.s.includes("（　）"):false;
   const a=pk?pk.o[pk.a]:"";
