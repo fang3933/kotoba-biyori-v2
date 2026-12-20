@@ -12,6 +12,15 @@ function recommend(){
   const sp=gSpec(lv,n);
   return{kind:"lesson",lv,n,sub:`${lv}・第${n+1}話「${gTitle(sp)}」`,why:today>=DAILY_GOAL?"今日目標已達成，再挑戰一課":"依進度的下一課"}}
 const ring=(a,b)=>{const p=b?Math.min(1,a/b):0;return`<svg viewBox="0 0 36 36" class="tr"><circle cx="18" cy="18" r="15" fill="none" stroke="#ecd9b0" stroke-width="5"/><circle cx="18" cy="18" r="15" fill="none" stroke="#e0524a" stroke-width="5" stroke-linecap="round" stroke-dasharray="${(p*94.2).toFixed(1)} 94.2" transform="rotate(-90 18 18)"/></svg>`};
+
+const season=(lv,N,done,today,vl,gl)=>{
+  const left=N-done,eta=Math.ceil(left/DAILY_GOAL),stories=Object.values(S.sty||{}).filter(x=>x&&x.done).length,pt=Object.values((S.pc||{}).i||{}).filter(x=>x&&x[0]>0).length;
+  const dots=Array.from({length:N},(_,n)=>`<i class="${gp(lv,n)?"on":n===gCur(lv)?"cur":""}"></i>`).join("");
+  const fin=left<=0;
+  return`<div class="td-ss ${fin?"fin":""}"><div class="td-sh"><span>${lv} 第 1 季</span><b>${fin?"全集完成 🎉":`第 ${done+1} 集 ／ 全 ${N} 集`}</b></div>
+   <div class="td-dots">${dots}</div>
+   <p class="td-eta">${fin?`你完成了 ${lv} 全部 ${N} 集。可以截圖留念，或進入下一級。`:`照每天 ${DAILY_GOAL} 集，約 <b>${eta}</b> 天後迎來季終集。${today?`今天已推進 <b>${today}</b> 集。`:"今天推進 1 集，就比昨天更接近結局。"}`}</p>
+   <div class="td-wk"><b>我的作品集</b><span>會的單字 ${vl}</span><span>會的文法 ${gl}</span><span>助詞題 ${pt}</span><span>故事 ${stories}</span></div></div>`};
 VIEWS.today=()=>{
   const R=recommend(),lv=R.lv,I=GI[lv],today=(S.days[TODAY()]||{}).n||0,goalDone=today>=DAILY_GOAL;
   const vs=D.v.filter(x=>x.level===lv),gs=D.g.filter(x=>x.level===lv&&x.tier!=="index");
@@ -30,7 +39,7 @@ VIEWS.today=()=>{
     <button class="td-cta" data-a="tdgo" data-v="${R.kind}">${ctaLabel}<i>›</i></button>
     ${newU?`<div class="td-alt"><button data-a="go2" data-v="kana">50音から始める</button><button data-a="tdskip">N5からはじめる</button></div>`:`<div class="td-alt"><button data-a="tab" data-v="gmap">探索マップ</button><button data-a="tab" data-v="rev">復習する</button></div>`}
   </section>
-  <section class="td-side"><h3>今日の進み具合</h3>
+  <section class="td-side">${season(lv,N,done,today,vl,gl)}<h3>今日の進み具合</h3>
    <div class="td-grid">
     <div class="td-t"><div class="rw">${ring(Math.min(today,DAILY_GOAL),DAILY_GOAL)}<b>${Math.min(today,DAILY_GOAL)}/${DAILY_GOAL}</b></div><span>今日の課</span></div>
     <div class="td-t"><div class="rw">${ring(vl,vs.length)}<b>${vl}</b></div><span>単語 ${vl}/${vs.length}</span></div>
