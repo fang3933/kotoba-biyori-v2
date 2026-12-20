@@ -17,17 +17,19 @@ const season=(lv,N,done,today,vl,gl)=>{
   const left=N-done,eta=Math.ceil(left/DAILY_GOAL),stories=Object.values(S.sty||{}).filter(x=>x&&x.done).length,pt=Object.values((S.pc||{}).i||{}).filter(x=>x&&x[0]>0).length;
   const dots=Array.from({length:N},(_,n)=>`<i class="${gp(lv,n)?"on":n===gCur(lv)?"cur":""}"></i>`).join("");
   const fin=left<=0;
-  return`<div class="td-ss ${fin?"fin":""}"><div class="td-sh"><span>${lv} 第 1 季</span><b>${fin?"全集完成 🎉":`第 ${done+1} 集 ／ 全 ${N} 集`}</b></div>
+  return`<div class="td-ss ${fin?"fin":""}"><div class="td-sh"><span>${lv} 學習進度</span><b>${fin?`${lv} 這一段走完了 🎉`:`已走了 ${done} 話 ／ ${N} 話`}</b></div>
    <div class="td-dots">${dots}</div>
-   <p class="td-eta">${fin?`你完成了 ${lv} 全部 ${N} 集。可以截圖留念，或進入下一級。`:`照每天 ${DAILY_GOAL} 集，約 <b>${eta}</b> 天後迎來季終集。${today?`今天已推進 <b>${today}</b> 集。`:"今天推進 1 集，就比昨天更接近結局。"}`}</p>
+   <p class="td-eta">${fin?`你走完了 ${lv} 全部 ${N} 話。學習沒有終點，下一段可以接著走。`:`照每天 ${DAILY_GOAL} 話的節奏，約 <b>${eta}</b> 天可以走完 ${lv} 這一段。${today?`今天已推進 <b>${today}</b> 話。`:"今天推進 1 話，就比昨天更遠一點。"}`}</p>
    <div class="td-wk"><b>我的作品集</b><span>會的單字 ${vl}</span><span>會的文法 ${gl}</span><span>助詞題 ${pt}</span><span>故事 ${stories}</span></div></div>`};
 
 const hook=(lv,N,done,today)=>{const left=N-done,s=streak(),y=(S.days[addD(TODAY(),-1)]||{}).n||0;
-  if(left>0&&left<=5)return`只剩 <b>${left}</b> 集，就是 ${lv} 的季終集。`;
+  if(left>0&&left<=5)return`再 <b>${left}</b> 話，${lv} 這一段就走完了。`;
   if(today===1)return`今天已完成 1 課，<b>再 1 課</b>就補滿今日目標。`;
+  const hist=Object.keys(S.days||{}).filter(d=>(S.days[d].n||0)>0&&d<addD(TODAY(),-1));
+  if(today===0&&!y&&hist.length&&s<3&&done>0)return`歡迎回來。不用從頭來，從第 <b>${done+1}</b> 話接著學。`;
   if(today===0&&s>=3&&y>0)return`目前連續 <b>${s}</b> 天。今天做 1 課，就能繼續往上疊。`;
   if(today===0&&s>=3&&!y)return`昨天休息日已用掉；今天學 1 課，連續紀錄才不會斷。`;
-  if(done>0&&done<N)return`下一集：第 ${done+1} 話。做完它，進度格就多亮一格。`;
+  if(done>0&&done<N)return`下一話：第 ${done+1} 話。做完它，進度格就多亮一格。`;
   return"";};
 VIEWS.today=()=>{
   const R=recommend(),lv=R.lv,I=GI[lv],today=(S.days[TODAY()]||{}).n||0,goalDone=today>=DAILY_GOAL;
@@ -82,9 +84,9 @@ Object.assign(GRP,{home:"today",today:"today",gmap:"gmap",kana:"learn",kq:"learn
 const _r=render;render=function(a){if(V.v==="cover"||V.v==="home"){V={v:"today",p:{}};H=[]}_r(a);
   if(V.v==="today"){$("shell").classList.add("gmode");$("top").innerHTML=""}};
 })();
-/* 課程完成畫面：顯示「這一集完成，離季終還有幾集」與下一集預告 */
+/* 課程完成畫面：顯示走了幾話與下一話預告 */
 (()=>{const _c=VIEWS.clear;VIEWS.clear=()=>{let h=_c();const o=GQ&&GQ.out;if(!o)return h;
   const lv=o.lv,N=gN(lv),d=gLvDone(lv),left=N-d;let nx="";try{if(o.n+1<N)nx=gTitle(gSpec(lv,o.n+1))}catch(e){}
-  const blk=`<div class="gc-ss"><div class="td-sh"><span>${lv} 第 1 季</span><b>${left>0?`完成 ${d} ／ ${N} 集`:"季終：全集完成 🎉"}</b></div><div class="td-pb"><i style="width:${Math.round(d/N*100)}%"></i></div>
-   <p>${left>0?`又前進一集。離季終還有 <b>${left}</b> 集。${nx?`<br>次回予告：第${o.n+2}話「${esc(nx)}」`:""}`:`你把 ${lv} 全部 ${N} 集做完了。`}</p></div>`;
+  const blk=`<div class="gc-ss"><div class="td-sh"><span>${lv} 學習進度</span><b>${left>0?`已走了 ${d} ／ ${N} 話`:`${lv} 這一段走完了 🎉`}</b></div><div class="td-pb"><i style="width:${Math.round(d/N*100)}%"></i></div>
+   <p>${left>0?`又前進一話。這一段還有 <b>${left}</b> 話。${nx?`<br>次回予告：第${o.n+2}話「${esc(nx)}」`:""}`:`你走完了 ${lv} 全部 ${N} 話。學習沒有終點，下一段可以接著走。`}</p></div>`;
   return h.replace('<div class="gc-msg">',blk+'<div class="gc-msg">')}})();
