@@ -215,3 +215,13 @@
 - 未做：筆順動畫、手寫、促音／長音的練習題（僅文字說明）。
 - 測試：Playwright 模擬視窗 320×568、390×844、820×1180、1180×820，無 JS 錯誤、無橫向溢出；TTS（聽音選字）在無頭瀏覽器中未驗證；真機 iPhone／iPad 未測。
 - sw.js 快取版本 kotoba-v18。
+
+## 2026-12-20 首頁「今日」＋事件紀錄（GA4 待設定）
+- 新增 `ui/home.js`／`ui/home.css`／`ui/track.js`、`assets/ui/nav_today.webp`（自製徽章，風格近似既有導覽圖）。
+- 首頁改為「今日」分頁（導覽第一個）；探索地圖移到「探索」。`render` 對 `home`／`cover` 一律導向 `today`。
+- 主 CTA「今日の学習を始める」推薦規則：①程度測驗中斷→繼續測驗 ②全新使用者（無測驗結果、無關卡紀錄、無學習項目）→程度測驗（旁有「50音から」「N5から」）③待複習 ≥10 題→復習 ④其餘→目前等級的下一課。每日目標 2 課（常數 DAILY_GOAL）。
+- 進度：今日課數、目前等級單字／文法學習數、待複習（錯題數）、等級關卡進度。皆讀既有欄位（S.days、S.it、S.wrong、S.gp），不改舊欄位；新增欄位只有 S.fl（首堂課日期）。
+- 事件：home_view、home_cta_click、lesson_start、lesson_complete（皆含 first_lesson）、return_study（首堂課後再次完成，含 days_since_first）。先寫本機 `kb-ev`（最多 300 筆）；`KB_GA_ID` 填入且使用者同意才載入 GA4（anonymize_ip、關閉廣告訊號）。目前 `KB_GA_ID=""`，**不會送出任何資料、也不顯示同意提示**。
+- 指標：CTA 點擊率＝有 home_cta_click 的造訪 ÷ home_view；首堂課完成率＝有 lesson_complete(first_lesson=true) 的使用者 ÷ 有 lesson_start(first_lesson=true) 的使用者；再次學習率＝有 return_study(days_since_first≤1／≤7) 的使用者 ÷ 完成首堂課的使用者（GA4 以使用者／探索報表計算，需把 first_lesson、days_since_first 註冊成自訂維度）。
+- 測試（Playwright 模擬視窗 320×568、390×844、430×932、768×1024、1024×768、1180×820、1440×900；全新／既有兩種使用者）：無 JS 錯誤、無橫向溢出；CTA 導向與事件寫入、六個分頁切換、返回、N5 整課流程、50音、離線重載（SW v19）皆通過。
+- 未測／未做：真機 iPhone／iPad、GA4 實際回報（無 ID）、同意提示畫面、「今日」目標值可調、頁面內查看本機事件紀錄。

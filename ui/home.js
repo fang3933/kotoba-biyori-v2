@@ -1,0 +1,66 @@
+/* 首頁「今日」：主要 CTA、依進度推薦下一個任務、單字／文法／復習／完成進度。只讀既有學習紀錄，不改舊欄位。 */
+(()=>{
+const DAILY_GOAL=2,REVIEW_FIRST=10;
+const hour=()=>new Date().getHours();
+const isNew=()=>!S.pr&&!Object.keys(S.gp||{}).length&&!Object.keys(S.it||{}).length;
+const resumeTest=()=>S.pt&&S.pt.log&&S.pt.log.length>0&&!S.pr;
+function recommend(){
+  const lv=gLv(),n=gCur(lv),dueN=due().length,today=(S.days[TODAY()]||{}).n||0;
+  if(resumeTest())return{kind:"resume_test",lv,sub:"上次的程度測驗還沒做完，繼續做完就能得到專屬路徑。",why:"繼續程度測驗"};
+  if(isNew())return{kind:"test",lv,sub:"先做約 3 分鐘的程度測驗，我們幫你找到合適的起點。",why:"新使用者先測程度"};
+  if(dueN>=REVIEW_FIRST)return{kind:"review",lv,sub:`有 ${dueN} 題待複習，先清一清再往前走。`,why:"待複習題數偏多"};
+  const sp=gSpec(lv,n);
+  return{kind:"lesson",lv,n,sub:`${lv}・第${n+1}話「${gTitle(sp)}」`,why:today>=DAILY_GOAL?"今日目標已達成，再挑戰一課":"依進度的下一課"}}
+const ring=(a,b)=>{const p=b?Math.min(1,a/b):0;return`<svg viewBox="0 0 36 36" class="tr"><circle cx="18" cy="18" r="15" fill="none" stroke="#ecd9b0" stroke-width="5"/><circle cx="18" cy="18" r="15" fill="none" stroke="#e0524a" stroke-width="5" stroke-linecap="round" stroke-dasharray="${(p*94.2).toFixed(1)} 94.2" transform="rotate(-90 18 18)"/></svg>`};
+VIEWS.today=()=>{
+  const R=recommend(),lv=R.lv,I=GI[lv],today=(S.days[TODAY()]||{}).n||0,goalDone=today>=DAILY_GOAL;
+  const vs=D.v.filter(x=>x.level===lv),gs=D.g.filter(x=>x.level===lv&&x.tier!=="index");
+  const vl=vs.filter(x=>S.it[x.id]).length,gl=gs.filter(x=>S.it[x.id]).length,dueN=due().length,wr=Object.keys(S.wrong||{}).length;
+  const N=gN(lv),done=gLvDone(lv),s=streak();
+  const h=hour(),greet=h<11?"おはようございます":h<18?"こんにちは":"こんばんは";
+  const mood=goalDone?"cheer":R.kind==="test"||R.kind==="resume_test"?"greeting":h>=22||h<5?"sleep":"study";
+  const msg=goalDone?"今日の目標、達成！すごいね。":R.kind==="test"?"はじめまして！まずは今の力を見てみよう。":s>1?`連続 ${s} 日。今日も一緒にいこう。`:"今日も、少しずつ。";
+  const newU=R.kind==="test"||R.kind==="resume_test";
+  const ctaLabel="今日の学習を始める";
+  if(!st.hv){st.hv=1;track("home_view",{user_type:newU?"new":"returning",rec:R.kind,level:lv})}
+  return`<div class="td" data-lv="${lv}"><img class="td-bg" src="${WSRC(lv)}" alt="" decoding="async" draggable="false">
+  <header class="td-hud"><img class="hud-logo" src="assets/ui/logo.webp" alt="ことば日和" width="64" height="48"><div class="td-hl"><small>${greet}</small><b>${lv}・${I.t}</b></div><div class="td-chips"><span>🔥 ${s}</span><span>★ ${S.xp||0}</span></div></header>
+  <div class="td-body"><section class="td-hero"><div class="td-mc">${MASCOT(mood,150,1)}</div><div class="td-bub">${msg}</div>
+    <p class="td-rec"><small>おすすめ</small>${esc(R.sub)}</p>
+    <button class="td-cta" data-a="tdgo" data-v="${R.kind}">${ctaLabel}<i>›</i></button>
+    ${newU?`<div class="td-alt"><button data-a="go2" data-v="kana">50音から始める</button><button data-a="tdskip">N5からはじめる</button></div>`:`<div class="td-alt"><button data-a="tab" data-v="gmap">探索マップ</button><button data-a="tab" data-v="rev">復習する</button></div>`}
+  </section>
+  <section class="td-side"><h3>今日の進み具合</h3>
+   <div class="td-grid">
+    <div class="td-t"><div class="rw">${ring(Math.min(today,DAILY_GOAL),DAILY_GOAL)}<b>${Math.min(today,DAILY_GOAL)}/${DAILY_GOAL}</b></div><span>今日の課</span></div>
+    <div class="td-t"><div class="rw">${ring(vl,vs.length)}<b>${vl}</b></div><span>単語 ${vl}/${vs.length}</span></div>
+    <div class="td-t"><div class="rw">${ring(gl,gs.length)}<b>${gl}</b></div><span>文法 ${gl}/${gs.length}</span></div>
+    <div class="td-t ${dueN?"warn":""}"><div class="rw">${ring(dueN?0:1,1)}<b>${dueN}</b></div><span>待複習${wr?`（錯題 ${wr}）`:""}</span></div>
+   </div>
+   <div class="td-path"><div class="td-pl"><span>${lv} 全体の進み</span><b>${done}/${N}</b></div><div class="td-pb"><i style="width:${Math.round(done/N*100)}%"></i></div></div>
+   <p class="td-why">推薦理由：${esc(R.why)}</p>
+   <div class="td-links"><button data-a="tab" data-v="learn">練習</button><button data-a="tab" data-v="rl">読解</button><button data-a="go2" data-v="kana">50音</button></div>
+  </section></div>
+  <footer class="td-ft"><button data-a="tdpriv">資料使用說明</button></footer></div>`};
+const _tab=A.tab;
+Object.assign(A,{
+ tdgo:k=>{const R=recommend();track("home_cta_click",{kind:k,level:R.lv,lesson:R.n!=null?R.n+1:undefined});window.KB_SRC="home_cta";
+  if(k==="test"||k==="resume_test")return k==="test"?A.ptgo():A.ptgo();
+  if(k==="review")return tab("rev");
+  A.gstart(R.n)},
+ tdskip:()=>{track("home_cta_click",{kind:"skip_to_n5"});S.glv="N5";S.set.level="N5";S.onboarded=true;save();window.KB_SRC="home_cta";A.gstart(gCur("N5"))},
+ tdpriv:()=>{const d=document.createElement("div");d.className="kbc kbp";d.innerHTML=`<p><b>資料使用說明</b><br>學習紀錄只存在這台裝置的瀏覽器裡。${KB_GA_ID?`分析工具（Google Analytics）目前：<b>${kbConsent()==="yes"?"已同意":kbConsent()==="no"?"不同意":"尚未選擇"}</b>。只統計匿名的點擊與完成課程等事件，不含姓名或聯絡資料。`:"目前未啟用任何分析工具，不會送出任何使用資料。"}</p><div>${KB_GA_ID?'<button data-kc="yes">同意分析</button><button data-kc="no">不同意</button>':""}<button data-kc="close">關閉</button></div>`;
+  d.addEventListener("click",e=>{const v=e.target.dataset?.kc;if(!v)return;if(v==="close")d.remove();else{kbSetConsent(v);d.remove()}});document.body.appendChild(d)}
+});
+/* 事件：開始／完成課程（首堂課 = 尚未完成過任何一課） */
+const _gs=A.gstart;A.gstart=function(v){const lv=gLv();S.fl??={};track("lesson_start",{level:lv,lesson:+v+1,first_lesson:!S.fl.d,source:window.KB_SRC||"other"});window.KB_SRC=null;return _gs.call(this,v)};
+const _gF=gFinish;gFinish=function(){const first=!(S.fl&&S.fl.d);_gF();const o=GQ&&GQ.out;if(!o)return;
+  track("lesson_complete",{level:o.lv,lesson:o.n+1,accuracy:Math.round(o.acc*100),seconds:o.secs,first_lesson:first});
+  S.fl??={};if(first){S.fl.d=TODAY();save()}else if(S.fl.d&&S.fl.d!==TODAY()){track("return_study",{days_since_first:Math.round((new Date(TODAY())-new Date(S.fl.d))/864e5)})}};
+/* 導覽：今日成為第一個分頁與預設首頁 */
+NAV.splice(0,NAV.length,["today","今日"],["gmap","探索"],["learn","練習"],["rl","閱讀"],["rev","複習"],["me","我的"]);
+NAVI.today='<img src="assets/ui/nav_today.webp" alt="" width="48" height="56" decoding="async" draggable="false">';
+Object.assign(GRP,{home:"today",today:"today",gmap:"gmap",kana:"learn",kq:"learn"});TITLES.today="今日";
+const _r=render;render=function(a){if(V.v==="cover"||V.v==="home"){V={v:"today",p:{}};H=[]}_r(a);
+  if(V.v==="today"){$("shell").classList.add("gmode");$("top").innerHTML=""}};
+})();
