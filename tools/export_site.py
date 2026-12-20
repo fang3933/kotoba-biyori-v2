@@ -117,6 +117,10 @@ def build():
     phr = [{"id": b["id"], "prompt": b["prompt"], "answer": b["answer"]} for b in B]
     out = {"grammar": G, "vocabulary": Vo, "exercises": EX, "reading": Ro, "phrases": phr,
            "travel": jl(EXTRA / "travel.json") + [{k: v for k, v in c.items() if k in ("id","scene","level","intro","goal","roles","lines","words","notes","practice","status","proof")} for c in jl(DATA / "convo.json")["items"]], "business": jl(EXTRA / "business.json"), "conj": jl(EXTRA / "conj.json")}
+    # 助詞練習（自有資料檔，直接帶入網站）
+    pj = DATA / "particles.json"
+    if pj.exists():
+        (OUT / "particles.json").write_text(pj.read_text("utf-8"), "utf-8")
     for k, v in out.items():
         (OUT / f"{k}.json").write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")), "utf-8")
     return {k: len(v) for k, v in out.items()}

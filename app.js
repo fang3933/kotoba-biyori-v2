@@ -169,7 +169,10 @@ function listView(k){
   <input data-f="q" value="${esc(q)}" placeholder="搜尋" style="margin:8px 0"><div>${[["all","全部"],["new","未學"],["learn","學習中"],["done","已熟悉"],["fav","收藏"]].map(([a,t])=>`<button class="pill ${sf===a?"on":""}" data-a="flt" data-v="s|${a}">${t}</button>`).join("")}</div>
   <p class="mute small">${A.length} 筆</p>${A.slice(0,80).map((x,i)=>`<button class="item" data-a="nav" data-v="${L(k==="g"?"gdet":"vdet",{id:x.id,ids,i})}">${k==="g"?`${esc(x.name)} ${x.tier==="index"?'<span class="badge">索引</span>':x.tier==="draft"?'<span class="badge">草稿</span>':""}<br><span class="mute small">${esc(x.meaning)}</span>`:`<ruby>${esc(x.word)}<rt>${esc(x.kana)}</rt></ruby>　<span class="mute">${esc(x.meaning)}</span>`} ${S.favs[x.id]?"★":""}</button>`).join("")}${A.length>80?'<p class="mute small">僅顯示前 80 筆，請用搜尋縮小範圍。</p>':""}</div>`;
 }
-function streak(){let n=0,t=TODAY();if(!S.days[t]?.n)t=addD(t,-1);while(S.days[t]?.n){n++;t=addD(t,-1)}return n}
+/* 連續天數（寬容制）：每學滿 6 天累積 1 次「休息券」（最多 2 張），漏掉單獨 1 天時自動使用，連續紀錄不中斷；連漏 2 天則歸零。顯示的天數只計實際學習的日子。 */
+function streak(){const ks=Object.keys(S.days).filter(k=>S.days[k]?.n).sort();if(!ks.length)return 0;const T=TODAY();let d=ks[0],n=0,cr=0,miss=0;
+  while(d<=T){if(S.days[d]?.n){n++;miss=0;if(n%6===0)cr=Math.min(2,cr+1)}else if(d!==T){miss++;if(miss===1&&cr>0)cr--;else{n=0;cr=0;miss=2}}d=addD(d,1)}
+  return n}
 /* ---------- 批改 ---------- */
 const judge=(q,v)=>{const n=norm(v);if(!n)return{ok:false};const A=[q.a0,...q.alts];
   if(forms(q.a0).includes(n))return{ok:true};if(q.alts.some(a=>forms(a).includes(n)))return{ok:true,alt:1};

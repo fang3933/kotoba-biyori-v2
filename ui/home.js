@@ -39,7 +39,8 @@ VIEWS.today=()=>{
    </div>
    <div class="td-path"><div class="td-pl"><span>${lv} 全体の進み</span><b>${done}/${N}</b></div><div class="td-pb"><i style="width:${Math.round(done/N*100)}%"></i></div></div>
    <p class="td-why">推薦理由：${esc(R.why)}</p>
-   <div class="td-links"><button data-a="tab" data-v="learn">練習</button><button data-a="tab" data-v="rl">読解</button><button data-a="go2" data-v="kana">50音</button></div>
+   <p class="td-why">連續學習：每學滿 6 天，可休息 1 天而不中斷。</p>
+   <div class="td-links"><button data-a="tab" data-v="learn">練習</button><button data-a="tab" data-v="rl">読解</button><button data-a="go2" data-v="pt">助詞</button><button data-a="go2" data-v="kana">50音</button></div>
   </section></div>
   <footer class="td-ft"><button data-a="tdpriv">資料使用說明</button></footer></div>`};
 const _tab=A.tab;
