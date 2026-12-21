@@ -69,3 +69,26 @@
 
 - **p6**｜劇情：あたたかいおにぎりを持って、リンは帰り道を歩いた。今日の日本語は、ちょっと上手にできた。
   - 提示詞（接在統一風格後面）：Lin walking home on a quiet night street, holding a warm rice ball in a paper wrapper, a small smile, stars above, a tiny white fluffy fox-like dog mascot (Mantou, green flower bandana) trotting beside her. Peaceful ending shot.
+
+## 後來新增的畫面（第 1 話結尾懸念、第 2 話後半）
+
+### ST-01｜はじめてのカフェ（續）
+
+- **p8**（リン）｜劇情：あれ…？これ、誰の財布だろう。（結尾懸念：椅子の下に財布）
+  - 提示詞（接在統一風格後面）：Cafe interior in late afternoon, Lin crouching slightly beside her window seat and picking up a small wallet from under the chair, puzzled and curious expression, a half-finished iced coffee on the table. Slight low-angle close-up on the wallet in her hand, sense of mystery, warm light.
+
+- **p9**｜劇情：財布の中には、あの夜のコンビニのポイントカードが一枚。（旁白，揭曉線索）
+  - 提示詞（接在統一風格後面）：Extreme close-up of an open simple wallet held in two hands, a convenience-store style point card (no readable text, just a generic green-and-white striped card) peeking out of a card slot. Shallow depth of field, slightly dramatic lighting, a hint of suspense.
+
+### ST-02｜夜のコンビニ（續）
+
+- **p7**（リン）｜劇情：あの、これ、カフェで拾ったんですが…。
+  - 提示詞（接在統一風格後面）：Convenience store counter at night, Lin holding out a wallet with both hands toward Tanaka, who looks surprised and recognizes it. Medium two-shot, bright store lighting.
+
+- **p8**（たなか，接旁白）｜劇情：あ、これ…店長の財布です！たなかは、あわてて奥へ走っていった。しばらくして、ドアが開いた——。（結尾懸念）
+  - 提示詞（接在統一風格後面）：Tanaka hurrying toward the back-room door behind the counter, wallet in hand, Lin left standing at the counter looking toward the door as it begins to open, a silhouette of a figure barely visible in the doorway, suspenseful but gentle mood, night store lighting. Do not show the figure's face.
+
+## 給修圖軟體的小提醒
+- 角色一致最重要：先做「リン／さくら／たなか」的角色設定圖，再用參考圖生成每一格。
+- 第 2 話 p8 的人物剪影先不要露臉，第 3 話才揭曉（第 3 話尚未寫，揭曉的人物之後再補設定）。
+- 目前網站內的插圖是我用程式畫的簡化版，檔名相同的 WebP 蓋過去即可，不用改程式。
