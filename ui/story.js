@@ -5,10 +5,10 @@ const load=async()=>{if(ST||loading)return;loading=true;try{ST=await fetch("data
 const prog=()=>(S.sty??={});
 const sts=()=>ST?ST.stories:[];
 const lessons=()=>Object.values(S.days||{}).reduce((a,x)=>a+(x.n||0),0);
-const COST=3,tk=()=>S.tk||0;
+const COST=30,tk=()=>S.tk||0;
 const md=d=>{const x=new Date(d);return `${x.getMonth()+1}/${x.getDate()}（一）`};
 const locked=s=>{if(!s.after)return false;const g=prog()[s.after];if(!g||!g.done)return true;if((prog()[s.id]||{}).early)return false;return !!s.release&&TODAY()<s.release};
-const lockMsg=s=>{const g=prog()[s.after];if(!g||!g.done)return"先看完上一話。";const ok=tk()>=COST;return`每週一更新，${md(s.release)}開放。<br>你有 <b>${tk()}</b> 代幣；用 ${COST} 代幣可搶先看。${ok?"":"<br>做課程可賺代幣（每課首次完成 +2）。"}`};
+const lockMsg=s=>{const g=prog()[s.after];if(!g||!g.done)return"先看完上一話。";const ok=tk()>=COST;return`每週一更新，${md(s.release)}開放。<br>你有 <b>${tk()}</b> 代幣；用 ${COST} 代幣可搶先看。${ok?"":`<br>做課程可賺代幣（每課首次完成 +2，還差約 ${Math.ceil((COST-tk())/2)} 課）。`}`};
 const earlyBtn=s=>{const g=prog()[s.after];return g&&g.done?`<button class="btn pri" data-a="syearly" data-v="${s.id}" ${tk()>=COST?"":"disabled"}>用 ${COST} 代幣搶先看</button>`:""};
 window.KBS={load:()=>load().then(()=>{if(V.v==='today')render()}),ready:()=>!!ST,sts,locked,prog,tk,md,COST};
 const ev=(n,p)=>{try{typeof track==="function"&&track(n,p)}catch(e){}};
