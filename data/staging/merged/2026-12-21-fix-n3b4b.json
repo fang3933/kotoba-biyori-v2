@@ -1,0 +1,111 @@
+{
+ "batch": "fix-n3b4b",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "振假名修正",
+ "items": [
+  {
+   "word": "勝つ",
+   "reading": "かつ",
+   "meaning": "贏",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[昨日|きのう]の[試合|しあい]は[私|わたし]たちが[勝|か]ちました。",
+   "example_zh": "昨天的比賽我們贏了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "負ける"
+   ],
+   "id": "V-01765",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「勝つ」的讀音是？",
+    "options": [
+     "がつ",
+     "かづ",
+     "かぞえる",
+     "かつ"
+    ],
+    "answer": 3,
+    "explanation": "勝つ（かつ）：贏。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "経由",
+   "reading": "けいゆ",
+   "meaning": "經由",
+   "pos": "名詞・サ變動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[台北|たいぺい][経由|けいゆ]で[東京|とうきょう]へ[行|い]きます。",
+   "example_zh": "經由台北前往東京。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01774",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「経由」的讀音是？",
+    "options": [
+     "げいゆ",
+     "けいゆ",
+     "いってい",
+     "やぶれる"
+    ],
+    "answer": 1,
+    "explanation": "経由（けいゆ）：經由。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}
