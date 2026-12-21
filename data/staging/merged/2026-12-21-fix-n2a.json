@@ -1,0 +1,358 @@
+{
+ "batch": "fix-n2a",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "振假名修正",
+ "items": [
+  {
+   "word": "後始末",
+   "reading": "あとしまつ",
+   "meaning": "善後、收拾",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "パーティーの[後|あと][始末|しまつ]は[私|わたし]がします。",
+   "example_zh": "派對後的收拾由我來做。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01784",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「後始末」的讀音是？",
+    "options": [
+     "あとしまづ",
+     "あとうしまつ",
+     "あっとしまつ",
+     "あとしまつ"
+    ],
+    "answer": 3,
+    "explanation": "後始末（あとしまつ）：善後、收拾。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "生き甲斐",
+   "reading": "いきがい",
+   "meaning": "生存的意義、人生價值",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[仕事|しごと]が[私|わたし]の[生き甲斐|いきがい]です。",
+   "example_zh": "工作是我的人生價值。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01789",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「生き甲斐」的讀音是？",
+    "options": [
+     "いっきがい",
+     "いきかい",
+     "いぎがい",
+     "いきがい"
+    ],
+    "answer": 3,
+    "explanation": "生き甲斐（いきがい）：生存的意義、人生價值。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "受け持つ",
+   "reading": "うけもつ",
+   "meaning": "擔任、負責",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[私|わたし]は[二|に][年|ねん][生|せい]のクラスを[受け持|うけも]っています。",
+   "example_zh": "我負責二年級的班。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01798",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「受け持つ」的讀音是？",
+    "options": [
+     "うけもつ",
+     "うけもづ",
+     "うげもつ",
+     "うけもうつ"
+    ],
+    "answer": 0,
+    "explanation": "受け持つ（うけもつ）：擔任、負責。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "臆病",
+   "reading": "おくびょう",
+   "meaning": "膽小",
+   "pos": "名詞・形容動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[私|わたし]は[臆病|おくびょう]で[一人|ひとり]で[行|い]けません。",
+   "example_zh": "我很膽小，沒辦法一個人去。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01808",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「臆病」的讀音是？",
+    "options": [
+     "おくびょ",
+     "おくびょう",
+     "おうくびょう",
+     "おっくびょう"
+    ],
+    "answer": 1,
+    "explanation": "臆病（おくびょう）：膽小。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "過失",
+   "reading": "かしつ",
+   "meaning": "過失",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "これは[私|わたし]の[過失|かしつ]です。",
+   "example_zh": "這是我的過失。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01822",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「過失」的讀音是？",
+    "options": [
+     "かしづ",
+     "かしつ",
+     "かっしつ",
+     "かじつ"
+    ],
+    "answer": 1,
+    "explanation": "過失（かしつ）：過失。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "稼働",
+   "reading": "かどう",
+   "meaning": "運轉、運作",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[工場|こうじょう]は[二十|にじゅう][四|よ][時間|じかん][稼働|かどう]しています。",
+   "example_zh": "工廠二十四小時運轉。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01825",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「稼働」的讀音是？",
+    "options": [
+     "かとう",
+     "がどう",
+     "かどう",
+     "かど"
+    ],
+    "answer": 2,
+    "explanation": "稼働（かどう）：運轉、運作。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "看護",
+   "reading": "かんご",
+   "meaning": "看護",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[母|はは]を[一晩中|ひとばんじゅう][看護|かんご]しました。",
+   "example_zh": "整晚照顧母親。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01830",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「看護」的讀音是？",
+    "options": [
+     "がんご",
+     "かんこ",
+     "かんご",
+     "かんごう"
+    ],
+    "answer": 2,
+    "explanation": "看護（かんご）：看護。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

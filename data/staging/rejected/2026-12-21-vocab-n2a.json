@@ -1,0 +1,63 @@
+{
+ "batch": "n2a",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字量不夠，請持續擴增（N2 高頻詞）",
+ "items": [
+  {
+   "word": "与える",
+   "reading": "あたえる",
+   "meaning": "給予、賦予",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[子供|こども]に[自信|じしん]を[与|あた]える[言葉|ことば]をかけます。",
+   "example_zh": "對孩子說讓他有自信的話。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01782",
+   "exercise": {
+    "type": "reading",
+    "question": "「与える」的讀音是？",
+    "options": [
+     "あだえる",
+     "あったえる",
+     "ちゅうし",
+     "あたえる"
+    ],
+    "answer": 3,
+    "explanation": "与える（あたえる）：給予、賦予。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01733"
+   ]
+  }
+ ]
+}
