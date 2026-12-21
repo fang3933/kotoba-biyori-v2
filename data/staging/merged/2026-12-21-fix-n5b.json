@@ -1,0 +1,764 @@
+{
+ "batch": "fix-n5b",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "振假名修正",
+ "items": [
+  {
+   "word": "誕生日",
+   "reading": "たんじょうび",
+   "meaning": "生日",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[来週|らいしゅう]の[月曜|げつよう][日|び]は[私|わたし]の[誕生|たんじょう][日|び]です。",
+   "example_zh": "下週一是我的生日。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01601",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「誕生日」的讀音是？",
+    "options": [
+     "たんじょうび",
+     "たんじょうひ",
+     "たんしょうび",
+     "だんじょうび"
+    ],
+    "answer": 0,
+    "explanation": "誕生日（たんじょうび）：生日。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "月曜日",
+   "reading": "げつようび",
+   "meaning": "星期一",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[月曜|げつよう][日|び]は[会議|かいぎ]があります。",
+   "example_zh": "星期一有會議。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "火曜日"
+   ],
+   "id": "V-01602",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「月曜日」的讀音是？",
+    "options": [
+     "げつようび",
+     "けつようび",
+     "げづようび",
+     "げつようひ"
+    ],
+    "answer": 0,
+    "explanation": "月曜日（げつようび）：星期一。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "火曜日",
+   "reading": "かようび",
+   "meaning": "星期二",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[火曜|かよう][日|び]に[病院|びょういん]へ[行|い]きます。",
+   "example_zh": "星期二去醫院。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "月曜日"
+   ],
+   "id": "V-01603",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「火曜日」的讀音是？",
+    "options": [
+     "かよび",
+     "かようび",
+     "かようひ",
+     "がようび"
+    ],
+    "answer": 1,
+    "explanation": "火曜日（かようび）：星期二。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "水曜日",
+   "reading": "すいようび",
+   "meaning": "星期三",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[水曜|すいよう][日|び]は[早|はや]く[帰|かえ]ります。",
+   "example_zh": "星期三提早回家。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01604",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「水曜日」的讀音是？",
+    "options": [
+     "ずいようび",
+     "すいようひ",
+     "すいようび",
+     "すいよび"
+    ],
+    "answer": 2,
+    "explanation": "水曜日（すいようび）：星期三。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "木曜日",
+   "reading": "もくようび",
+   "meaning": "星期四",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[木曜|もくよう][日|び]にテストがあります。",
+   "example_zh": "星期四有考試。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01605",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「木曜日」的讀音是？",
+    "options": [
+     "もうくようび",
+     "もっくようび",
+     "もくようび",
+     "もくようひ"
+    ],
+    "answer": 2,
+    "explanation": "木曜日（もくようび）：星期四。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "金曜日",
+   "reading": "きんようび",
+   "meaning": "星期五",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[金曜|きんよう][日|び]の[夜|よる]は[友達|ともだち]と[食事|しょくじ]をします。",
+   "example_zh": "星期五晚上和朋友吃飯。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01606",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「金曜日」的讀音是？",
+    "options": [
+     "ぎんようび",
+     "きんよび",
+     "きんようひ",
+     "きんようび"
+    ],
+    "answer": 3,
+    "explanation": "金曜日（きんようび）：星期五。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "土曜日",
+   "reading": "どようび",
+   "meaning": "星期六",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[土曜|どよう][日|び]は[買い物|かいもの]に[行|い]きます。",
+   "example_zh": "星期六去購物。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01607",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「土曜日」的讀音是？",
+    "options": [
+     "どうようび",
+     "どよび",
+     "どようび",
+     "とようび"
+    ],
+    "answer": 2,
+    "explanation": "土曜日（どようび）：星期六。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "四つ",
+   "reading": "よっつ",
+   "meaning": "四個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[椅子|いす]が[四|よっ]つあります。",
+   "example_zh": "有四張椅子。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01647",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「四つ」的讀音是？",
+    "options": [
+     "よつ",
+     "ようっつ",
+     "よっつ",
+     "よっづ"
+    ],
+    "answer": 2,
+    "explanation": "四つ（よっつ）：四個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "六つ",
+   "reading": "むっつ",
+   "meaning": "六個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[六|むっ]つに[分|わ]けます。",
+   "example_zh": "分成六份。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01649",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「六つ」的讀音是？",
+    "options": [
+     "むつ",
+     "むっづ",
+     "ちず",
+     "むっつ"
+    ],
+    "answer": 3,
+    "explanation": "六つ（むっつ）：六個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "七つ",
+   "reading": "ななつ",
+   "meaning": "七個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[七|なな]つの[海|うみ]を[旅|たび]したいです。",
+   "example_zh": "想環遊七大洋。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01650",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「七つ」的讀音是？",
+    "options": [
+     "ななづ",
+     "ななつ",
+     "さい",
+     "とても"
+    ],
+    "answer": 1,
+    "explanation": "七つ（ななつ）：七個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "八つ",
+   "reading": "やっつ",
+   "meaning": "八個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[八|やっ]つの[箱|ばこ]を[運|はこ]びます。",
+   "example_zh": "搬八個箱子。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01651",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「八つ」的讀音是？",
+    "options": [
+     "やっづ",
+     "やつ",
+     "やっつ",
+     "おりる"
+    ],
+    "answer": 2,
+    "explanation": "八つ（やっつ）：八個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "万",
+   "reading": "まん",
+   "meaning": "萬",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "この[本|ほん]は[一|いち][万|まん][円|えん]です。",
+   "example_zh": "這本書兩千圓。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01653",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「万」的讀音是？",
+    "options": [
+     "まちがえる",
+     "じょうしき",
+     "まん",
+     "はやい"
+    ],
+    "answer": 2,
+    "explanation": "万（まん）：萬。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "歳",
+   "reading": "さい",
+   "meaning": "歲",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[弟|おとうと]は[十|じゅっ][歳|さい]です。",
+   "example_zh": "弟弟十歲。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01655",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「歳」的讀音是？",
+    "options": [
+     "ざい",
+     "さい",
+     "とまどう",
+     "かまう"
+    ],
+    "answer": 1,
+    "explanation": "歳（さい）：歲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "杯",
+   "reading": "はい",
+   "meaning": "杯",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "コーヒーを[二|に][杯|はい][飲|の]みました。",
+   "example_zh": "喝了兩杯咖啡。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01662",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「杯」的讀音是？",
+    "options": [
+     "はい",
+     "ばい",
+     "ごちそう",
+     "こんざつ"
+    ],
+    "answer": 0,
+    "explanation": "杯（はい）：杯。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "番",
+   "reading": "ばん",
+   "meaning": "號、順序",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[私|わたし]は[三|さん][番|ばん]です。",
+   "example_zh": "我是三號。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01663",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「番」的讀音是？",
+    "options": [
+     "はん",
+     "おとこのひと",
+     "へんか",
+     "ばん"
+    ],
+    "answer": 3,
+    "explanation": "番（ばん）：號、順序。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

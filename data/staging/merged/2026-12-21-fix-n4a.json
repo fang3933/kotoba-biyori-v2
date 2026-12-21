@@ -1,0 +1,211 @@
+{
+ "batch": "fix-n4a",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "振假名修正",
+ "items": [
+  {
+   "word": "続ける",
+   "reading": "つづける",
+   "meaning": "繼續",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[毎日|まいにち][日本|にほん][語|ご]の[勉強|べんきょう]を[続|つづ]けています。",
+   "example_zh": "每天持續學日文。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "続く"
+   ],
+   "id": "V-01480",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「続ける」的讀音是？",
+    "options": [
+     "つづっける",
+     "つづける",
+     "つづげる",
+     "つつける"
+    ],
+    "answer": 1,
+    "explanation": "続ける（つづける）：繼續。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "ごみ",
+   "reading": "ごみ",
+   "meaning": "垃圾",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "ごみは[火曜|かよう][日|び]に[出|だ]します。",
+   "example_zh": "垃圾星期二拿出去丟。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01535",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "meaning",
+    "question": "「ごみ」的意思是？",
+    "options": [
+     "常識",
+     "粗暴",
+     "至少（最低限度）",
+     "垃圾"
+    ],
+    "answer": 3,
+    "explanation": "ごみ（名詞）：垃圾。",
+    "auto": true
+   }
+  },
+  {
+   "word": "プレゼント",
+   "reading": "ぷれぜんと",
+   "meaning": "禮物",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[誕生|たんじょう][日|び]にプレゼントをあげます。",
+   "example_zh": "生日送禮物。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01544",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "meaning",
+    "question": "「プレゼント」的意思是？",
+    "options": [
+     "對話",
+     "年齡",
+     "偏離、脫離",
+     "禮物"
+    ],
+    "answer": 3,
+    "explanation": "プレゼント（名詞）：禮物。",
+    "auto": true
+   }
+  },
+  {
+   "word": "試合",
+   "reading": "しあい",
+   "meaning": "比賽",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[日曜|にちよう][日|び]にサッカーの[試合|しあい]があります。",
+   "example_zh": "星期日有足球比賽。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01546",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「試合」的讀音是？",
+    "options": [
+     "しあい",
+     "じあい",
+     "ふかい",
+     "かける"
+    ],
+    "answer": 0,
+    "explanation": "試合（しあい）：比賽。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

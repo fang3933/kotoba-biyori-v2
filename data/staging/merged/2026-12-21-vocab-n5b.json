@@ -1,0 +1,3214 @@
+{
+ "batch": "n5b",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字量不夠，請持續擴增（N5 補充二）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "赤ちゃん",
+   "reading": "あかちゃん",
+   "meaning": "嬰兒",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[隣|となり]の[赤|あか]ちゃんはよく[笑|わら]います。",
+   "example_zh": "隔壁的嬰兒很愛笑。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "子供"
+   ],
+   "id": "V-01597",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「赤ちゃん」的讀音是？",
+    "options": [
+     "あっかちゃん",
+     "あがちゃん",
+     "あかぢゃん",
+     "あかちゃん"
+    ],
+    "answer": 3,
+    "explanation": "赤ちゃん（あかちゃん）：嬰兒。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "男の人",
+   "reading": "おとこのひと",
+   "meaning": "男人",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "あの[男|おとこ]の[人|ひと]は[先生|せんせい]です。",
+   "example_zh": "那位男士是老師。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "女の人"
+   ],
+   "id": "V-01598",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「男の人」的讀音是？",
+    "options": [
+     "おとこのひとう",
+     "おとごのひと",
+     "おどこのひと",
+     "おとこのひと"
+    ],
+    "answer": 3,
+    "explanation": "男の人（おとこのひと）：男人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "女の人",
+   "reading": "おんなのひと",
+   "meaning": "女人",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[入口|いりぐち]に[女|おんな]の[人|ひと]が[立|た]っています。",
+   "example_zh": "入口站著一位女士。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "男の人"
+   ],
+   "id": "V-01599",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「女の人」的讀音是？",
+    "options": [
+     "おんなのうひと",
+     "おうんなのひと",
+     "おんなのひと",
+     "おんなのひど"
+    ],
+    "answer": 2,
+    "explanation": "女の人（おんなのひと）：女人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "大人",
+   "reading": "おとな",
+   "meaning": "大人",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[大人|おとな]は[千|せん][円|えん]です。",
+   "example_zh": "大人票是一千圓。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "子供"
+   ],
+   "id": "V-01600",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「大人」的讀音是？",
+    "options": [
+     "おどな",
+     "おうとな",
+     "おとな",
+     "おとうな"
+    ],
+    "answer": 2,
+    "explanation": "大人（おとな）：大人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "誕生日",
+   "reading": "たんじょうび",
+   "meaning": "生日",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[来週|らいしゅう]の[月曜|げつよう][日|ひ]は[私|わたくし]の[誕生|たんじょう][日|ひ]です。",
+   "example_zh": "下週一是我的生日。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01601",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「誕生日」的讀音是？",
+    "options": [
+     "たんじょうび",
+     "たんじょうひ",
+     "たんしょうび",
+     "だんじょうび"
+    ],
+    "answer": 0,
+    "explanation": "誕生日（たんじょうび）：生日。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "月曜日",
+   "reading": "げつようび",
+   "meaning": "星期一",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[月曜|げつよう][日|ひ]は[会議|かいぎ]があります。",
+   "example_zh": "星期一有會議。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "火曜日"
+   ],
+   "id": "V-01602",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「月曜日」的讀音是？",
+    "options": [
+     "げつようび",
+     "けつようび",
+     "げづようび",
+     "げつようひ"
+    ],
+    "answer": 0,
+    "explanation": "月曜日（げつようび）：星期一。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "火曜日",
+   "reading": "かようび",
+   "meaning": "星期二",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[火曜|かよう][日|ひ]に[病院|びょういん]へ[行|い]きます。",
+   "example_zh": "星期二去醫院。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "月曜日"
+   ],
+   "id": "V-01603",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「火曜日」的讀音是？",
+    "options": [
+     "かよび",
+     "かようび",
+     "かようひ",
+     "がようび"
+    ],
+    "answer": 1,
+    "explanation": "火曜日（かようび）：星期二。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "水曜日",
+   "reading": "すいようび",
+   "meaning": "星期三",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[水曜|すいよう][日|ひ]は[早|はや]く[帰|かえ]ります。",
+   "example_zh": "星期三提早回家。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01604",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「水曜日」的讀音是？",
+    "options": [
+     "ずいようび",
+     "すいようひ",
+     "すいようび",
+     "すいよび"
+    ],
+    "answer": 2,
+    "explanation": "水曜日（すいようび）：星期三。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "木曜日",
+   "reading": "もくようび",
+   "meaning": "星期四",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[木曜|もくよう][日|ひ]にテストがあります。",
+   "example_zh": "星期四有考試。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01605",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「木曜日」的讀音是？",
+    "options": [
+     "もうくようび",
+     "もっくようび",
+     "もくようび",
+     "もくようひ"
+    ],
+    "answer": 2,
+    "explanation": "木曜日（もくようび）：星期四。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "金曜日",
+   "reading": "きんようび",
+   "meaning": "星期五",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[金曜|きんよう][日|ひ]の[夜|よる]は[友達|ともだち]と[食事|しょくじ]をします。",
+   "example_zh": "星期五晚上和朋友吃飯。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01606",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「金曜日」的讀音是？",
+    "options": [
+     "ぎんようび",
+     "きんよび",
+     "きんようひ",
+     "きんようび"
+    ],
+    "answer": 3,
+    "explanation": "金曜日（きんようび）：星期五。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "土曜日",
+   "reading": "どようび",
+   "meaning": "星期六",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[土曜|どよう][日|ひ]は[買い物|かいもの]に[行|い]きます。",
+   "example_zh": "星期六去購物。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01607",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「土曜日」的讀音是？",
+    "options": [
+     "どうようび",
+     "どよび",
+     "どようび",
+     "とようび"
+    ],
+    "answer": 2,
+    "explanation": "土曜日（どようび）：星期六。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "休み",
+   "reading": "やすみ",
+   "meaning": "休息、假日",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[明日|あす]は[休|やす]みです。",
+   "example_zh": "明天放假。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01608",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「休み」的讀音是？",
+    "options": [
+     "やずみ",
+     "やっすみ",
+     "やすみ",
+     "ひろまる"
+    ],
+    "answer": 2,
+    "explanation": "休み（やすみ）：休息、假日。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "机",
+   "reading": "つくえ",
+   "meaning": "書桌",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[机|つくえ]の[上|うえ]に[本|ほん]があります。",
+   "example_zh": "桌上有書。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01609",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「机」的讀音是？",
+    "options": [
+     "つくえ",
+     "づくえ",
+     "つっくえ",
+     "つぐえ"
+    ],
+    "answer": 0,
+    "explanation": "机（つくえ）：書桌。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "椅子",
+   "reading": "いす",
+   "meaning": "椅子",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[椅子|いす]に[座|すわ]って[待|ま]ちます。",
+   "example_zh": "坐在椅子上等。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01610",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「椅子」的讀音是？",
+    "options": [
+     "いず",
+     "なおる",
+     "ふめい",
+     "いす"
+    ],
+    "answer": 3,
+    "explanation": "椅子（いす）：椅子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "黒板",
+   "reading": "こくばん",
+   "meaning": "黑板",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[先生|せんせい]が[黒板|こくばん]に[字|じ]を[書|か]きます。",
+   "example_zh": "老師在黑板寫字。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01611",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「黒板」的讀音是？",
+    "options": [
+     "こくばん",
+     "ごくばん",
+     "こうくばん",
+     "こっくばん"
+    ],
+    "answer": 0,
+    "explanation": "黒板（こくばん）：黑板。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "辞書",
+   "reading": "じしょ",
+   "meaning": "字典",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "わからない[言葉|ことば]は[辞書|じしょ]で[調|しら]べます。",
+   "example_zh": "不懂的詞用字典查。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01612",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「辞書」的讀音是？",
+    "options": [
+     "じじょ",
+     "じしょ",
+     "ししょ",
+     "じしょう"
+    ],
+    "answer": 1,
+    "explanation": "辞書（じしょ）：字典。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "鉛筆",
+   "reading": "えんぴつ",
+   "meaning": "鉛筆",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[鉛筆|えんぴつ]で[名前|なまえ]を[書|か]きます。",
+   "example_zh": "用鉛筆寫名字。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01613",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「鉛筆」的讀音是？",
+    "options": [
+     "えんっぴつ",
+     "えんぴつ",
+     "えんぴづ",
+     "うめる"
+    ],
+    "answer": 1,
+    "explanation": "鉛筆（えんぴつ）：鉛筆。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "絵",
+   "reading": "え",
+   "meaning": "畫",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[壁|かべ]に[絵|え]がかけてあります。",
+   "example_zh": "牆上掛著畫。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01614",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「絵」的讀音是？",
+    "options": [
+     "こさめ",
+     "ねこ",
+     "ばんごはん",
+     "え"
+    ],
+    "answer": 3,
+    "explanation": "絵（え）：畫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歌",
+   "reading": "うた",
+   "meaning": "歌",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[好|す]きな[歌|うた]を[聞|き]きます。",
+   "example_zh": "聽喜歡的歌。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01615",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歌」的讀音是？",
+    "options": [
+     "うだ",
+     "うた",
+     "はる",
+     "おそわる"
+    ],
+    "answer": 1,
+    "explanation": "歌（うた）：歌。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "テレビ",
+   "reading": "てれび",
+   "meaning": "電視",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[夜|よる]はテレビを[見|み]ます。",
+   "example_zh": "晚上看電視。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01616",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「テレビ」的意思是？",
+    "options": [
+     "電視",
+     "可怕",
+     "老人、年長者",
+     "拋棄、見死不救"
+    ],
+    "answer": 0,
+    "explanation": "テレビ（名詞）：電視。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ラジオ",
+   "reading": "らじお",
+   "meaning": "收音機",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[朝|あさ]、ラジオでニュースを[聞|き]きます。",
+   "example_zh": "早上用收音機聽新聞。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01617",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ラジオ」的意思是？",
+    "options": [
+     "收音機",
+     "生鏽",
+     "故障",
+     "出色、漂亮"
+    ],
+    "answer": 0,
+    "explanation": "ラジオ（名詞）：收音機。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "カメラ",
+   "reading": "かめら",
+   "meaning": "相機",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[新|あたら]しいカメラを[買|か]いました。",
+   "example_zh": "買了新相機。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01618",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「カメラ」的意思是？",
+    "options": [
+     "考慮",
+     "相機",
+     "判斷",
+     "滾動"
+    ],
+    "answer": 1,
+    "explanation": "カメラ（名詞）：相機。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "パソコン",
+   "reading": "ぱそこん",
+   "meaning": "電腦",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "パソコンでレポートを[書|か]きます。",
+   "example_zh": "用電腦寫報告。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01619",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「パソコン」的意思是？",
+    "options": [
+     "電腦",
+     "秘密",
+     "離職",
+     "喜歡"
+    ],
+    "answer": 0,
+    "explanation": "パソコン（名詞）：電腦。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "携帯電話",
+   "reading": "けいたいでんわ",
+   "meaning": "手機",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[携帯|けいたい][電話|でんわ]を[忘|わす]れました。",
+   "example_zh": "我忘了帶手機。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01620",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「携帯電話」的讀音是？",
+    "options": [
+     "げいたいでんわ",
+     "けいたいでんわ",
+     "けいたいてんわ",
+     "けいだいでんわ"
+    ],
+    "answer": 1,
+    "explanation": "携帯電話（けいたいでんわ）：手機。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "冷房",
+   "reading": "れいぼう",
+   "meaning": "冷氣",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[暑|あつ]いので[冷房|れいぼう]をつけます。",
+   "example_zh": "因為很熱開冷氣。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "暖房"
+   ],
+   "id": "V-01621",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「冷房」的讀音是？",
+    "options": [
+     "れいぼ",
+     "れいほう",
+     "れいぼう",
+     "てつだう"
+    ],
+    "answer": 2,
+    "explanation": "冷房（れいぼう）：冷氣。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "暖房",
+   "reading": "だんぼう",
+   "meaning": "暖氣",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[寒|さむ]いので[暖房|だんぼう]をつけます。",
+   "example_zh": "因為很冷開暖氣。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "冷房"
+   ],
+   "id": "V-01622",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「暖房」的讀音是？",
+    "options": [
+     "たんぼう",
+     "だんほう",
+     "だんぼ",
+     "だんぼう"
+    ],
+    "answer": 3,
+    "explanation": "暖房（だんぼう）：暖氣。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "風呂",
+   "reading": "ふろ",
+   "meaning": "浴室",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[風呂|ふろ]に[入|はい]ってから[寝|ね]ます。",
+   "example_zh": "洗澡後再睡。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01623",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「風呂」的讀音是？",
+    "options": [
+     "ふろう",
+     "ぶろ",
+     "すぐれる",
+     "ふろ"
+    ],
+    "answer": 3,
+    "explanation": "風呂（ふろ）：浴室。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "寝室",
+   "reading": "しんしつ",
+   "meaning": "臥室",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[寝室|しんしつ]にベッドがあります。",
+   "example_zh": "臥室裡有床。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01624",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「寝室」的讀音是？",
+    "options": [
+     "じんしつ",
+     "しんしづ",
+     "しんしつ",
+     "しんじつ"
+    ],
+    "answer": 2,
+    "explanation": "寝室（しんしつ）：臥室。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "パン屋",
+   "reading": "ぱんや",
+   "meaning": "麵包店",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "パン[屋|や]でパンを[買|か]います。",
+   "example_zh": "在麵包店買麵包。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01625",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「パン屋」的讀音是？",
+    "options": [
+     "わざわざ",
+     "はいる",
+     "きんむ",
+     "ぱんや"
+    ],
+    "answer": 3,
+    "explanation": "パン屋（ぱんや）：麵包店。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "本屋",
+   "reading": "ほんや",
+   "meaning": "書店",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[本屋|ほんや]で[雑誌|ざっし]を[買|か]いました。",
+   "example_zh": "在書店買了雜誌。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01626",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「本屋」的讀音是？",
+    "options": [
+     "ぼんや",
+     "ほうんや",
+     "しんちょく",
+     "ほんや"
+    ],
+    "answer": 3,
+    "explanation": "本屋（ほんや）：書店。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "花屋",
+   "reading": "はなや",
+   "meaning": "花店",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[花屋|はなや]で[花|はな]を[買|か]います。",
+   "example_zh": "在花店買花。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01627",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「花屋」的讀音是？",
+    "options": [
+     "ばなや",
+     "なおす",
+     "かたい",
+     "はなや"
+    ],
+    "answer": 3,
+    "explanation": "花屋（はなや）：花店。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "スーパー",
+   "reading": "すーぱー",
+   "meaning": "超市",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "スーパーで[野菜|やさい]を[買|か]います。",
+   "example_zh": "在超市買蔬菜。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01628",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「スーパー」的意思是？",
+    "options": [
+     "超市",
+     "理解",
+     "賀年卡",
+     "電車車資"
+    ],
+    "answer": 0,
+    "explanation": "スーパー（名詞）：超市。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "犬",
+   "reading": "いぬ",
+   "meaning": "狗",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[犬|いぬ]と[散歩|さんぽ]に[行|い]きます。",
+   "example_zh": "和狗去散步。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "猫"
+   ],
+   "id": "V-01629",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「犬」的讀音是？",
+    "options": [
+     "いぬ",
+     "まじる",
+     "みなおし",
+     "してい"
+    ],
+    "answer": 0,
+    "explanation": "犬（いぬ）：狗。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "猫",
+   "reading": "ねこ",
+   "meaning": "貓",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[猫|ねこ]がソファーで[寝|ね]ています。",
+   "example_zh": "貓在沙發上睡覺。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "犬"
+   ],
+   "id": "V-01630",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「猫」的讀音是？",
+    "options": [
+     "ねこう",
+     "ねこ",
+     "ねご",
+     "さいのう"
+    ],
+    "answer": 1,
+    "explanation": "猫（ねこ）：貓。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "鳥",
+   "reading": "とり",
+   "meaning": "鳥",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[木|き]の[上|うえ]に[鳥|とり]がいます。",
+   "example_zh": "樹上有鳥。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01631",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「鳥」的讀音是？",
+    "options": [
+     "とり",
+     "とうり",
+     "どり",
+     "でんしゃだい"
+    ],
+    "answer": 0,
+    "explanation": "鳥（とり）：鳥。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "馬",
+   "reading": "うま",
+   "meaning": "馬",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[馬|うま]に[乗|の]ったことがあります。",
+   "example_zh": "我騎過馬。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01632",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「馬」的讀音是？",
+    "options": [
+     "ながれる",
+     "ひき",
+     "うま",
+     "じじょう"
+    ],
+    "answer": 2,
+    "explanation": "馬（うま）：馬。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "牛",
+   "reading": "うし",
+   "meaning": "牛",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[牧場|ぼくじょう]で[牛|うし]を[見|み]ました。",
+   "example_zh": "在牧場看到了牛。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01633",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「牛」的讀音是？",
+    "options": [
+     "うじ",
+     "じょうけん",
+     "ちゅうしゃ",
+     "うし"
+    ],
+    "answer": 3,
+    "explanation": "牛（うし）：牛。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "豚",
+   "reading": "ぶた",
+   "meaning": "豬",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[豚肉|ぶたにく]が[好|す]きです。",
+   "example_zh": "我喜歡豬肉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01634",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「豚」的讀音是？",
+    "options": [
+     "ふた",
+     "ぶだ",
+     "ぶた",
+     "せんがん"
+    ],
+    "answer": 2,
+    "explanation": "豚（ぶた）：豬。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "虫",
+   "reading": "むし",
+   "meaning": "蟲",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[夏|なつ]は[虫|むし]が[多|おお]いです。",
+   "example_zh": "夏天蟲很多。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01635",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「虫」的讀音是？",
+    "options": [
+     "むじ",
+     "くれる",
+     "むし",
+     "じじつ"
+    ],
+    "answer": 2,
+    "explanation": "虫（むし）：蟲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "星",
+   "reading": "ほし",
+   "meaning": "星星",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[夜空|よぞら]に[星|ほし]が[見|み]えます。",
+   "example_zh": "夜空中看得到星星。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01636",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「星」的讀音是？",
+    "options": [
+     "ほじ",
+     "ほし",
+     "ほうし",
+     "ぼし"
+    ],
+    "answer": 1,
+    "explanation": "星（ほし）：星星。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "太陽",
+   "reading": "たいよう",
+   "meaning": "太陽",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[太陽|たいよう]が[出|で]てきました。",
+   "example_zh": "太陽出來了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01637",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「太陽」的讀音是？",
+    "options": [
+     "たいよ",
+     "たいよう",
+     "だいよう",
+     "こくふく"
+    ],
+    "answer": 1,
+    "explanation": "太陽（たいよう）：太陽。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "春",
+   "reading": "はる",
+   "meaning": "春天",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[春|はる]になると[花|はな]が[咲|さ]きます。",
+   "example_zh": "到了春天花就會開。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "夏",
+    "秋",
+    "冬"
+   ],
+   "id": "V-01638",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「春」的讀音是？",
+    "options": [
+     "はる",
+     "ばる",
+     "あてる",
+     "ちしき"
+    ],
+    "answer": 0,
+    "explanation": "春（はる）：春天。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "夏",
+   "reading": "なつ",
+   "meaning": "夏天",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[夏|なつ]は[海|うみ]へ[行|い]きたいです。",
+   "example_zh": "夏天想去海邊。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "春",
+    "秋",
+    "冬"
+   ],
+   "id": "V-01639",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「夏」的讀音是？",
+    "options": [
+     "なつ",
+     "なづ",
+     "あせ",
+     "かんきゃく"
+    ],
+    "answer": 0,
+    "explanation": "夏（なつ）：夏天。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "秋",
+   "reading": "あき",
+   "meaning": "秋天",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[秋|あき]は[涼|すず]しくて[気持|きも]ちがいいです。",
+   "example_zh": "秋天涼爽很舒服。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "春",
+    "夏",
+    "冬"
+   ],
+   "id": "V-01640",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「秋」的讀音是？",
+    "options": [
+     "あき",
+     "あぎ",
+     "しんちょく",
+     "はずれる"
+    ],
+    "answer": 0,
+    "explanation": "秋（あき）：秋天。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "冬",
+   "reading": "ふゆ",
+   "meaning": "冬天",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[冬|ふゆ]は[雪|ゆき]がたくさん[降|お]ります。",
+   "example_zh": "冬天會下很多雪。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "春",
+    "夏",
+    "秋"
+   ],
+   "id": "V-01641",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「冬」的讀音是？",
+    "options": [
+     "ふゆ",
+     "ぶゆ",
+     "れいぞうこ",
+     "ねっとだい"
+    ],
+    "answer": 0,
+    "explanation": "冬（ふゆ）：冬天。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "涼しい",
+   "reading": "すずしい",
+   "meaning": "涼爽的",
+   "pos": "形容詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[夜|よる]は[涼|すず]しいです。",
+   "example_zh": "晚上很涼爽。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "寒い",
+    "暖かい"
+   ],
+   "id": "V-01642",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「涼しい」的讀音是？",
+    "options": [
+     "すずしい",
+     "ずずしい",
+     "すずっしい",
+     "すすしい"
+    ],
+    "answer": 0,
+    "explanation": "涼しい（すずしい）：涼爽的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "暖かい",
+   "reading": "あたたかい",
+   "meaning": "溫暖的",
+   "pos": "形容詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[今日|きょう]は[暖|あたた]かい[日|ひ]です。",
+   "example_zh": "今天是溫暖的日子。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "涼しい"
+   ],
+   "id": "V-01643",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「暖かい」的讀音是？",
+    "options": [
+     "あったたかい",
+     "あたったかい",
+     "あたたかい",
+     "あたたっかい"
+    ],
+    "answer": 2,
+    "explanation": "暖かい（あたたかい）：溫暖的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一つ",
+   "reading": "ひとつ",
+   "meaning": "一個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "りんごを[一|ひと]つください。",
+   "example_zh": "請給我一顆蘋果。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01644",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一つ」的讀音是？",
+    "options": [
+     "ひとうつ",
+     "ひどつ",
+     "びとつ",
+     "ひとつ"
+    ],
+    "answer": 3,
+    "explanation": "一つ（ひとつ）：一個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "二つ",
+   "reading": "ふたつ",
+   "meaning": "兩個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "ケーキを[二|ふた]つ[買|か]います。",
+   "example_zh": "買兩個蛋糕。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01645",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「二つ」的讀音是？",
+    "options": [
+     "ふったつ",
+     "ふたつ",
+     "ふたづ",
+     "ふだつ"
+    ],
+    "answer": 1,
+    "explanation": "二つ（ふたつ）：兩個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "三つ",
+   "reading": "みっつ",
+   "meaning": "三個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[卵|たまご]を[三|みっ]つ[使|つか]います。",
+   "example_zh": "用三顆蛋。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01646",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「三つ」的讀音是？",
+    "options": [
+     "みっづ",
+     "みっつ",
+     "みつ",
+     "あらかじめ"
+    ],
+    "answer": 1,
+    "explanation": "三つ（みっつ）：三個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "四つ",
+   "reading": "よっつ",
+   "meaning": "四個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[椅子|いす]が[四|よん]つあります。",
+   "example_zh": "有四張椅子。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01647",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「四つ」的讀音是？",
+    "options": [
+     "よつ",
+     "ようっつ",
+     "よっつ",
+     "よっづ"
+    ],
+    "answer": 2,
+    "explanation": "四つ（よっつ）：四個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "五つ",
+   "reading": "いつつ",
+   "meaning": "五個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "みかんを[五|いつ]つ[食|た]べました。",
+   "example_zh": "吃了五顆橘子。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01648",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「五つ」的讀音是？",
+    "options": [
+     "いっつつ",
+     "いつづ",
+     "いづつ",
+     "いつつ"
+    ],
+    "answer": 3,
+    "explanation": "五つ（いつつ）：五個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "六つ",
+   "reading": "むっつ",
+   "meaning": "六個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[六|むい]つに[分|わ]けます。",
+   "example_zh": "分成六份。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01649",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「六つ」的讀音是？",
+    "options": [
+     "むつ",
+     "むっづ",
+     "ちず",
+     "むっつ"
+    ],
+    "answer": 3,
+    "explanation": "六つ（むっつ）：六個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "七つ",
+   "reading": "ななつ",
+   "meaning": "七個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[七つの海|ななつのうみ]を[旅|たび]したいです。",
+   "example_zh": "想環遊七大洋。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01650",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「七つ」的讀音是？",
+    "options": [
+     "ななづ",
+     "ななつ",
+     "さい",
+     "とても"
+    ],
+    "answer": 1,
+    "explanation": "七つ（ななつ）：七個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "八つ",
+   "reading": "やっつ",
+   "meaning": "八個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[八|よう]つの[箱|ばこ]を[運|はこ]びます。",
+   "example_zh": "搬八個箱子。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01651",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「八つ」的讀音是？",
+    "options": [
+     "やっづ",
+     "やつ",
+     "やっつ",
+     "おりる"
+    ],
+    "answer": 2,
+    "explanation": "八つ（やっつ）：八個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "九つ",
+   "reading": "ここのつ",
+   "meaning": "九個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[九|ここの]つになる[子供|こども]がいます。",
+   "example_zh": "有一個快九歲的孩子。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01652",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「九つ」的讀音是？",
+    "options": [
+     "ここのづ",
+     "ごこのつ",
+     "ここのうつ",
+     "ここのつ"
+    ],
+    "answer": 3,
+    "explanation": "九つ（ここのつ）：九個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "万",
+   "reading": "まん",
+   "meaning": "萬",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "この[本|ほん]は[二千|にせん][円|えん]です。",
+   "example_zh": "這本書兩千圓。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01653",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「万」的讀音是？",
+    "options": [
+     "まちがえる",
+     "じょうしき",
+     "まん",
+     "はやい"
+    ],
+    "answer": 2,
+    "explanation": "万（まん）：萬。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "円",
+   "reading": "えん",
+   "meaning": "日圓",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "このパンは[百|ひゃく][五十|ごじゅう][円|えん]です。",
+   "example_zh": "這個麵包一百五十圓。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01654",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「円」的讀音是？",
+    "options": [
+     "みじたく",
+     "えん",
+     "かんこう",
+     "ぎろん"
+    ],
+    "answer": 1,
+    "explanation": "円（えん）：日圓。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歳",
+   "reading": "さい",
+   "meaning": "歲",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[弟|おとうと]は[十|じゅう][歳|さい]です。",
+   "example_zh": "弟弟十歲。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01655",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歳」的讀音是？",
+    "options": [
+     "ざい",
+     "さい",
+     "とまどう",
+     "かまう"
+    ],
+    "answer": 1,
+    "explanation": "歳（さい）：歲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "回",
+   "reading": "かい",
+   "meaning": "次",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[一|いち][週間|しゅうかん]に[二|に][回|かい][運動|うんどう]します。",
+   "example_zh": "一週運動兩次。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01656",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「回」的讀音是？",
+    "options": [
+     "がい",
+     "こうりょ",
+     "きょり",
+     "かい"
+    ],
+    "answer": 3,
+    "explanation": "回（かい）：次。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "枚",
+   "reading": "まい",
+   "meaning": "張（薄物）",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[切手|きって]を[三|さん][枚|まい]ください。",
+   "example_zh": "請給我三張郵票。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01657",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「枚」的讀音是？",
+    "options": [
+     "むり",
+     "しだいに",
+     "まい",
+     "いらっしゃる"
+    ],
+    "answer": 2,
+    "explanation": "枚（まい）：張（薄物）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "冊",
+   "reading": "さつ",
+   "meaning": "本（書）",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[本|ほん]を[二|に][冊|さつ][借|か]りました。",
+   "example_zh": "借了兩本書。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01658",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「冊」的讀音是？",
+    "options": [
+     "さづ",
+     "ざつ",
+     "さつ",
+     "さす"
+    ],
+    "answer": 2,
+    "explanation": "冊（さつ）：本（書）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "台",
+   "reading": "だい",
+   "meaning": "台（機器）",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[車|くるま]が[二|に][台|だい]あります。",
+   "example_zh": "有兩輛車。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01659",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「台」的讀音是？",
+    "options": [
+     "だい",
+     "たい",
+     "ちこく",
+     "するどい"
+    ],
+    "answer": 0,
+    "explanation": "台（だい）：台（機器）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "匹",
+   "reading": "ひき",
+   "meaning": "隻（小動物）",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[猫|ねこ]を[二|に][匹|ひき][飼|か]っています。",
+   "example_zh": "養了兩隻貓。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01660",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「匹」的讀音是？",
+    "options": [
+     "びき",
+     "ひぎ",
+     "たかめる",
+     "ひき"
+    ],
+    "answer": 3,
+    "explanation": "匹（ひき）：隻（小動物）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "個",
+   "reading": "こ",
+   "meaning": "個",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "りんごを[五|ご][個|こ][買|か]いました。",
+   "example_zh": "買了五顆蘋果。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01661",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「個」的讀音是？",
+    "options": [
+     "ご",
+     "こう",
+     "あく",
+     "こ"
+    ],
+    "answer": 3,
+    "explanation": "個（こ）：個。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "杯",
+   "reading": "はい",
+   "meaning": "杯",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "コーヒーを[二|に][杯|ばい][飲|の]みました。",
+   "example_zh": "喝了兩杯咖啡。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01662",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「杯」的讀音是？",
+    "options": [
+     "はい",
+     "ばい",
+     "ごちそう",
+     "こんざつ"
+    ],
+    "answer": 0,
+    "explanation": "杯（はい）：杯。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "番",
+   "reading": "ばん",
+   "meaning": "號、順序",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[私|わたくし]は[三|さん][番|ばん]です。",
+   "example_zh": "我是三號。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01663",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「番」的讀音是？",
+    "options": [
+     "はん",
+     "おとこのひと",
+     "へんか",
+     "ばん"
+    ],
+    "answer": 3,
+    "explanation": "番（ばん）：號、順序。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}
