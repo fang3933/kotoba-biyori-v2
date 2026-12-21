@@ -5,15 +5,19 @@ const load=async()=>{if(ST||loading)return;loading=true;try{ST=await fetch("data
 const prog=()=>(S.sty??={});
 const sts=()=>ST?ST.stories:[];
 const lessons=()=>Object.values(S.days||{}).reduce((a,x)=>a+(x.n||0),0);
-const locked=s=>{if(!s.after)return false;const g=prog()[s.after];if(!g||!g.done)return true;return g.ln!=null&&lessons()<=g.ln};
+const COST=3,tk=()=>S.tk||0;
+const md=d=>{const x=new Date(d);return `${x.getMonth()+1}/${x.getDate()}（一）`};
+const locked=s=>{if(!s.after)return false;const g=prog()[s.after];if(!g||!g.done)return true;if((prog()[s.id]||{}).early)return false;return !!s.release&&TODAY()<s.release};
+const lockMsg=s=>{const g=prog()[s.after];if(!g||!g.done)return"先看完上一話。";const ok=tk()>=COST;return`每週一更新，${md(s.release)}開放。<br>你有 <b>${tk()}</b> 代幣；用 ${COST} 代幣可搶先看。${ok?"":"<br>做課程可賺代幣（每課首次完成 +2）。"}`};
+const earlyBtn=s=>{const g=prog()[s.after];return g&&g.done?`<button class="btn pri" data-a="syearly" data-v="${s.id}" ${tk()>=COST?"":"disabled"}>用 ${COST} 代幣搶先看</button>`:""};
 const ev=(n,p)=>{try{typeof track==="function"&&track(n,p)}catch(e){}};
 const stage=(s,p)=>`<div class="sy-st"><div class="sy-bg" style="background-image:url(assets/worlds/${s.bg}.webp)"></div><div class="sy-mc">${MASCOT("idle",96,1)}</div><img class="sy-im" src="assets/story/${s.id}/${p.img}.webp" alt="" onload="this.parentNode.classList.add('has')" onerror="this.remove()">${p.who?`<span class="sy-nm">${esc(p.who)}</span>`:""}</div>`;
 
 VIEWS.sl=()=>{
   if(!ST){load().then(()=>{if(V.v==="sl")render()});return`<div class="kana sy"><p class="mute c">読み込み中…</p></div>`}
   return`<div class="kana sy"><div class="k-hd">${MASCOT("point",84,1)}<div><h2>ストーリーで学ぶ</h2><p>場景故事：跟著主角在日本生活，邊看邊選出自然的日文。</p></div></div>
-  <div class="sy-list">${sts().map(s=>{const g=prog()[s.id];const lk=locked(s);return lk?`<div class="sy-c lock"><span class="sy-lv">第 ${sts().indexOf(s)+1} 話</span><b>🔒 ${esc(s.title)}</b><small>${(prog()[s.after]||{}).done?"完成 1 課課程，就能看下一話。":"先完成上一話，才能看到這一話。"}</small></div>`:`<button class="sy-c" data-a="sy" data-v="${s.id}"><span class="sy-lv">第 ${sts().indexOf(s)+1} 話・${s.level}</span><b>${esc(s.title)}</b><small>學完你能：${esc(s.goal)}</small><em>${g?.done?`✓ 完成・最佳 ${g.best}%`:"未完成"}</em></button>`}).join("")}</div>
-  <div class="sy-c lock"><span class="sy-lv">第 ${sts().length+1} 話</span><b>🔒 ひみつの店長</b><small>製作中。第 2 話結尾的答案在這裡。</small></div><p class="mute small">劇本與題目為原創草稿，尚未經母語者校對；插圖製作中。</p></div>`};
+  <div class="sy-list">${sts().map(s=>{const g=prog()[s.id];const lk=locked(s);return lk?`<div class="sy-c lock"><span class="sy-lv">第 ${sts().indexOf(s)+1} 話</span><b>🔒 ${esc(s.title)}</b><small>${lockMsg(s)}</small>${earlyBtn(s)}</div>`:`<button class="sy-c" data-a="sy" data-v="${s.id}"><span class="sy-lv">第 ${sts().indexOf(s)+1} 話・${s.level}</span><b>${esc(s.title)}</b><small>學完你能：${esc(s.goal)}</small><em>${g?.done?`✓ 完成・最佳 ${g.best}%`:"未完成"}</em></button>`}).join("")}</div>
+  <div class="sy-c lock"><span class="sy-lv">第 ${sts().length+1} 話</span><b>🔒 ひみつの店長</b><small>製作中。第 2 話結尾的答案在這裡。</small></div><p class="mute small">🪙 代幣 ${tk()}　每課首次完成 +2；每週一更新新的一話。</p><p class="mute small">劇本與題目為原創草稿，尚未經母語者校對；插圖製作中。</p></div>`};
 
 VIEWS.sp=()=>{const q=st.sp;if(!q)return VIEWS.sl();const s=q.s,n=s.panels.length;
   if(q.i>=n){const tot=q.tot,pc=tot?Math.round(100*q.ok/tot):100;
@@ -22,7 +26,7 @@ VIEWS.sp=()=>{const q=st.sp;if(!q)return VIEWS.sl();const s=q.s,n=s.panels.lengt
     <p>選擇題答對 ${q.ok} / ${tot}（${pc}%）</p>
     ${s.teaser?`<div class="sy-tz"><small>次回予告</small><p>${rb(s.teaser)}</p></div>`:""}
     ${q.miss.length?`<div class="pt-miss"><h3>再看一次</h3>${q.miss.map(m=>`<div class="pt-m"><p>${rb(m.line)}</p><small>${rb(m.why)}</small></div>`).join("")}</div>`:""}
-    <div class="k-go">${(()=>{const nx=sts().find(x=>x.after===s.id);return nx?(locked(nx)?`<button class="btn pri big" data-a="tab" data-v="gmap">🔒 完成 1 課，解鎖下一話 ▶</button>`:`<button class="btn pri big" data-a="sy" data-v="${nx.id}">下一話：${esc(nx.title)} ▶</button>`):`<p class="mute small">下一話製作中，敬請期待。</p>`})()}<button class="btn big" data-a="syagain" data-v="${s.id}">再玩一次</button><button class="btn big" data-a="sylist">回故事清單</button></div></div>`}
+    <div class="k-go">${(()=>{const nx=sts().find(x=>x.after===s.id);return nx?(locked(nx)?`<p class="sy-wait">${lockMsg(nx)}</p>${earlyBtn(nx)}<button class="btn big" data-a="tab" data-v="gmap">去做課程賺代幣 ▶</button>`:`<button class="btn pri big" data-a="sy" data-v="${nx.id}">下一話：${esc(nx.title)} ▶</button>`):`<p class="mute small">下一話製作中，敬請期待。</p>`})()}<button class="btn big" data-a="syagain" data-v="${s.id}">再玩一次</button><button class="btn big" data-a="sylist">回故事清單</button></div></div>`}
   const p=s.panels[q.i],pk=p.pick,done=q.sel!=null,zh=q.zh;
   const blank=pk&&pk.s?pk.s.includes("（　）"):false;
   const a=pk?pk.o[pk.a]:"";
@@ -51,7 +55,8 @@ Object.assign(A,{
  syans:v=>{const q=st.sp;if(q.sel!=null)return;const p=q.s.panels[q.i],pk=p.pick;q.sel=+v;q.good=q.sel===pk.a;q.tot++;
   if(q.good){q.ok++;sfx("good")}else{sfx("bad");q.miss.push({line:pk.s&&pk.s.includes("（　）")?pk.s.replace("（　）",pk.o[pk.a]):pk.o[pk.a],why:pk.why})}
   render()},
- synext:()=>{const q=st.sp;q.i++;prep();if(q.i>=q.s.panels.length){const pc=q.tot?Math.round(100*q.ok/q.tot):100,g=(prog()[q.s.id]??={best:0,plays:0});g.done=true;g.best=Math.max(g.best,pc);g.plays++;g.last=TODAY();g.ln=lessons();S.xp=(S.xp||0)+5+q.ok*3;save();sfx("done");ev("story_complete",{story:q.s.id,ok:q.ok,total:q.tot})}render();scrollTo(0,0)}
+ syearly:v=>{const s=sts().find(x=>x.id===v);if(!s||tk()<COST)return;S.tk=tk()-COST;(prog()[s.id]??={best:0,plays:0}).early=true;save();sfx&&sfx("good");A.sy(v)},
+ synext:()=>{const q=st.sp;q.i++;prep();if(q.i>=q.s.panels.length){const pc=q.tot?Math.round(100*q.ok/q.tot):100,g=(prog()[q.s.id]??={best:0,plays:0});g.done=true;g.best=Math.max(g.best,pc);g.plays++;g.last=TODAY();S.xp=(S.xp||0)+5+q.ok*3;save();sfx("done");ev("story_complete",{story:q.s.id,ok:q.ok,total:q.tot})}render();scrollTo(0,0)}
 });
 const _l4=VIEWS.learn;VIEWS.learn=()=>`<div class="mylink k-entry"><button class="btn pri" data-a="go2" data-v="sl">📖 ストーリーで學ぶ：咖啡店、便利商店</button></div>`+_l4();
 Object.assign(GRP,{sl:"learn",sp:"learn"});Object.assign(TITLES,{sl:"ストーリー",sp:"ストーリー"});

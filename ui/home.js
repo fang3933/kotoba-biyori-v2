@@ -90,3 +90,7 @@ const _r=render;render=function(a){if(V.v==="cover"||V.v==="home"){V={v:"today",
   const blk=`<div class="gc-ss"><div class="td-sh"><span>${lv} 學習進度</span><b>${left>0?`已走了 ${d} ／ ${N} 話`:`${lv} 這一段走完了 🎉`}</b></div><div class="td-pb"><i style="width:${Math.round(d/N*100)}%"></i></div>
    <p>${left>0?`又前進一話。這一段還有 <b>${left}</b> 話。${nx?`<br>次回予告：第${o.n+2}話「${esc(nx)}」`:""}`:`你走完了 ${lv} 全部 ${N} 話。學習沒有終點，下一段可以接著走。`}</p></div>`;
   return h.replace('<div class="gc-msg">',blk+'<div class="gc-msg">')}})();
+
+/* 代幣：每課首次完成 +2；可用來搶先看連載故事 */
+(()=>{const _f=gFinish;gFinish=function(){try{if(GQ&&!gp(GQ.s.lv,GQ.n)){S.tk=(S.tk||0)+2;save()}}catch(e){}return _f.apply(this,arguments)}
+const _c=VIEWS.clear;VIEWS.clear=()=>{let h=_c();const o=GQ&&GQ.out;if(!o||!o.first)return h;return h.replace('<div class="gc-msg">',`<p class="gc-tk">🪙 代幣 +2（共 ${S.tk||0}）　用來搶先看連載故事</p><div class="gc-msg">`)}})();
