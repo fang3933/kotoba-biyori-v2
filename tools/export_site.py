@@ -86,6 +86,7 @@ def build():
         if v.get("similar_pair"):
             sp = v["similar_pair"]; o["sim"] = sp
             o["similar"] = f"{sp['a']} ⇔ {sp['b']}：{sp['note']}"
+        if v.get("confusable"): o["confusable"] = v["confusable"]
         o["tier"] = "ready" if o["example"] else "core"
         Vo.append(o); seen.add((v["word"], kana))
     for x in xv:
