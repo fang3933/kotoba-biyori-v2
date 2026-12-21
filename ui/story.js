@@ -18,7 +18,7 @@ VIEWS.sl=()=>{
   if(!ST){load().then(()=>{if(V.v==="sl")render()});return`<div class="kana sy"><p class="mute c">読み込み中…</p></div>`}
   return`<div class="kana sy"><div class="k-hd">${MASCOT("point",84,1)}<div><h2>ストーリーで学ぶ</h2><p>場景故事：跟著主角在日本生活，邊看邊選出自然的日文。</p></div></div>
   <div class="sy-list">${sts().map(s=>{const g=prog()[s.id];const lk=locked(s);return lk?`<div class="sy-c lock"><span class="sy-lv">第 ${sts().indexOf(s)+1} 話</span><b>🔒 ${esc(s.title)}</b><small>${lockMsg(s)}</small>${earlyBtn(s)}</div>`:`<button class="sy-c" data-a="sy" data-v="${s.id}"><span class="sy-lv">第 ${sts().indexOf(s)+1} 話・${s.level}</span><b>${esc(s.title)}</b><small>學完你能：${esc(s.goal)}</small><em>${g?.done?`✓ 完成・最佳 ${g.best}%`:"未完成"}</em></button>`}).join("")}</div>
-  <div class="sy-c lock"><span class="sy-lv">第 ${sts().length+1} 話</span><b>🔒 ひみつの店長</b><small>製作中。第 2 話結尾的答案在這裡。</small></div><p class="mute small">🪙 代幣 ${tk()}　每課首次完成 +2；每週一更新新的一話。</p><p class="mute small">劇本與題目為原創草稿，尚未經母語者校對；插圖製作中。</p></div>`};
+  <div class="sy-c lock"><span class="sy-lv">第 ${sts().length+1} 話</span><b>🔒 はじめてのアルバイト（仮）</b><small>製作中。第 3 話結尾的邀請，答案在下一話。</small></div><p class="mute small">🪙 代幣 ${tk()}　每課首次完成 +2；每週一更新新的一話。</p><p class="mute small">劇本與題目為原創草稿，尚未經母語者校對；插圖製作中。</p></div>`};
 
 VIEWS.sp=()=>{const q=st.sp;if(!q)return VIEWS.sl();const s=q.s,n=s.panels.length;
   if(q.i>=n){const tot=q.tot,pc=tot?Math.round(100*q.ok/tot):100;

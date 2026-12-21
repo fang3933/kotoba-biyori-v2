@@ -92,3 +92,27 @@
 - 角色一致最重要：先做「リン／さくら／たなか」的角色設定圖，再用參考圖生成每一格。
 - 第 2 話 p8 的人物剪影先不要露臉，第 3 話才揭曉（第 3 話尚未寫，揭曉的人物之後再補設定）。
 - 目前網站內的插圖是我用程式畫的簡化版，檔名相同的 WebP 蓋過去即可，不用改程式。
+
+## 第 3 話｜ひみつの店長（N5，2027-01-04 開放）
+新角色：**山田さん**（男性，約 50 歲，リン的大家さん，也是便利商店店長）。外型要與第 2 話 p8 門口的匿名剪影一致：高個子、肩膀寬、短髮、深色上衣；溫和、略帶疲憊的笑容。在便利商店時外面加綠白條紋圍裙（與たなか制服同色系）。請先做一張山田さん的角色設定圖，再生成各格。
+
+- **p0**｜旁白：ドアから出てきたのは、リンの大家さん、山田さんだった。
+  - 提示詞（接在統一風格後面）：Back-room door of a Japanese convenience store at night opening, a tall middle-aged man (Yamada, short dark hair, kind tired smile, green-and-white striped apron over a dark cardigan) stepping out into the light, Lin in the foreground seen from behind looking surprised, Tanaka standing aside. The earlier anonymous silhouette now revealed. Warm store lighting.
+- **p1**（山田さん）｜あら、リンさん！その財布、どこにありましたか。
+  - 提示詞：Yamada at the counter, surprised and delighted, pointing gently at the wallet in Lin's hands; Lin looks slightly embarrassed but smiling. Medium two-shot, convenience store interior.
+- **p2**（山田さん）｜拾ってくれて、ありがとう。
+  - 提示詞：Yamada bowing his head slightly in thanks with a warm smile, hand on chest; Lin waves her hands modestly. Medium shot.
+- **p3**（山田さん）｜昨日、カフェでコーヒーを飲みました。そのとき、財布を忘れたんです。
+  - 提示詞：Yamada scratching the back of his head with a sheepish smile, looking embarrassed; a small inset-style background hint of the cafe from episode 1 (soft warm blur, no text). Medium shot.
+- **p4**（山田さん）｜お礼に、おにぎりをどうぞ。
+  - 提示詞：Yamada holding out a rice ball toward Lin with both hands; Lin raising one palm in a polite "no thank you" gesture, smiling. Close medium shot at the counter.
+- **p5**（山田さん）｜じゃあ、あたたかいお茶はどうですか。
+  - 提示詞：Yamada pouring hot tea from a small thermos into a paper cup behind the counter, steam rising; Lin smiling and nodding, accepting. Cozy mood.
+- **p6**（リン）｜山田さんは、このコンビニの店長ですか。
+  - 提示詞：Lin holding the paper cup of tea, tilting her head with curious eyes toward Yamada; Tanaka in the background pretending to arrange shelves. Medium shot.
+- **p7**（山田さん）｜はい。このコンビニは、わたしの家族の店です。アパートも、わたしの家です。
+  - 提示詞：Yamada explaining proudly with an open hand, a small framed family photo on the shelf behind the counter (no readable text); Lin listening with surprise. Medium shot, soft light.
+- **p8**（山田さん）｜リンさん、このコンビニで、アルバイトをしませんか。
+  - 提示詞：Yamada leaning slightly forward over the counter, offering a friendly invitation; a plain job-notice paper taped nearby with no readable text. Lin's eyes widening in surprise. Dramatic but gentle framing.
+- **p9**｜旁白：リンは、すぐに答えられなかった。レジの向こうで、たなかが小さく笑っている——。
+  - 提示詞：Lin in the foreground looking down in thought, hands wrapped around the tea cup; in the soft-focus background Tanaka at the register smiling quietly. Slightly melancholy-hopeful, end-of-episode cliffhanger.
