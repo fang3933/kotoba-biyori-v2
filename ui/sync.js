@@ -17,4 +17,11 @@ Object.assign(A,{
  bkfile:()=>{const i=document.createElement("input");i.type="file";i.accept=".json,application/json";i.onchange=()=>{const f=i.files&&i.files[0];if(!f)return;const r=new FileReader();r.onload=()=>imp(String(r.result));r.readAsText(f)};i.click()},
  bkcopy:()=>{const t=JSON.stringify(S);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>alert("已複製備份碼。到新的地方，貼進「備份」欄位後按匯入。"),()=>{const x=document.querySelector("#bk");if(x){x.value=t;x.select();alert("請手動複製欄位內容。")}else alert("無法複製，請改用「下載備份檔」。")})}
 });
+
+/* 要求瀏覽器「持久保存」資料，降低被自動清除的機會（Safari／Chrome 部分支援） */
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+/* 預覽頁（非正式網址）可能不保留紀錄：顯示提醒 */
+const host=location.hostname,official=/\.github\.io$/.test(host)||/^(localhost|127\.0\.0\.1)$/.test(host);
+const warn=()=>official?"":`<div class="card bkw"><p class="small"><b>你現在開的是預覽頁。</b>預覽頁可能不會保留學習紀錄（每次打開可能從第一關開始）。要長期學習，請改用正式網址（GitHub Pages）；紀錄可在設定頁「下載備份檔」再匯入。</p></div>`;
+const _g=VIEWS.gmap;VIEWS.gmap=function(){return warn()+_g.apply(this,arguments)};
 })();
