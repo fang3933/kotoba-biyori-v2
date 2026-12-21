@@ -1,0 +1,484 @@
+{
+ "batch": "fix-n5a",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "振假名修正",
+ "items": [
+  {
+   "word": "去年",
+   "reading": "きょねん",
+   "meaning": "去年",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[去年|きょねん]、[日本|にほん]へ[行|い]きました。",
+   "example_zh": "去年去了日本。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "来年",
+    "今年"
+   ],
+   "id": "V-01324",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「去年」的讀音是？",
+    "options": [
+     "ぎょねん",
+     "きょうねん",
+     "きょねん",
+     "うたがう"
+    ],
+    "answer": 2,
+    "explanation": "去年（きょねん）：去年。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "午前",
+   "reading": "ごぜん",
+   "meaning": "上午",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[午前|ごぜん][九|く][時|じ]に[会議|かいぎ]が[始|はじ]まります。",
+   "example_zh": "上午九點開始開會。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "午後"
+   ],
+   "id": "V-01336",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「午前」的讀音是？",
+    "options": [
+     "ごせん",
+     "ごうぜん",
+     "ごぜん",
+     "こぜん"
+    ],
+    "answer": 2,
+    "explanation": "午前（ごぜん）：上午。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "少し",
+   "reading": "すこし",
+   "meaning": "一點點",
+   "pos": "副詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[日本|にほん][語|ご]が[少|すこ]しわかります。",
+   "example_zh": "懂一點點日文。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "少ない"
+   ],
+   "id": "V-01340",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「少し」的讀音是？",
+    "options": [
+     "すこし",
+     "すこうし",
+     "すごし",
+     "すこじ"
+    ],
+    "answer": 0,
+    "explanation": "少し（すこし）：一點點。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "好き",
+   "reading": "すき",
+   "meaning": "喜歡",
+   "pos": "形容動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[私|わたし]は[猫|ねこ]が[好|す]きです。",
+   "example_zh": "我喜歡貓。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "嫌い"
+   ],
+   "id": "V-01357",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「好き」的讀音是？",
+    "options": [
+     "ずき",
+     "すき",
+     "すぎ",
+     "かわり"
+    ],
+    "answer": 1,
+    "explanation": "好き（すき）：喜歡。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "狭い",
+   "reading": "せまい",
+   "meaning": "狹窄的",
+   "pos": "形容詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[私|わたし]の[部屋|へや]は[狭|せま]いです。",
+   "example_zh": "我的房間很窄。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "広い"
+   ],
+   "id": "V-01373",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「狭い」的讀音是？",
+    "options": [
+     "ぜまい",
+     "しえん",
+     "せまい",
+     "おんしゃ"
+    ],
+    "answer": 2,
+    "explanation": "狭い（せまい）：狹窄的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "閉まる",
+   "reading": "しまる",
+   "meaning": "（門）關上",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[店|みせ]は[九|く][時|じ]に[閉|し]まります。",
+   "example_zh": "店九點關門。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "閉める",
+    "開く"
+   ],
+   "id": "V-01421",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「閉まる」的讀音是？",
+    "options": [
+     "じまる",
+     "くもり",
+     "こども",
+     "しまる"
+    ],
+    "answer": 3,
+    "explanation": "閉まる（しまる）：（門）關上。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "始まる",
+   "reading": "はじまる",
+   "meaning": "開始（自動詞）",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[授業|じゅぎょう]は[九|く][時|じ]に[始|はじ]まります。",
+   "example_zh": "課九點開始。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "始める"
+   ],
+   "id": "V-01432",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「始まる」的讀音是？",
+    "options": [
+     "はしまる",
+     "ばじまる",
+     "かいしゃ",
+     "はじまる"
+    ],
+    "answer": 3,
+    "explanation": "始まる（はじまる）：開始（自動詞）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "出る",
+   "reading": "でる",
+   "meaning": "出去、出來",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[七|しち][時|じ]に[家|いえ]を[出|で]ます。",
+   "example_zh": "七點出門。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "出す"
+   ],
+   "id": "V-01436",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「出る」的讀音是？",
+    "options": [
+     "てる",
+     "あむ",
+     "でる",
+     "はたす"
+    ],
+    "answer": 2,
+    "explanation": "出る（でる）：出去、出來。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "生まれる",
+   "reading": "うまれる",
+   "meaning": "出生",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[私|わたし]は[台北|たいぺい]で[生|う]まれました。",
+   "example_zh": "我在台北出生。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01458",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「生まれる」的讀音是？",
+    "options": [
+     "ちがう",
+     "ぼうし",
+     "にゅーす",
+     "うまれる"
+    ],
+    "answer": 3,
+    "explanation": "生まれる（うまれる）：出生。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

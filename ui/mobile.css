@@ -1,0 +1,33 @@
+/* 手機版面修正：字級、行距、換行、觸控尺寸 */
+@media (max-width:480px){
+ .td-hl small,.td-rec small,.hud-t small,.stat,.qt small,.mt small,.rc small,.chn small,.kc small,.stk small,.bdg small,.td-last{font-size:12px}
+ .td-t{font-size:12px}.td-t small,.td-t span{font-size:12px}
+ .nl{font-size:12px}.rv{font-size:11px}
+ .k{font-size:12px;letter-spacing:.08em}
+ .chip{font-size:13px;line-height:1.2;min-height:32px;display:inline-flex;align-items:center;justify-content:center}
+ /* 文法句型：不要把一個詞切成直排 */
+ .struct{gap:6px 4px}.struct i{flex:none}
+ .ch{line-height:1.5;padding:6px 10px;font-size:14px;max-width:100%}
+ .ch.main,.ch.cn,.ch.cg,.ch.cx{white-space:nowrap}
+ /* 閱讀：標題不孤字、內文行距給振假名空間 */
+ .mag .magcover{padding:16px 14px}
+ .mag .magcover h2{font-size:22px;line-height:1.45;text-wrap:balance;overflow-wrap:anywhere}
+ .article p{line-height:2.35;margin:12px 0}
+ /* 按鈕與選單的觸控高度 */
+ .lvp{min-height:40px;padding:6px 14px}
+ .chb{min-height:44px;min-width:44px}
+ .btn{line-height:1.4}
+ .bt{line-height:1.4}
+ .btn.ghost.icon,.icon{min-height:44px}
+ select{min-height:44px}
+ .item{line-height:1.6;padding:12px 14px}
+ /* 長文字換行 */
+ .lc-t{white-space:normal;overflow:visible;line-height:1.35}
+ h2{overflow-wrap:anywhere}
+ .gdet .k,.card p{line-height:1.7}
+ rt{font-size:.56em}
+ .td-hook,.td-eta,.gc-ss p,.sy-tz p{text-wrap:balance}
+ .bar .btn,.bar button{min-height:40px!important}
+ .badge{font-size:11px;line-height:1.3;padding:2px 6px}
+ .pill{min-height:40px}
+}

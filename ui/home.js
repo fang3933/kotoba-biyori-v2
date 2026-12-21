@@ -20,7 +20,7 @@ const season=(lv,N,done,today,vl,gl)=>{
   return`<div class="td-ss ${fin?"fin":""}"><div class="td-sh"><span>${lv} 學習進度</span><b>${fin?`${lv} 這一段走完了 🎉`:`已走了 ${done} 話 ／ ${N} 話`}</b></div>
    <div class="td-dots">${dots}</div>
    <p class="td-eta">${fin?`你走完了 ${lv} 全部 ${N} 話。學習沒有終點，下一段可以接著走。`:`照每天 ${DAILY_GOAL} 話的節奏，約 <b>${eta}</b> 天可以走完 ${lv} 這一段。${today?`今天已推進 <b>${today}</b> 話。`:"今天推進 1 話，就比昨天更遠一點。"}`}</p>
-   <div class="td-wk"><b>走過的痕跡</b><span>會的單字 ${vl}</span><span>會的文法 ${gl}</span><span>助詞題 ${pt}</span><span>故事 ${stories}</span></div></div>`};
+   <div class="td-wk"><b>走過的足跡</b><span>會的單字 ${vl}</span><span>會的文法 ${gl}</span><span>助詞題 ${pt}</span><span>故事 ${stories}</span></div></div>`};
 
 const hook=(lv,N,done,today)=>{const left=N-done,s=streak(),y=(S.days[addD(TODAY(),-1)]||{}).n||0;
   if(left>0&&left<=5)return`再 <b>${left}</b> 話，${lv} 這一段就走完了。`;
