@@ -31,6 +31,16 @@ const hook=(lv,N,done,today)=>{const left=N-done,s=streak(),y=(S.days[addD(TODAY
   if(today===0&&s>=3&&!y)return`昨天休息日已用掉；今天學 1 課，連續紀錄才不會斷。`;
   if(done>0&&done<N)return`下一話：第 ${done+1} 話。做完它，進度格就多亮一格。`;
   return"";};
+const serial=()=>{const K=window.KBS;if(!K)return"";if(!K.ready()){K.load();return""}
+  const L=K.sts(),P=K.prog(),t=TODAY();if(!L.length)return"";
+  const open=L.filter(s=>!K.locked(s)),unread=open.find(s=>!(P[s.id]||{}).done),nx=L.find(s=>K.locked(s)&&(!s.after||(P[s.after]||{}).done)),n=i=>`第 ${i+1} 話`;
+  const dots=L.map((s,i)=>{const dn=(P[s.id]||{}).done;return`<i class="${dn?"on":K.locked(s)?"lk":"nw"}" title="${n(i)}"></i>`}).join("")+`<i class="lk" title="製作中"></i>`;
+  let body;
+  if(unread){const i=L.indexOf(unread);body=`<p class="sr-t"><b class="sr-new">NEW</b> ${n(i)}「${esc(unread.title)}」公開中</p><button class="btn pri" data-a="go2" data-v="sl">看這一話 ▶</button>`}
+  else if(nx){const i=L.indexOf(nx),dl=Math.max(0,Math.ceil((new Date(nx.release)-new Date(t))/864e5));
+    body=`<p class="sr-t">次回 ${n(i)}「${esc(nx.title)}」　<b>あと ${dl} 日</b>（${K.md(nx.release)}開放）</p>${(()=>{const pv=L.find(x=>x.id===nx.after);return pv&&pv.teaser?`<p class="sr-z"><small>次回予告</small><br>${rb(pv.teaser)}</p>`:""})()}<p class="sr-k">🪙 ${K.tk()} 代幣　${K.COST} 代幣可搶先看　<button class="lnk" data-a="syearly" data-v="${nx.id}" ${K.tk()>=K.COST?"":"disabled"}>搶先看</button></p>`}
+  else body=`<p class="sr-t">追上最新話了。第 ${L.length+1} 話製作中，每週一更新。</p>`;
+  return`<div class="td-sr"><div class="td-sh"><span>連載・ことば日和ストーリー</span><div class="sr-d">${dots}</div></div>${body}</div>`};
 VIEWS.today=()=>{
   const R=recommend(),lv=R.lv,I=GI[lv],today=(S.days[TODAY()]||{}).n||0,goalDone=today>=DAILY_GOAL;
   const vs=D.v.filter(x=>x.level===lv),gs=D.g.filter(x=>x.level===lv&&x.tier!=="index");
@@ -49,7 +59,7 @@ VIEWS.today=()=>{
     ${(()=>{const t=hook(lv,N,done,today);return t?`<p class="td-hook">${t}</p>`:""})()}<button class="td-cta" data-a="tdgo" data-v="${R.kind}">${ctaLabel}<i>›</i></button>
     ${newU?`<div class="td-alt"><button data-a="go2" data-v="kana">50音から始める</button><button data-a="tdskip">N5からはじめる</button></div>`:`<div class="td-alt"><button data-a="tab" data-v="gmap">探索マップ</button><button data-a="tab" data-v="rev">復習する</button></div>`}
   </section>
-  <section class="td-side">${season(lv,N,done,today,vl,gl)}<h3>今日の進み具合</h3>
+  <section class="td-side">${serial()}${season(lv,N,done,today,vl,gl)}<h3>今日の進み具合</h3>
    <div class="td-grid">
     <div class="td-t"><div class="rw">${ring(Math.min(today,DAILY_GOAL),DAILY_GOAL)}<b>${Math.min(today,DAILY_GOAL)}/${DAILY_GOAL}</b></div><span>今日の課</span></div>
     <div class="td-t"><div class="rw">${ring(vl,vs.length)}<b>${vl}</b></div><span>単語 ${vl}/${vs.length}</span></div>

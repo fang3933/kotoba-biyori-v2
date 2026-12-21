@@ -10,6 +10,7 @@ const md=d=>{const x=new Date(d);return `${x.getMonth()+1}/${x.getDate()}（一�
 const locked=s=>{if(!s.after)return false;const g=prog()[s.after];if(!g||!g.done)return true;if((prog()[s.id]||{}).early)return false;return !!s.release&&TODAY()<s.release};
 const lockMsg=s=>{const g=prog()[s.after];if(!g||!g.done)return"先看完上一話。";const ok=tk()>=COST;return`每週一更新，${md(s.release)}開放。<br>你有 <b>${tk()}</b> 代幣；用 ${COST} 代幣可搶先看。${ok?"":"<br>做課程可賺代幣（每課首次完成 +2）。"}`};
 const earlyBtn=s=>{const g=prog()[s.after];return g&&g.done?`<button class="btn pri" data-a="syearly" data-v="${s.id}" ${tk()>=COST?"":"disabled"}>用 ${COST} 代幣搶先看</button>`:""};
+window.KBS={load:()=>load().then(()=>{if(V.v==='today')render()}),ready:()=>!!ST,sts,locked,prog,tk,md,COST};
 const ev=(n,p)=>{try{typeof track==="function"&&track(n,p)}catch(e){}};
 const stage=(s,p)=>`<div class="sy-st"><div class="sy-bg" style="background-image:url(assets/worlds/${s.bg}.webp)"></div><div class="sy-mc">${MASCOT("idle",96,1)}</div><img class="sy-im" src="assets/story/${s.id}/${p.img}.webp" alt="" onload="this.parentNode.classList.add('has')" onerror="this.remove()">${p.who?`<span class="sy-nm">${esc(p.who)}</span>`:""}</div>`;
 
@@ -60,4 +61,5 @@ Object.assign(A,{
 });
 const _l4=VIEWS.learn;VIEWS.learn=()=>`<div class="mylink k-entry"><button class="btn pri" data-a="go2" data-v="sl">📖 ストーリーで學ぶ：咖啡店、便利商店</button></div>`+_l4();
 Object.assign(GRP,{sl:"learn",sp:"learn"});Object.assign(TITLES,{sl:"ストーリー",sp:"ストーリー"});
+const _sp=VIEWS.sp;VIEWS.sp=()=>{const h=_sp(),q=st.sp;if(q&&q.i===0&&q.s&&q.s.recap)return h.replace(/(<div class="kana sy[^"]*">)/,`$1<div class="sy-rc"><small>前回のあらすじ</small><p>${esc(q.s.recap)}</p></div>`);return h};
 })();
