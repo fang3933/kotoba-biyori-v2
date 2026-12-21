@@ -1,0 +1,114 @@
+{
+ "batch": "fix-n5a2",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "振假名修正",
+ "items": [
+  {
+   "word": "毎週",
+   "reading": "まいしゅう",
+   "meaning": "每週",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[毎週|まいしゅう][日曜|にちよう][日|び]に[掃除|そうじ]します。",
+   "example_zh": "每週日打掃。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "毎月"
+   ],
+   "id": "V-01331",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「毎週」的讀音是？",
+    "options": [
+     "まいっしゅう",
+     "まいじゅう",
+     "まいしゅう",
+     "ちょっと"
+    ],
+    "answer": 2,
+    "explanation": "毎週（まいしゅう）：每週。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "暇",
+   "reading": "ひま",
+   "meaning": "閒暇",
+   "pos": "形容動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[日曜|にちよう][日|び]は[暇|ひま]です。",
+   "example_zh": "星期日有空。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "忙しい"
+   ],
+   "id": "V-01361",
+   "created": "2026-12-21",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「暇」的讀音是？",
+    "options": [
+     "ひま",
+     "びま",
+     "ちいき",
+     "きょか"
+    ],
+    "answer": 0,
+    "explanation": "暇（ひま）：閒暇。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}
