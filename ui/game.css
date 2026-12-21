@@ -226,3 +226,4 @@
  .maphint{position:absolute;left:50%;top:10px;transform:translateX(-50%);background:#fffaf0e6;border:2px solid var(--edge);border-radius:14px;padding:2px 12px;font-size:12px;font-weight:800;color:#8a6a4a;z-index:5;pointer-events:none;animation:hintfade 6s forwards}
  @keyframes hintfade{0%,70%{opacity:1}100%{opacity:0}}
 }
+.tin{width:100%;box-sizing:border-box;font-size:22px;padding:12px 14px;border:2px solid #d9b878;border-radius:14px;background:#fffdf6;margin:10px 0 4px;font-family:inherit}.tin:focus{outline:none;border-color:#e0524a}.tin.good{border-color:#5fae6e;background:#effaf0}.tin.bad{border-color:#e0524a;background:#fff0ee}.tans{margin:4px 0;font-size:15px}.tans b{color:#e0524a;font-size:18px}
