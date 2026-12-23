@@ -227,3 +227,6 @@
  @keyframes hintfade{0%,70%{opacity:1}100%{opacity:0}}
 }
 .tin{width:100%;box-sizing:border-box;font-size:22px;padding:12px 14px;border:2px solid #d9b878;border-radius:14px;background:#fffdf6;margin:10px 0 4px;font-family:inherit}.tin:focus{outline:none;border-color:#e0524a}.tin.good{border-color:#5fae6e;background:#effaf0}.tin.bad{border-color:#e0524a;background:#fff0ee}.tans{margin:4px 0;font-size:15px}.tans b{color:#e0524a;font-size:18px}
+/* 造句鷹架 */
+.slots.sk{gap:4px 2px}.sk-c{display:inline-flex;align-items:center;gap:2px}.sk-b{min-width:56px}.sk-p{font-weight:800;font-size:18px;color:#7a5a3a;padding-right:6px}
+.sx-h{margin:6px 0 0;padding:6px 10px;border-radius:12px;background:#fff4d6;font-size:15px}.sx-btn{margin-top:8px}
