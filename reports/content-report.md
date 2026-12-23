@@ -6,8 +6,8 @@
 
 | 級別 | 文法（90 天課＋文法庫） | 單字（目標） | 閱讀（目標） | 商務句（目標） |
 |---|---|---|---|---|
-| N5 | 5 | 486 / 300 | 0 / 10 ⚠ | 0 |
-| N4 | 5 | 272 / 300 ⚠ | 0 / 10 ⚠ | 0 |
+| N5 | 5 | 513 / 300 | 0 / 10 ⚠ | 0 |
+| N4 | 5 | 645 / 300 | 0 / 10 ⚠ | 0 |
 | N3 | 122 | 1834 / 400 | 18 / 15 | 0 |
 | N2 | 126 | 1555 / 400 | 20 / 20 | 0 |
 | N1 | 231 | 713 / 400 | 8 / 20 ⚠ | 0 |
@@ -461,7 +461,7 @@
 ## 5. 校對狀態
 
 - lesson：legacy 86、needs_review 404、auto_checked 14
-- vocab：legacy 30、needs_review 3539、auto_checked 1816
+- vocab：legacy 30、needs_review 3539、auto_checked 2216
 - business：legacy 6、needs_review 54
 - reading：needs_review 38、auto_checked 8
 - convo：auto_checked 20

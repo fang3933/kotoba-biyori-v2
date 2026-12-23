@@ -1,0 +1,722 @@
+{
+ "batch": "wN4-1",
+ "created": "2026-12-23",
+ "generator": "claude",
+ "request": "站長：單字擴增到 1 萬（分工 A'：N4 補缺）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "腰",
+   "reading": "こし",
+   "meaning": "腰",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[重|おも]い[物|もの]を[持|も]って[腰|こし]を[痛|いた]めました。",
+   "example_zh": "搬重物弄傷了腰。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "背中",
+    "足"
+   ],
+   "id": "V-05989",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「腰」的讀音是？",
+    "options": [
+     "こうし",
+     "こじ",
+     "こし",
+     "ごし"
+    ],
+    "answer": 2,
+    "explanation": "腰（こし）：腰。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "膝",
+   "reading": "ひざ",
+   "meaning": "膝蓋",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[階段|かいだん]で[転|ころ]んで[膝|ひざ]を[打|う]ちました。",
+   "example_zh": "在樓梯跌倒撞到了膝蓋。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "足",
+    "腰"
+   ],
+   "id": "V-05990",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「膝」的讀音是？",
+    "options": [
+     "ひざ",
+     "びざ",
+     "ひさ",
+     "そうふ"
+    ],
+    "answer": 0,
+    "explanation": "膝（ひざ）：膝蓋。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "胃",
+   "reading": "い",
+   "meaning": "胃",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[食|た]べ[過|す]ぎて[胃|い]が[痛|いた]いです。",
+   "example_zh": "吃太多胃很痛。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "腸",
+    "胸"
+   ],
+   "id": "V-05991",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「胃」的讀音是？",
+    "options": [
+     "さんぼん",
+     "い",
+     "じゅしょう",
+     "きそう"
+    ],
+    "answer": 1,
+    "explanation": "胃（い）：胃。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "医者",
+   "reading": "いしゃ",
+   "meaning": "醫生",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[医者|いしゃ]に[薬|くすり]をもらいました。",
+   "example_zh": "醫生開了藥給我。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "医師",
+    "歯医者"
+   ],
+   "id": "V-05992",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「医者」的讀音是？",
+    "options": [
+     "いしゃ",
+     "いじゃ",
+     "いっしゃ",
+     "ふきょう"
+    ],
+    "answer": 0,
+    "explanation": "医者（いしゃ）：醫生。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "看護師",
+   "reading": "かんごし",
+   "meaning": "護理師",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[看護師|かんごし]は[優|やさ]しく[話|はな]してくれました。",
+   "example_zh": "護理師溫柔地跟我說話。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "医者",
+    "患者"
+   ],
+   "id": "V-05993",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「看護師」的讀音是？",
+    "options": [
+     "がんごし",
+     "かんごうし",
+     "かんこし",
+     "かんごし"
+    ],
+    "answer": 3,
+    "explanation": "看護師（かんごし）：護理師。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "棚",
+   "reading": "たな",
+   "meaning": "架子",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[本|ほん]を[棚|たな]に[並|なら]べました。",
+   "example_zh": "把書排在架子上。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "引き出し",
+    "机"
+   ],
+   "id": "V-05994",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「棚」的讀音是？",
+    "options": [
+     "たな",
+     "だな",
+     "つまり",
+     "めざましどけい"
+    ],
+    "answer": 0,
+    "explanation": "棚（たな）：架子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "電灯",
+   "reading": "でんとう",
+   "meaning": "電燈",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[電灯|でんとう]が[切|き]れたので[換|か]えました。",
+   "example_zh": "燈泡壞了所以換掉了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "電気",
+    "灯り"
+   ],
+   "id": "V-05995",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「電灯」的讀音是？",
+    "options": [
+     "でんっとう",
+     "でんと",
+     "でんとう",
+     "てんとう"
+    ],
+    "answer": 2,
+    "explanation": "電灯（でんとう）：電燈。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "湯",
+   "reading": "ゆ",
+   "meaning": "熱水",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[湯|ゆ]を[沸|わ]かしてお[茶|ちゃ]を[入|い]れます。",
+   "example_zh": "燒熱水泡茶。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "水",
+    "お湯"
+   ],
+   "id": "V-05996",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「湯」的讀音是？",
+    "options": [
+     "ゆ",
+     "すいはんき",
+     "かちぬく",
+     "そだいごみ"
+    ],
+    "answer": 0,
+    "explanation": "湯（ゆ）：熱水。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お湯",
+   "reading": "おゆ",
+   "meaning": "熱水",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "お[湯|ゆ]が[出|で]ません。",
+   "example_zh": "沒有熱水出來。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "水",
+    "湯"
+   ],
+   "id": "V-05997",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お湯」的讀音是？",
+    "options": [
+     "おうゆ",
+     "きにする",
+     "かじょう",
+     "おゆ"
+    ],
+    "answer": 3,
+    "explanation": "お湯（おゆ）：熱水。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "袋",
+   "reading": "ふくろ",
+   "meaning": "袋子",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[買|か]った[物|もの]を[袋|ふくろ]に[入|い]れます。",
+   "example_zh": "把買的東西裝進袋子。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "鞄",
+    "箱"
+   ],
+   "id": "V-05998",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「袋」的讀音是？",
+    "options": [
+     "ふくろう",
+     "ふっくろ",
+     "ふぐろ",
+     "ふくろ"
+    ],
+    "answer": 3,
+    "explanation": "袋（ふくろ）：袋子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "箱",
+   "reading": "はこ",
+   "meaning": "箱子",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[荷物|にもつ]を[箱|はこ]に[詰|つ]めました。",
+   "example_zh": "把行李裝進了箱子。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "袋",
+    "籠"
+   ],
+   "id": "V-05999",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「箱」的讀音是？",
+    "options": [
+     "ばこ",
+     "はご",
+     "はこう",
+     "はこ"
+    ],
+    "answer": 3,
+    "explanation": "箱（はこ）：箱子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "腕時計",
+   "reading": "うでどけい",
+   "meaning": "手錶",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[父|ちち]から[腕時計|うでどけい]をもらいました。",
+   "example_zh": "從父親那裡收到了手錶。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "時計",
+    "指輪"
+   ],
+   "id": "V-06000",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「腕時計」的讀音是？",
+    "options": [
+     "うてどけい",
+     "うでどうけい",
+     "うでどげい",
+     "うでどけい"
+    ],
+    "answer": 3,
+    "explanation": "腕時計（うでどけい）：手錶。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ビデオ",
+   "reading": "びでお",
+   "meaning": "影片、錄影",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[結婚式|けっこんしき]のビデオを[見|み]ました。",
+   "example_zh": "看了婚禮的錄影。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "カメラ",
+    "テレビ"
+   ],
+   "id": "V-06001",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ビデオ」的意思是？",
+    "options": [
+     "腐壞",
+     "影片、錄影",
+     "終極",
+     "內容"
+    ],
+    "answer": 1,
+    "explanation": "ビデオ（名詞）：影片、錄影。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "電話番号",
+   "reading": "でんわばんごう",
+   "meaning": "電話號碼",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[電話番号|でんわばんごう]を[教|おし]えてください。",
+   "example_zh": "請告訴我電話號碼。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "番号",
+    "住所"
+   ],
+   "id": "V-06002",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「電話番号」的讀音是？",
+    "options": [
+     "でんわばんご",
+     "でんわばんごう",
+     "てんわばんごう",
+     "でんわばんこう"
+    ],
+    "answer": 1,
+    "explanation": "電話番号（でんわばんごう）：電話號碼。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

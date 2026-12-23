@@ -1,0 +1,64 @@
+{
+ "batch": "wN4-fix",
+ "created": "2026-12-23",
+ "generator": "claude",
+ "request": "修正例句",
+ "items": [
+  {
+   "word": "腹",
+   "reading": "はら",
+   "meaning": "肚子",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[言葉|ことば]に[腹|はら]が[立|た]ちました。",
+   "example_zh": "他的話讓我很生氣。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "auto_checked",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "お腹",
+    "胃"
+   ],
+   "id": "V-06137",
+   "created": "2026-12-23",
+   "updated": "2026-12-23",
+   "version": 1,
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「腹」的讀音是？",
+    "options": [
+     "ばら",
+     "しゃりょう",
+     "はら",
+     "ようやく"
+    ],
+    "answer": 2,
+    "explanation": "腹（はら）：肚子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}
