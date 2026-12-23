@@ -40,3 +40,9 @@ const _gc=A.gcheck;A.gcheck=function(){const q=GQ.qs[GQ.i];if(q&&(q.t==="typ"||q
 document.addEventListener("input",e=>{if(e.target&&e.target.id==="tin"){GQ.sel=e.target.value.trim()||null;const b=document.querySelector('[data-a="gcheck"]');if(b)b.disabled=!GQ.sel}});
 document.addEventListener("keydown",e=>{if(e.target&&e.target.id==="tin"&&e.key==="Enter"&&!e.isComposing&&GQ.sel){e.preventDefault();A.gcheck()}});
 })();
+
+/* 首題先易後難：每課第一題固定是選擇題（意思／讀音／聽解），輸入題與重組題往後放 */
+(()=>{const _b=gBuild;gBuild=function(){const r=_b.apply(this,arguments);try{const qs=r&&r.qs;if(qs&&qs.length>1&&!["mean","read","listen","fill"].includes(qs[0].t)){const j=qs.findIndex(q=>["mean","read","listen","fill"].includes(q.t));if(j>0){const x=qs[0];qs[0]=qs[j];qs[j]=x}}}catch(e){}return r};
+/* 觸覺回饋（支援才震動）＋ 答錯提示收進錯題本 */
+const _c=A.gcheck;A.gcheck=function(){const r=_c.apply(this,arguments);try{setTimeout(()=>{const res=GQ&&GQ.res;if(S.set&&S.set.vib===false)return;if(res==="y")navigator.vibrate&&navigator.vibrate(30);else if(res==="n"){navigator.vibrate&&navigator.vibrate([25,40,25]);const m=document.querySelector(".qm");if(m&&!m.querySelector(".bk-note"))m.insertAdjacentHTML("beforeend",'<p class="bk-note">已收進錯題本，之後可以在「復習」重做。</p>')}},60)}catch(e){}return r};
+})();

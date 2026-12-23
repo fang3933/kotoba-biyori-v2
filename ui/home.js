@@ -104,3 +104,7 @@ const _r=render;render=function(a){if(V.v==="cover"||V.v==="home"){V={v:"today",
 /* 代幣：每課首次完成 +2；可用來搶先看連載故事 */
 (()=>{const _f=gFinish;gFinish=function(){try{if(GQ&&!gp(GQ.s.lv,GQ.n)){S.tk=(S.tk||0)+2;save()}}catch(e){}return _f.apply(this,arguments)}
 const _c=VIEWS.clear;VIEWS.clear=()=>{let h=_c();const o=GQ&&GQ.out;if(!o||!o.first)return h;return h.replace('<div class="gc-msg">',`<p class="gc-tk">🪙 代幣 +2（共 ${S.tk||0}）　用來搶先看連載故事</p><div class="gc-msg">`)}})();
+
+/* 結算小知識：每次過關隨機一則日本生活／職場小知識 */
+(()=>{const TIPS=["在日本搭電車，通常不在車內講電話，手機也多半設成靜音。","「すみません」可以用來道歉、道謝，也可以用來叫店員。","吃飯前說「いただきます」，吃完說「ごちそうさまでした」。","「お疲れ様です」是職場常見的招呼，見面和下班時都能用。","「よろしくお願いします」用途很廣：初次見面、拜託別人、郵件結尾都會用。","遞名片時用雙手，收到後不要馬上收進口袋。","日本的垃圾要依地區規定分類，不同種類在不同日子收。","日文同時使用平假名、片假名和漢字，通常混合書寫。","便利商店可以繳帳單，例如有繳費單的水電費和瓦斯費。","出門說「いってきます」，家裡的人會回「いってらっしゃい」。","店員常說「少々お待ちください」，意思是「請稍候」。","「とりあえずビール」是居酒屋的經典說法，意思是「總之先來杯啤酒」。","月台廣播常聽到「白線の内側にお下がりください」，意思是請退到白線內側。","進家門要脫鞋，很多餐廳的榻榻米座位也要脫鞋。","報帳時常需要「領収書」（收據），店家會問你要寫什麼抬頭。"];
+const _c3=VIEWS.clear;VIEWS.clear=()=>{let h=_c3();try{const o=GQ&&GQ.out;if(!o)return h;const w=Object.keys(S.wrong||{}).length;return h.replace('<div class="gc-b">',`<p class="gc-tip"><small>今日小知識</small><br>${TIPS[Math.floor(Math.random()*TIPS.length)]}${w?`<br><span class="mute">錯題本裡有 ${w} 題，可到「復習」重做。</span>`:""}</p><div class="gc-b">`)}catch(e){return h}}})();
