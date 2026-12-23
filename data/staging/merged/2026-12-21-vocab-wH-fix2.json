@@ -1,0 +1,516 @@
+{
+ "batch": "wH-fix2",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "分工 H：振假名修正",
+ "items": [
+  {
+   "word": "おごる",
+   "reading": "おごる",
+   "meaning": "請客",
+   "pos": "動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう]は[私|わたし]がおごります。",
+   "example_zh": "今天我請客。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "割り勘",
+    "払う"
+   ],
+   "id": "V-02845",
+   "exercise": {
+    "type": "meaning",
+    "question": "「おごる」的意思是？",
+    "options": [
+     "反覆",
+     "進步",
+     "請客",
+     "制度"
+    ],
+    "answer": 2,
+    "explanation": "おごる（動詞）：請客。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "アレルギー",
+   "reading": "あれるぎー",
+   "meaning": "過敏",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[私|わたし]は、[卵|たまご]のアレルギーがあります。",
+   "example_zh": "我對雞蛋過敏。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "アレルゲン",
+    "体質"
+   ],
+   "id": "V-02858",
+   "exercise": {
+    "type": "meaning",
+    "question": "「アレルギー」的意思是？",
+    "options": [
+     "過敏",
+     "寂寞的",
+     "想法",
+     "高齡者"
+    ],
+    "answer": 0,
+    "explanation": "アレルギー（名詞）：過敏。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "割り箸",
+   "reading": "わりばし",
+   "meaning": "免洗筷",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[割り箸|わりばし]は、[二本|にほん]に[割|わ]って[使|つか]います。",
+   "example_zh": "免洗筷要掰成兩支來用。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "箸",
+    "爪楊枝"
+   ],
+   "id": "V-02878",
+   "exercise": {
+    "type": "reading",
+    "question": "「割り箸」的讀音是？",
+    "options": [
+     "わりばじ",
+     "わりばし",
+     "わりはし",
+     "もろい"
+    ],
+    "answer": 1,
+    "explanation": "割り箸（わりばし）：免洗筷。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "差出人",
+   "reading": "さしだしにん",
+   "meaning": "寄件人",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[封筒|ふうとう]の[裏|うら]に、[差出人|さしだしにん]の[名前|なまえ]を[書|か]きます。",
+   "example_zh": "在信封背面寫寄件人姓名。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "宛名",
+    "受取人"
+   ],
+   "id": "V-02899",
+   "exercise": {
+    "type": "reading",
+    "question": "「差出人」的讀音是？",
+    "options": [
+     "さしだしにん",
+     "さっしだしにん",
+     "さしだっしにん",
+     "さしだじにん"
+    ],
+    "answer": 0,
+    "explanation": "差出人（さしだしにん）：寄件人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "特売",
+   "reading": "とくばい",
+   "meaning": "特賣",
+   "pos": "名サ",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう]は、[野菜|やさい]の[特売日|とくばいび]です。",
+   "example_zh": "今天是蔬菜特賣日。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "セール",
+    "安売り"
+   ],
+   "id": "V-02880",
+   "exercise": {
+    "type": "reading",
+    "question": "「特売」的讀音是？",
+    "options": [
+     "とぐばい",
+     "とうくばい",
+     "とくばい",
+     "どくばい"
+    ],
+    "answer": 2,
+    "explanation": "特売（とくばい）：特賣。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "腹痛",
+   "reading": "ふくつう",
+   "meaning": "腹痛",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[夜|よる]から、ひどい[腹痛|ふくつう]が[続|つづ]いています。",
+   "example_zh": "從晚上開始，一直持續劇烈腹痛。",
+   "tags": {
+    "domain": [
+     "daily",
+     "tech"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "頭痛",
+    "胃痛"
+   ],
+   "id": "V-03569",
+   "exercise": {
+    "type": "reading",
+    "question": "「腹痛」的讀音是？",
+    "options": [
+     "ぶくつう",
+     "ふくつう",
+     "ふくっつう",
+     "ふくづう"
+    ],
+    "answer": 1,
+    "explanation": "腹痛（ふくつう）：腹痛。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "健康診断",
+   "reading": "けんこうしんだん",
+   "meaning": "健康檢查",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]で、[年|ねん]に[一回|いっかい][健康|けんこう][診断|しんだん]があります。",
+   "example_zh": "公司一年有一次健康檢查。",
+   "tags": {
+    "domain": [
+     "daily",
+     "tech"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "検査",
+    "人間ドック"
+   ],
+   "id": "V-03558",
+   "exercise": {
+    "type": "reading",
+    "question": "「健康診断」的讀音是？",
+    "options": [
+     "けんこしんだん",
+     "けんこうしんだん",
+     "けんこうじんだん",
+     "けんっこうしんだん"
+    ],
+    "answer": 1,
+    "explanation": "健康診断（けんこうしんだん）：健康檢查。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "浸水",
+   "reading": "しんすい",
+   "meaning": "淹水",
+   "pos": "名サ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[一階|いっかい]の[部屋|へや]が、[浸水|しんすい]してしまいました。",
+   "example_zh": "一樓的房間淹水了。",
+   "tags": {
+    "domain": [
+     "daily",
+     "tech"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "洪水",
+    "水害"
+   ],
+   "id": "V-03547",
+   "exercise": {
+    "type": "reading",
+    "question": "「浸水」的讀音是？",
+    "options": [
+     "しんっすい",
+     "しんすい",
+     "じんすい",
+     "しんずい"
+    ],
+    "answer": 1,
+    "explanation": "浸水（しんすい）：淹水。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "頭痛",
+   "reading": "ずつう",
+   "meaning": "頭痛",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[寝不足|ねぶそく]で、[頭痛|ずつう]がします。",
+   "example_zh": "睡眠不足，頭痛。",
+   "tags": {
+    "domain": [
+     "daily",
+     "tech"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "腹痛",
+    "偏頭痛"
+   ],
+   "id": "V-03570",
+   "exercise": {
+    "type": "reading",
+    "question": "「頭痛」的讀音是？",
+    "options": [
+     "すつう",
+     "ずづう",
+     "ずっつう",
+     "ずつう"
+    ],
+    "answer": 3,
+    "explanation": "頭痛（ずつう）：頭痛。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  }
+ ]
+}

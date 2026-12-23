@@ -1,0 +1,109 @@
+{
+ "batch": "wA0",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到一萬個（分工 A：N5/N4 補缺）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "水",
+   "reading": "みず",
+   "meaning": "水",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[冷|つめ]たい[水|みず]を[飲|の]みます。",
+   "example_zh": "喝冰水。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "湖",
+    "海"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01885",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「水」的讀音是？",
+    "options": [
+     "みす",
+     "けいたいでんわ",
+     "みず",
+     "いっせいに"
+    ],
+    "answer": 2,
+    "explanation": "水（みず）：水。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "山",
+   "reading": "やま",
+   "meaning": "山",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[日曜|にちよう][日|ひ]に[山|やま]に[登|のぼ]ります。",
+   "example_zh": "星期日去爬山。",
+   "tags": {
+    "domain": [
+     "daily",
+     "travel"
+    ]
+   },
+   "confusable": [
+    "川",
+    "森"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01886",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「山」的讀音是？",
+    "options": [
+     "やま",
+     "にげる",
+     "しらべる",
+     "ちょうなん"
+    ],
+    "answer": 0,
+    "explanation": "山（やま）：山。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,2920 @@
+{
+ "batch": "wH6",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴增到 1 萬（分工 H：旅遊・生活・科技）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "着物",
+   "reading": "きもの",
+   "meaning": "和服",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[成人|せいじん][式|しき]で、[着物|きもの]を[着|き]ました。",
+   "example_zh": "成人式穿了和服。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "浴衣",
+    "洋服"
+   ],
+   "id": "V-04469",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「着物」的讀音是？",
+    "options": [
+     "きもの",
+     "きものう",
+     "ぎもの",
+     "きもうの"
+    ],
+    "answer": 0,
+    "explanation": "着物（きもの）：和服。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "帯",
+   "reading": "おび",
+   "meaning": "腰帶（和服）",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[着物|きもの]の[帯|おび]を、[結|むす]んでもらいました。",
+   "example_zh": "請人幫忙綁了和服的腰帶。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "着物",
+    "ベルト"
+   ],
+   "id": "V-04470",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「帯」的讀音是？",
+    "options": [
+     "おひ",
+     "おうび",
+     "おび",
+     "ならべる"
+    ],
+    "answer": 2,
+    "explanation": "帯（おび）：腰帶（和服）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "草履",
+   "reading": "ぞうり",
+   "meaning": "草屐",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[着物|きもの]には、[草履|ぞうり]を[合|あ]わせます。",
+   "example_zh": "和服要搭配草屐。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "下駄",
+    "靴"
+   ],
+   "id": "V-04471",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「草履」的讀音是？",
+    "options": [
+     "そうり",
+     "ぞり",
+     "しょうち",
+     "ぞうり"
+    ],
+    "answer": 3,
+    "explanation": "草履（ぞうり）：草屐。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "下駄",
+   "reading": "げた",
+   "meaning": "木屐",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[夏祭|なつまつ]りで、[下駄|げた]をはきました。",
+   "example_zh": "在夏日祭典穿了木屐。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "草履",
+    "サンダル"
+   ],
+   "id": "V-04472",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「下駄」的讀音是？",
+    "options": [
+     "げた",
+     "げだ",
+     "けた",
+     "たんとうしゃ"
+    ],
+    "answer": 0,
+    "explanation": "下駄（げた）：木屐。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "扇子",
+   "reading": "せんす",
+   "meaning": "扇子",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[暑|あつ]い[日|ひ]は、[扇子|せんす]であおぎます。",
+   "example_zh": "熱的日子會用扇子搧風。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "うちわ",
+    "着物"
+   ],
+   "id": "V-04473",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「扇子」的讀音是？",
+    "options": [
+     "ぜんす",
+     "せんず",
+     "せんす",
+     "さいてい"
+    ],
+    "answer": 2,
+    "explanation": "扇子（せんす）：扇子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "風呂敷",
+   "reading": "ふろしき",
+   "meaning": "包袱巾",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[荷物|にもつ]を、[風呂敷|ふろしき]で[包|つつ]みました。",
+   "example_zh": "用包袱巾包起了東西。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "袋",
+    "包み"
+   ],
+   "id": "V-04474",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「風呂敷」的讀音是？",
+    "options": [
+     "ふろしぎ",
+     "ふろっしき",
+     "ぶろしき",
+     "ふろしき"
+    ],
+    "answer": 3,
+    "explanation": "風呂敷（ふろしき）：包袱巾。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "座布団",
+   "reading": "ざぶとん",
+   "meaning": "坐墊",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "お[客|きゃく]さんに、[座|ざ][布団|ふとん]を[出|だ]しました。",
+   "example_zh": "拿出坐墊給客人。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "布団",
+    "クッション"
+   ],
+   "id": "V-04475",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「座布団」的讀音是？",
+    "options": [
+     "ざぶとうん",
+     "さぶとん",
+     "ざぶっとん",
+     "ざぶとん"
+    ],
+    "answer": 3,
+    "explanation": "座布団（ざぶとん）：坐墊。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ふすま",
+   "reading": "ふすま",
+   "meaning": "拉門（隔間用）",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "ふすまを[開|あ]けると、[隣|となり]の[部屋|へや]です。",
+   "example_zh": "打開拉門就是隔壁房間。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "障子",
+    "ドア"
+   ],
+   "id": "V-04476",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ふすま」的意思是？",
+    "options": [
+     "花時間",
+     "入場券",
+     "拉門（隔間用）",
+     "傘"
+    ],
+    "answer": 2,
+    "explanation": "ふすま（名詞）：拉門（隔間用）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "床の間",
+   "reading": "とこのま",
+   "meaning": "壁龕",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[床の間|とこのま]に、[花|はな]が[飾|かざ]ってあります。",
+   "example_zh": "壁龕裡擺著花。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "和室",
+    "掛け軸"
+   ],
+   "id": "V-04477",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「床の間」的讀音是？",
+    "options": [
+     "とこのま",
+     "とこのうま",
+     "どこのま",
+     "とうこのま"
+    ],
+    "answer": 0,
+    "explanation": "床の間（とこのま）：壁龕。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "茶道",
+   "reading": "さどう",
+   "meaning": "茶道",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[大学|だいがく]で、[茶道|さどう]を[習|なら]っています。",
+   "example_zh": "我在大學學茶道。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "華道",
+    "お茶"
+   ],
+   "id": "V-04478",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「茶道」的讀音是？",
+    "options": [
+     "さとう",
+     "さどう",
+     "ざどう",
+     "さど"
+    ],
+    "answer": 1,
+    "explanation": "茶道（さどう）：茶道。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "抹茶",
+   "reading": "まっちゃ",
+   "meaning": "抹茶",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "お[菓子|かし]と[一緒|いっしょ]に、[抹茶|まっちゃ]をいただきました。",
+   "example_zh": "配著點心享用了抹茶。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "緑茶",
+    "お茶"
+   ],
+   "id": "V-04479",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「抹茶」的讀音是？",
+    "options": [
+     "まっぢゃ",
+     "まちゃ",
+     "まっちゃ",
+     "げきげん"
+    ],
+    "answer": 2,
+    "explanation": "抹茶（まっちゃ）：抹茶。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "華道",
+   "reading": "かどう",
+   "meaning": "花道",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[華道|かどう]の[先生|せんせい]に、[花|はな]の[生|い]け[方|かた]を[教|おそ]わりました。",
+   "example_zh": "向花道老師學了插花的方法。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "茶道",
+    "生け花"
+   ],
+   "id": "V-04480",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「華道」的讀音是？",
+    "options": [
+     "かとう",
+     "かどう",
+     "がどう",
+     "かど"
+    ],
+    "answer": 1,
+    "explanation": "華道（かどう）：花道。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "書道",
+   "reading": "しょどう",
+   "meaning": "書法",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[小学|しょうがく][生|せい]のとき、[書道|しょどう]を[習|なら]いました。",
+   "example_zh": "小學時學過書法。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "習字",
+    "筆"
+   ],
+   "id": "V-04481",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「書道」的讀音是？",
+    "options": [
+     "しょうどう",
+     "じょどう",
+     "しょとう",
+     "しょどう"
+    ],
+    "answer": 3,
+    "explanation": "書道（しょどう）：書法。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "習字",
+   "reading": "しゅうじ",
+   "meaning": "習字",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[習字|しゅうじ]の[時間|じかん]に、[墨|すみ]を[使|つか]いました。",
+   "example_zh": "在習字課用了墨。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "書道",
+    "筆"
+   ],
+   "id": "V-04482",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「習字」的讀音是？",
+    "options": [
+     "しゅうし",
+     "しゅうじ",
+     "じゅうじ",
+     "こえをかける"
+    ],
+    "answer": 1,
+    "explanation": "習字（しゅうじ）：習字。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "墨",
+   "reading": "すみ",
+   "meaning": "墨",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[墨|すみ]をすって、[字|じ]を[書|か]きます。",
+   "example_zh": "研墨寫字。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "筆",
+    "硯"
+   ],
+   "id": "V-04483",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「墨」的讀音是？",
+    "options": [
+     "ずみ",
+     "すみ",
+     "しんぽ",
+     "たんか"
+    ],
+    "answer": 1,
+    "explanation": "墨（すみ）：墨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "剣道",
+   "reading": "けんどう",
+   "meaning": "劍道",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[弟|おとうと]は、[剣道|けんどう]を[習|なら]っています。",
+   "example_zh": "弟弟在學劍道。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "柔道",
+    "空手"
+   ],
+   "id": "V-04484",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「剣道」的讀音是？",
+    "options": [
+     "けんどう",
+     "けんど",
+     "けんとう",
+     "げんどう"
+    ],
+    "answer": 0,
+    "explanation": "剣道（けんどう）：劍道。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "柔道",
+   "reading": "じゅうどう",
+   "meaning": "柔道",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[柔道|じゅうどう]の[試合|しあい]を、[見|み]に[行|い]きました。",
+   "example_zh": "去看了柔道比賽。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "剣道",
+    "相撲"
+   ],
+   "id": "V-04485",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「柔道」的讀音是？",
+    "options": [
+     "じゅうどう",
+     "じゅうとう",
+     "じゅうど",
+     "しゅうどう"
+    ],
+    "answer": 0,
+    "explanation": "柔道（じゅうどう）：柔道。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "相撲",
+   "reading": "すもう",
+   "meaning": "相撲",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[相撲|すもう]は、[日本|にっぽん]の[伝統|でんとう][的|てき]なスポーツです。",
+   "example_zh": "相撲是日本的傳統運動。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "柔道",
+    "力士"
+   ],
+   "id": "V-04486",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「相撲」的讀音是？",
+    "options": [
+     "すも",
+     "すもう",
+     "ずもう",
+     "あう"
+    ],
+    "answer": 1,
+    "explanation": "相撲（すもう）：相撲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "力士",
+   "reading": "りきし",
+   "meaning": "相撲力士",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[力士|りきし]たちが、[土俵|どひょう]に[上|あ]がりました。",
+   "example_zh": "力士們上了土俵。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "相撲",
+    "選手"
+   ],
+   "id": "V-04487",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「力士」的讀音是？",
+    "options": [
+     "りきし",
+     "りきじ",
+     "りぎし",
+     "りっきし"
+    ],
+    "answer": 0,
+    "explanation": "力士（りきし）：相撲力士。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歌舞伎",
+   "reading": "かぶき",
+   "meaning": "歌舞伎",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[歌舞伎|かぶき]を、[初|はじ]めて[見|み]ました。",
+   "example_zh": "第一次看了歌舞伎。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "能",
+    "落語"
+   ],
+   "id": "V-04488",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歌舞伎」的讀音是？",
+    "options": [
+     "がぶき",
+     "かぶき",
+     "かぶぎ",
+     "かふき"
+    ],
+    "answer": 1,
+    "explanation": "歌舞伎（かぶき）：歌舞伎。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "落語",
+   "reading": "らくご",
+   "meaning": "落語",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[落語|らくご]を[聞|き]いて、[大笑|おおわら]いしました。",
+   "example_zh": "聽了落語，哈哈大笑。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "漫才",
+    "歌舞伎"
+   ],
+   "id": "V-04489",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「落語」的讀音是？",
+    "options": [
+     "らぐご",
+     "らくこ",
+     "らっくご",
+     "らくご"
+    ],
+    "answer": 3,
+    "explanation": "落語（らくご）：落語。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "漫才",
+   "reading": "まんざい",
+   "meaning": "漫才",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "テレビで、[漫才|まんざい]を[見|み]るのが[好|す]きです。",
+   "example_zh": "我喜歡看電視上的漫才。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "落語",
+    "お笑い"
+   ],
+   "id": "V-04490",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「漫才」的讀音是？",
+    "options": [
+     "まんさい",
+     "しりあい",
+     "まんざい",
+     "くばる"
+    ],
+    "answer": 2,
+    "explanation": "漫才（まんざい）：漫才。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お笑い",
+   "reading": "おわらい",
+   "meaning": "搞笑・喜劇",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "お[笑|わら]いの[番組|ばんぐみ]が、[大好|だいす]きです。",
+   "example_zh": "我很喜歡搞笑節目。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "漫才",
+    "コメディ"
+   ],
+   "id": "V-04491",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お笑い」的讀音是？",
+    "options": [
+     "おうわらい",
+     "よわる",
+     "ぷらいばしー",
+     "おわらい"
+    ],
+    "answer": 3,
+    "explanation": "お笑い（おわらい）：搞笑・喜劇。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "神輿",
+   "reading": "みこし",
+   "meaning": "神轎",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[男|おとこ]の[人|ひと]たちが、[神輿|みこし]をかついでいます。",
+   "example_zh": "男人們正扛著神轎。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "祭り",
+    "山車"
+   ],
+   "id": "V-04492",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「神輿」的讀音是？",
+    "options": [
+     "みこうし",
+     "みこじ",
+     "みこし",
+     "みごし"
+    ],
+    "answer": 2,
+    "explanation": "神輿（みこし）：神轎。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "金魚すくい",
+   "reading": "きんぎょすくい",
+   "meaning": "撈金魚",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[子|こ]どもは、[金魚|きんぎょ]すくいに[夢中|むちゅう]でした。",
+   "example_zh": "孩子沉迷於撈金魚。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "屋台",
+    "縁日"
+   ],
+   "id": "V-04493",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「金魚すくい」的讀音是？",
+    "options": [
+     "きんぎょすぐい",
+     "きんぎょっすくい",
+     "ぎんぎょすくい",
+     "きんぎょすくい"
+    ],
+    "answer": 3,
+    "explanation": "金魚すくい（きんぎょすくい）：撈金魚。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "縁日",
+   "reading": "えんにち",
+   "meaning": "廟會",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[縁日|えんにち]で、おもちゃを[買|か]いました。",
+   "example_zh": "在廟會買了玩具。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "祭り",
+    "屋台"
+   ],
+   "id": "V-04494",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「縁日」的讀音是？",
+    "options": [
+     "えんにち",
+     "えんにぢ",
+     "もちろん",
+     "こっそり"
+    ],
+    "answer": 0,
+    "explanation": "縁日（えんにち）：廟會。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "七夕",
+   "reading": "たなばた",
+   "meaning": "七夕",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[七夕|たなばた]に、[短冊|たんざく]に[願|ねが]いごとを[書|か]きました。",
+   "example_zh": "七夕時在短籤上寫了願望。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "花火",
+    "夏祭り"
+   ],
+   "id": "V-04495",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「七夕」的讀音是？",
+    "options": [
+     "たなばだ",
+     "たなばた",
+     "だなばた",
+     "たなはた"
+    ],
+    "answer": 1,
+    "explanation": "七夕（たなばた）：七夕。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "短冊",
+   "reading": "たんざく",
+   "meaning": "許願短籤",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[竹|たけ]に、[短冊|たんざく]を[飾|かざ]ります。",
+   "example_zh": "在竹子上掛上許願短籤。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "七夕",
+    "紙"
+   ],
+   "id": "V-04496",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「短冊」的讀音是？",
+    "options": [
+     "たんざく",
+     "だんざく",
+     "たんざぐ",
+     "たんさく"
+    ],
+    "answer": 0,
+    "explanation": "短冊（たんざく）：許願短籤。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お盆",
+   "reading": "おぼん",
+   "meaning": "盂蘭盆節",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "お[盆|ぼん]には、[田舎|いなか]に[帰|かえ]ります。",
+   "example_zh": "盂蘭盆節會回鄉下。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "お正月",
+    "墓参り"
+   ],
+   "id": "V-04497",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お盆」的讀音是？",
+    "options": [
+     "おほん",
+     "おぼうん",
+     "おうぼん",
+     "おぼん"
+    ],
+    "answer": 3,
+    "explanation": "お盆（おぼん）：盂蘭盆節。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "墓参り",
+   "reading": "はかまいり",
+   "meaning": "掃墓",
+   "pos": "名サ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "お[盆|ぼん]に、[家族|かぞく]でお[墓参|はかまい]りをしました。",
+   "example_zh": "盂蘭盆節時，全家人去掃了墓。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "お盆",
+    "お参り"
+   ],
+   "id": "V-04498",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「墓参り」的讀音是？",
+    "options": [
+     "はっかまいり",
+     "はがまいり",
+     "はかまいり",
+     "ばかまいり"
+    ],
+    "answer": 2,
+    "explanation": "墓参り（はかまいり）：掃墓。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お彼岸",
+   "reading": "おひがん",
+   "meaning": "彼岸",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "お[彼岸|ひがん]には、おはぎを[食|た]べます。",
+   "example_zh": "彼岸時會吃牡丹餅。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "お盆",
+    "お墓"
+   ],
+   "id": "V-04499",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お彼岸」的讀音是？",
+    "options": [
+     "おひがん",
+     "おひかん",
+     "おびがん",
+     "おうひがん"
+    ],
+    "answer": 0,
+    "explanation": "お彼岸（おひがん）：彼岸。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "節分",
+   "reading": "せつぶん",
+   "meaning": "節分",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[節分|せつぶん]には、[豆|まめ]をまきます。",
+   "example_zh": "節分會撒豆子。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "豆まき",
+    "立春"
+   ],
+   "id": "V-04500",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「節分」的讀音是？",
+    "options": [
+     "せつぶん",
+     "せっつぶん",
+     "せつふん",
+     "せづぶん"
+    ],
+    "answer": 0,
+    "explanation": "節分（せつぶん）：節分。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "雛祭り",
+   "reading": "ひなまつり",
+   "meaning": "女兒節",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[三|さん][月|がつ][三|みっ][日|か]は、[雛祭|ひなまつ]りです。",
+   "example_zh": "三月三日是女兒節。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "端午の節句",
+    "人形"
+   ],
+   "id": "V-04501",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「雛祭り」的讀音是？",
+    "options": [
+     "ひなまつり",
+     "ひなまづり",
+     "びなまつり",
+     "ひなまっつり"
+    ],
+    "answer": 0,
+    "explanation": "雛祭り（ひなまつり）：女兒節。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "七五三",
+   "reading": "しちごさん",
+   "meaning": "七五三節",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[七五三|しちごさん]で、[子|こ]どもが[着物|きもの]を[着|き]ました。",
+   "example_zh": "在七五三節，孩子穿了和服。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "成人式",
+    "お宮参り"
+   ],
+   "id": "V-04502",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「七五三」的讀音是？",
+    "options": [
+     "しっちごさん",
+     "しぢごさん",
+     "しちごっさん",
+     "しちごさん"
+    ],
+    "answer": 3,
+    "explanation": "七五三（しちごさん）：七五三節。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "成人式",
+   "reading": "せいじんしき",
+   "meaning": "成人式",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[一|いち][月|がつ]に、[成人|せいじん][式|しき]が[行|おこな]われます。",
+   "example_zh": "一月會舉行成人式。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "卒業式",
+    "入学式"
+   ],
+   "id": "V-04503",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「成人式」的讀音是？",
+    "options": [
+     "ぜいじんしき",
+     "せいしんしき",
+     "せいじんしき",
+     "せいじんっしき"
+    ],
+    "answer": 2,
+    "explanation": "成人式（せいじんしき）：成人式。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "結婚式",
+   "reading": "けっこんしき",
+   "meaning": "婚禮",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[友達|ともだち]の[結婚|けっこん][式|しき]に、[招待|しょうたい]されました。",
+   "example_zh": "被邀請參加朋友的婚禮。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "披露宴",
+    "式"
+   ],
+   "id": "V-04504",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「結婚式」的讀音是？",
+    "options": [
+     "けっこんっしき",
+     "けっこんしき",
+     "けこんしき",
+     "けっごんしき"
+    ],
+    "answer": 1,
+    "explanation": "結婚式（けっこんしき）：婚禮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "披露宴",
+   "reading": "ひろうえん",
+   "meaning": "婚宴",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[披露|ひろう][宴|えん]で、スピーチをしました。",
+   "example_zh": "在婚宴上致了詞。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "結婚式",
+    "パーティー"
+   ],
+   "id": "V-04505",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「披露宴」的讀音是？",
+    "options": [
+     "ひろえん",
+     "びろうえん",
+     "ひろうえん",
+     "てんかい"
+    ],
+    "answer": 2,
+    "explanation": "披露宴（ひろうえん）：婚宴。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "香典",
+   "reading": "こうでん",
+   "meaning": "奠儀",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "お[葬式|そうしき]に、[香典|こうでん]を[持|も]って[行|い]きました。",
+   "example_zh": "帶了奠儀去參加葬禮。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "お葬式",
+    "お祝い"
+   ],
+   "id": "V-04506",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「香典」的讀音是？",
+    "options": [
+     "こうでん",
+     "ごうでん",
+     "こうてん",
+     "こでん"
+    ],
+    "answer": 0,
+    "explanation": "香典（こうでん）：奠儀。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お葬式",
+   "reading": "おそうしき",
+   "meaning": "葬禮",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[祖父|そふ]のお[葬式|そうしき]が、[行|おこな]われました。",
+   "example_zh": "舉行了祖父的葬禮。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "結婚式",
+    "お墓"
+   ],
+   "id": "V-04507",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お葬式」的讀音是？",
+    "options": [
+     "おそうじき",
+     "おうそうしき",
+     "おぞうしき",
+     "おそうしき"
+    ],
+    "answer": 3,
+    "explanation": "お葬式（おそうしき）：葬禮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お年玉",
+   "reading": "おとしだま",
+   "meaning": "壓歲錢",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "お[正月|しょうがつ]に、お[年玉|としだま]をもらいました。",
+   "example_zh": "新年時收到了壓歲錢。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "お小遣い",
+    "お祝い"
+   ],
+   "id": "V-04508",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お年玉」的讀音是？",
+    "options": [
+     "おとしだま",
+     "おっとしだま",
+     "おとじだま",
+     "おとっしだま"
+    ],
+    "answer": 0,
+    "explanation": "お年玉（おとしだま）：壓歲錢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お小遣い",
+   "reading": "おこづかい",
+   "meaning": "零用錢",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[毎月|まいつき]、お[小遣|こづか]いをもらっています。",
+   "example_zh": "每個月都領零用錢。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "お年玉",
+    "給料"
+   ],
+   "id": "V-04509",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お小遣い」的讀音是？",
+    "options": [
+     "おこづかい",
+     "おこつかい",
+     "おこづがい",
+     "おごづかい"
+    ],
+    "answer": 0,
+    "explanation": "お小遣い（おこづかい）：零用錢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "おせち料理",
+   "reading": "おせちりょうり",
+   "meaning": "年菜",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "お[正月|しょうがつ]に、おせち[料理|りょうり]を[食|た]べます。",
+   "example_zh": "新年會吃年菜。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "お雑煮",
+    "お正月"
+   ],
+   "id": "V-04510",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「おせち料理」的讀音是？",
+    "options": [
+     "おせっちりょうり",
+     "おせちりょり",
+     "おせちりょうり",
+     "おっせちりょうり"
+    ],
+    "answer": 2,
+    "explanation": "おせち料理（おせちりょうり）：年菜。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お雑煮",
+   "reading": "おぞうに",
+   "meaning": "年糕湯",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "お[正月|しょうがつ]の[朝|あさ]は、お[雑煮|ぞうに]を[食|た]べます。",
+   "example_zh": "新年早上會吃年糕湯。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "おせち料理",
+    "餅"
+   ],
+   "id": "V-04511",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お雑煮」的讀音是？",
+    "options": [
+     "おぞうに",
+     "おうぞうに",
+     "おぞに",
+     "おそうに"
+    ],
+    "answer": 0,
+    "explanation": "お雑煮（おぞうに）：年糕湯。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "和菓子",
+   "reading": "わがし",
+   "meaning": "和菓子",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "お[茶|ちゃ]と、[和|わ][菓子|かし]を[楽|たの]しみました。",
+   "example_zh": "享用了茶和和菓子。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "洋菓子",
+    "お菓子"
+   ],
+   "id": "V-04512",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「和菓子」的讀音是？",
+    "options": [
+     "わがし",
+     "わかし",
+     "わがじ",
+     "のこす"
+    ],
+    "answer": 0,
+    "explanation": "和菓子（わがし）：和菓子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "洋菓子",
+   "reading": "ようがし",
+   "meaning": "西式點心",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[洋|よう][菓子|かし]より、[和|わ][菓子|かし]のほうが[好|す]きです。",
+   "example_zh": "比起西式點心，我更喜歡和菓子。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "和菓子",
+    "ケーキ"
+   ],
+   "id": "V-04513",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「洋菓子」的讀音是？",
+    "options": [
+     "ようがし",
+     "ようがじ",
+     "よがし",
+     "ようかし"
+    ],
+    "answer": 0,
+    "explanation": "洋菓子（ようがし）：西式點心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "そば",
+   "reading": "そば",
+   "meaning": "蕎麥麵",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[昼|ひる]ごはんに、ざるそばを[食|た]べました。",
+   "example_zh": "午餐吃了蕎麥涼麵。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "うどん",
+    "ラーメン"
+   ],
+   "id": "V-04514",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「そば」的意思是？",
+    "options": [
+     "蕎麥麵",
+     "每天早上",
+     "談論、述說",
+     "關愛惠顧"
+    ],
+    "answer": 0,
+    "explanation": "そば（名詞）：蕎麥麵。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "天ぷら",
+   "reading": "てんぷら",
+   "meaning": "天婦羅",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[天|てん]ぷらは、[揚|あ]げたてがおいしいです。",
+   "example_zh": "天婦羅剛炸好最好吃。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "揚げ物",
+    "フライ"
+   ],
+   "id": "V-04515",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「天ぷら」的讀音是？",
+    "options": [
+     "でんぷら",
+     "てんぷら",
+     "てんっぷら",
+     "こんがり"
+    ],
+    "answer": 1,
+    "explanation": "天ぷら（てんぷら）：天婦羅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "刺身",
+   "reading": "さしみ",
+   "meaning": "生魚片",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[新鮮|しんせん]な[魚|さかな]で、[刺身|さしみ]を[作|つく]ります。",
+   "example_zh": "用新鮮的魚做生魚片。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "寿司",
+    "焼き魚"
+   ],
+   "id": "V-04516",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「刺身」的讀音是？",
+    "options": [
+     "さしみ",
+     "さっしみ",
+     "ざしみ",
+     "さじみ"
+    ],
+    "answer": 0,
+    "explanation": "刺身（さしみ）：生魚片。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "焼き鳥",
+   "reading": "やきとり",
+   "meaning": "烤雞肉串",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[仕事|しごと]のあとで、[焼き鳥|やきとり]を[食|た]べに[行|い]きました。",
+   "example_zh": "下班後去吃了烤雞肉串。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "串カツ",
+    "居酒屋"
+   ],
+   "id": "V-04517",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「焼き鳥」的讀音是？",
+    "options": [
+     "やっきとり",
+     "やぎとり",
+     "やきとり",
+     "やきどり"
+    ],
+    "answer": 2,
+    "explanation": "焼き鳥（やきとり）：烤雞肉串。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "乾杯",
+   "reading": "かんぱい",
+   "meaning": "乾杯",
+   "pos": "名サ",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "みんなで、ビールで[乾杯|かんぱい]しました。",
+   "example_zh": "大家用啤酒乾杯了。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "祝杯",
+    "飲み会"
+   ],
+   "id": "V-04518",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「乾杯」的讀音是？",
+    "options": [
+     "がんぱい",
+     "かんっぱい",
+     "ふっきゅう",
+     "かんぱい"
+    ],
+    "answer": 3,
+    "explanation": "乾杯（かんぱい）：乾杯。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "飲み会",
+   "reading": "のみかい",
+   "meaning": "聚餐（喝酒）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今夜|こんや]は、[会社|かいしゃ]の[飲み会|のみかい]があります。",
+   "example_zh": "今晚有公司的聚餐。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "宴会",
+    "パーティー"
+   ],
+   "id": "V-04519",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「飲み会」的讀音是？",
+    "options": [
+     "のみっかい",
+     "のみかい",
+     "のみがい",
+     "のうみかい"
+    ],
+    "answer": 1,
+    "explanation": "飲み会（のみかい）：聚餐（喝酒）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "二次会",
+   "reading": "にじかい",
+   "meaning": "續攤",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[二|に][次|じ][会|かい]は、カラオケに[行|い]きました。",
+   "example_zh": "續攤去了卡拉OK。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "飲み会",
+    "宴会"
+   ],
+   "id": "V-04520",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「二次会」的讀音是？",
+    "options": [
+     "にじっかい",
+     "にじかい",
+     "にじがい",
+     "にしかい"
+    ],
+    "answer": 1,
+    "explanation": "二次会（にじかい）：續攤。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "宴会",
+   "reading": "えんかい",
+   "meaning": "宴會",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[年末|ねんまつ]に、[会社|かいしゃ]で[宴会|えんかい]がありました。",
+   "example_zh": "年底公司辦了宴會。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "飲み会",
+    "パーティー"
+   ],
+   "id": "V-04521",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「宴会」的讀音是？",
+    "options": [
+     "えんかい",
+     "えんがい",
+     "えんっかい",
+     "いたむ"
+    ],
+    "answer": 0,
+    "explanation": "宴会（えんかい）：宴會。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お酒",
+   "reading": "おさけ",
+   "meaning": "酒",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "お[酒|さけ]は、[二十|にじゅう][歳|さい]になってから[飲|の]めます。",
+   "example_zh": "二十歲之後才能喝酒。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "ビール",
+    "日本酒"
+   ],
+   "id": "V-04522",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お酒」的讀音是？",
+    "options": [
+     "おっさけ",
+     "おざけ",
+     "おさけ",
+     "おさげ"
+    ],
+    "answer": 2,
+    "explanation": "お酒（おさけ）：酒。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "日本酒",
+   "reading": "にほんしゅ",
+   "meaning": "日本酒",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[冬|ふゆ]は、[温|あたた]かい[日本|にっぽん][酒|しゅ]がおいしいです。",
+   "example_zh": "冬天熱的日本酒很好喝。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "焼酎",
+    "ワイン"
+   ],
+   "id": "V-04523",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「日本酒」的讀音是？",
+    "options": [
+     "にほうんしゅ",
+     "にほんしゅ",
+     "にほんじゅ",
+     "にほんっしゅ"
+    ],
+    "answer": 1,
+    "explanation": "日本酒（にほんしゅ）：日本酒。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "焼酎",
+   "reading": "しょうちゅう",
+   "meaning": "燒酎",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[祖父|そふ]は、[毎晩|まいばん][焼酎|しょうちゅう]を[飲|の]みます。",
+   "example_zh": "祖父每晚都喝燒酎。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "日本酒",
+    "ビール"
+   ],
+   "id": "V-04524",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「焼酎」的讀音是？",
+    "options": [
+     "しょちゅう",
+     "じょうちゅう",
+     "しょうちゅう",
+     "しょうぢゅう"
+    ],
+    "answer": 2,
+    "explanation": "焼酎（しょうちゅう）：燒酎。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

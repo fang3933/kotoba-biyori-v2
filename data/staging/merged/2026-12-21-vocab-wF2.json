@@ -1,0 +1,8242 @@
+{
+ "batch": "wF2",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到 1 萬個（N1 分工 F）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "施策",
+   "reading": "しさく",
+   "meaning": "措施、政策",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[政府|せいふ]は[新|あたら]しい[施策|しさく]を[打|う]ち[出|だ]した。",
+   "example_zh": "政府推出了新措施。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "政策",
+    "対策"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03285",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「施策」的讀音是？",
+    "options": [
+     "しっさく",
+     "しさく",
+     "しざく",
+     "じさく"
+    ],
+    "answer": 1,
+    "explanation": "施策（しさく）：措施、政策。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "公布",
+   "reading": "こうふ",
+   "meaning": "公布（法令）",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[法律|ほうりつ]が[公布|こうふ]された。",
+   "example_zh": "新法律公布了。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "公表",
+    "施行"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03286",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「公布」的讀音是？",
+    "options": [
+     "こふ",
+     "ごうふ",
+     "こうふ",
+     "こうぶ"
+    ],
+    "answer": 2,
+    "explanation": "公布（こうふ）：公布（法令）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "制定",
+   "reading": "せいてい",
+   "meaning": "制定",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[国|くに]は[新|あたら]しい[基準|きじゅん]を[制定|せいてい]した。",
+   "example_zh": "國家制定了新標準。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "制度",
+    "設定"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03287",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「制定」的讀音是？",
+    "options": [
+     "せいてい",
+     "せいってい",
+     "せいでい",
+     "ぜいてい"
+    ],
+    "answer": 0,
+    "explanation": "制定（せいてい）：制定。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "撤廃",
+   "reading": "てっぱい",
+   "meaning": "廢除、取消",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[差別|さべつ][的|てき]な[規則|きそく]を[撤廃|てっぱい]する。",
+   "example_zh": "廢除歧視性的規定。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "撤回",
+    "廃止"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03288",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「撤廃」的讀音是？",
+    "options": [
+     "てっぱい",
+     "てぱい",
+     "でっぱい",
+     "みじたく"
+    ],
+    "answer": 0,
+    "explanation": "撤廃（てっぱい）：廢除、取消。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "撤回",
+   "reading": "てっかい",
+   "meaning": "撤回",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[発言|はつげん]を[撤回|てっかい]して[謝罪|しゃざい]した。",
+   "example_zh": "撤回發言並道歉。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "撤廃",
+    "取り消し"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03289",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「撤回」的讀音是？",
+    "options": [
+     "てっかい",
+     "てかい",
+     "てっがい",
+     "でっかい"
+    ],
+    "answer": 0,
+    "explanation": "撤回（てっかい）：撤回。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "廃止",
+   "reading": "はいし",
+   "meaning": "廢止",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[赤字|あかじ]の[路線|ろせん]が[廃止|はいし]された。",
+   "example_zh": "虧損的路線被廢止了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "廃棄",
+    "中止"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03290",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「廃止」的讀音是？",
+    "options": [
+     "はいじ",
+     "はいし",
+     "ばいし",
+     "きがえる"
+    ],
+    "answer": 1,
+    "explanation": "廃止（はいし）：廢止。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "凍結",
+   "reading": "とうけつ",
+   "meaning": "凍結",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[不正|ふせい]な[口座|こうざ]が[凍結|とうけつ]された。",
+   "example_zh": "不正當的帳戶被凍結了。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "凍る",
+    "固定"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03291",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「凍結」的讀音是？",
+    "options": [
+     "とけつ",
+     "とうけつ",
+     "とうっけつ",
+     "とうけづ"
+    ],
+    "answer": 1,
+    "explanation": "凍結（とうけつ）：凍結。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "解除",
+   "reading": "かいじょ",
+   "meaning": "解除",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[契約|けいやく]を[解除|かいじょ]する[場合|ばあい]は[連絡|れんらく]してください。",
+   "example_zh": "要解除合約時請聯絡我們。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "解約",
+    "解消"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03292",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「解除」的讀音是？",
+    "options": [
+     "かいじょう",
+     "がいじょ",
+     "かいしょ",
+     "かいじょ"
+    ],
+    "answer": 3,
+    "explanation": "解除（かいじょ）：解除。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "発足",
+   "reading": "ほっそく",
+   "meaning": "發足、成立",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[委員会|いいんかい]が[発足|ほっそく]した。",
+   "example_zh": "新的委員會成立了。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "設立",
+    "出発"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03293",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「発足」的讀音是？",
+    "options": [
+     "ほっそく",
+     "ほっそうく",
+     "ほうっそく",
+     "ほっそぐ"
+    ],
+    "answer": 0,
+    "explanation": "発足（ほっそく）：發足、成立。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "設立",
+   "reading": "せつりつ",
+   "meaning": "設立",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]を[設立|せつりつ]して[十年|じゅうねん]になる。",
+   "example_zh": "創立公司已十年了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "創設",
+    "創立"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03294",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「設立」的讀音是？",
+    "options": [
+     "せっつりつ",
+     "せつりづ",
+     "ぜつりつ",
+     "せつりつ"
+    ],
+    "answer": 3,
+    "explanation": "設立（せつりつ）：設立。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "創設",
+   "reading": "そうせつ",
+   "meaning": "創設",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[大学|だいがく]に[新|あたら]しい[学部|がくぶ]を[創設|そうせつ]する。",
+   "example_zh": "在大學創設新的學院。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "設立",
+    "創業"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03295",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「創設」的讀音是？",
+    "options": [
+     "そうっせつ",
+     "そうせつ",
+     "そせつ",
+     "ぞうせつ"
+    ],
+    "answer": 1,
+    "explanation": "創設（そうせつ）：創設。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "提携",
+   "reading": "ていけい",
+   "meaning": "合作、結盟",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[海外|かいがい]の[企業|きぎょう]と[提携|ていけい]した。",
+   "example_zh": "與海外企業結為合作夥伴。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "協力",
+    "連携"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03296",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「提携」的讀音是？",
+    "options": [
+     "でいけい",
+     "ていっけい",
+     "ていげい",
+     "ていけい"
+    ],
+    "answer": 3,
+    "explanation": "提携（ていけい）：合作、結盟。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "合併",
+   "reading": "がっぺい",
+   "meaning": "合併",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[二|ふた]つの[銀行|ぎんこう]が[合併|がっぺい]する。",
+   "example_zh": "兩家銀行合併。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "統合",
+    "併合"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03297",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「合併」的讀音是？",
+    "options": [
+     "かっぺい",
+     "がぺい",
+     "がっぺい",
+     "ばっぽんてき"
+    ],
+    "answer": 2,
+    "explanation": "合併（がっぺい）：合併。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "買収",
+   "reading": "ばいしゅう",
+   "meaning": "收購",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[大手|おおて][企業|きぎょう]が[新興|しんこう][企業|きぎょう]を[買収|ばいしゅう]した。",
+   "example_zh": "大企業收購了新創企業。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "合併",
+    "購入"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03298",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「買収」的讀音是？",
+    "options": [
+     "ばいしゅう",
+     "はいしゅう",
+     "ばいっしゅう",
+     "ばいじゅう"
+    ],
+    "answer": 0,
+    "explanation": "買収（ばいしゅう）：收購。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "破綻",
+   "reading": "はたん",
+   "meaning": "破產、破裂、失敗",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[経営|けいえい]が[破綻|はたん]して[倒産|とうさん]した。",
+   "example_zh": "經營失敗而倒閉了。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "破産",
+    "崩壊"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03299",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「破綻」的讀音是？",
+    "options": [
+     "はったん",
+     "ばたん",
+     "はだん",
+     "はたん"
+    ],
+    "answer": 3,
+    "explanation": "破綻（はたん）：破產、破裂、失敗。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "清算",
+   "reading": "せいさん",
+   "meaning": "清算",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[過去|かこ]の[関係|かんけい]を[清算|せいさん]したい。",
+   "example_zh": "想了結過去的關係。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "精算",
+    "決算"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03300",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「清算」的讀音是？",
+    "options": [
+     "せいざん",
+     "ぜいさん",
+     "せいさん",
+     "せいっさん"
+    ],
+    "answer": 2,
+    "explanation": "清算（せいさん）：清算。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "出資",
+   "reading": "しゅっし",
+   "meaning": "出資",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[新事業|しんじぎょう]に[資金|しきん]を[出資|しゅっし]する。",
+   "example_zh": "為新事業出資。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "投資",
+    "融資"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03301",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「出資」的讀音是？",
+    "options": [
+     "しゅっし",
+     "しゅし",
+     "しゅっじ",
+     "じゅっし"
+    ],
+    "answer": 0,
+    "explanation": "出資（しゅっし）：出資。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "累積",
+   "reading": "るいせき",
+   "meaning": "累積",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[疲労|ひろう]が[累積|るいせき]している。",
+   "example_zh": "疲勞累積了。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "蓄積",
+    "積み重ね"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03302",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「累積」的讀音是？",
+    "options": [
+     "るいせき",
+     "るいぜき",
+     "るいっせき",
+     "るいせぎ"
+    ],
+    "answer": 0,
+    "explanation": "累積（るいせき）：累積。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "税収",
+   "reading": "ぜいしゅう",
+   "meaning": "稅收",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[不況|ふきょう]で[税収|ぜいしゅう]が[減|へ]った。",
+   "example_zh": "因不景氣稅收減少了。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "歳入",
+    "収入"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03303",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「税収」的讀音是？",
+    "options": [
+     "ぜいじゅう",
+     "ぜいしゅう",
+     "ぜいっしゅう",
+     "せいしゅう"
+    ],
+    "answer": 1,
+    "explanation": "税収（ぜいしゅう）：稅收。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歳出",
+   "reading": "さいしゅつ",
+   "meaning": "歲出",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[歳出|さいしゅつ]が[歳入|さいにゅう]を[上回|うわまわ]っている。",
+   "example_zh": "歲出超過歲入。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "歳入",
+    "支出"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03304",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歳出」的讀音是？",
+    "options": [
+     "さいっしゅつ",
+     "さいじゅつ",
+     "さいしゅつ",
+     "さいしゅづ"
+    ],
+    "answer": 2,
+    "explanation": "歳出（さいしゅつ）：歲出。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歳入",
+   "reading": "さいにゅう",
+   "meaning": "歲入",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[国|くに]の[歳入|さいにゅう]の[大半|たいはん]は[税金|ぜいきん]だ。",
+   "example_zh": "國家歲入大半是稅金。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "歳出",
+    "収入"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03305",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歳入」的讀音是？",
+    "options": [
+     "ざいにゅう",
+     "れじぶくろ",
+     "さいにゅう",
+     "つぶす"
+    ],
+    "answer": 2,
+    "explanation": "歳入（さいにゅう）：歲入。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "低迷",
+   "reading": "ていめい",
+   "meaning": "低迷",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[景気|けいき]の[低迷|ていめい]が[続|つづ]いている。",
+   "example_zh": "景氣持續低迷。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "停滞",
+    "不振"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03306",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「低迷」的讀音是？",
+    "options": [
+     "ていめい",
+     "でいめい",
+     "びじゅつ",
+     "なつやすみ"
+    ],
+    "answer": 0,
+    "explanation": "低迷（ていめい）：低迷。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "停滞",
+   "reading": "ていたい",
+   "meaning": "停滯",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[交渉|こうしょう]は[停滞|ていたい]したままだ。",
+   "example_zh": "交涉一直停滯不前。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "低迷",
+    "滞る"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03307",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「停滞」的讀音是？",
+    "options": [
+     "でいたい",
+     "ていったい",
+     "ていだい",
+     "ていたい"
+    ],
+    "answer": 3,
+    "explanation": "停滞（ていたい）：停滯。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "好転",
+   "reading": "こうてん",
+   "meaning": "好轉",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[病状|びょうじょう]が[好転|こうてん]してきた。",
+   "example_zh": "病情開始好轉了。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "回復",
+    "転換"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03308",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「好転」的讀音是？",
+    "options": [
+     "こてん",
+     "こうてん",
+     "こうでん",
+     "ごうてん"
+    ],
+    "answer": 1,
+    "explanation": "好転（こうてん）：好轉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "急騰",
+   "reading": "きゅうとう",
+   "meaning": "飆漲",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[原油|げんゆ]の[価格|かかく]が[急騰|きゅうとう]した。",
+   "example_zh": "原油價格飆漲。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "高騰",
+    "急落"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03309",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「急騰」的讀音是？",
+    "options": [
+     "きゅうと",
+     "きゅうっとう",
+     "きゅうとう",
+     "きゅうどう"
+    ],
+    "answer": 2,
+    "explanation": "急騰（きゅうとう）：飆漲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "急落",
+   "reading": "きゅうらく",
+   "meaning": "暴跌",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[株価|かぶか]が[急落|きゅうらく]した。",
+   "example_zh": "股價暴跌。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "暴落",
+    "急騰"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03310",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「急落」的讀音是？",
+    "options": [
+     "ぎゅうらく",
+     "きゅうらぐ",
+     "おんせん",
+     "きゅうらく"
+    ],
+    "answer": 3,
+    "explanation": "急落（きゅうらく）：暴跌。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "高騰",
+   "reading": "こうとう",
+   "meaning": "高漲",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[野菜|やさい]の[価格|かかく]が[高騰|こうとう]している。",
+   "example_zh": "蔬菜價格居高不下。",
+   "tags": {
+    "domain": [
+     "business",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "急騰",
+    "上昇"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03311",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「高騰」的讀音是？",
+    "options": [
+     "こうどう",
+     "こうと",
+     "ごうとう",
+     "こうとう"
+    ],
+    "answer": 3,
+    "explanation": "高騰（こうとう）：高漲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "暴落",
+   "reading": "ぼうらく",
+   "meaning": "暴跌",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[為替|かわせ]が[暴落|ぼうらく]して[輸入|ゆにゅう]が[難|むずか]しくなった。",
+   "example_zh": "匯率暴跌，進口變得困難。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "急落",
+    "下落"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03312",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「暴落」的讀音是？",
+    "options": [
+     "ぼうらぐ",
+     "ぼうらく",
+     "ほうらく",
+     "ぼらく"
+    ],
+    "answer": 1,
+    "explanation": "暴落（ぼうらく）：暴跌。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "変動",
+   "reading": "へんどう",
+   "meaning": "變動、波動",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[為替|かわせ]の[変動|へんどう]が[利益|りえき]に[影響|えいきょう]する。",
+   "example_zh": "匯率波動影響利潤。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "変化",
+    "推移"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03313",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「変動」的讀音是？",
+    "options": [
+     "へんどう",
+     "へんとう",
+     "べんどう",
+     "へんど"
+    ],
+    "answer": 0,
+    "explanation": "変動（へんどう）：變動、波動。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "横ばい",
+   "reading": "よこばい",
+   "meaning": "持平、橫盤",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[売上|うりあげ]は[横|よこ]ばいが[続|つづ]いている。",
+   "example_zh": "營業額持續持平。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "推移",
+    "安定"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03314",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「横ばい」的讀音是？",
+    "options": [
+     "ようこばい",
+     "よごばい",
+     "よこばい",
+     "よこうばい"
+    ],
+    "answer": 2,
+    "explanation": "横ばい（よこばい）：持平、橫盤。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "下落",
+   "reading": "げらく",
+   "meaning": "下跌",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[地価|ちか]が[大幅|おおはば]に[下落|げらく]した。",
+   "example_zh": "地價大幅下跌。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "下降",
+    "暴落"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03315",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「下落」的讀音是？",
+    "options": [
+     "げらぐ",
+     "けらく",
+     "げらく",
+     "かじょう"
+    ],
+    "answer": 2,
+    "explanation": "下落（げらく）：下跌。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "需給",
+   "reading": "じゅきゅう",
+   "meaning": "供需",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[需給|じゅきゅう]のバランスが[崩|くず]れた。",
+   "example_zh": "供需平衡被打破了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "需要",
+    "供給"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03316",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「需給」的讀音是？",
+    "options": [
+     "じゅきゅう",
+     "しゅきゅう",
+     "じゅっきゅう",
+     "じゅぎゅう"
+    ],
+    "answer": 0,
+    "explanation": "需給（じゅきゅう）：供需。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "流通",
+   "reading": "りゅうつう",
+   "meaning": "流通",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[商品|しょうひん]の[流通|りゅうつう]を[管理|かんり]する。",
+   "example_zh": "管理商品的流通。",
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "物流",
+    "流布"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03317",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「流通」的讀音是？",
+    "options": [
+     "りゅうつう",
+     "りゅうっつう",
+     "りゅうづう",
+     "かぶる"
+    ],
+    "answer": 0,
+    "explanation": "流通（りゅうつう）：流通。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "受注",
+   "reading": "じゅちゅう",
+   "meaning": "接單",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[大型|おおがた]の[案件|あんけん]を[受注|じゅちゅう]した。",
+   "example_zh": "接到了大型案子的訂單。",
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "発注",
+    "注文"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03318",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「受注」的讀音是？",
+    "options": [
+     "じゅっちゅう",
+     "じゅちゅう",
+     "じゅぢゅう",
+     "しゅちゅう"
+    ],
+    "answer": 1,
+    "explanation": "受注（じゅちゅう）：接單。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "破棄",
+   "reading": "はき",
+   "meaning": "廢棄、撕毀",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[一方的|いっぽうてき]に[契約|けいやく]を[破棄|はき]された。",
+   "example_zh": "合約被單方面撕毀了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "廃棄",
+    "破る"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03319",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「破棄」的讀音是？",
+    "options": [
+     "はき",
+     "はぎ",
+     "ばき",
+     "かくじゅう"
+    ],
+    "answer": 0,
+    "explanation": "破棄（はき）：廢棄、撕毀。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "違約",
+   "reading": "いやく",
+   "meaning": "違約",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[違約|いやく]した[場合|ばあい]は[違約金|いやくきん]を[支払|しはら]う。",
+   "example_zh": "違約時要支付違約金。",
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "違反",
+    "契約"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03320",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「違約」的讀音是？",
+    "options": [
+     "いやぐ",
+     "いやく",
+     "いま",
+     "しきん"
+    ],
+    "answer": 1,
+    "explanation": "違約（いやく）：違約。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "故意",
+   "reading": "こい",
+   "meaning": "故意",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[故意|こい]に[書類|しょるい]を[隠|かく]したと[疑|うたが]われた。",
+   "example_zh": "被懷疑故意隱藏文件。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "過失",
+    "意図"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03321",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「故意」的讀音是？",
+    "options": [
+     "ごい",
+     "こうい",
+     "こい",
+     "かさ"
+    ],
+    "answer": 2,
+    "explanation": "故意（こい）：故意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "罰則",
+   "reading": "ばっそく",
+   "meaning": "罰則",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[違反|いはん]した[者|もの]には[罰則|ばっそく]がある。",
+   "example_zh": "違反者會受到罰則。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "罰",
+    "規則"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03322",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「罰則」的讀音是？",
+    "options": [
+     "ばっぞく",
+     "ばっそく",
+     "ばそく",
+     "ばっそぐ"
+    ],
+    "answer": 1,
+    "explanation": "罰則（ばっそく）：罰則。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "摘発",
+   "reading": "てきはつ",
+   "meaning": "揭發、查獲",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[違法|いほう]な[業者|ぎょうしゃ]が[摘発|てきはつ]された。",
+   "example_zh": "違法業者被查獲了。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "告発",
+    "検挙"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03323",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「摘発」的讀音是？",
+    "options": [
+     "てきはづ",
+     "てぎはつ",
+     "てきばつ",
+     "てきはつ"
+    ],
+    "answer": 3,
+    "explanation": "摘発（てきはつ）：揭發、查獲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "告発",
+   "reading": "こくはつ",
+   "meaning": "告發",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[内部|ないぶ]の[不正|ふせい]を[告発|こくはつ]する。",
+   "example_zh": "揭發內部不正行為。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "摘発",
+    "告白"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03324",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「告発」的讀音是？",
+    "options": [
+     "ごくはつ",
+     "こっくはつ",
+     "こぐはつ",
+     "こくはつ"
+    ],
+    "answer": 3,
+    "explanation": "告発（こくはつ）：告發。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "起訴",
+   "reading": "きそ",
+   "meaning": "起訴",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[容疑者|ようぎしゃ]は[詐欺|さぎ]の[罪|つみ]で[起訴|きそ]された。",
+   "example_zh": "嫌疑人以詐欺罪被起訴。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "訴える",
+    "告訴"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03325",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「起訴」的讀音是？",
+    "options": [
+     "ぎそ",
+     "きそう",
+     "きぞ",
+     "きそ"
+    ],
+    "answer": 3,
+    "explanation": "起訴（きそ）：起訴。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "控訴",
+   "reading": "こうそ",
+   "meaning": "上訴",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[判決|はんけつ]を[不服|ふふく]として[控訴|こうそ]した。",
+   "example_zh": "不服判決而上訴。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "上告",
+    "起訴"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03326",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「控訴」的讀音是？",
+    "options": [
+     "こうそう",
+     "こそ",
+     "こうそ",
+     "ごうそ"
+    ],
+    "answer": 2,
+    "explanation": "控訴（こうそ）：上訴。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "審理",
+   "reading": "しんり",
+   "meaning": "審理",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[裁判所|さいばんしょ]で[事件|じけん]の[審理|しんり]が[始|はじ]まった。",
+   "example_zh": "法院開始審理案件。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "審査",
+    "心理"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03327",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「審理」的讀音是？",
+    "options": [
+     "しんり",
+     "じんり",
+     "のうひんさき",
+     "ふわふわ"
+    ],
+    "answer": 0,
+    "explanation": "審理（しんり）：審理。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "容疑",
+   "reading": "ようぎ",
+   "meaning": "嫌疑",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[盗|ぬす]みの[容疑|ようぎ]で[取|と]り[調|しら]べを[受|う]けた。",
+   "example_zh": "他因竊盜嫌疑接受調查。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "疑い",
+    "容貌"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03328",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「容疑」的讀音是？",
+    "options": [
+     "ようき",
+     "ようぎ",
+     "よぎ",
+     "あかい"
+    ],
+    "answer": 1,
+    "explanation": "容疑（ようぎ）：嫌疑。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "釈放",
+   "reading": "しゃくほう",
+   "meaning": "釋放",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[証拠|しょうこ][不|ふ][十分|じゅうぶん]で[釈放|しゃくほう]された。",
+   "example_zh": "因證據不足而被釋放。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "解放",
+    "保釈"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03329",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「釈放」的讀音是？",
+    "options": [
+     "しゃっくほう",
+     "しゃくぼう",
+     "しゃくほう",
+     "じゃくほう"
+    ],
+    "answer": 2,
+    "explanation": "釈放（しゃくほう）：釋放。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "更生",
+   "reading": "こうせい",
+   "meaning": "重生、改過自新",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[罪|つみ]を[償|つぐな]って[更生|こうせい]を[目指|めざ]す。",
+   "example_zh": "贖罪並以改過自新為目標。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "厚生",
+    "更新"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03330",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「更生」的讀音是？",
+    "options": [
+     "こうせい",
+     "こせい",
+     "こうぜい",
+     "ごうせい"
+    ],
+    "answer": 0,
+    "explanation": "更生（こうせい）：重生、改過自新。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "贈賄",
+   "reading": "ぞうわい",
+   "meaning": "行賄",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[役人|やくにん]への[贈賄|ぞうわい]が[発覚|はっかく]した。",
+   "example_zh": "對官員行賄的事被發現了。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "収賄",
+    "賄賂"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03331",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「贈賄」的讀音是？",
+    "options": [
+     "ぞわい",
+     "ぞうわい",
+     "そうわい",
+     "いつのまにか"
+    ],
+    "answer": 1,
+    "explanation": "贈賄（ぞうわい）：行賄。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "収賄",
+   "reading": "しゅうわい",
+   "meaning": "受賄",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[議員|ぎいん]が[収賄|しゅうわい]の[疑|うたが]いで[逮捕|たいほ]された。",
+   "example_zh": "議員因涉嫌受賄被逮捕。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "贈賄",
+    "汚職"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03332",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「収賄」的讀音是？",
+    "options": [
+     "じゅうわい",
+     "しゅうわい",
+     "せいさんせい",
+     "こうじ"
+    ],
+    "answer": 1,
+    "explanation": "収賄（しゅうわい）：受賄。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "汚職",
+   "reading": "おしょく",
+   "meaning": "貪污、瀆職",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[汚職|おしょく][事件|じけん]が[政界|せいかい]を[揺|ゆ]るがした。",
+   "example_zh": "貪污事件震撼了政界。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "収賄",
+    "不正"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03333",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「汚職」的讀音是？",
+    "options": [
+     "おしょく",
+     "おしょぐ",
+     "おうしょく",
+     "おじょく"
+    ],
+    "answer": 0,
+    "explanation": "汚職（おしょく）：貪污、瀆職。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "癒着",
+   "reading": "ゆちゃく",
+   "meaning": "勾結、黏連",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[業界|ぎょうかい]と[政治家|せいじか]の[癒着|ゆちゃく]が[問題|もんだい]になった。",
+   "example_zh": "業界與政治人物的勾結成了問題。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "結託",
+    "密着"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03334",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「癒着」的讀音是？",
+    "options": [
+     "ゆぢゃく",
+     "ゆちゃく",
+     "ゆっちゃく",
+     "ゆちゃぐ"
+    ],
+    "answer": 1,
+    "explanation": "癒着（ゆちゃく）：勾結、黏連。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "横領",
+   "reading": "おうりょう",
+   "meaning": "侵占、挪用",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]の[金|かね]を[横領|おうりょう]した[社員|しゃいん]がいた。",
+   "example_zh": "有員工挪用了公司的錢。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "着服",
+    "窃盗"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03335",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「横領」的讀音是？",
+    "options": [
+     "おりょう",
+     "おうりょ",
+     "ゆうよ",
+     "おうりょう"
+    ],
+    "answer": 3,
+    "explanation": "横領（おうりょう）：侵占、挪用。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "捏造",
+   "reading": "ねつぞう",
+   "meaning": "捏造",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[データ|でーた]を[捏造|ねつぞう]した[研究者|けんきゅうしゃ]が[処分|しょぶん]された。",
+   "example_zh": "捏造數據的研究者被處分了。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "改竄",
+    "偽造"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03336",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「捏造」的讀音是？",
+    "options": [
+     "ねっつぞう",
+     "ねつそう",
+     "ねつぞう",
+     "ねつぞ"
+    ],
+    "answer": 2,
+    "explanation": "捏造（ねつぞう）：捏造。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "改竄",
+   "reading": "かいざん",
+   "meaning": "竄改",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[公文書|こうぶんしょ]を[改竄|かいざん]してはならない。",
+   "example_zh": "不可以竄改公文書。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "捏造",
+    "改変"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03337",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「改竄」的讀音是？",
+    "options": [
+     "かいざん",
+     "かいさん",
+     "がいざん",
+     "りゆう"
+    ],
+    "answer": 0,
+    "explanation": "改竄（かいざん）：竄改。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "隠蔽",
+   "reading": "いんぺい",
+   "meaning": "隱瞞、掩蓋",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[事故|じこ]の[隠蔽|いんぺい]が[発覚|はっかく]した。",
+   "example_zh": "事故遭到掩蓋的事被發現了。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "隠す",
+    "隠匿"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03338",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「隠蔽」的讀音是？",
+    "options": [
+     "いんっぺい",
+     "むずかしい",
+     "ぎけつ",
+     "いんぺい"
+    ],
+    "answer": 3,
+    "explanation": "隠蔽（いんぺい）：隱瞞、掩蓋。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "糾弾",
+   "reading": "きゅうだん",
+   "meaning": "譴責、抨擊",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[国民|こくみん]は[政府|せいふ]の[対応|たいおう]を[糾弾|きゅうだん]した。",
+   "example_zh": "國民抨擊了政府的對應。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "非難",
+    "弾劾"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03339",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「糾弾」的讀音是？",
+    "options": [
+     "きゅうたん",
+     "ぎゅうだん",
+     "かいしゃ",
+     "きゅうだん"
+    ],
+    "answer": 3,
+    "explanation": "糾弾（きゅうだん）：譴責、抨擊。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "追及",
+   "reading": "ついきゅう",
+   "meaning": "追究、追查",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[責任|せきにん]を[厳|きび]しく[追及|ついきゅう]する。",
+   "example_zh": "嚴格追究責任。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "追求",
+    "追究"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03340",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「追及」的讀音是？",
+    "options": [
+     "ついっきゅう",
+     "ついぎゅう",
+     "ついきゅう",
+     "づいきゅう"
+    ],
+    "answer": 2,
+    "explanation": "追及（ついきゅう）：追究、追查。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "弾劾",
+   "reading": "だんがい",
+   "meaning": "彈劾",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[大統領|だいとうりょう]の[弾劾|だんがい]が[議論|ぎろん]された。",
+   "example_zh": "討論了總統的彈劾案。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "糾弾",
+    "告発"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03341",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「弾劾」的讀音是？",
+    "options": [
+     "たんがい",
+     "だんがい",
+     "だんかい",
+     "おわる"
+    ],
+    "answer": 1,
+    "explanation": "弾劾（だんがい）：彈劾。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "貧困",
+   "reading": "ひんこん",
+   "meaning": "貧困",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[子|こ]どもの[貧困|ひんこん]が[社会|しゃかい][問題|もんだい]になっている。",
+   "example_zh": "兒童貧困成了社會問題。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "貧乏",
+    "困窮"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03342",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「貧困」的讀音是？",
+    "options": [
+     "ひんっこん",
+     "ひんこうん",
+     "ひんごん",
+     "ひんこん"
+    ],
+    "answer": 3,
+    "explanation": "貧困（ひんこん）：貧困。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "福祉",
+   "reading": "ふくし",
+   "meaning": "福利",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[福祉|ふくし]の[充実|じゅうじつ]が[求|もと]められている。",
+   "example_zh": "需要充實福利。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "福利",
+    "厚生"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03343",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「福祉」的讀音是？",
+    "options": [
+     "ぶくし",
+     "ふっくし",
+     "ふくじ",
+     "ふくし"
+    ],
+    "answer": 3,
+    "explanation": "福祉（ふくし）：福利。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "扶養",
+   "reading": "ふよう",
+   "meaning": "扶養",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[親|おや]を[扶養|ふよう]する[義務|ぎむ]がある。",
+   "example_zh": "有扶養父母的義務。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "養う",
+    "支援"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03344",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「扶養」的讀音是？",
+    "options": [
+     "ふよ",
+     "ぶよう",
+     "もうかる",
+     "ふよう"
+    ],
+    "answer": 3,
+    "explanation": "扶養（ふよう）：扶養。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "失業",
+   "reading": "しつぎょう",
+   "meaning": "失業",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[不況|ふきょう]で[失業|しつぎょう]する[人|ひと]が[増|ふ]えた。",
+   "example_zh": "因不景氣失業的人增加了。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "失職",
+    "退職"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03345",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「失業」的讀音是？",
+    "options": [
+     "しつぎょう",
+     "しつきょう",
+     "じつぎょう",
+     "しづぎょう"
+    ],
+    "answer": 0,
+    "explanation": "失業（しつぎょう）：失業。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "賃金",
+   "reading": "ちんぎん",
+   "meaning": "工資",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[賃金|ちんぎん]の[引|ひ]き[上|あ]げを[要求|ようきゅう]する。",
+   "example_zh": "要求提高工資。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "給料",
+    "報酬"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03346",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「賃金」的讀音是？",
+    "options": [
+     "ぢんぎん",
+     "ちんぎん",
+     "ちんきん",
+     "たべほうだい"
+    ],
+    "answer": 1,
+    "explanation": "賃金（ちんぎん）：工資。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "降格",
+   "reading": "こうかく",
+   "meaning": "降級、降職",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[ミス|みす]の[責任|せきにん]で[課長|かちょう]から[降格|こうかく]された。",
+   "example_zh": "因失誤責任從課長被降職。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "昇格",
+    "降級"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03347",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「降格」的讀音是？",
+    "options": [
+     "こうかく",
+     "こうがく",
+     "ごうかく",
+     "こかく"
+    ],
+    "answer": 0,
+    "explanation": "降格（こうかく）：降級、降職。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "解雇",
+   "reading": "かいこ",
+   "meaning": "解雇",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[突然|とつぜん][解雇|かいこ]を[言|い]い[渡|わた]された。",
+   "example_zh": "突然被通知解雇。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "退職",
+    "雇用"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03348",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「解雇」的讀音是？",
+    "options": [
+     "かいご",
+     "がいこ",
+     "かいこ",
+     "かいこう"
+    ],
+    "answer": 2,
+    "explanation": "解雇（かいこ）：解雇。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "定年",
+   "reading": "ていねん",
+   "meaning": "屆齡退休",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[父|ちち]は[来年|らいねん][定年|ていねん]を[迎|むか]える。",
+   "example_zh": "父親明年屆齡退休。",
+   "tags": {
+    "domain": [
+     "business",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "退職",
+    "停年"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03349",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「定年」的讀音是？",
+    "options": [
+     "ていねん",
+     "でいねん",
+     "しせい",
+     "もちろん"
+    ],
+    "answer": 0,
+    "explanation": "定年（ていねん）：屆齡退休。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "非正規",
+   "reading": "ひせいき",
+   "meaning": "非正式（雇用）",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[非正規|ひせいき]で[働|はたら]く[人|ひと]が[増|ふ]えている。",
+   "example_zh": "以非正式雇用工作的人增加中。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "正規",
+    "派遣"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03350",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「非正規」的讀音是？",
+    "options": [
+     "ひせいき",
+     "ひぜいき",
+     "びせいき",
+     "ひっせいき"
+    ],
+    "answer": 0,
+    "explanation": "非正規（ひせいき）：非正式（雇用）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "就労",
+   "reading": "しゅうろう",
+   "meaning": "就業、工作",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[外国人|がいこくじん]の[就労|しゅうろう]を[支援|しえん]する。",
+   "example_zh": "支援外國人就業。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "就業",
+    "労働"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03351",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「就労」的讀音是？",
+    "options": [
+     "じゅうろう",
+     "しゅうろ",
+     "しゅうろう",
+     "そのうち"
+    ],
+    "answer": 2,
+    "explanation": "就労（しゅうろう）：就業、工作。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "過労",
+   "reading": "かろう",
+   "meaning": "過勞",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[過労|かろう]で[倒|たお]れる[人|ひと]が[後|あと]を[絶|た]たない。",
+   "example_zh": "過勞倒下的人層出不窮。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "疲労",
+    "過酷"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03352",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「過労」的讀音是？",
+    "options": [
+     "がろう",
+     "かろ",
+     "さむい",
+     "かろう"
+    ],
+    "answer": 3,
+    "explanation": "過労（かろう）：過勞。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "抜擢",
+   "reading": "ばってき",
+   "meaning": "拔擢",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[若手|わかて]の[社員|しゃいん]が[部長|ぶちょう]に[抜擢|ばってき]された。",
+   "example_zh": "年輕員工被拔擢為部長。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "登用",
+    "選抜"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03353",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「抜擢」的讀音是？",
+    "options": [
+     "ばってき",
+     "ばっでき",
+     "ばってぎ",
+     "はってき"
+    ],
+    "answer": 0,
+    "explanation": "抜擢（ばってき）：拔擢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "登用",
+   "reading": "とうよう",
+   "meaning": "任用、提拔",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[女性|じょせい]の[管理職|かんりしょく]への[登用|とうよう]を[進|すす]める。",
+   "example_zh": "推動提拔女性擔任管理職。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "抜擢",
+    "採用"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03354",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「登用」的讀音是？",
+    "options": [
+     "どうよう",
+     "とよう",
+     "とうよう",
+     "とうよ"
+    ],
+    "answer": 2,
+    "explanation": "登用（とうよう）：任用、提拔。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "任命",
+   "reading": "にんめい",
+   "meaning": "任命",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[新|あたら]しい[大臣|だいじん]に[任命|にんめい]された。",
+   "example_zh": "他被任命為新的大臣。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "指名",
+    "命令"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03355",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「任命」的讀音是？",
+    "options": [
+     "にんめい",
+     "めんどうくさい",
+     "めんどう",
+     "そうおん"
+    ],
+    "answer": 0,
+    "explanation": "任命（にんめい）：任命。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "罷免",
+   "reading": "ひめん",
+   "meaning": "罷免",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[不祥事|ふしょうじ]で[議長|ぎちょう]が[罷免|ひめん]された。",
+   "example_zh": "議長因醜聞被罷免。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "解任",
+    "免職"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03356",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「罷免」的讀音是？",
+    "options": [
+     "ひめん",
+     "びめん",
+     "ろぼっと",
+     "きざし"
+    ],
+    "answer": 0,
+    "explanation": "罷免（ひめん）：罷免。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "辞任",
+   "reading": "じにん",
+   "meaning": "辭任",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[社長|しゃちょう]は[責任|せきにん]を[取|と]って[辞任|じにん]した。",
+   "example_zh": "社長負起責任辭任了。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "辞職",
+    "退任"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03357",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「辞任」的讀音是？",
+    "options": [
+     "しにん",
+     "ふたり",
+     "かつよう",
+     "じにん"
+    ],
+    "answer": 3,
+    "explanation": "辞任（じにん）：辭任。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "更迭",
+   "reading": "こうてつ",
+   "meaning": "撤換、更換",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[大臣|だいじん]の[更迭|こうてつ]を[求|もと]める[声|こえ]が[上|あ]がった。",
+   "example_zh": "出現了要求撤換部長的聲音。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "交代",
+    "罷免"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03358",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「更迭」的讀音是？",
+    "options": [
+     "こうてつ",
+     "こうてづ",
+     "こてつ",
+     "こうってつ"
+    ],
+    "answer": 0,
+    "explanation": "更迭（こうてつ）：撤換、更換。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "失脚",
+   "reading": "しっきゃく",
+   "meaning": "下台、失勢",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[汚職|おしょく]が[発覚|はっかく]して[彼|かれ]は[失脚|しっきゃく]した。",
+   "example_zh": "貪污被發現後他失勢了。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "没落",
+    "失敗"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03359",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「失脚」的讀音是？",
+    "options": [
+     "しきゃく",
+     "しっきゃく",
+     "しっきゃぐ",
+     "しっぎゃく"
+    ],
+    "answer": 1,
+    "explanation": "失脚（しっきゃく）：下台、失勢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "就任",
+   "reading": "しゅうにん",
+   "meaning": "就任",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[新社長|しんしゃちょう]が[就任|しゅうにん]の[挨拶|あいさつ]をした。",
+   "example_zh": "新社長發表了就任致詞。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "着任",
+    "任命"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03360",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「就任」的讀音是？",
+    "options": [
+     "じゅうにん",
+     "がくひ",
+     "しゅうにん",
+     "おんけい"
+    ],
+    "answer": 2,
+    "explanation": "就任（しゅうにん）：就任。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "退任",
+   "reading": "たいにん",
+   "meaning": "卸任",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[社長|しゃちょう]が[年内|ねんない]に[退任|たいにん]する。",
+   "example_zh": "社長將在年內卸任。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "辞任",
+    "退職"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03361",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「退任」的讀音是？",
+    "options": [
+     "だいにん",
+     "てんじょう",
+     "こんらん",
+     "たいにん"
+    ],
+    "answer": 3,
+    "explanation": "退任（たいにん）：卸任。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "後任",
+   "reading": "こうにん",
+   "meaning": "後任、接班人",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[後任|こうにん]に[若|わか]い[人|ひと]を[選|えら]んだ。",
+   "example_zh": "挑選了年輕人當接班人。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "後継",
+    "前任"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03362",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「後任」的讀音是？",
+    "options": [
+     "こにん",
+     "ごうにん",
+     "こうにん",
+     "さんぎょう"
+    ],
+    "answer": 2,
+    "explanation": "後任（こうにん）：後任、接班人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "後継",
+   "reading": "こうけい",
+   "meaning": "繼任、接班",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[店|みせ]の[後継者|こうけいしゃ]が[見|み]つからない。",
+   "example_zh": "找不到店的接班人。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "後任",
+    "継承"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03363",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「後継」的讀音是？",
+    "options": [
+     "ごうけい",
+     "こうっけい",
+     "こけい",
+     "こうけい"
+    ],
+    "answer": 3,
+    "explanation": "後継（こうけい）：繼任、接班。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "継承",
+   "reading": "けいしょう",
+   "meaning": "繼承",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[伝統|でんとう]を[継承|けいしょう]する[若者|わかもの]が[減|へ]っている。",
+   "example_zh": "傳承傳統的年輕人減少了。",
+   "tags": {
+    "domain": [
+     "culture",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "承継",
+    "相続"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03364",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「継承」的讀音是？",
+    "options": [
+     "けいっしょう",
+     "けいしょ",
+     "けいじょう",
+     "けいしょう"
+    ],
+    "answer": 3,
+    "explanation": "継承（けいしょう）：繼承。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "世襲",
+   "reading": "せしゅう",
+   "meaning": "世襲",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[政治家|せいじか]の[世襲|せしゅう]が[批判|ひはん]されている。",
+   "example_zh": "政治人物的世襲受到批評。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "継承",
+    "相続"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03365",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「世襲」的讀音是？",
+    "options": [
+     "せしゅう",
+     "せっしゅう",
+     "ぜしゅう",
+     "せじゅう"
+    ],
+    "answer": 0,
+    "explanation": "世襲（せしゅう）：世襲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "踏襲",
+   "reading": "とうしゅう",
+   "meaning": "沿襲",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[前任者|ぜんにんしゃ]の[方針|ほうしん]を[踏襲|とうしゅう]する。",
+   "example_zh": "沿襲前任者的方針。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "継承",
+    "踏む"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03366",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「踏襲」的讀音是？",
+    "options": [
+     "とうじゅう",
+     "としゅう",
+     "どうしゅう",
+     "とうしゅう"
+    ],
+    "answer": 3,
+    "explanation": "踏襲（とうしゅう）：沿襲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "刷新",
+   "reading": "さっしん",
+   "meaning": "刷新",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[組織|そしき]を[刷新|さっしん]して[再出発|さいしゅっぱつ]する。",
+   "example_zh": "刷新組織重新出發。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "改革",
+    "一新"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03367",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「刷新」的讀音是？",
+    "options": [
+     "さっじん",
+     "ざっしん",
+     "さしん",
+     "さっしん"
+    ],
+    "answer": 3,
+    "explanation": "刷新（さっしん）：刷新。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "革新",
+   "reading": "かくしん",
+   "meaning": "革新",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[技術|ぎじゅつ]の[革新|かくしん]が[産業|さんぎょう]を[変|か]えた。",
+   "example_zh": "技術革新改變了產業。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "改革",
+    "刷新"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03368",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「革新」的讀音是？",
+    "options": [
+     "かっくしん",
+     "かくっしん",
+     "かくしん",
+     "かくじん"
+    ],
+    "answer": 2,
+    "explanation": "革新（かくしん）：革新。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "変革",
+   "reading": "へんかく",
+   "meaning": "變革",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[時代|じだい]の[変革|へんかく]に[対応|たいおう]する。",
+   "example_zh": "因應時代的變革。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "改革",
+    "変化"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03369",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「変革」的讀音是？",
+    "options": [
+     "へんがく",
+     "へんっかく",
+     "べんかく",
+     "へんかく"
+    ],
+    "answer": 3,
+    "explanation": "変革（へんかく）：變革。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "転換",
+   "reading": "てんかん",
+   "meaning": "轉換、轉變",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[方針|ほうしん]を[大|おお]きく[転換|てんかん]した。",
+   "example_zh": "大幅轉變了方針。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "転機",
+    "変換"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03370",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「転換」的讀音是？",
+    "options": [
+     "てんがん",
+     "てんっかん",
+     "でんかん",
+     "てんかん"
+    ],
+    "answer": 3,
+    "explanation": "転換（てんかん）：轉換、轉變。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "転機",
+   "reading": "てんき",
+   "meaning": "轉機",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[留学|りゅうがく]が[人生|じんせい]の[転機|てんき]になった。",
+   "example_zh": "留學成了人生的轉機。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "転換",
+    "契機"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03371",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「転機」的讀音是？",
+    "options": [
+     "てんき",
+     "てんぎ",
+     "でんき",
+     "あに"
+    ],
+    "answer": 0,
+    "explanation": "転機（てんき）：轉機。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "岐路",
+   "reading": "きろ",
+   "meaning": "岔路、十字路口",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[人生|じんせい]の[岐路|きろ]に[立|た]たされた。",
+   "example_zh": "站在了人生的十字路口。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "分かれ道",
+    "転機"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03372",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「岐路」的讀音是？",
+    "options": [
+     "きろう",
+     "ぎろ",
+     "れべる",
+     "きろ"
+    ],
+    "answer": 3,
+    "explanation": "岐路（きろ）：岔路、十字路口。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "分岐点",
+   "reading": "ぶんきてん",
+   "meaning": "分歧點",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[今|いま]が[会社|かいしゃ]の[分岐点|ぶんきてん]だ。",
+   "example_zh": "現在是公司的分水嶺。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "岐路",
+    "転機"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03373",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「分岐点」的讀音是？",
+    "options": [
+     "ぶんぎてん",
+     "ふんきてん",
+     "ぶんきてん",
+     "ぶんきってん"
+    ],
+    "answer": 2,
+    "explanation": "分岐点（ぶんきてん）：分歧點。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "過渡期",
+   "reading": "かとき",
+   "meaning": "過渡期",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[今|いま]は[制度|せいど]の[過渡期|かとき]にある。",
+   "example_zh": "現在處於制度的過渡期。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "転換期",
+    "移行"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03374",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「過渡期」的讀音是？",
+    "options": [
+     "かっとき",
+     "かとぎ",
+     "かとき",
+     "かとうき"
+    ],
+    "answer": 2,
+    "explanation": "過渡期（かとき）：過渡期。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "節目",
+   "reading": "ふしめ",
+   "meaning": "關鍵時間點、轉折",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[結婚|けっこん]は[人生|じんせい]の[節目|ふしめ]だ。",
+   "example_zh": "結婚是人生的一個關卡。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "区切り",
+    "節"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03375",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「節目」的讀音是？",
+    "options": [
+     "ふっしめ",
+     "ぶしめ",
+     "ふしめ",
+     "ふじめ"
+    ],
+    "answer": 2,
+    "explanation": "節目（ふしめ）：關鍵時間點、轉折。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "時流",
+   "reading": "じりゅう",
+   "meaning": "時代潮流",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[時流|じりゅう]に[乗|の]って[業績|ぎょうせき]を[伸|の]ばした。",
+   "example_zh": "順應時代潮流使業績成長。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "潮流",
+    "流行"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03376",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「時流」的讀音是？",
+    "options": [
+     "じりゅう",
+     "しりゅう",
+     "しょくじだい",
+     "ふうふ"
+    ],
+    "answer": 0,
+    "explanation": "時流（じりゅう）：時代潮流。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "潮流",
+   "reading": "ちょうりゅう",
+   "meaning": "潮流、趨勢",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[世界|せかい]の[潮流|ちょうりゅう]に[逆|さか]らうのは[難|むずか]しい。",
+   "example_zh": "要逆著世界潮流很困難。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "時流",
+    "風潮"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03377",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「潮流」的讀音是？",
+    "options": [
+     "ちょりゅう",
+     "ぢょうりゅう",
+     "ちょうりゅう",
+     "しゅくじつ"
+    ],
+    "answer": 2,
+    "explanation": "潮流（ちょうりゅう）：潮流、趨勢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気運",
+   "reading": "きうん",
+   "meaning": "趨勢、氣運",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[改革|かいかく]の[気運|きうん]が[高|たか]まっている。",
+   "example_zh": "改革的氣運正在高漲。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "機運",
+    "勢い"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03378",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気運」的讀音是？",
+    "options": [
+     "きうん",
+     "ぎうん",
+     "いんたびゅー",
+     "りずむ"
+    ],
+    "answer": 0,
+    "explanation": "気運（きうん）：趨勢、氣運。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "機運",
+   "reading": "きうん",
+   "meaning": "時機、趨勢",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[今|いま]が[挑戦|ちょうせん]する[機運|きうん]が[熟|じゅく]した[時|とき]だ。",
+   "example_zh": "現在正是挑戰時機成熟的時候。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "気運",
+    "機会"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03379",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「機運」的讀音是？",
+    "options": [
+     "ぎうん",
+     "そふと",
+     "やっつ",
+     "きうん"
+    ],
+    "answer": 3,
+    "explanation": "機運（きうん）：時機、趨勢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "契機",
+   "reading": "けいき",
+   "meaning": "契機",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[事故|じこ]を[契機|けいき]に[安全|あんぜん][対策|たいさく]が[見直|みなお]された。",
+   "example_zh": "以事故為契機重新檢討了安全對策。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "きっかけ",
+    "機会"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03380",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「契機」的讀音是？",
+    "options": [
+     "けいき",
+     "けいぎ",
+     "げいき",
+     "おふぃす"
+    ],
+    "answer": 0,
+    "explanation": "契機（けいき）：契機。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "要因",
+   "reading": "よういん",
+   "meaning": "主要原因",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[失敗|しっぱい]の[要因|よういん]を[分析|ぶんせき]する。",
+   "example_zh": "分析失敗的主要原因。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "原因",
+    "要素"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03381",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「要因」的讀音是？",
+    "options": [
+     "よいん",
+     "よういん",
+     "きんむさき",
+     "やくいん"
+    ],
+    "answer": 1,
+    "explanation": "要因（よういん）：主要原因。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "引き金",
+   "reading": "ひきがね",
+   "meaning": "導火線、扳機",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[小|ちい]さな[事件|じけん]が[戦争|せんそう]の[引|ひ]き[金|がね]になった。",
+   "example_zh": "一件小事成了戰爭的導火線。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "きっかけ",
+    "火種"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03382",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「引き金」的讀音是？",
+    "options": [
+     "びきがね",
+     "ひぎがね",
+     "ひきがね",
+     "ひっきがね"
+    ],
+    "answer": 2,
+    "explanation": "引き金（ひきがね）：導火線、扳機。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "火種",
+   "reading": "ひだね",
+   "meaning": "火種、導火線",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[国|くに]の[間|あいだ]に[火種|ひだね]がくすぶっている。",
+   "example_zh": "國與國之間的火種仍在悶燒。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "引き金",
+    "火元"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03383",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「火種」的讀音是？",
+    "options": [
+     "びだね",
+     "ひだね",
+     "ひたね",
+     "かいさつ"
+    ],
+    "answer": 1,
+    "explanation": "火種（ひだね）：火種、導火線。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "兆し",
+   "reading": "きざし",
+   "meaning": "徵兆",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[景気|けいき]が[回復|かいふく]する[兆|きざ]しが[見|み]えてきた。",
+   "example_zh": "景氣開始出現復甦的徵兆。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "前兆",
+    "予兆"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03384",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「兆し」的讀音是？",
+    "options": [
+     "ぎざし",
+     "きさし",
+     "きざし",
+     "きざじ"
+    ],
+    "answer": 2,
+    "explanation": "兆し（きざし）：徵兆。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "前兆",
+   "reading": "ぜんちょう",
+   "meaning": "前兆",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[大|おお]きな[地震|じしん]の[前兆|ぜんちょう]かもしれない。",
+   "example_zh": "也許是大地震的前兆。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "兆し",
+    "予兆"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03385",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「前兆」的讀音是？",
+    "options": [
+     "ぜんちょう",
+     "ぜんぢょう",
+     "ぜんちょ",
+     "せんちょう"
+    ],
+    "answer": 0,
+    "explanation": "前兆（ぜんちょう）：前兆。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "予兆",
+   "reading": "よちょう",
+   "meaning": "預兆",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[変化|へんか]の[予兆|よちょう]を[見逃|みのが]さない。",
+   "example_zh": "不放過變化的預兆。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "前兆",
+    "予感"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03386",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「予兆」的讀音是？",
+    "options": [
+     "よちょう",
+     "ようちょう",
+     "よっちょう",
+     "よぢょう"
+    ],
+    "answer": 0,
+    "explanation": "予兆（よちょう）：預兆。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "予感",
+   "reading": "よかん",
+   "meaning": "預感",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[何|なに]か[悪|わる]いことが[起|お]きる[予感|よかん]がした。",
+   "example_zh": "有種會發生壞事的預感。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "予兆",
+    "直感"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03387",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「予感」的讀音是？",
+    "options": [
+     "よがん",
+     "ようかん",
+     "よっかん",
+     "よかん"
+    ],
+    "answer": 3,
+    "explanation": "予感（よかん）：預感。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "危惧",
+   "reading": "きぐ",
+   "meaning": "擔憂、憂慮",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[環境|かんきょう]の[悪化|あっか]を[危惧|きぐ]している。",
+   "example_zh": "擔憂環境惡化。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "懸念",
+    "心配"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03388",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「危惧」的讀音是？",
+    "options": [
+     "きく",
+     "ぎぐ",
+     "ゆうめい",
+     "きぐ"
+    ],
+    "answer": 3,
+    "explanation": "危惧（きぐ）：擔憂、憂慮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "憂慮",
+   "reading": "ゆうりょ",
+   "meaning": "憂慮",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[事態|じたい]の[悪化|あっか]を[憂慮|ゆうりょ]する。",
+   "example_zh": "憂慮事態惡化。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "危惧",
+    "懸念"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03389",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「憂慮」的讀音是？",
+    "options": [
+     "ゆうりょ",
+     "ゆうりょう",
+     "ますこみ",
+     "ひる"
+    ],
+    "answer": 0,
+    "explanation": "憂慮（ゆうりょ）：憂慮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "懸案",
+   "reading": "けんあん",
+   "meaning": "懸案",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[長年|ながねん]の[懸案|けんあん]がようやく[解決|かいけつ]した。",
+   "example_zh": "多年的懸案終於解決了。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "課題",
+    "案件"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03390",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「懸案」的讀音是？",
+    "options": [
+     "けんあん",
+     "げんあん",
+     "でんしれんじ",
+     "ちかてつ"
+    ],
+    "answer": 0,
+    "explanation": "懸案（けんあん）：懸案。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "難題",
+   "reading": "なんだい",
+   "meaning": "難題",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[次々|つぎつぎ]と[難題|なんだい]が[持|も]ち[上|あ]がる。",
+   "example_zh": "難題接二連三地出現。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "問題",
+    "課題"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03391",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「難題」的讀音是？",
+    "options": [
+     "なんたい",
+     "なんだい",
+     "おん",
+     "いま"
+    ],
+    "answer": 1,
+    "explanation": "難題（なんだい）：難題。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "弱点",
+   "reading": "じゃくてん",
+   "meaning": "弱點",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[自分|じぶん]の[弱点|じゃくてん]を[知|し]ることが[大切|たいせつ]だ。",
+   "example_zh": "了解自己的弱點很重要。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "欠点",
+    "弱み"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03392",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「弱点」的讀音是？",
+    "options": [
+     "しゃくてん",
+     "じゃくでん",
+     "じゃっくてん",
+     "じゃくてん"
+    ],
+    "answer": 3,
+    "explanation": "弱点（じゃくてん）：弱點。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "欠如",
+   "reading": "けつじょ",
+   "meaning": "欠缺、缺乏",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[危機|きき][意識|いしき]の[欠如|けつじょ]が[問題|もんだい]だ。",
+   "example_zh": "缺乏危機意識是問題。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "不足",
+    "欠落"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03393",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「欠如」的讀音是？",
+    "options": [
+     "けっつじょ",
+     "けつじょ",
+     "けつじょう",
+     "けつしょ"
+    ],
+    "answer": 1,
+    "explanation": "欠如（けつじょ）：欠缺、缺乏。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "不備",
+   "reading": "ふび",
+   "meaning": "不完備、缺失",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[書類|しょるい]に[不備|ふび]があったので[再提出|さいていしゅつ]した。",
+   "example_zh": "文件有缺失所以重新提交了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "不足",
+    "不完全"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03394",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「不備」的讀音是？",
+    "options": [
+     "ふひ",
+     "ぶび",
+     "とつぜん",
+     "ふび"
+    ],
+    "answer": 3,
+    "explanation": "不備（ふび）：不完備、缺失。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "偏在",
+   "reading": "へんざい",
+   "meaning": "分布不均",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[医師|いし]が[都市|とし]に[偏在|へんざい]している。",
+   "example_zh": "醫師集中在都市。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "偏り",
+    "遍在"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03395",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「偏在」的讀音是？",
+    "options": [
+     "べんざい",
+     "へんさい",
+     "へんざい",
+     "あたま"
+    ],
+    "answer": 2,
+    "explanation": "偏在（へんざい）：分布不均。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "格段",
+   "reading": "かくだん",
+   "meaning": "格外、顯著",
+   "pos": "名詞・副詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[技術|ぎじゅつ]が[格段|かくだん]に[進歩|しんぽ]した。",
+   "example_zh": "技術有了顯著的進步。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "著しい",
+    "段違い"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03396",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「格段」的讀音是？",
+    "options": [
+     "かくだん",
+     "かっくだん",
+     "かぐだん",
+     "がくだん"
+    ],
+    "answer": 0,
+    "explanation": "格段（かくだん）：格外、顯著。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "著名",
+   "reading": "ちょめい",
+   "meaning": "著名",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[著名|ちょめい]な[作家|さっか]が[講演|こうえん]する。",
+   "example_zh": "著名的作家將演講。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "有名",
+    "知名"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03397",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「著名」的讀音是？",
+    "options": [
+     "ちょうめい",
+     "ちょめい",
+     "ぢょめい",
+     "せめる"
+    ],
+    "answer": 1,
+    "explanation": "著名（ちょめい）：著名。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "無名",
+   "reading": "むめい",
+   "meaning": "無名",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[無名|むめい]の[新人|しんじん]が[優勝|ゆうしょう]した。",
+   "example_zh": "無名的新人奪冠了。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "有名",
+    "匿名"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03398",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「無名」的讀音是？",
+    "options": [
+     "むめい",
+     "なぜなら",
+     "きたい",
+     "はいる"
+    ],
+    "answer": 0,
+    "explanation": "無名（むめい）：無名。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "概して",
+   "reading": "がいして",
+   "meaning": "大致而言",
+   "pos": "副詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[今年|ことし]の[新入社員|しんにゅうしゃいん]は[概|がい]して[優秀|ゆうしゅう]だ。",
+   "example_zh": "今年的新進員工大致上都很優秀。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "総じて",
+    "一般に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03399",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「概して」的讀音是？",
+    "options": [
+     "がいしで",
+     "がいして",
+     "がいじて",
+     "がいっして"
+    ],
+    "answer": 1,
+    "explanation": "概して（がいして）：大致而言。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "総じて",
+   "reading": "そうじて",
+   "meaning": "總體而言",
+   "pos": "副詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[今年|ことし]の[業績|ぎょうせき]は[総|そう]じて[好調|こうちょう]だった。",
+   "example_zh": "今年的業績整體良好。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "概して",
+    "全体的に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03400",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「総じて」的讀音是？",
+    "options": [
+     "そじて",
+     "そうじて",
+     "そうして",
+     "そうじで"
+    ],
+    "answer": 1,
+    "explanation": "総じて（そうじて）：總體而言。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "おおむね",
+   "reading": "おおむね",
+   "meaning": "大致、大體",
+   "pos": "副詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[計画|けいかく]はおおむね[順調|じゅんちょう]に[進|すす]んでいる。",
+   "example_zh": "計畫大致進行順利。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "概ね",
+    "ほぼ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03401",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「おおむね」的意思是？",
+    "options": [
+     "個",
+     "大致、大體",
+     "奪冠",
+     "各個角落"
+    ],
+    "answer": 1,
+    "explanation": "おおむね（副詞）：大致、大體。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "往々にして",
+   "reading": "おうおうにして",
+   "meaning": "往往",
+   "pos": "副詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[専門家|せんもんか]でも[往々|おうおう]にして[間違|まちが]える。",
+   "example_zh": "即使是專家也往往會出錯。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "しばしば",
+    "時として"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03402",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「往々にして」的讀音是？",
+    "options": [
+     "おうおうにして",
+     "おうおうにじて",
+     "おうおにして",
+     "おおうにして"
+    ],
+    "answer": 0,
+    "explanation": "往々にして（おうおうにして）：往往。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "否めない",
+   "reading": "いなめない",
+   "meaning": "不可否認",
+   "pos": "い形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[準備|じゅんび][不足|ふそく]は[否|いな]めない[事実|じじつ]だ。",
+   "example_zh": "準備不足是不可否認的事實。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "認める",
+    "否定"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03403",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「否めない」的讀音是？",
+    "options": [
+     "いなめない",
+     "でんぴょう",
+     "がくひ",
+     "ばあい"
+    ],
+    "answer": 0,
+    "explanation": "否めない（いなめない）：不可否認。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "免れない",
+   "reading": "まぬかれない",
+   "meaning": "免不了",
+   "pos": "い形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[責任|せきにん]は[免|まぬか]れない。",
+   "example_zh": "責任難以免除。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "避けられない",
+    "逃れる"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03404",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「免れない」的讀音是？",
+    "options": [
+     "まぬっかれない",
+     "まぬがれない",
+     "おーぷん",
+     "まぬかれない"
+    ],
+    "answer": 3,
+    "explanation": "免れない（まぬかれない）：免不了。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "余儀なく",
+   "reading": "よぎなく",
+   "meaning": "不得已",
+   "pos": "副詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[台風|たいふう]で[出発|しゅっぱつ]の[延期|えんき]を[余儀|よぎ]なくされた。",
+   "example_zh": "因颱風不得不延後出發。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "やむを得ず",
+    "仕方なく"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03405",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「余儀なく」的讀音是？",
+    "options": [
+     "ようぎなく",
+     "よぎなく",
+     "よぎなぐ",
+     "よきなく"
+    ],
+    "answer": 1,
+    "explanation": "余儀なく（よぎなく）：不得已。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "差し支え",
+   "reading": "さしつかえ",
+   "meaning": "妨礙、不便",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[差|さ]し[支|つか]えなければ[理由|りゆう]を[教|おし]えてください。",
+   "example_zh": "若無不便，請告訴我理由。",
+   "tags": {
+    "domain": [
+     "business",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "支障",
+    "都合"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03406",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「差し支え」的讀音是？",
+    "options": [
+     "さしつっかえ",
+     "さしつかえ",
+     "さしつがえ",
+     "さじつかえ"
+    ],
+    "answer": 1,
+    "explanation": "差し支え（さしつかえ）：妨礙、不便。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "甚大",
+   "reading": "じんだい",
+   "meaning": "巨大、嚴重",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[台風|たいふう]で[甚大|じんだい]な[被害|ひがい]が[出|で]た。",
+   "example_zh": "颱風造成了嚴重的災害。",
+   "tags": {
+    "domain": [
+     "reading",
+     "news"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "莫大",
+    "膨大"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03407",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「甚大」的讀音是？",
+    "options": [
+     "しんだい",
+     "じんたい",
+     "ちんもく",
+     "じんだい"
+    ],
+    "answer": 3,
+    "explanation": "甚大（じんだい）：巨大、嚴重。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "莫大",
+   "reading": "ばくだい",
+   "meaning": "龐大",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[莫大|ばくだい]な[費用|ひよう]がかかる[計画|けいかく]だ。",
+   "example_zh": "是個要花龐大費用的計畫。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "膨大",
+    "巨額"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03408",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「莫大」的讀音是？",
+    "options": [
+     "ばくだい",
+     "ばっくだい",
+     "ばくたい",
+     "はくだい"
+    ],
+    "answer": 0,
+    "explanation": "莫大（ばくだい）：龐大。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "膨大",
+   "reading": "ぼうだい",
+   "meaning": "龐大、大量",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[膨大|ぼうだい]な[データ|でーた]を[処理|しょり]する。",
+   "example_zh": "處理龐大的數據。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "莫大",
+    "大量"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03409",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「膨大」的讀音是？",
+    "options": [
+     "ぼうたい",
+     "ほうだい",
+     "ぼうだい",
+     "ぼだい"
+    ],
+    "answer": 2,
+    "explanation": "膨大（ぼうだい）：龐大、大量。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "絶大",
+   "reading": "ぜつだい",
+   "meaning": "極大",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[国民|こくみん]から[絶大|ぜつだい]な[支持|しじ]を[得|え]ている。",
+   "example_zh": "他獲得了國民的極大支持。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "多大",
+    "莫大"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03410",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「絶大」的讀音是？",
+    "options": [
+     "ぜづだい",
+     "せつだい",
+     "ぜつだい",
+     "ぜっつだい"
+    ],
+    "answer": 2,
+    "explanation": "絶大（ぜつだい）：極大。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "多大",
+   "reading": "ただい",
+   "meaning": "很大、大量",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[多大|ただい]な[ご協力|ごきょうりょく]に[感謝|かんしゃ]いたします。",
+   "example_zh": "感謝您的鼎力協助。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "絶大",
+    "大きな"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03411",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「多大」的讀音是？",
+    "options": [
+     "ただい",
+     "たたい",
+     "だだい",
+     "ねっと"
+    ],
+    "answer": 0,
+    "explanation": "多大（ただい）：很大、大量。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "多岐",
+   "reading": "たき",
+   "meaning": "多方面、紛雜",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[業務|ぎょうむ]は[多岐|たき]にわたる。",
+   "example_zh": "業務涉及多個方面。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "多様",
+    "多彩"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03412",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「多岐」的讀音是？",
+    "options": [
+     "だき",
+     "たぎ",
+     "きゅう",
+     "たき"
+    ],
+    "answer": 3,
+    "explanation": "多岐（たき）：多方面、紛雜。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "雑多",
+   "reading": "ざった",
+   "meaning": "雜亂、各式各樣",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[雑多|ざった]な[情報|じょうほう]が[溢|あふ]れている。",
+   "example_zh": "各式雜亂的資訊泛濫。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "雑然",
+    "多様"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03413",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「雑多」的讀音是？",
+    "options": [
+     "ざった",
+     "ざた",
+     "さった",
+     "ざっだ"
+    ],
+    "answer": 0,
+    "explanation": "雑多（ざった）：雜亂、各式各樣。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "煩雑",
+   "reading": "はんざつ",
+   "meaning": "繁瑣",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[手続|てつづ]きが[煩雑|はんざつ]で[時間|じかん]がかかる。",
+   "example_zh": "手續繁瑣很花時間。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "複雑",
+    "面倒"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03414",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「煩雑」的讀音是？",
+    "options": [
+     "はんざづ",
+     "ばんざつ",
+     "はんざつ",
+     "はんさつ"
+    ],
+    "answer": 2,
+    "explanation": "煩雑（はんざつ）：繁瑣。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "繁雑",
+   "reading": "はんざつ",
+   "meaning": "繁雜",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[繁雑|はんざつ]な[事務|じむ]を[簡素|かんそ][化|か]する。",
+   "example_zh": "簡化繁雜的事務。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "煩雑",
+    "複雑"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03415",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「繁雑」的讀音是？",
+    "options": [
+     "はんざつ",
+     "ばんざつ",
+     "はんざづ",
+     "はんさつ"
+    ],
+    "answer": 0,
+    "explanation": "繁雑（はんざつ）：繁雜。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "簡素",
+   "reading": "かんそ",
+   "meaning": "簡樸、簡化",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[式|しき]は[簡素|かんそ]に[行|おこな]われた。",
+   "example_zh": "儀式簡單地舉行了。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "質素",
+    "簡単"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03416",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「簡素」的讀音是？",
+    "options": [
+     "かんそ",
+     "かんぞ",
+     "がんそ",
+     "かんそう"
+    ],
+    "answer": 0,
+    "explanation": "簡素（かんそ）：簡樸、簡化。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "質素",
+   "reading": "しっそ",
+   "meaning": "樸素、簡樸",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[質素|しっそ]な[暮|く]らしをしている。",
+   "example_zh": "他過著樸素的生活。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "簡素",
+    "地味"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03417",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「質素」的讀音是？",
+    "options": [
+     "しそ",
+     "しっぞ",
+     "しっそ",
+     "しっそう"
+    ],
+    "answer": 2,
+    "explanation": "質素（しっそ）：樸素、簡樸。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "端的",
+   "reading": "たんてき",
+   "meaning": "直截了當",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[問題|もんだい]を[端的|たんてき]に[述|の]べる。",
+   "example_zh": "直截了當地陳述問題。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "簡潔",
+    "明確"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03418",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「端的」的讀音是？",
+    "options": [
+     "たんてき",
+     "だんてき",
+     "たんってき",
+     "たんでき"
+    ],
+    "answer": 0,
+    "explanation": "端的（たんてき）：直截了當。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "明瞭",
+   "reading": "めいりょう",
+   "meaning": "明確、清楚",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[説明|せつめい]は[簡潔|かんけつ]で[明瞭|めいりょう]だった。",
+   "example_zh": "說明既簡潔又清楚。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "明確",
+    "明白"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03419",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「明瞭」的讀音是？",
+    "options": [
+     "めいりょ",
+     "いかす",
+     "ようしつ",
+     "めいりょう"
+    ],
+    "answer": 3,
+    "explanation": "明瞭（めいりょう）：明確、清楚。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "明白",
+   "reading": "めいはく",
+   "meaning": "明顯、明確",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[事実|じじつ]は[明白|めいはく]だ。",
+   "example_zh": "事實很明顯。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "明らか",
+    "明瞭"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03420",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「明白」的讀音是？",
+    "options": [
+     "めいはぐ",
+     "めいはく",
+     "めいばく",
+     "きよう"
+    ],
+    "answer": 1,
+    "explanation": "明白（めいはく）：明顯、明確。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歴然",
+   "reading": "れきぜん",
+   "meaning": "明顯、顯然",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[二|ふた]つの[チーム|ちーむ]の[実力|じつりょく]の[差|さ]は[歴然|れきぜん]としている。",
+   "example_zh": "兩隊的實力差距顯而易見。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "明白",
+    "明らか"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03421",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歴然」的讀音是？",
+    "options": [
+     "れきせん",
+     "れぎぜん",
+     "れっきぜん",
+     "れきぜん"
+    ],
+    "answer": 3,
+    "explanation": "歴然（れきぜん）：明顯、顯然。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一目瞭然",
+   "reading": "いちもくりょうぜん",
+   "meaning": "一目瞭然",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[グラフ|ぐらふ]を[見|み]れば[一目瞭然|いちもくりょうぜん]だ。",
+   "example_zh": "看圖表就一目瞭然。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "明白",
+    "歴然"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03422",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一目瞭然」的讀音是？",
+    "options": [
+     "いちもくりょうせん",
+     "いぢもくりょうぜん",
+     "いちもくりょうぜん",
+     "いっちもくりょうぜん"
+    ],
+    "answer": 2,
+    "explanation": "一目瞭然（いちもくりょうぜん）：一目瞭然。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "憂い",
+   "reading": "うれい",
+   "meaning": "憂慮、憂愁",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[将来|しょうらい]への[憂|うれ]いを[抱|かか]えている。",
+   "example_zh": "對未來懷有憂慮。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "心配",
+    "悩み"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03423",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「憂い」的讀音是？",
+    "options": [
+     "そち",
+     "おたま",
+     "あかり",
+     "うれい"
+    ],
+    "answer": 3,
+    "explanation": "憂い（うれい）：憂慮、憂愁。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "嘆かわしい",
+   "reading": "なげかわしい",
+   "meaning": "可嘆的",
+   "pos": "い形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[最近|さいきん]の[風潮|ふうちょう]は[嘆|なげ]かわしい。",
+   "example_zh": "最近的風氣令人感嘆。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "情けない",
+    "嘆く"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03424",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「嘆かわしい」的讀音是？",
+    "options": [
+     "なげかわしい",
+     "なけかわしい",
+     "なげかわじい",
+     "なげがわしい"
+    ],
+    "answer": 0,
+    "explanation": "嘆かわしい（なげかわしい）：可嘆的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "痛ましい",
+   "reading": "いたましい",
+   "meaning": "令人心痛的",
+   "pos": "い形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[痛|いた]ましい[事故|じこ]が[起|お]きた。",
+   "example_zh": "發生了令人心痛的事故。",
+   "tags": {
+    "domain": [
+     "reading",
+     "news"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "痛々しい",
+    "悲惨"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03425",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「痛ましい」的讀音是？",
+    "options": [
+     "いたましい",
+     "いったましい",
+     "いたまっしい",
+     "いたまじい"
+    ],
+    "answer": 0,
+    "explanation": "痛ましい（いたましい）：令人心痛的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "痛々しい",
+   "reading": "いたいたしい",
+   "meaning": "令人心疼的、慘不忍睹",
+   "pos": "い形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[包帯|ほうたい]を[巻|ま]いた[姿|すがた]が[痛々|いたいた]しい。",
+   "example_zh": "纏著繃帶的樣子令人心疼。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "痛ましい",
+    "気の毒"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03426",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「痛々しい」的讀音是？",
+    "options": [
+     "いたいたしい",
+     "いだいたしい",
+     "いたいたじい",
+     "いたいったしい"
+    ],
+    "answer": 0,
+    "explanation": "痛々しい（いたいたしい）：令人心疼的、慘不忍睹。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "悲痛",
+   "reading": "ひつう",
+   "meaning": "悲痛",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[遺族|いぞく]は[悲痛|ひつう]な[面持|おももち]で[会見|かいけん]に[臨|のぞ]んだ。",
+   "example_zh": "遺屬神情悲痛地出席了記者會。",
+   "tags": {
+    "domain": [
+     "reading",
+     "news"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "悲惨",
+    "痛切"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03427",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「悲痛」的讀音是？",
+    "options": [
+     "ひづう",
+     "ひっつう",
+     "びつう",
+     "ひつう"
+    ],
+    "answer": 3,
+    "explanation": "悲痛（ひつう）：悲痛。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "切実",
+   "reading": "せつじつ",
+   "meaning": "迫切、切身",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[住民|じゅうみん]の[切実|せつじつ]な[願|ねが]いを[聞|き]く。",
+   "example_zh": "傾聽居民迫切的願望。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "切迫",
+    "深刻"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03428",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「切実」的讀音是？",
+    "options": [
+     "せつしつ",
+     "せっつじつ",
+     "せつじづ",
+     "せつじつ"
+    ],
+    "answer": 3,
+    "explanation": "切実（せつじつ）：迫切、切身。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "痛切",
+   "reading": "つうせつ",
+   "meaning": "深切、強烈",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[失敗|しっぱい]して[努力|どりょく]の[必要|ひつよう]を[痛切|つうせつ]に[感|かん]じた。",
+   "example_zh": "失敗後深刻感受到努力的必要。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "切実",
+    "痛感"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03429",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「痛切」的讀音是？",
+    "options": [
+     "づうせつ",
+     "つうせつ",
+     "つうせづ",
+     "つうっせつ"
+    ],
+    "answer": 1,
+    "explanation": "痛切（つうせつ）：深切、強烈。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "切迫",
+   "reading": "せっぱく",
+   "meaning": "迫切、緊迫",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[締|し]め[切|き]りが[切迫|せっぱく]している。",
+   "example_zh": "截止日迫在眉睫。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "緊迫",
+    "差し迫る"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03430",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「切迫」的讀音是？",
+    "options": [
+     "せぱく",
+     "せっぱく",
+     "せっぱぐ",
+     "ぜっぱく"
+    ],
+    "answer": 1,
+    "explanation": "切迫（せっぱく）：迫切、緊迫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "緊迫",
+   "reading": "きんぱく",
+   "meaning": "緊張、緊迫",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[国境|こっきょう]の[情勢|じょうせい]が[緊迫|きんぱく]している。",
+   "example_zh": "邊境局勢緊張。",
+   "tags": {
+    "domain": [
+     "reading",
+     "news"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "切迫",
+    "緊張"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03431",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「緊迫」的讀音是？",
+    "options": [
+     "ぎんぱく",
+     "きんっぱく",
+     "きんぱく",
+     "きんぱぐ"
+    ],
+    "answer": 2,
+    "explanation": "緊迫（きんぱく）：緊張、緊迫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "逼迫",
+   "reading": "ひっぱく",
+   "meaning": "吃緊、窘迫",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[財政|ざいせい]が[逼迫|ひっぱく]している。",
+   "example_zh": "財政吃緊。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "切迫",
+    "困窮"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03432",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「逼迫」的讀音是？",
+    "options": [
+     "びっぱく",
+     "ひっぱぐ",
+     "ひっぱく",
+     "ひぱく"
+    ],
+    "answer": 2,
+    "explanation": "逼迫（ひっぱく）：吃緊、窘迫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "窮地",
+   "reading": "きゅうち",
+   "meaning": "困境、窘境",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[窮地|きゅうち]に[立|た]たされても[諦|あきら]めない。",
+   "example_zh": "即使陷入困境也不放棄。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "苦境",
+    "ピンチ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03433",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「窮地」的讀音是？",
+    "options": [
+     "きゅうぢ",
+     "ぎゅうち",
+     "きゅうち",
+     "すむ"
+    ],
+    "answer": 2,
+    "explanation": "窮地（きゅうち）：困境、窘境。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "苦境",
+   "reading": "くきょう",
+   "meaning": "苦境",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]は[苦境|くきょう]を[乗|の]り[越|こ]えた。",
+   "example_zh": "公司度過了苦境。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "窮地",
+    "逆境"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03434",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「苦境」的讀音是？",
+    "options": [
+     "くきょう",
+     "くぎょう",
+     "ぐきょう",
+     "くきょ"
+    ],
+    "answer": 0,
+    "explanation": "苦境（くきょう）：苦境。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "難局",
+   "reading": "なんきょく",
+   "meaning": "難關、困難局面",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[難局|なんきょく]を[乗|の]り[切|き]るには[団結|だんけつ]が[必要|ひつよう]だ。",
+   "example_zh": "要度過難關需要團結。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "危機",
+    "苦境"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03435",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「難局」的讀音是？",
+    "options": [
+     "なんきょく",
+     "なんっきょく",
+     "なんぎょく",
+     "なんきょぐ"
+    ],
+    "answer": 0,
+    "explanation": "難局（なんきょく）：難關、困難局面。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "危うい",
+   "reading": "あやうい",
+   "meaning": "危險的、岌岌可危",
+   "pos": "い形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[立場|たちば]は[危|あや]うくなってきた。",
+   "example_zh": "他的處境變得岌岌可危。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "危ない",
+    "危険"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03436",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「危うい」的讀音是？",
+    "options": [
+     "あやうい",
+     "げいのう",
+     "ぶんせき",
+     "もえる"
+    ],
+    "answer": 0,
+    "explanation": "危うい（あやうい）：危險的、岌岌可危。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "危ぶむ",
+   "reading": "あやぶむ",
+   "meaning": "擔心、懷疑",
+   "pos": "動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[計画|けいかく]の[成功|せいこう]を[危|あや]ぶむ[声|こえ]もある。",
+   "example_zh": "也有人擔心計畫能否成功。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "危惧",
+    "懸念"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03437",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「危ぶむ」的讀音是？",
+    "options": [
+     "あやぶむ",
+     "あやふむ",
+     "さんぽ",
+     "まいご"
+    ],
+    "answer": 0,
+    "explanation": "危ぶむ（あやぶむ）：擔心、懷疑。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "脅す",
+   "reading": "おどす",
+   "meaning": "威脅、嚇唬",
+   "pos": "動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[人|ひと]を[脅|おど]して[金|かね]を[取|と]るのは[犯罪|はんざい]だ。",
+   "example_zh": "威脅人拿錢是犯罪。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "脅かす",
+    "威嚇"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03438",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「脅す」的讀音是？",
+    "options": [
+     "おどうす",
+     "おどす",
+     "おとす",
+     "おうどす"
+    ],
+    "answer": 1,
+    "explanation": "脅す（おどす）：威脅、嚇唬。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "迫害",
+   "reading": "はくがい",
+   "meaning": "迫害",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[少数|しょうすう][民族|みんぞく]が[迫害|はくがい]を[受|う]けた。",
+   "example_zh": "少數民族受到了迫害。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "弾圧",
+    "虐待"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03439",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「迫害」的讀音是？",
+    "options": [
+     "ばくがい",
+     "はっくがい",
+     "はくかい",
+     "はくがい"
+    ],
+    "answer": 3,
+    "explanation": "迫害（はくがい）：迫害。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "圧迫",
+   "reading": "あっぱく",
+   "meaning": "壓迫",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[家計|かけい]を[圧迫|あっぱく]する[出費|しゅっぴ]が[続|つづ]いた。",
+   "example_zh": "持續出現壓迫家計的開銷。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "圧力",
+    "抑圧"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03440",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「圧迫」的讀音是？",
+    "options": [
+     "あっぱく",
+     "あぱく",
+     "あっぱぐ",
+     "はがき"
+    ],
+    "answer": 0,
+    "explanation": "圧迫（あっぱく）：壓迫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "重圧",
+   "reading": "じゅうあつ",
+   "meaning": "沉重壓力",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[期待|きたい]の[重圧|じゅうあつ]に[耐|た]えられなかった。",
+   "example_zh": "承受不住期待的重壓。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "圧力",
+    "プレッシャー"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03441",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「重圧」的讀音是？",
+    "options": [
+     "しゅうあつ",
+     "じゅうあづ",
+     "じゅうあつ",
+     "おとな"
+    ],
+    "answer": 2,
+    "explanation": "重圧（じゅうあつ）：沉重壓力。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

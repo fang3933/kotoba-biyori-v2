@@ -1,0 +1,421 @@
+{
+ "batch": "2026-12-21-vocab-wB4",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增至 1 萬（分工 B：N3 名詞與動詞）",
+ "items": [
+  {
+   "word": "決意",
+   "reading": "けつい",
+   "meaning": "決心",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は、[留学|りゅうがく]する[決意|けつい]を[家族|かぞく]に[伝|つた]えた。",
+   "example_zh": "他向家人傳達了出國留學的決心。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "決心",
+    "覚悟"
+   ],
+   "id": "V-04658",
+   "exercise": {
+    "type": "reading",
+    "question": "「決意」的讀音是？",
+    "options": [
+     "けつい",
+     "けっつい",
+     "けづい",
+     "げつい"
+    ],
+    "answer": 0,
+    "explanation": "決意（けつい）：決心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04339"
+   ]
+  },
+  {
+   "word": "覚悟",
+   "reading": "かくご",
+   "meaning": "心理準備、決心",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[失敗|しっぱい]する[覚悟|かくご]で、[新|あたら]しい[事業|じぎょう]を[始|はじ]めた。",
+   "example_zh": "抱著失敗的覺悟，展開了新事業。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "決意",
+    "悟る"
+   ],
+   "id": "V-04659",
+   "exercise": {
+    "type": "reading",
+    "question": "「覚悟」的讀音是？",
+    "options": [
+     "がくご",
+     "かくこ",
+     "かくご",
+     "かくごう"
+    ],
+    "answer": 2,
+    "explanation": "覚悟（かくご）：心理準備、決心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04323"
+   ]
+  },
+  {
+   "word": "気まずい",
+   "reading": "きまずい",
+   "meaning": "尷尬",
+   "pos": "イ形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "けんかのあと、[二人|ふたり]は[気|き]まずい[空気|くうき]になった。",
+   "example_zh": "吵架後，兩人之間氣氛尷尬。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気の毒",
+    "気楽"
+   ],
+   "id": "V-04715",
+   "exercise": {
+    "type": "reading",
+    "question": "「気まずい」的讀音是？",
+    "options": [
+     "ぎまずい",
+     "きますい",
+     "すでに",
+     "きまずい"
+    ],
+    "answer": 3,
+    "explanation": "気まずい（きまずい）：尷尬。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04356"
+   ]
+  },
+  {
+   "word": "気長",
+   "reading": "きなが",
+   "meaning": "有耐心、不急",
+   "pos": "ナ形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[返事|へんじ]は、[気長|きなが]に[待|ま]つことにした。",
+   "example_zh": "決定耐心等待回覆。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気楽",
+    "気短"
+   ],
+   "id": "V-04716",
+   "exercise": {
+    "type": "reading",
+    "question": "「気長」的讀音是？",
+    "options": [
+     "ぎなが",
+     "きなが",
+     "きなか",
+     "きしょう"
+    ],
+    "answer": 1,
+    "explanation": "気長（きなが）：有耐心、不急。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04364"
+   ]
+  },
+  {
+   "word": "気質",
+   "reading": "きしつ",
+   "meaning": "氣質、性情",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[地方|ちほう]の[人|ひと]は、[穏|おだ]やかな[気質|きしつ]だと[言|い]われる。",
+   "example_zh": "據說這個地方的人性情溫和。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "性格",
+    "気配"
+   ],
+   "id": "V-04717",
+   "exercise": {
+    "type": "reading",
+    "question": "「気質」的讀音是？",
+    "options": [
+     "きしつ",
+     "きっしつ",
+     "ぎしつ",
+     "きしづ"
+    ],
+    "answer": 0,
+    "explanation": "気質（きしつ）：氣質、性情。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04351"
+   ]
+  },
+  {
+   "word": "気迫",
+   "reading": "きはく",
+   "meaning": "氣勢、魄力",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[選手|せんしゅ]の[気迫|きはく]が、[観客|かんきゃく]にも[伝|つた]わってきた。",
+   "example_zh": "選手的氣勢也傳達給了觀眾。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気配",
+    "迫力"
+   ],
+   "id": "V-04718",
+   "exercise": {
+    "type": "reading",
+    "question": "「気迫」的讀音是？",
+    "options": [
+     "ぎはく",
+     "きはぐ",
+     "きばく",
+     "きはく"
+    ],
+    "answer": 3,
+    "explanation": "気迫（きはく）：氣勢、魄力。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04347"
+   ]
+  },
+  {
+   "word": "気品",
+   "reading": "きひん",
+   "meaning": "氣質、高雅",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]の[話|はな]し[方|かた]には、[自然|しぜん]な[気品|きひん]がある。",
+   "example_zh": "她說話的方式有種自然的高雅。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気質",
+    "上品"
+   ],
+   "id": "V-04719",
+   "exercise": {
+    "type": "reading",
+    "question": "「気品」的讀音是？",
+    "options": [
+     "きひん",
+     "きびん",
+     "ぎひん",
+     "あざける"
+    ],
+    "answer": 0,
+    "explanation": "気品（きひん）：氣質、高雅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04350"
+   ]
+  }
+ ]
+}

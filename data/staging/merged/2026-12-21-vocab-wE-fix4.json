@@ -1,0 +1,64 @@
+{
+ "batch": "wE-fix4",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "分工E 振假名修正",
+ "items": [
+  {
+   "word": "不可能",
+   "reading": "ふかのう",
+   "meaning": "不可能",
+   "pos": "形容動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[今日中|きょうじゅう]に[終|お]わらせるのは、[不可能|ふかのう]だ。",
+   "example_zh": "要在今天內完成是不可能的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "無理",
+    "可能"
+   ],
+   "id": "V-04985",
+   "exercise": {
+    "type": "reading",
+    "question": "「不可能」的讀音是？",
+    "options": [
+     "ふかのう",
+     "ぶかのう",
+     "ふっかのう",
+     "ふかの"
+    ],
+    "answer": 0,
+    "explanation": "不可能（ふかのう）：不可能。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  }
+ ]
+}

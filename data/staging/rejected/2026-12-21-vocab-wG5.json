@@ -1,0 +1,128 @@
+{
+ "batch": "2026-12-21-vocab-wG5",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增（目標 1 萬）：商務・國際貿易・職場",
+ "items": [
+  {
+   "word": "加工",
+   "reading": "かこう",
+   "meaning": "加工",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[金属|きんぞく]を[加工|かこう]して[部品|ぶひん]を[作|つく]る。",
+   "example_zh": "加工金屬製作零件。",
+   "confusable": [
+    "製造",
+    "処理"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05386",
+   "exercise": {
+    "type": "reading",
+    "question": "「加工」的讀音是？",
+    "options": [
+     "かごう",
+     "かっこう",
+     "かこ",
+     "かこう"
+    ],
+    "answer": 3,
+    "explanation": "加工（かこう）：加工。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-05207"
+   ]
+  },
+  {
+   "word": "新規",
+   "reading": "しんき",
+   "meaning": "新（客戶、案件）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[新規|しんき]の[顧客|こきゃく]を[増|ふ]やす。",
+   "example_zh": "增加新客戶。",
+   "confusable": [
+    "既存",
+    "新しい"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05429",
+   "exercise": {
+    "type": "reading",
+    "question": "「新規」的讀音是？",
+    "options": [
+     "じんき",
+     "しんぎ",
+     "こうさつ",
+     "しんき"
+    ],
+    "answer": 3,
+    "explanation": "新規（しんき）：新（客戶、案件）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-05232"
+   ]
+  }
+ ]
+}

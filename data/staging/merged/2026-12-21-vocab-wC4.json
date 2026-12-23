@@ -1,0 +1,4496 @@
+{
+ "batch": "vocab-wC4",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增分工 C（N3 形容詞・副詞・擬聲擬態・外來語・慣用表現）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "アルバイト",
+   "reading": "アルバイト",
+   "meaning": "打工",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[学生|がくせい]のころ、[毎日|まいにち]アルバイトをしていた。",
+   "example_zh": "學生時代，每天都在打工。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "パート",
+    "バイト"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03112",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「アルバイト」的意思是？",
+    "options": [
+     "姿勢；態度",
+     "資格、證照",
+     "打工",
+     "故障"
+    ],
+    "answer": 2,
+    "explanation": "アルバイト（名詞・サ變動詞）：打工。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "パート",
+   "reading": "パート",
+   "meaning": "兼職（主婦等）、部分",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[母|はは]は[週|しゅう]に[三日|みっか]、スーパーでパートをしている。",
+   "example_zh": "母親每週三天在超市兼職。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "アルバイト",
+    "パートナー"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03113",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「パート」的意思是？",
+    "options": [
+     "潛在",
+     "兼職（主婦等）、部分",
+     "給予",
+     "資料、數據"
+    ],
+    "answer": 1,
+    "explanation": "パート（名詞）：兼職（主婦等）、部分。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "アンケート",
+   "reading": "アンケート",
+   "meaning": "問卷調查",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "お[客様|きゃくさま]にアンケートへの[協力|きょうりょく]をお[願|ねが]いした。",
+   "example_zh": "我們請客人協助填寫問卷。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "インタビュー",
+    "テスト"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03114",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「アンケート」的意思是？",
+    "options": [
+     "客氣；顧慮",
+     "問卷調查",
+     "涉及、關係到",
+     "（別人的）太太"
+    ],
+    "answer": 1,
+    "explanation": "アンケート（名詞）：問卷調查。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "イメージ",
+   "reading": "イメージ",
+   "meaning": "形象、印象",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]のイメージが[変|か]わった。",
+   "example_zh": "他給人的印象改變了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "印象",
+    "アイデア"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03115",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「イメージ」的意思是？",
+    "options": [
+     "對策",
+     "計畫、方案",
+     "薪資",
+     "形象、印象"
+    ],
+    "answer": 3,
+    "explanation": "イメージ（名詞）：形象、印象。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "インタビュー",
+   "reading": "インタビュー",
+   "meaning": "採訪、訪談",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[社長|しゃちょう]にインタビューをする。",
+   "example_zh": "採訪社長。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "アンケート",
+    "取材"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03116",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「インタビュー」的意思是？",
+    "options": [
+     "採訪、訪談",
+     "修習、學成",
+     "羨慕",
+     "老人、年長者"
+    ],
+    "answer": 0,
+    "explanation": "インタビュー（名詞・サ變動詞）：採訪、訪談。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "エアコン",
+   "reading": "エアコン",
+   "meaning": "空調",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[暑|あつ]いのでエアコンをつけた。",
+   "example_zh": "因為很熱，所以開了空調。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "冷房",
+    "暖房"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03117",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「エアコン」的意思是？",
+    "options": [
+     "嚴密",
+     "空調",
+     "運轉、運作",
+     "水電瓦斯費"
+    ],
+    "answer": 1,
+    "explanation": "エアコン（名詞）：空調。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "エンジン",
+   "reading": "エンジン",
+   "meaning": "引擎",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[車|くるま]のエンジンがかからない。",
+   "example_zh": "車子的引擎發不動。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "モーター",
+    "ブレーキ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03118",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「エンジン」的意思是？",
+    "options": [
+     "引擎",
+     "銷售",
+     "取下；離開（座位）",
+     "收據"
+    ],
+    "answer": 0,
+    "explanation": "エンジン（名詞）：引擎。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "オフィス",
+   "reading": "オフィス",
+   "meaning": "辦公室",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[新|あたら]しいオフィスに[引|ひ]っ[越|こ]した。",
+   "example_zh": "搬到了新的辦公室。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "事務所",
+    "会社"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03119",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「オフィス」的意思是？",
+    "options": [
+     "辦公室",
+     "起床",
+     "個",
+     "確實；好像"
+    ],
+    "answer": 0,
+    "explanation": "オフィス（名詞）：辦公室。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "オープン",
+   "reading": "オープン",
+   "meaning": "開幕、開放",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[駅前|えきまえ]に[新|あたら]しいカフェがオープンした。",
+   "example_zh": "車站前新開了一家咖啡店。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "開店",
+    "開く"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03120",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「オープン」的意思是？",
+    "options": [
+     "菜單",
+     "極限",
+     "美麗的",
+     "開幕、開放"
+    ],
+    "answer": 3,
+    "explanation": "オープン（名詞・サ變動詞）：開幕、開放。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "カーブ",
+   "reading": "カーブ",
+   "meaning": "彎道、曲線",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[山道|やまみち]は[急|きゅう]なカーブが[多|おお]い。",
+   "example_zh": "山路有很多急彎。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "曲がる",
+    "コーナー"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03121",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「カーブ」的意思是？",
+    "options": [
+     "復職",
+     "彎道、曲線",
+     "潛入、鑽進",
+     "惶恐、過意不去"
+    ],
+    "answer": 1,
+    "explanation": "カーブ（名詞）：彎道、曲線。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "カテゴリー",
+   "reading": "カテゴリー",
+   "meaning": "類別",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[商品|しょうひん]をカテゴリーごとに[分|わ]けた。",
+   "example_zh": "把商品依類別分開了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ジャンル",
+    "分類"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03122",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「カテゴリー」的意思是？",
+    "options": [
+     "電話",
+     "詐騙",
+     "竭盡全力",
+     "類別"
+    ],
+    "answer": 3,
+    "explanation": "カテゴリー（名詞）：類別。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "カバー",
+   "reading": "カバー",
+   "meaning": "覆蓋、彌補、封面",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[本|ほん]にカバーをかけた。",
+   "example_zh": "給書包上了書套。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ケース",
+    "補う"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03123",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「カバー」的意思是？",
+    "options": [
+     "曬乾",
+     "暴風雨",
+     "託福、多虧",
+     "覆蓋、彌補、封面"
+    ],
+    "answer": 3,
+    "explanation": "カバー（名詞・サ變動詞）：覆蓋、彌補、封面。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "キャンペーン",
+   "reading": "キャンペーン",
+   "meaning": "促銷活動、宣傳活動",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[夏|なつ]のキャンペーンで[商品|しょうひん]が[安|やす]くなっている。",
+   "example_zh": "夏季促銷活動讓商品變便宜了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "イベント",
+    "セール"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03124",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「キャンペーン」的意思是？",
+    "options": [
+     "相當",
+     "纏繞、使糾纏",
+     "派遣",
+     "促銷活動、宣傳活動"
+    ],
+    "answer": 3,
+    "explanation": "キャンペーン（名詞）：促銷活動、宣傳活動。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "キャラクター",
+   "reading": "キャラクター",
+   "meaning": "角色、個性",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[子|こ]どもたちはこのキャラクターが[大好|だいす]きだ。",
+   "example_zh": "孩子們非常喜歡這個角色。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "性格",
+    "キャスト"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03125",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「キャラクター」的意思是？",
+    "options": [
+     "停電",
+     "黏稠",
+     "生存的意義、人生價值",
+     "角色、個性"
+    ],
+    "answer": 3,
+    "explanation": "キャラクター（名詞）：角色、個性。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "クーポン",
+   "reading": "クーポン",
+   "meaning": "優惠券",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "スマホでクーポンを[使|つか]って[安|やす]く[買|か]った。",
+   "example_zh": "用手機優惠券買得便宜。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "チケット",
+    "割引"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03126",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「クーポン」的意思是？",
+    "options": [
+     "鳥",
+     "居家辦公",
+     "前輩、學長姊",
+     "優惠券"
+    ],
+    "answer": 3,
+    "explanation": "クーポン（名詞）：優惠券。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "クラス",
+   "reading": "クラス",
+   "meaning": "班級、等級",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[私|わたし]は[上|うえ]のクラスに[進|すす]むことになった。",
+   "example_zh": "我要升到更高的班級了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "学級",
+    "レベル"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03127",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「クラス」的意思是？",
+    "options": [
+     "班級、等級",
+     "肚子很餓、點頭哈腰",
+     "方便與否、情況",
+     "深表謝意（書面）"
+    ],
+    "answer": 0,
+    "explanation": "クラス（名詞）：班級、等級。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "クレーム",
+   "reading": "クレーム",
+   "meaning": "客訴、索賠",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "お[客|きゃく]さんからクレームが[来|き]た。",
+   "example_zh": "收到了客人的客訴。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "苦情",
+    "文句"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03128",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「クレーム」的意思是？",
+    "options": [
+     "作品",
+     "開車、駕駛",
+     "小火慢燉",
+     "客訴、索賠"
+    ],
+    "answer": 3,
+    "explanation": "クレーム（名詞）：客訴、索賠。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "コース",
+   "reading": "コース",
+   "meaning": "路線、課程、套餐",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ランチコースを[予約|よやく]した。",
+   "example_zh": "預約了午餐套餐。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ルート",
+    "プラン"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03129",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「コース」的意思是？",
+    "options": [
+     "交情",
+     "以外",
+     "著迷",
+     "路線、課程、套餐"
+    ],
+    "answer": 3,
+    "explanation": "コース（名詞）：路線、課程、套餐。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "コミュニケーション",
+   "reading": "コミュニケーション",
+   "meaning": "溝通",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[職場|しょくば]ではコミュニケーションが[大切|たいせつ]だ。",
+   "example_zh": "職場中溝通很重要。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "会話",
+    "連絡"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03130",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「コミュニケーション」的意思是？",
+    "options": [
+     "程度、水準",
+     "負面、消極",
+     "溝通",
+     "穿（上半身）"
+    ],
+    "answer": 2,
+    "explanation": "コミュニケーション（名詞）：溝通。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "コメント",
+   "reading": "コメント",
+   "meaning": "評論、留言",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[先生|せんせい]から[詳|くわ]しいコメントをもらった。",
+   "example_zh": "從老師那裡得到了詳細的評語。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "意見",
+    "感想"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03131",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「コメント」的意思是？",
+    "options": [
+     "得救",
+     "契約",
+     "匯兌、匯率",
+     "評論、留言"
+    ],
+    "answer": 3,
+    "explanation": "コメント（名詞・サ變動詞）：評論、留言。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "コンセント",
+   "reading": "コンセント",
+   "meaning": "插座",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[充電器|じゅうでんき]をコンセントに[差|さ]した。",
+   "example_zh": "把充電器插到插座上。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "プラグ",
+    "スイッチ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03132",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「コンセント」的意思是？",
+    "options": [
+     "早晚、改天",
+     "國籍",
+     "解約",
+     "插座"
+    ],
+    "answer": 3,
+    "explanation": "コンセント（名詞）：插座。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "コピー",
+   "reading": "コピー",
+   "meaning": "影印、複製",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[資料|しりょう]を[十部|じゅうぶ]コピーしてください。",
+   "example_zh": "請把資料影印十份。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "複写",
+    "印刷"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03133",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「コピー」的意思是？",
+    "options": [
+     "影印、複製",
+     "製作（文件）",
+     "有趣的",
+     "女演員"
+    ],
+    "answer": 0,
+    "explanation": "コピー（名詞・サ變動詞）：影印、複製。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "コンテスト",
+   "reading": "コンテスト",
+   "meaning": "比賽、競賽",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[友|とも]だちと[料理|りょうり]コンテストに[出|で]た。",
+   "example_zh": "和朋友參加了料理比賽。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "コンクール",
+    "大会"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03134",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「コンテスト」的意思是？",
+    "options": [
+     "對了、話說回來",
+     "比賽、競賽",
+     "平底鍋",
+     "角落"
+    ],
+    "answer": 1,
+    "explanation": "コンテスト（名詞）：比賽、競賽。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "サイン",
+   "reading": "サイン",
+   "meaning": "簽名、暗號",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[契約書|けいやくしょ]にサインをお[願|ねが]いします。",
+   "example_zh": "請在合約書上簽名。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "署名",
+    "合図"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03135",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「サイン」的意思是？",
+    "options": [
+     "商量",
+     "簽名、暗號",
+     "有效",
+     "話題"
+    ],
+    "answer": 1,
+    "explanation": "サイン（名詞・サ變動詞）：簽名、暗號。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "サンプル",
+   "reading": "サンプル",
+   "meaning": "樣品",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "お[客|きゃく]さんにサンプルを[送|おく]った。",
+   "example_zh": "寄了樣品給客人。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "見本",
+    "商品"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03136",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「サンプル」的意思是？",
+    "options": [
+     "樣品",
+     "不知不覺",
+     "角落",
+     "照片"
+    ],
+    "answer": 0,
+    "explanation": "サンプル（名詞）：樣品。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "システム",
+   "reading": "システム",
+   "meaning": "系統、制度",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[新|あたら]しいシステムを[導入|どうにゅう]した。",
+   "example_zh": "引進了新的系統。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "制度",
+    "仕組み"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03137",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「システム」的意思是？",
+    "options": [
+     "嚇了一跳、愣住",
+     "方位",
+     "系統、制度",
+     "地區"
+    ],
+    "answer": 2,
+    "explanation": "システム（名詞）：系統、制度。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "シーズン",
+   "reading": "シーズン",
+   "meaning": "季節、旺季",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今|いま]は[桜|さくら]のシーズンで[観光客|かんこうきゃく]が[多|おお]い。",
+   "example_zh": "現在是櫻花季，觀光客很多。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "季節",
+    "時期"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03138",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「シーズン」的意思是？",
+    "options": [
+     "機器人",
+     "密密麻麻地",
+     "摺紙",
+     "季節、旺季"
+    ],
+    "answer": 3,
+    "explanation": "シーズン（名詞）：季節、旺季。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ジャンル",
+   "reading": "ジャンル",
+   "meaning": "類型、領域",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[好|す]きな[映画|えいが]のジャンルは[何|なん]ですか。",
+   "example_zh": "你喜歡的電影類型是什麼？",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "カテゴリー",
+    "種類"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03139",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ジャンル」的意思是？",
+    "options": [
+     "類型、領域",
+     "居家辦公",
+     "自由座",
+     "三個"
+    ],
+    "answer": 0,
+    "explanation": "ジャンル（名詞）：類型、領域。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "スーツ",
+   "reading": "スーツ",
+   "meaning": "西裝",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[面接|めんせつ]のために[新|あたら]しいスーツを[買|か]った。",
+   "example_zh": "為了面試買了新西裝。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ジャケット",
+    "制服"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03140",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「スーツ」的意思是？",
+    "options": [
+     "一一、逐一",
+     "西裝",
+     "兇惡",
+     "拜訪、請教"
+    ],
+    "answer": 1,
+    "explanation": "スーツ（名詞）：西裝。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "スタイル",
+   "reading": "スタイル",
+   "meaning": "風格、身材",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[自分|じぶん]に[合|あ]った[勉強|べんきょう]スタイルを[見|み]つけたい。",
+   "example_zh": "想找到適合自己的學習方式。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "タイプ",
+    "方法"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03141",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「スタイル」的意思是？",
+    "options": [
+     "簽呈、內部會簽",
+     "住宿、過夜",
+     "風格、身材",
+     "坐過站"
+    ],
+    "answer": 2,
+    "explanation": "スタイル（名詞）：風格、身材。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "スタッフ",
+   "reading": "スタッフ",
+   "meaning": "工作人員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[店|みせ]のスタッフは[皆|みな][親切|しんせつ]だった。",
+   "example_zh": "店裡的工作人員都很親切。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "店員",
+    "職員"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03142",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「スタッフ」的意思是？",
+    "options": [
+     "地震",
+     "善後、收拾",
+     "轉職、換工作",
+     "工作人員"
+    ],
+    "answer": 3,
+    "explanation": "スタッフ（名詞）：工作人員。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "スポーツ",
+   "reading": "スポーツ",
+   "meaning": "運動",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[毎週|まいしゅう]スポーツジムに[通|かよ]っている。",
+   "example_zh": "我每週都去健身房。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "運動",
+    "体育"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03143",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「スポーツ」的意思是？",
+    "options": [
+     "平均",
+     "學費",
+     "運動",
+     "滑溜溜、黏滑"
+    ],
+    "answer": 2,
+    "explanation": "スポーツ（名詞）：運動。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "スムーズ",
+   "reading": "スムーズ",
+   "meaning": "順利、流暢",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[会議|かいぎ]はスムーズに[進|すす]んだ。",
+   "example_zh": "會議順利進行。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "円滑",
+    "順調"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03144",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「スムーズ」的意思是？",
+    "options": [
+     "家；房子",
+     "賣場",
+     "順利、流暢",
+     "學分、單位"
+    ],
+    "answer": 2,
+    "explanation": "スムーズ（な形容詞）：順利、流暢。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "セット",
+   "reading": "セット",
+   "meaning": "套組、設定",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[朝|あさ]、[目覚|めざ]ましを[六時|ろくじ]にセットした。",
+   "example_zh": "早上把鬧鐘設定在六點。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "組み合わせ",
+    "設定"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03145",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「セット」的意思是？",
+    "options": [
+     "終於、最後",
+     "重新評估",
+     "套組、設定",
+     "年輕有活力"
+    ],
+    "answer": 2,
+    "explanation": "セット（名詞・サ變動詞）：套組、設定。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "センス",
+   "reading": "センス",
+   "meaning": "品味、感覺",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]は[服|ふく]のセンスがいい。",
+   "example_zh": "她的穿衣品味很好。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "感覚",
+    "趣味"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03146",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「センス」的意思是？",
+    "options": [
+     "陣陣刺痛",
+     "解釋",
+     "收貨人",
+     "品味、感覺"
+    ],
+    "answer": 3,
+    "explanation": "センス（名詞）：品味、感覺。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ソフト",
+   "reading": "ソフト",
+   "meaning": "軟體、柔軟",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[新|あたら]しいソフトをパソコンに[入|い]れた。",
+   "example_zh": "在電腦裡裝了新的軟體。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ハード",
+    "アプリ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03147",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ソフト」的意思是？",
+    "options": [
+     "冰涼的",
+     "軟體、柔軟",
+     "隊伍",
+     "擅長"
+    ],
+    "answer": 1,
+    "explanation": "ソフト（名詞）：軟體、柔軟。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "タイトル",
+   "reading": "タイトル",
+   "meaning": "標題、頭銜",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[映画|えいが]のタイトルを[忘|わす]れてしまった。",
+   "example_zh": "忘了電影的片名。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "題名",
+    "見出し"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03148",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「タイトル」的意思是？",
+    "options": [
+     "西裝",
+     "勇敢的",
+     "標題、頭銜",
+     "回國"
+    ],
+    "answer": 2,
+    "explanation": "タイトル（名詞）：標題、頭銜。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "タイプ",
+   "reading": "タイプ",
+   "meaning": "類型",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[話|はなし]しやすいタイプの[人|ひと]だ。",
+   "example_zh": "他是容易交談的那種人。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "種類",
+    "スタイル"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03149",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「タイプ」的意思是？",
+    "options": [
+     "椅子",
+     "不可思議",
+     "類型",
+     "彼此"
+    ],
+    "answer": 2,
+    "explanation": "タイプ（名詞）：類型。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "チーム",
+   "reading": "チーム",
+   "meaning": "團隊、隊伍",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[私|わたし]たちのチームは[全員|ぜんいん]で[協力|きょうりょく]している。",
+   "example_zh": "我們的團隊全員一起合作。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "グループ",
+    "仲間"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03150",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「チーム」的意思是？",
+    "options": [
+     "不安",
+     "短處",
+     "聽得見",
+     "團隊、隊伍"
+    ],
+    "answer": 3,
+    "explanation": "チーム（名詞）：團隊、隊伍。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "チェック",
+   "reading": "チェック",
+   "meaning": "檢查、確認",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[送|おく]る[前|まえ]に[書類|しょるい]をチェックした。",
+   "example_zh": "寄出前檢查了文件。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "確認",
+    "点検"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03151",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「チェック」的意思是？",
+    "options": [
+     "檢查、確認",
+     "山",
+     "無論如何也（接否定）",
+     "姊姊（敬稱）"
+    ],
+    "answer": 0,
+    "explanation": "チェック（名詞・サ變動詞）：檢查、確認。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "データ",
+   "reading": "データ",
+   "meaning": "資料、數據",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[調査|ちょうさ]のデータをグラフにまとめた。",
+   "example_zh": "把調查的數據整理成圖表。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "資料",
+    "情報"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03152",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「データ」的意思是？",
+    "options": [
+     "工作",
+     "資料、數據",
+     "肩膀",
+     "身體"
+    ],
+    "answer": 1,
+    "explanation": "データ（名詞）：資料、數據。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "テーマ",
+   "reading": "テーマ",
+   "meaning": "主題",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう]の[授業|じゅぎょう]のテーマは[環境|かんきょう][問題|もんだい]だ。",
+   "example_zh": "今天課堂的主題是環境問題。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "話題",
+    "題材"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03153",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「テーマ」的意思是？",
+    "options": [
+     "開幕、開放",
+     "改裝",
+     "稍微",
+     "主題"
+    ],
+    "answer": 3,
+    "explanation": "テーマ（名詞）：主題。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "テキスト",
+   "reading": "テキスト",
+   "meaning": "教科書、文字",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[授業|じゅぎょう]のテキストを[買|か]った。",
+   "example_zh": "買了上課用的教材。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "教科書",
+    "文章"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03154",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「テキスト」的意思是？",
+    "options": [
+     "教科書、文字",
+     "瓦斯",
+     "備齊、對齊",
+     "政權"
+    ],
+    "answer": 0,
+    "explanation": "テキスト（名詞）：教科書、文字。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "トラブル",
+   "reading": "トラブル",
+   "meaning": "糾紛、問題",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[機械|きかい]のトラブルで[作業|さぎょう]が[止|と]まった。",
+   "example_zh": "因機器故障作業停了下來。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "問題",
+    "故障"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03155",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「トラブル」的意思是？",
+    "options": [
+     "送貨單",
+     "推翻、顛覆",
+     "糾紛、問題",
+     "值班"
+    ],
+    "answer": 2,
+    "explanation": "トラブル（名詞）：糾紛、問題。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "トレーニング",
+   "reading": "トレーニング",
+   "meaning": "訓練",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[毎朝|まいあさ]、[軽|かる]いトレーニングをしている。",
+   "example_zh": "每天早上做輕度訓練。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "練習",
+    "運動"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03156",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「トレーニング」的意思是？",
+    "options": [
+     "展望台",
+     "訓練",
+     "暴露、顯露",
+     "敗北"
+    ],
+    "answer": 1,
+    "explanation": "トレーニング（名詞・サ變動詞）：訓練。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ネット",
+   "reading": "ネット",
+   "meaning": "網路、網子",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ネットで[本|ほん]を[注文|ちゅうもん]した。",
+   "example_zh": "在網路上訂了書。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "インターネット",
+    "ウェブ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03157",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ネット」的意思是？",
+    "options": [
+     "網路、網子",
+     "幾乎、大部分",
+     "誤會、搞錯",
+     "正合適"
+    ],
+    "answer": 0,
+    "explanation": "ネット（名詞）：網路、網子。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ビジネス",
+   "reading": "ビジネス",
+   "meaning": "商業、生意",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[海外|かいがい]でビジネスをしている。",
+   "example_zh": "他在海外做生意。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "仕事",
+    "商売"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03158",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ビジネス」的意思是？",
+    "options": [
+     "教授",
+     "取下；離開（座位）",
+     "商業、生意",
+     "乾燥粗糙"
+    ],
+    "answer": 2,
+    "explanation": "ビジネス（名詞）：商業、生意。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ヒント",
+   "reading": "ヒント",
+   "meaning": "提示、線索",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[答|こた]えが[分|わ]からないので、ヒントをください。",
+   "example_zh": "我不知道答案，請給我提示。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "手がかり",
+    "助言"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03159",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ヒント」的意思是？",
+    "options": [
+     "剩餘",
+     "年齡",
+     "提示、線索",
+     "貓"
+    ],
+    "answer": 2,
+    "explanation": "ヒント（名詞）：提示、線索。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ファン",
+   "reading": "ファン",
+   "meaning": "粉絲、風扇",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[私|わたし]はこの[歌手|かしゅ]の[大|だい]ファンだ。",
+   "example_zh": "我是這位歌手的鐵粉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ファンタジー",
+    "ファイト"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03160",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ファン」的意思是？",
+    "options": [
+     "藥",
+     "專務（董事）",
+     "粉絲、風扇",
+     "編織"
+    ],
+    "answer": 2,
+    "explanation": "ファン（名詞）：粉絲、風扇。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "フォーム",
+   "reading": "フォーム",
+   "meaning": "表單、姿勢",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[申|もう]し[込|こ]みフォームに[必要|ひつよう]なことを[入力|にゅうりょく]した。",
+   "example_zh": "在申請表單上填寫了必要事項。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "書式",
+    "様式"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03161",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「フォーム」的意思是？",
+    "options": [
+     "表單、姿勢",
+     "勝負",
+     "著急、焦急",
+     "股長、組長"
+    ],
+    "answer": 0,
+    "explanation": "フォーム（名詞）：表單、姿勢。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ブランド",
+   "reading": "ブランド",
+   "meaning": "品牌",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[有名|ゆうめい]なブランドのバッグを[買|か]った。",
+   "example_zh": "買了知名品牌的包包。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "メーカー",
+    "商標"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03162",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ブランド」的意思是？",
+    "options": [
+     "品牌",
+     "講課",
+     "愛好、略懂",
+     "異議"
+    ],
+    "answer": 0,
+    "explanation": "ブランド（名詞）：品牌。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "プライバシー",
+   "reading": "プライバシー",
+   "meaning": "隱私",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[個人|こじん]のプライバシーを[守|まも]ることが[大切|たいせつ]だ。",
+   "example_zh": "保護個人隱私很重要。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "秘密",
+    "個人情報"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03163",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「プライバシー」的意思是？",
+    "options": [
+     "尺寸",
+     "高的、貴的",
+     "隱私",
+     "法律"
+    ],
+    "answer": 2,
+    "explanation": "プライバシー（名詞）：隱私。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "プロ",
+   "reading": "プロ",
+   "meaning": "專業人士",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[料理|りょうり]のプロだ。",
+   "example_zh": "他是料理的專業人士。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "専門家",
+    "アマチュア"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03164",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「プロ」的意思是？",
+    "options": [
+     "事件、案件",
+     "嘈雜",
+     "賣場",
+     "專業人士"
+    ],
+    "answer": 3,
+    "explanation": "プロ（名詞）：專業人士。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ベテラン",
+   "reading": "ベテラン",
+   "meaning": "老手、資深",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ベテランの[先輩|せんぱい]に[教|おそ]わった。",
+   "example_zh": "向資深的前輩學習了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "新人",
+    "熟練"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03165",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ベテラン」的意思是？",
+    "options": [
+     "投訴、抱怨",
+     "狡猾",
+     "進度",
+     "老手、資深"
+    ],
+    "answer": 3,
+    "explanation": "ベテラン（名詞）：老手、資深。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ボランティア",
+   "reading": "ボランティア",
+   "meaning": "志工",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[週末|しゅうまつ]はボランティアで[子|こ]どもたちに[勉強|べんきょう]を[教|おし]えている。",
+   "example_zh": "週末當志工教孩子們讀書。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "奉仕",
+    "活動"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03166",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ボランティア」的意思是？",
+    "options": [
+     "一一、逐一",
+     "志工",
+     "採訪",
+     "時刻"
+    ],
+    "answer": 1,
+    "explanation": "ボランティア（名詞）：志工。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ホテル",
+   "reading": "ホテル",
+   "meaning": "飯店",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[駅|えき]の[近|ちか]くのホテルを[予約|よやく]した。",
+   "example_zh": "預約了車站附近的飯店。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "旅館",
+    "民宿"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03167",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ホテル」的意思是？",
+    "options": [
+     "飯店",
+     "居民",
+     "皮",
+     "電費"
+    ],
+    "answer": 0,
+    "explanation": "ホテル（名詞）：飯店。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "マイナス",
+   "reading": "マイナス",
+   "meaning": "負、不利",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今夜|こんや]の[気温|きおん]はマイナス[五度|ごど]になるそうだ。",
+   "example_zh": "聽說今晚氣溫會降到零下五度。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "プラス",
+    "不利"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03168",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「マイナス」的意思是？",
+    "options": [
+     "申請",
+     "負、不利",
+     "談論、述說",
+     "上個月"
+    ],
+    "answer": 1,
+    "explanation": "マイナス（名詞）：負、不利。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "プラス",
+   "reading": "プラス",
+   "meaning": "加、有利",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[経験|けいけん]は[将来|しょうらい]にプラスになる。",
+   "example_zh": "這個經驗對將來有益。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "マイナス",
+    "足す"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03169",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「プラス」的意思是？",
+    "options": [
+     "個性",
+     "因此、於是",
+     "加、有利",
+     "醒來"
+    ],
+    "answer": 2,
+    "explanation": "プラス（名詞）：加、有利。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "マスコミ",
+   "reading": "マスコミ",
+   "meaning": "媒體、大眾傳播",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[事件|じけん]はマスコミで[大|おお]きく[報道|ほうどう]された。",
+   "example_zh": "事件被媒體大篇幅報導了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "メディア",
+    "報道"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03170",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「マスコミ」的意思是？",
+    "options": [
+     "要辦的事",
+     "媒體、大眾傳播",
+     "職位",
+     "地下鐵"
+    ],
+    "answer": 1,
+    "explanation": "マスコミ（名詞）：媒體、大眾傳播。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "メッセージ",
+   "reading": "メッセージ",
+   "meaning": "訊息",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[友|とも]だちからメッセージが[届|とど]いた。",
+   "example_zh": "收到了朋友傳來的訊息。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "メール",
+    "伝言"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03171",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「メッセージ」的意思是？",
+    "options": [
+     "訊息",
+     "不足",
+     "決定（自動）",
+     "運輸、運送"
+    ],
+    "answer": 0,
+    "explanation": "メッセージ（名詞）：訊息。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "メリット",
+   "reading": "メリット",
+   "meaning": "優點、好處",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[方法|ほうほう]のメリットは[費用|ひよう]が[安|やす]いことだ。",
+   "example_zh": "這個方法的優點是費用便宜。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "デメリット",
+    "利点"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03172",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「メリット」的意思是？",
+    "options": [
+     "優點、好處",
+     "口感",
+     "籤",
+     "七個"
+    ],
+    "answer": 0,
+    "explanation": "メリット（名詞）：優點、好處。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "デメリット",
+   "reading": "デメリット",
+   "meaning": "缺點、壞處",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[新|あたら]しいシステムにはデメリットもある。",
+   "example_zh": "新系統也有缺點。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "メリット",
+    "欠点"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03173",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「デメリット」的意思是？",
+    "options": [
+     "大多、通常",
+     "缺點、壞處",
+     "鬆；緩",
+     "顯眼"
+    ],
+    "answer": 1,
+    "explanation": "デメリット（名詞）：缺點、壞處。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "メンバー",
+   "reading": "メンバー",
+   "meaning": "成員",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "チームのメンバーが[全員|ぜんいん][集|あつ]まった。",
+   "example_zh": "團隊成員全員到齊了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "仲間",
+    "チーム"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03174",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「メンバー」的意思是？",
+    "options": [
+     "（病）痊癒",
+     "弱的",
+     "成員",
+     "佐證、依據"
+    ],
+    "answer": 2,
+    "explanation": "メンバー（名詞）：成員。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "モデル",
+   "reading": "モデル",
+   "meaning": "模特兒、模型",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]は[雑誌|ざっし]のモデルをしている。",
+   "example_zh": "她是雜誌的模特兒。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "見本",
+    "手本"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03175",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「モデル」的意思是？",
+    "options": [
+     "模特兒、模型",
+     "嚇了一跳、愣住",
+     "著迷",
+     "根據"
+    ],
+    "answer": 0,
+    "explanation": "モデル（名詞）：模特兒、模型。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "モード",
+   "reading": "モード",
+   "meaning": "模式",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[携帯電話|けいたいでんわ]をマナーモードにした。",
+   "example_zh": "把手機調成了靜音模式。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "方式",
+    "設定"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03176",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「モード」的意思是？",
+    "options": [
+     "令人喜歡的、可取的",
+     "股長、組長",
+     "搭乘",
+     "模式"
+    ],
+    "answer": 3,
+    "explanation": "モード（名詞）：模式。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ユーモア",
+   "reading": "ユーモア",
+   "meaning": "幽默",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[話|はなし]にはいつもユーモアがある。",
+   "example_zh": "他說的話總是很幽默。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "冗談",
+    "ジョーク"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03177",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ユーモア」的意思是？",
+    "options": [
+     "女演員",
+     "條款",
+     "徹底",
+     "幽默"
+    ],
+    "answer": 3,
+    "explanation": "ユーモア（名詞）：幽默。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ライバル",
+   "reading": "ライバル",
+   "meaning": "對手",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]とは[良|よ]いライバルだ。",
+   "example_zh": "我和他是良性競爭的對手。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "敵",
+    "相手"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03178",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ライバル」的意思是？",
+    "options": [
+     "吃",
+     "介紹",
+     "規格",
+     "對手"
+    ],
+    "answer": 3,
+    "explanation": "ライバル（名詞）：對手。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ラッシュ",
+   "reading": "ラッシュ",
+   "meaning": "尖峰（擁擠）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[朝|あさ]のラッシュを[避|さ]けて[早|はや]く[出|で]かけた。",
+   "example_zh": "避開早上的尖峰時間，提早出門了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "混雑",
+    "渋滞"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03179",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ラッシュ」的意思是？",
+    "options": [
+     "猛然（意識到）",
+     "帳戶",
+     "尖峰（擁擠）",
+     "剛好、正好"
+    ],
+    "answer": 2,
+    "explanation": "ラッシュ（名詞）：尖峰（擁擠）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "リスト",
+   "reading": "リスト",
+   "meaning": "清單",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[買|か]い[物|もの]のリストを[作|つく]った。",
+   "example_zh": "列了購物清單。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "一覧",
+    "表"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03180",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「リスト」的意思是？",
+    "options": [
+     "交貨、繳納",
+     "清單",
+     "虧損、吃虧",
+     "不滿"
+    ],
+    "answer": 1,
+    "explanation": "リスト（名詞）：清單。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "リズム",
+   "reading": "リズム",
+   "meaning": "節奏",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[音楽|おんがく]のリズムに[合|あ]わせて[体|からだ]を[動|うご]かした。",
+   "example_zh": "配合音樂的節奏活動身體。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "拍子",
+    "テンポ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03181",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「リズム」的意思是？",
+    "options": [
+     "節奏",
+     "交涉",
+     "保存",
+     "廚房"
+    ],
+    "answer": 0,
+    "explanation": "リズム（名詞）：節奏。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "リサイクル",
+   "reading": "リサイクル",
+   "meaning": "回收再利用",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[古|ふる]い[新聞|しんぶん]をリサイクルに[出|だ]した。",
+   "example_zh": "把舊報紙拿去回收。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "再利用",
+    "ごみ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03182",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「リサイクル」的意思是？",
+    "options": [
+     "回收再利用",
+     "傳達到",
+     "改變（他動）",
+     "其實"
+    ],
+    "answer": 0,
+    "explanation": "リサイクル（名詞・サ變動詞）：回收再利用。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "リラックス",
+   "reading": "リラックス",
+   "meaning": "放鬆",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[お風呂|おふろ]に[入|はい]ってリラックスした。",
+   "example_zh": "泡了澡放鬆了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "くつろぐ",
+    "緊張"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03183",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「リラックス」的意思是？",
+    "options": [
+     "回電、回覆",
+     "進口",
+     "演出",
+     "放鬆"
+    ],
+    "answer": 3,
+    "explanation": "リラックス（名詞・サ變動詞）：放鬆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ルート",
+   "reading": "ルート",
+   "meaning": "路線、管道",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[山頂|さんちょう]まで[三|みっ]つのルートがある。",
+   "example_zh": "通往山頂有三條路線。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "道",
+    "コース"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03184",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ルート」的意思是？",
+    "options": [
+     "路線、管道",
+     "注意事項",
+     "匯兌、匯率",
+     "同意"
+    ],
+    "answer": 0,
+    "explanation": "ルート（名詞）：路線、管道。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "レジ",
+   "reading": "レジ",
+   "meaning": "收銀台",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "レジの[前|まえ]に[長|なが]い[列|れつ]ができている。",
+   "example_zh": "收銀台前排了長長的隊伍。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "会計",
+    "カウンター"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03185",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「レジ」的意思是？",
+    "options": [
+     "收銀台",
+     "不同",
+     "末班電車",
+     "利用、使用"
+    ],
+    "answer": 0,
+    "explanation": "レジ（名詞）：收銀台。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "レンタル",
+   "reading": "レンタル",
+   "meaning": "租借",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[旅行先|りょこうさき]で[自転車|じてんしゃ]をレンタルした。",
+   "example_zh": "在旅遊地租了自行車。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "貸し出し",
+    "借りる"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03186",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「レンタル」的意思是？",
+    "options": [
+     "開（燈、電器）",
+     "入場費、門票",
+     "租借",
+     "菜單"
+    ],
+    "answer": 2,
+    "explanation": "レンタル（名詞・サ變動詞）：租借。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ロボット",
+   "reading": "ロボット",
+   "meaning": "機器人",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[工場|こうじょう]ではロボットが[働|はたら]いている。",
+   "example_zh": "工廠裡有機器人在工作。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "機械",
+    "人工知能"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03187",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ロボット」的意思是？",
+    "options": [
+     "開車、駕駛",
+     "機器人",
+     "黑板",
+     "獲得"
+    ],
+    "answer": 1,
+    "explanation": "ロボット（名詞）：機器人。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ワンピース",
+   "reading": "ワンピース",
+   "meaning": "連身裙",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[夏|なつ]に[着|き]る[白|しろ]いワンピースを[買|か]った。",
+   "example_zh": "買了夏天穿的白色連身裙。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "スカート",
+    "ドレス"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03188",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ワンピース」的意思是？",
+    "options": [
+     "製作",
+     "摺疊",
+     "連身裙",
+     "電、電燈"
+    ],
+    "answer": 2,
+    "explanation": "ワンピース（名詞）：連身裙。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "スマート",
+   "reading": "スマート",
+   "meaning": "時髦、苗條、聰明",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[仕事|しごと]の[進|すす]め[方|かた]はスマートだ。",
+   "example_zh": "他處理工作的方式很俐落。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "おしゃれ",
+    "賢い"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03189",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「スマート」的意思是？",
+    "options": [
+     "電視",
+     "服務；招待",
+     "開幕、開放",
+     "時髦、苗條、聰明"
+    ],
+    "answer": 3,
+    "explanation": "スマート（な形容詞）：時髦、苗條、聰明。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ストレート",
+   "reading": "ストレート",
+   "meaning": "直接、筆直",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]はストレートに[意見|いけん]を[言|い]う。",
+   "example_zh": "她直接說出意見。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "率直",
+    "まっすぐ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03190",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ストレート」的意思是？",
+    "options": [
+     "周圍",
+     "滿滿地",
+     "直接、筆直",
+     "隻（小動物）"
+    ],
+    "answer": 2,
+    "explanation": "ストレート（な形容詞）：直接、筆直。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "シンプル",
+   "reading": "シンプル",
+   "meaning": "簡單、簡約",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[部屋|へや]の[家具|かぐ]はシンプルなものが[好|す]きだ。",
+   "example_zh": "房間的家具我喜歡簡約的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "単純",
+    "簡単"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03191",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「シンプル」的意思是？",
+    "options": [
+     "簡單、簡約",
+     "厚的",
+     "憎恨",
+     "責任"
+    ],
+    "answer": 0,
+    "explanation": "シンプル（な形容詞）：簡單、簡約。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ナチュラル",
+   "reading": "ナチュラル",
+   "meaning": "自然的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ナチュラルなメイクが[好|す]きだ。",
+   "example_zh": "我喜歡自然的妝容。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "自然",
+    "素朴"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03192",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ナチュラル」的意思是？",
+    "options": [
+     "（熱的東西）變涼",
+     "自然的",
+     "痛苦的",
+     "天氣預報"
+    ],
+    "answer": 1,
+    "explanation": "ナチュラル（な形容詞）：自然的。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ポジティブ",
+   "reading": "ポジティブ",
+   "meaning": "正面、積極",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]はいつもポジティブに[考|かんが]える。",
+   "example_zh": "他總是正面思考。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "前向き",
+    "ネガティブ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03193",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ポジティブ」的意思是？",
+    "options": [
+     "獲得",
+     "曬乾",
+     "完全",
+     "正面、積極"
+    ],
+    "answer": 3,
+    "explanation": "ポジティブ（な形容詞）：正面、積極。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ネガティブ",
+   "reading": "ネガティブ",
+   "meaning": "負面、消極",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ネガティブに[考|かんが]えすぎないほうがいい。",
+   "example_zh": "不要太負面思考比較好。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "後ろ向き",
+    "ポジティブ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03194",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ネガティブ」的意思是？",
+    "options": [
+     "匯款",
+     "各式各樣",
+     "著手、動手",
+     "負面、消極"
+    ],
+    "answer": 3,
+    "explanation": "ネガティブ（な形容詞）：負面、消極。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ハード",
+   "reading": "ハード",
+   "meaning": "嚴苛、硬體",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今週|こんしゅう]はハードなスケジュールだった。",
+   "example_zh": "這週的行程很吃重。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ソフト",
+    "厳しい"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03195",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ハード」的意思是？",
+    "options": [
+     "員工",
+     "背誦",
+     "嚴苛、硬體",
+     "九個"
+    ],
+    "answer": 2,
+    "explanation": "ハード（な形容詞）：嚴苛、硬體。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ユニーク",
+   "reading": "ユニーク",
+   "meaning": "獨特的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[店|みせ]のメニューはとてもユニークだ。",
+   "example_zh": "這家店的菜單非常獨特。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "独特",
+    "変わった"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03196",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ユニーク」的意思是？",
+    "options": [
+     "薪水",
+     "獨特的",
+     "我（男性）",
+     "信用狀（L/C）"
+    ],
+    "answer": 1,
+    "explanation": "ユニーク（な形容詞）：獨特的。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "クール",
+   "reading": "クール",
+   "meaning": "酷、冷靜",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]はいつもクールな[表情|ひょうじょう]をしている。",
+   "example_zh": "他總是一副冷靜的表情。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "冷静",
+    "かっこいい"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03197",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「クール」的意思是？",
+    "options": [
+     "酷、冷靜",
+     "筷架",
+     "競爭（對手）",
+     "一般的"
+    ],
+    "answer": 0,
+    "explanation": "クール（な形容詞）：酷、冷靜。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ドライ",
+   "reading": "ドライ",
+   "meaning": "乾、乾脆",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[人間関係|にんげんかんけい]にドライだ。",
+   "example_zh": "他對人際關係很乾脆。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "冷たい",
+    "ウェット"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03198",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ドライ」的意思是？",
+    "options": [
+     "洗澡、泡澡",
+     "乾、乾脆",
+     "手機",
+     "條件"
+    ],
+    "answer": 1,
+    "explanation": "ドライ（な形容詞）：乾、乾脆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "オーバー",
+   "reading": "オーバー",
+   "meaning": "過度、誇張、外套",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[話|はなし]はいつも[少|すこ]しオーバーだ。",
+   "example_zh": "他說的話總是有點誇張。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "大げさ",
+    "超える"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03199",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「オーバー」的意思是？",
+    "options": [
+     "殺害、壓抑",
+     "弊端、不良影響",
+     "過度、誇張、外套",
+     "利息"
+    ],
+    "answer": 2,
+    "explanation": "オーバー（な形容詞）：過度、誇張、外套。",
+    "auto": true
+   }
+  }
+ ]
+}

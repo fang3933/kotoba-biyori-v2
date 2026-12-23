@@ -1,0 +1,4445 @@
+{
+ "batch": "vocab-wC3",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增分工 C（N3 形容詞・副詞・擬聲擬態・外來語・慣用表現）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "どきどき",
+   "reading": "どきどき",
+   "meaning": "心跳加速、緊張",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[発表|はっぴょう]の[前|まえ]は[胸|むね]がどきどきする。",
+   "example_zh": "發表前心跳很快。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "わくわく",
+    "はらはら"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02963",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「どきどき」的意思是？",
+    "options": [
+     "忘記",
+     "轉彎",
+     "心跳加速、緊張",
+     "厚的"
+    ],
+    "answer": 2,
+    "explanation": "どきどき（副詞）：心跳加速、緊張。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "わくわく",
+   "reading": "わくわく",
+   "meaning": "興奮期待",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[明日|あした]の[旅行|りょこう]のことを[考|かんが]えると、わくわくする。",
+   "example_zh": "一想到明天的旅行就興奮期待。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "どきどき",
+    "うきうき"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02964",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「わくわく」的意思是？",
+    "options": [
+     "興奮期待",
+     "疑問",
+     "一一、逐一",
+     "屢次"
+    ],
+    "answer": 0,
+    "explanation": "わくわく（副詞）：興奮期待。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "はらはら",
+   "reading": "はらはら",
+   "meaning": "提心吊膽",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[子|こ]どもが[木|き]に[登|のぼ]るのを、はらはらしながら[見|み]ていた。",
+   "example_zh": "提心吊膽地看著孩子爬樹。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "どきどき",
+    "ひやひや"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02965",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「はらはら」的意思是？",
+    "options": [
+     "詳細",
+     "提心吊膽",
+     "提案",
+     "大家"
+    ],
+    "answer": 1,
+    "explanation": "はらはら（副詞）：提心吊膽。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "いらいら",
+   "reading": "いらいら",
+   "meaning": "焦躁、煩躁",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[電車|でんしゃ]が[遅|おく]れて、いらいらした。",
+   "example_zh": "電車誤點，覺得很煩躁。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "むかむか",
+    "うんざり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02966",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「いらいら」的意思是？",
+    "options": [
+     "焦躁、煩躁",
+     "手臂；本事",
+     "貶低、貶抑",
+     "體重"
+    ],
+    "answer": 0,
+    "explanation": "いらいら（副詞）：焦躁、煩躁。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "うきうき",
+   "reading": "うきうき",
+   "meaning": "雀躍、興高采烈",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[休日|きゅうじつ]の[予定|よてい]を[立|た]てて、うきうきしている。",
+   "example_zh": "規劃假日行程，心情雀躍。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "わくわく",
+    "のびのび"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02967",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「うきうき」的意思是？",
+    "options": [
+     "新鮮",
+     "雀躍、興高采烈",
+     "配合；合起來",
+     "日圓"
+    ],
+    "answer": 1,
+    "explanation": "うきうき（副詞）：雀躍、興高采烈。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "うんざり",
+   "reading": "うんざり",
+   "meaning": "厭煩、膩了",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[毎日|まいにち][同|おな]じ[料理|りょうり]で、うんざりしている。",
+   "example_zh": "每天吃一樣的菜，已經膩了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "がっかり",
+    "いらいら"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02968",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「うんざり」的意思是？",
+    "options": [
+     "越來越強烈；募集",
+     "厭煩、膩了",
+     "女人",
+     "遵從"
+    ],
+    "answer": 1,
+    "explanation": "うんざり（副詞）：厭煩、膩了。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "がっかり",
+   "reading": "がっかり",
+   "meaning": "失望、沮喪",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[試験|しけん]に[落|お]ちて、がっかりした。",
+   "example_zh": "考試沒考上，很失望。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "うんざり",
+    "ほっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02969",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「がっかり」的意思是？",
+    "options": [
+     "網路費",
+     "靈巧",
+     "失望、沮喪",
+     "有利"
+    ],
+    "answer": 2,
+    "explanation": "がっかり（副詞）：失望、沮喪。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "びっくり",
+   "reading": "びっくり",
+   "meaning": "嚇一跳",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[突然|とつぜん][名前|なまえ]を[呼|よ]ばれて、びっくりした。",
+   "example_zh": "突然被叫到名字，嚇了一跳。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぎょっと",
+    "はっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02970",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「びっくり」的意思是？",
+    "options": [
+     "老師",
+     "通例、慣例",
+     "嚇一跳",
+     "去年"
+    ],
+    "answer": 2,
+    "explanation": "びっくり（副詞）：嚇一跳。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ほっと",
+   "reading": "ほっと",
+   "meaning": "鬆一口氣",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[無事|ぶじ]に[着|つ]いたと[聞|き]いて、ほっとした。",
+   "example_zh": "聽說平安抵達，鬆了一口氣。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "がっかり",
+    "すっきり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02971",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ほっと」的意思是？",
+    "options": [
+     "丈夫；主人",
+     "鬆一口氣",
+     "發明",
+     "不景氣"
+    ],
+    "answer": 1,
+    "explanation": "ほっと（副詞）：鬆一口氣。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぞっと",
+   "reading": "ぞっと",
+   "meaning": "毛骨悚然",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[暗|くら]い[道|みち]で[足音|あしおと]がして、ぞっとした。",
+   "example_zh": "在暗路上聽到腳步聲，毛骨悚然。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぎょっと",
+    "ぞくぞく"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02972",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぞっと」的意思是？",
+    "options": [
+     "普及",
+     "國內",
+     "批評",
+     "毛骨悚然"
+    ],
+    "answer": 3,
+    "explanation": "ぞっと（副詞）：毛骨悚然。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぎょっと",
+   "reading": "ぎょっと",
+   "meaning": "嚇了一跳、愣住",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[突然|とつぜん][大|おお]きな[声|こえ]がして、ぎょっとした。",
+   "example_zh": "突然傳來大聲，嚇得一愣。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "びっくり",
+    "はっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02973",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぎょっと」的意思是？",
+    "options": [
+     "嚇了一跳、愣住",
+     "災害",
+     "立場",
+     "挑戰"
+    ],
+    "answer": 0,
+    "explanation": "ぎょっと（副詞）：嚇了一跳、愣住。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "はっと",
+   "reading": "はっと",
+   "meaning": "猛然（意識到）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[財布|さいふ]がないことに[気|き]づいて、はっとした。",
+   "example_zh": "發現錢包不見了，猛然一驚。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぎょっと",
+    "ふと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02974",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「はっと」的意思是？",
+    "options": [
+     "可憐、令人同情",
+     "猛然（意識到）",
+     "微波爐",
+     "不小心"
+    ],
+    "answer": 1,
+    "explanation": "はっと（副詞）：猛然（意識到）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ふと",
+   "reading": "ふと",
+   "meaning": "偶然、忽然",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ふと[空|そら]を[見上|みあ]げると、[月|つき]が[出|で]ていた。",
+   "example_zh": "忽然抬頭看天空，月亮出來了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "はっと",
+    "たまたま"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02975",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ふと」的意思是？",
+    "options": [
+     "偶然、忽然",
+     "爺爺；老先生",
+     "才能",
+     "好歹、勉強"
+    ],
+    "answer": 0,
+    "explanation": "ふと（副詞）：偶然、忽然。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぱっと",
+   "reading": "ぱっと",
+   "meaning": "倏地、一下子",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[電気|でんき]がぱっと[消|き]えた。",
+   "example_zh": "電燈倏地熄滅了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "さっと",
+    "ふっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02976",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぱっと」的意思是？",
+    "options": [
+     "冷氣",
+     "角色；職務",
+     "藥費",
+     "倏地、一下子"
+    ],
+    "answer": 3,
+    "explanation": "ぱっと（副詞）：倏地、一下子。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "さっと",
+   "reading": "さっと",
+   "meaning": "迅速地、一下子",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[雨|あめ]が[降|ふ]りそうなので、さっと[洗濯物|せんたくもの]を[取|と]り[込|こ]んだ。",
+   "example_zh": "快下雨了，所以迅速把洗好的衣物收進來。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぱっと",
+    "さっさと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02977",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「さっと」的意思是？",
+    "options": [
+     "和室",
+     "迅速地、一下子",
+     "經歷",
+     "濕度"
+    ],
+    "answer": 1,
+    "explanation": "さっと（副詞）：迅速地、一下子。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ちらっと",
+   "reading": "ちらっと",
+   "meaning": "瞥一眼",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]はちらっと[時計|とけい]を[見|み]た。",
+   "example_zh": "他瞥了一眼時鐘。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ちらちら",
+    "じっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02978",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ちらっと」的意思是？",
+    "options": [
+     "歧視；區別",
+     "瞥一眼",
+     "勝負",
+     "切、剪"
+    ],
+    "answer": 1,
+    "explanation": "ちらっと（副詞）：瞥一眼。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "じっと",
+   "reading": "じっと",
+   "meaning": "一動不動、凝視",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[猫|ねこ]がじっと[窓|まど]の[外|そと]を[見|み]ている。",
+   "example_zh": "貓一動也不動地盯著窗外。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ずっと",
+    "ちらっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02979",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「じっと」的意思是？",
+    "options": [
+     "坐",
+     "一動不動、凝視",
+     "高齡化",
+     "事態"
+    ],
+    "answer": 1,
+    "explanation": "じっと（副詞）：一動不動、凝視。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぎゅっと",
+   "reading": "ぎゅっと",
+   "meaning": "緊緊地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[子|こ]どもが[母親|ははおや]にぎゅっと[抱|だ]きついた。",
+   "example_zh": "孩子緊緊抱住母親。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぐっと",
+    "しっかり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02980",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぎゅっと」的意思是？",
+    "options": [
+     "全力",
+     "緊緊地",
+     "圍繞",
+     "穿（上半身）"
+    ],
+    "answer": 1,
+    "explanation": "ぎゅっと（副詞）：緊緊地。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぐっと",
+   "reading": "ぐっと",
+   "meaning": "使勁、更加",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[方法|ほうほう]なら、ぐっと[楽|らく]になる。",
+   "example_zh": "用這個方法，會輕鬆許多。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぎゅっと",
+    "ぐんと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02981",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぐっと」的意思是？",
+    "options": [
+     "收費",
+     "中午、白天",
+     "下降、後退",
+     "使勁、更加"
+    ],
+    "answer": 3,
+    "explanation": "ぐっと（副詞）：使勁、更加。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "きっぱり",
+   "reading": "きっぱり",
+   "meaning": "斷然、乾脆地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[誘|さそ]いをきっぱり[断|ことわ]った。",
+   "example_zh": "他斷然拒絕了邀約。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "はっきり",
+    "あっさり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02982",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「きっぱり」的意思是？",
+    "options": [
+     "淅淅瀝瀝（細雨）",
+     "斷然、乾脆地",
+     "領域",
+     "省略"
+    ],
+    "answer": 1,
+    "explanation": "きっぱり（副詞）：斷然、乾脆地。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "こっそり",
+   "reading": "こっそり",
+   "meaning": "偷偷地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[夜中|よなか]にこっそり[冷蔵庫|れいぞうこ]を[開|あ]けた。",
+   "example_zh": "半夜偷偷打開了冰箱。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "そっと",
+    "ひそかに"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02983",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「こっそり」的意思是？",
+    "options": [
+     "偷偷地",
+     "貧窮",
+     "拜讀",
+     "可怕"
+    ],
+    "answer": 0,
+    "explanation": "こっそり（副詞）：偷偷地。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぶつぶつ",
+   "reading": "ぶつぶつ",
+   "meaning": "嘟嘟囔囔",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[一人|ひとり]でぶつぶつ[文句|もんく]を[言|い]っている。",
+   "example_zh": "他一個人嘟嘟囔囔地抱怨。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぼそぼそ",
+    "ひそひそ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02984",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぶつぶつ」的意思是？",
+    "options": [
+     "討厭",
+     "不在乎、沒事",
+     "安慰",
+     "嘟嘟囔囔"
+    ],
+    "answer": 3,
+    "explanation": "ぶつぶつ（副詞）：嘟嘟囔囔。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぼそぼそ",
+   "reading": "ぼそぼそ",
+   "meaning": "小聲低語",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[声|こえ]がぼそぼそして[聞|き]き[取|と]れなかった。",
+   "example_zh": "聲音太小聲聽不清楚。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ひそひそ",
+    "ぶつぶつ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02985",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぼそぼそ」的意思是？",
+    "options": [
+     "廣播、播出",
+     "小聲低語",
+     "但是、不過（附帶條件）",
+     "例如"
+    ],
+    "answer": 1,
+    "explanation": "ぼそぼそ（副詞）：小聲低語。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ひそひそ",
+   "reading": "ひそひそ",
+   "meaning": "竊竊私語",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[教室|きょうしつ]の[後|うし]ろでひそひそ[話|ばなし]をしている[人|ひと]がいる。",
+   "example_zh": "教室後面有人在竊竊私語。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぼそぼそ",
+    "ざわざわ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02986",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ひそひそ」的意思是？",
+    "options": [
+     "核決、批准",
+     "竊竊私語",
+     "上班、任職",
+     "足夠"
+    ],
+    "answer": 1,
+    "explanation": "ひそひそ（副詞）：竊竊私語。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ざわざわ",
+   "reading": "ざわざわ",
+   "meaning": "吵吵嚷嚷、沙沙作響",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[会場|かいじょう]がざわざわし[始|はじ]めた。",
+   "example_zh": "會場開始騷動起來。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "がやがや",
+    "そわそわ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02987",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ざわざわ」的意思是？",
+    "options": [
+     "思念的、懷念的",
+     "異常",
+     "入口",
+     "吵吵嚷嚷、沙沙作響"
+    ],
+    "answer": 3,
+    "explanation": "ざわざわ（副詞）：吵吵嚷嚷、沙沙作響。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "がやがや",
+   "reading": "がやがや",
+   "meaning": "嘈雜",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[駅|えき]の[前|まえ]は[人|ひと]でがやがやしている。",
+   "example_zh": "車站前人聲嘈雜。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ざわざわ",
+    "わいわい"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02988",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「がやがや」的意思是？",
+    "options": [
+     "起因於",
+     "逆轉",
+     "嘈雜",
+     "套餐"
+    ],
+    "answer": 2,
+    "explanation": "がやがや（副詞）：嘈雜。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "わいわい",
+   "reading": "わいわい",
+   "meaning": "熱鬧地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[友|とも]だちとわいわい[騒|さわ]ぎながら[食事|しょくじ]をした。",
+   "example_zh": "和朋友熱熱鬧鬧地吃了飯。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "がやがや",
+    "ざわざわ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02989",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「わいわい」的意思是？",
+    "options": [
+     "回國",
+     "睡眠不足",
+     "穿（上半身）",
+     "熱鬧地"
+    ],
+    "answer": 3,
+    "explanation": "わいわい（副詞）：熱鬧地。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "そわそわ",
+   "reading": "そわそわ",
+   "meaning": "坐立不安",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[面接|めんせつ]の[前|まえ]で、そわそわして[落|お]ち[着|つ]かない。",
+   "example_zh": "面試前坐立不安。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "いらいら",
+    "ざわざわ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02990",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「そわそわ」的意思是？",
+    "options": [
+     "關鍵、要緊",
+     "坐立不安",
+     "一定、務必",
+     "大約、大概"
+    ],
+    "answer": 1,
+    "explanation": "そわそわ（副詞）：坐立不安。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "くすくす",
+   "reading": "くすくす",
+   "meaning": "竊笑",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[教室|きょうしつ]のあちこちでくすくす[笑|わら]う[声|こえ]がした。",
+   "example_zh": "教室裡到處傳來竊笑聲。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "にやにや",
+    "げらげら"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02991",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「くすくす」的意思是？",
+    "options": [
+     "第一次",
+     "發現",
+     "竊笑",
+     "勉強；不可能"
+    ],
+    "answer": 2,
+    "explanation": "くすくす（副詞）：竊笑。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "にこにこ",
+   "reading": "にこにこ",
+   "meaning": "笑瞇瞇",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]はいつもにこにこしている。",
+   "example_zh": "她總是笑瞇瞇的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "にやにや",
+    "にっこり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02992",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「にこにこ」的意思是？",
+    "options": [
+     "烏龍麵",
+     "很棒",
+     "笑瞇瞇",
+     "壓碎；打發（時間）"
+    ],
+    "answer": 2,
+    "explanation": "にこにこ（副詞）：笑瞇瞇。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "にやにや",
+   "reading": "にやにや",
+   "meaning": "賊笑",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[何|なに]かを[思|おも]い[出|だ]してにやにやしている。",
+   "example_zh": "他想起什麼而在賊笑。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "にこにこ",
+    "くすくす"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02993",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「にやにや」的意思是？",
+    "options": [
+     "賊笑",
+     "人口過稀",
+     "聚集",
+     "電影院"
+    ],
+    "answer": 0,
+    "explanation": "にやにや（副詞）：賊笑。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "げらげら",
+   "reading": "げらげら",
+   "meaning": "哈哈大笑",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[漫才|まんざい]を[見|み]て、げらげら[笑|わら]った。",
+   "example_zh": "看漫才哈哈大笑。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "くすくす",
+    "にこにこ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02994",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「げらげら」的意思是？",
+    "options": [
+     "哈哈大笑",
+     "致詞；問候",
+     "規範",
+     "妥協"
+    ],
+    "answer": 0,
+    "explanation": "げらげら（副詞）：哈哈大笑。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "にっこり",
+   "reading": "にっこり",
+   "meaning": "微微一笑",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[店員|てんいん]がにっこり[笑|わら]って[挨拶|あいさつ]してくれた。",
+   "example_zh": "店員微笑著向我打招呼。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "にこにこ",
+    "にやにや"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02995",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「にっこり」的意思是？",
+    "options": [
+     "藉口",
+     "抵抗；抗拒",
+     "微微一笑",
+     "經費"
+    ],
+    "answer": 2,
+    "explanation": "にっこり（副詞）：微微一笑。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぺらぺら",
+   "reading": "ぺらぺら",
+   "meaning": "流利地（說外語）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[英語|えいご]がぺらぺらだ。",
+   "example_zh": "他英語說得很流利。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "すらすら",
+    "べらべら"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02996",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぺらぺら」的意思是？",
+    "options": [
+     "階段、步驟",
+     "流利地（說外語）",
+     "女演員",
+     "玄關"
+    ],
+    "answer": 1,
+    "explanation": "ぺらぺら（副詞）：流利地（說外語）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "すらすら",
+   "reading": "すらすら",
+   "meaning": "流暢地、順利地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[難|むずか]しい[文章|ぶんしょう]をすらすら[読|よ]めるようになった。",
+   "example_zh": "變得能流暢地讀懂難的文章了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぺらぺら",
+    "さらさら"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02997",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「すらすら」的意思是？",
+    "options": [
+     "流暢地、順利地",
+     "偏頗、偏向",
+     "弄掉、使落下",
+     "假裝、謊報"
+    ],
+    "answer": 0,
+    "explanation": "すらすら（副詞）：流暢地、順利地。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぺこぺこ",
+   "reading": "ぺこぺこ",
+   "meaning": "肚子很餓、點頭哈腰",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[朝|あさ]ご[飯|はん]を[食|た]べていないので、おなかがぺこぺこだ。",
+   "example_zh": "沒吃早餐，肚子餓扁了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぐうぐう",
+    "ぺこり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02998",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぺこぺこ」的意思是？",
+    "options": [
+     "威脅",
+     "有禮貌、仔細",
+     "小鳥",
+     "肚子很餓、點頭哈腰"
+    ],
+    "answer": 3,
+    "explanation": "ぺこぺこ（副詞）：肚子很餓、點頭哈腰。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぐるぐる",
+   "reading": "ぐるぐる",
+   "meaning": "團團轉、一圈一圈",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[洗濯機|せんたくき]の[中|なか]で[服|ふく]がぐるぐる[回|まわ]っている。",
+   "example_zh": "衣服在洗衣機裡一圈圈轉動。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "くるくる",
+    "ごろごろ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02999",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぐるぐる」的意思是？",
+    "options": [
+     "迷路的小孩",
+     "團團轉、一圈一圈",
+     "順路去；靠近",
+     "設計"
+    ],
+    "answer": 1,
+    "explanation": "ぐるぐる（副詞）：團團轉、一圈一圈。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "くるくる",
+   "reading": "くるくる",
+   "meaning": "旋轉、轉圈",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[風|かぜ]で[風車|かざぐるま]がくるくる[回|まわ]った。",
+   "example_zh": "風車被風吹得轉個不停。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぐるぐる",
+    "ころころ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03000",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「くるくる」的意思是？",
+    "options": [
+     "旋轉、轉圈",
+     "總之、畢竟",
+     "放上、刊登",
+     "挑戰"
+    ],
+    "answer": 0,
+    "explanation": "くるくる（副詞）：旋轉、轉圈。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぴかぴか",
+   "reading": "ぴかぴか",
+   "meaning": "閃亮亮",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[靴|くつ]をぴかぴかに[磨|みが]いた。",
+   "example_zh": "把鞋子擦得閃閃發亮。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "きらきら",
+    "つるつる"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03001",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぴかぴか」的意思是？",
+    "options": [
+     "昏暗的",
+     "強硬",
+     "閃亮亮",
+     "對象"
+    ],
+    "answer": 2,
+    "explanation": "ぴかぴか（副詞）：閃亮亮。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "きらきら",
+   "reading": "きらきら",
+   "meaning": "閃爍、閃耀",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[夜空|よぞら]に[星|ほし]がきらきら[光|ひか]っている。",
+   "example_zh": "夜空裡星星閃閃發亮。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぴかぴか",
+    "ぎらぎら"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03002",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「きらきら」的意思是？",
+    "options": [
+     "貶低、貶抑",
+     "閃爍、閃耀",
+     "保育員",
+     "自然而然"
+    ],
+    "answer": 1,
+    "explanation": "きらきら（副詞）：閃爍、閃耀。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ふわふわ",
+   "reading": "ふわふわ",
+   "meaning": "蓬鬆柔軟",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "このパンケーキはふわふわでおいしい。",
+   "example_zh": "這個鬆餅鬆鬆軟軟很好吃。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ふかふか",
+    "ふんわり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03003",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ふわふわ」的意思是？",
+    "options": [
+     "蓬鬆柔軟",
+     "幸甚",
+     "順利、狀況好",
+     "指甲"
+    ],
+    "answer": 0,
+    "explanation": "ふわふわ（副詞）：蓬鬆柔軟。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ふかふか",
+   "reading": "ふかふか",
+   "meaning": "鬆軟",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[干|ほ]したばかりのふとんがふかふかだ。",
+   "example_zh": "剛曬好的棉被鬆軟蓬鬆。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ふわふわ",
+    "もこもこ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03004",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ふかふか」的意思是？",
+    "options": [
+     "鬆軟",
+     "無論如何也（接否定）",
+     "樓梯",
+     "進貨"
+    ],
+    "answer": 0,
+    "explanation": "ふかふか（副詞）：鬆軟。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ふらふら",
+   "reading": "ふらふら",
+   "meaning": "搖搖晃晃、頭暈",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[熱|ねつ]があって、[体|からだ]がふらふらする。",
+   "example_zh": "發燒了，身體搖搖晃晃。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぐらぐら",
+    "ふわふわ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03005",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ふらふら」的意思是？",
+    "options": [
+     "搖搖晃晃、頭暈",
+     "農家",
+     "悲傷的",
+     "交情"
+    ],
+    "answer": 0,
+    "explanation": "ふらふら（副詞）：搖搖晃晃、頭暈。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぐらぐら",
+   "reading": "ぐらぐら",
+   "meaning": "搖晃、動搖",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[机|つくえ]の[足|あし]がぐらぐらしている。",
+   "example_zh": "桌腳在搖晃。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ふらふら",
+    "がたがた"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03006",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぐらぐら」的意思是？",
+    "options": [
+     "完成",
+     "應對、處理",
+     "搖晃、動搖",
+     "計畫"
+    ],
+    "answer": 2,
+    "explanation": "ぐらぐら（副詞）：搖晃、動搖。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "がらがら",
+   "reading": "がらがら",
+   "meaning": "空蕩蕩",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[平日|へいじつ]の[昼|ひる]は[電車|でんしゃ]ががらがらだ。",
+   "example_zh": "平日白天電車空蕩蕩的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぎゅうぎゅう",
+    "がたがた"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03007",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「がらがら」的意思是？",
+    "options": [
+     "沒問題",
+     "卸下、讓…下車",
+     "進行、進展",
+     "空蕩蕩"
+    ],
+    "answer": 3,
+    "explanation": "がらがら（副詞）：空蕩蕩。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ごろごろ",
+   "reading": "ごろごろ",
+   "meaning": "滾動、懶散躺著",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[休日|きゅうじつ]は[家|いえ]でごろごろしている。",
+   "example_zh": "假日在家懶散地躺著。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ころころ",
+    "ぐるぐる"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03008",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ごろごろ」的意思是？",
+    "options": [
+     "惡化",
+     "滾動、懶散躺著",
+     "阻擋、妨礙",
+     "解約"
+    ],
+    "answer": 1,
+    "explanation": "ごろごろ（副詞）：滾動、懶散躺著。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ころころ",
+   "reading": "ころころ",
+   "meaning": "咕嚕咕嚕滾",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ボールがころころ[転|ころ]がっていった。",
+   "example_zh": "球咕嚕咕嚕滾走了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ごろごろ",
+    "くるくる"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03009",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ころころ」的意思是？",
+    "options": [
+     "運輸、運送",
+     "舊的",
+     "咕嚕咕嚕滾",
+     "環保購物袋"
+    ],
+    "answer": 2,
+    "explanation": "ころころ（副詞）：咕嚕咕嚕滾。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ざあざあ",
+   "reading": "ざあざあ",
+   "meaning": "嘩啦嘩啦（大雨）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[外|そと]はざあざあ[雨|あめ]が[降|ふ]っている。",
+   "example_zh": "外面正下著傾盆大雨。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "しとしと",
+    "ぽつぽつ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03010",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ざあざあ」的意思是？",
+    "options": [
+     "嘩啦嘩啦（大雨）",
+     "傳統",
+     "遏止、嚇阻",
+     "電視"
+    ],
+    "answer": 0,
+    "explanation": "ざあざあ（副詞）：嘩啦嘩啦（大雨）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "しとしと",
+   "reading": "しとしと",
+   "meaning": "淅淅瀝瀝（細雨）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[梅雨|つゆ]の[雨|あめ]がしとしと[降|ふ]っている。",
+   "example_zh": "梅雨的雨淅淅瀝瀝地下著。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ざあざあ",
+    "ぽつぽつ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03011",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「しとしと」的意思是？",
+    "options": [
+     "時代",
+     "淅淅瀝瀝（細雨）",
+     "單程",
+     "義務教育"
+    ],
+    "answer": 1,
+    "explanation": "しとしと（副詞）：淅淅瀝瀝（細雨）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぽつぽつ",
+   "reading": "ぽつぽつ",
+   "meaning": "點點滴滴、零星",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[空|そら]から[雨|あめ]がぽつぽつ[降|ふ]ってきた。",
+   "example_zh": "天空開始滴滴答答地下起雨來。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "しとしと",
+    "ざあざあ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03012",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぽつぽつ」的意思是？",
+    "options": [
+     "點點滴滴、零星",
+     "迷路的小孩",
+     "學校",
+     "哈哈大笑"
+    ],
+    "answer": 0,
+    "explanation": "ぽつぽつ（副詞）：點點滴滴、零星。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぶらぶら",
+   "reading": "ぶらぶら",
+   "meaning": "晃來晃去、閒逛",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[日曜日|にちようび]は[町|まち]をぶらぶら[歩|ある]いた。",
+   "example_zh": "星期日在街上閒逛。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "うろうろ",
+    "のろのろ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03013",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぶらぶら」的意思是？",
+    "options": [
+     "逼近",
+     "特別",
+     "座位",
+     "晃來晃去、閒逛"
+    ],
+    "answer": 3,
+    "explanation": "ぶらぶら（副詞）：晃來晃去、閒逛。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "うろうろ",
+   "reading": "うろうろ",
+   "meaning": "徘徊、轉來轉去",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[道|みち]に[迷|まよ]って、[駅|えき]の[周|まわ]りをうろうろした。",
+   "example_zh": "迷了路，在車站周圍轉來轉去。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぶらぶら",
+    "ふらふら"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03014",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「うろうろ」的意思是？",
+    "options": [
+     "兼用",
+     "徘徊、轉來轉去",
+     "生氣",
+     "壞心眼"
+    ],
+    "answer": 1,
+    "explanation": "うろうろ（副詞）：徘徊、轉來轉去。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "のろのろ",
+   "reading": "のろのろ",
+   "meaning": "慢吞吞",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[渋滞|じゅうたい]で[車|くるま]がのろのろ[進|すす]む。",
+   "example_zh": "塞車使車子緩慢前進。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ゆっくり",
+    "ぐずぐず"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03015",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「のろのろ」的意思是？",
+    "options": [
+     "長處",
+     "找到",
+     "慢吞吞",
+     "奪冠"
+    ],
+    "answer": 2,
+    "explanation": "のろのろ（副詞）：慢吞吞。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぐずぐず",
+   "reading": "ぐずぐず",
+   "meaning": "拖拖拉拉",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ぐずぐずしていると[遅刻|ちこく]するよ。",
+   "example_zh": "再拖拖拉拉會遲到喔。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "のろのろ",
+    "ぶつぶつ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03016",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぐずぐず」的意思是？",
+    "options": [
+     "危機",
+     "水費",
+     "拖拖拉拉",
+     "感覺"
+    ],
+    "answer": 2,
+    "explanation": "ぐずぐず（副詞）：拖拖拉拉。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぼんやり",
+   "reading": "ぼんやり",
+   "meaning": "發呆、模糊",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[授業|じゅぎょう][中|なか]にぼんやりして[先生|せんせい]に[注意|ちゅうい]された。",
+   "example_zh": "上課時發呆被老師提醒。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "うっかり",
+    "はっきり"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03017",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぼんやり」的意思是？",
+    "options": [
+     "價錢",
+     "裂開",
+     "鬆軟、胖嘟嘟",
+     "發呆、模糊"
+    ],
+    "answer": 3,
+    "explanation": "ぼんやり（副詞）：發呆、模糊。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "うっとり",
+   "reading": "うっとり",
+   "meaning": "出神、陶醉",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[美|うつく]しい[音楽|おんがく]にうっとりと[聞|き]き[入|い]った。",
+   "example_zh": "陶醉地聽著優美的音樂。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぼんやり",
+    "しんみり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03018",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「うっとり」的意思是？",
+    "options": [
+     "出神、陶醉",
+     "煮、燉",
+     "實驗",
+     "定期票"
+    ],
+    "answer": 0,
+    "explanation": "うっとり（副詞）：出神、陶醉。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぴりぴり",
+   "reading": "ぴりぴり",
+   "meaning": "火辣辣、緊繃",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ワサビを[食|た]べて[舌|した]がぴりぴりする。",
+   "example_zh": "吃了芥末，舌頭火辣辣的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ひりひり",
+    "ちくちく"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03019",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぴりぴり」的意思是？",
+    "options": [
+     "開（燈、電器）",
+     "嚴格",
+     "火辣辣、緊繃",
+     "鬆軟"
+    ],
+    "answer": 2,
+    "explanation": "ぴりぴり（副詞）：火辣辣、緊繃。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ちくちく",
+   "reading": "ちくちく",
+   "meaning": "刺痛、扎扎的",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "このセーターは[首|くび]がちくちくする。",
+   "example_zh": "這件毛衣扎得脖子刺刺的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぴりぴり",
+    "ずきずき"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03020",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ちくちく」的意思是？",
+    "options": [
+     "包、裹",
+     "膨脹、鼓起",
+     "誠實",
+     "刺痛、扎扎的"
+    ],
+    "answer": 3,
+    "explanation": "ちくちく（副詞）：刺痛、扎扎的。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ずきずき",
+   "reading": "ずきずき",
+   "meaning": "陣陣刺痛",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[虫歯|むしば]がずきずき[痛|いた]む。",
+   "example_zh": "蛀牙一陣陣地痛。",
+   "tags": {
+    "domain": [
+     "health"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "がんがん",
+    "ちくちく"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03021",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ずきずき」的意思是？",
+    "options": [
+     "轉動、繞",
+     "陣陣刺痛",
+     "睡覺",
+     "付款到期日"
+    ],
+    "answer": 1,
+    "explanation": "ずきずき（副詞）：陣陣刺痛。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ひりひり",
+   "reading": "ひりひり",
+   "meaning": "火辣辣地痛",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[日焼|ひや]けで[肩|かた]がひりひりする。",
+   "example_zh": "曬傷後肩膀火辣辣地痛。",
+   "tags": {
+    "domain": [
+     "health"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぴりぴり",
+    "ずきずき"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03022",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ひりひり」的意思是？",
+    "options": [
+     "嘩啦嘩啦（大雨）",
+     "開始",
+     "火辣辣地痛",
+     "事前疏通"
+    ],
+    "answer": 2,
+    "explanation": "ひりひり（副詞）：火辣辣地痛。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "がんがん",
+   "reading": "がんがん",
+   "meaning": "劇烈作響、頭痛欲裂",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[頭|あたま]ががんがんして[熱|ねつ]を[測|はか]った。",
+   "example_zh": "頭痛欲裂，所以量了體溫。",
+   "tags": {
+    "domain": [
+     "health"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ずきずき",
+    "ぼんやり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03023",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「がんがん」的意思是？",
+    "options": [
+     "出現",
+     "結束",
+     "劇烈作響、頭痛欲裂",
+     "強調"
+    ],
+    "answer": 2,
+    "explanation": "がんがん（副詞）：劇烈作響、頭痛欲裂。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ばたばた",
+   "reading": "ばたばた",
+   "meaning": "慌慌張張、啪嗒啪嗒",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[朝|あさ]はいつもばたばた[出|で]かける。",
+   "example_zh": "早上總是匆匆忙忙出門。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "どたばた",
+    "がたがた"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03024",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ばたばた」的意思是？",
+    "options": [
+     "管理職",
+     "慌慌張張、啪嗒啪嗒",
+     "開拓",
+     "責備"
+    ],
+    "answer": 1,
+    "explanation": "ばたばた（副詞）：慌慌張張、啪嗒啪嗒。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "どたばた",
+   "reading": "どたばた",
+   "meaning": "砰砰作響、亂哄哄",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[二階|にかい]で[子|こ]どもがどたばた[走|はし]り[回|まわ]っている。",
+   "example_zh": "孩子在二樓砰砰地跑來跑去。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ばたばた",
+    "がたがた"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03025",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「どたばた」的意思是？",
+    "options": [
+     "入境",
+     "砰砰作響、亂哄哄",
+     "長子（長男）",
+     "請款"
+    ],
+    "answer": 1,
+    "explanation": "どたばた（副詞）：砰砰作響、亂哄哄。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "がたがた",
+   "reading": "がたがた",
+   "meaning": "哐啷作響、發抖",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[風|かぜ]で[窓|まど]ががたがた[鳴|な]っている。",
+   "example_zh": "窗戶被風吹得哐啷作響。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぐらぐら",
+    "がらがら"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03026",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「がたがた」的意思是？",
+    "options": [
+     "最",
+     "烏龍麵",
+     "哐啷作響、發抖",
+     "狀態"
+    ],
+    "answer": 2,
+    "explanation": "がたがた（副詞）：哐啷作響、發抖。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぽかぽか",
+   "reading": "ぽかぽか",
+   "meaning": "暖烘烘",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[春|はる]の[日|ひ]ざしでぽかぽかして[眠|ねむ]くなる。",
+   "example_zh": "春天的陽光暖烘烘的讓人想睡。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ほかほか",
+    "ひんやり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03027",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぽかぽか」的意思是？",
+    "options": [
+     "幫忙",
+     "急救",
+     "自由座",
+     "暖烘烘"
+    ],
+    "answer": 3,
+    "explanation": "ぽかぽか（副詞）：暖烘烘。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ひんやり",
+   "reading": "ひんやり",
+   "meaning": "涼颼颼、冰涼",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[地下室|ちかしつ]はひんやりして[気持|きも]ちがいい。",
+   "example_zh": "地下室涼颼颼的很舒服。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぽかぽか",
+    "ぞくぞく"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03028",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ひんやり」的意思是？",
+    "options": [
+     "涼颼颼、冰涼",
+     "手續費",
+     "親切",
+     "親戚"
+    ],
+    "answer": 0,
+    "explanation": "ひんやり（副詞）：涼颼颼、冰涼。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "じめじめ",
+   "reading": "じめじめ",
+   "meaning": "潮濕悶熱",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[梅雨|つゆ]の[間|あいだ]は、[部屋|へや]がじめじめする。",
+   "example_zh": "梅雨期間房間很潮濕。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "べたべた",
+    "しっとり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03029",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「じめじめ」的意思是？",
+    "options": [
+     "信服、理解接受",
+     "健康",
+     "心情",
+     "潮濕悶熱"
+    ],
+    "answer": 3,
+    "explanation": "じめじめ（副詞）：潮濕悶熱。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "からから",
+   "reading": "からから",
+   "meaning": "乾巴巴、口乾舌燥",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[歩|ある]きすぎて、[喉|のど]がからからだ。",
+   "example_zh": "走太多路，喉嚨乾得要命。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "かさかさ",
+    "ぱさぱさ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03030",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「からから」的意思是？",
+    "options": [
+     "乾巴巴、口乾舌燥",
+     "預報",
+     "彈牙Q彈",
+     "瓦斯費"
+    ],
+    "answer": 0,
+    "explanation": "からから（副詞）：乾巴巴、口乾舌燥。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "かさかさ",
+   "reading": "かさかさ",
+   "meaning": "乾燥粗糙",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[冬|ふゆ]は[手|て]がかさかさになる。",
+   "example_zh": "冬天手會變得乾燥粗糙。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "からから",
+    "ざらざら"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03031",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「かさかさ」的意思是？",
+    "options": [
+     "趕緊",
+     "慌張",
+     "乾燥粗糙",
+     "屬於"
+    ],
+    "answer": 2,
+    "explanation": "かさかさ（副詞）：乾燥粗糙。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "つるつる",
+   "reading": "つるつる",
+   "meaning": "光滑",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[磨|みが]いたら[床|ゆか]がつるつるになった。",
+   "example_zh": "擦過之後地板變得光滑。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "すべすべ",
+    "ぴかぴか"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03032",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「つるつる」的意思是？",
+    "options": [
+     "光滑",
+     "意見",
+     "出去、出來",
+     "假裝、謊報"
+    ],
+    "answer": 0,
+    "explanation": "つるつる（副詞）：光滑。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "すべすべ",
+   "reading": "すべすべ",
+   "meaning": "滑溜溜",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[赤|あか]ちゃんの[肌|はだ]はすべすべだ。",
+   "example_zh": "嬰兒的皮膚滑溜溜的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "つるつる",
+    "さらさら"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03033",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「すべすべ」的意思是？",
+    "options": [
+     "太陽",
+     "新郎",
+     "滑溜溜",
+     "結束、完成"
+    ],
+    "answer": 2,
+    "explanation": "すべすべ（副詞）：滑溜溜。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ざらざら",
+   "reading": "ざらざら",
+   "meaning": "粗糙",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[砂|すな]で[床|ゆか]がざらざらしている。",
+   "example_zh": "因為沙子，地板摸起來粗粗的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "かさかさ",
+    "すべすべ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03034",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ざらざら」的意思是？",
+    "options": [
+     "除夕",
+     "漲價",
+     "鑰匙、鎖",
+     "粗糙"
+    ],
+    "answer": 3,
+    "explanation": "ざらざら（副詞）：粗糙。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "べたべた",
+   "reading": "べたべた",
+   "meaning": "黏答答",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ジュースをこぼして、[手|て]がべたべたする。",
+   "example_zh": "果汁灑了，手黏答答的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ねばねば",
+    "じめじめ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03035",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「べたべた」的意思是？",
+    "options": [
+     "總是",
+     "黏答答",
+     "便宜",
+     "滲透、普及"
+    ],
+    "answer": 1,
+    "explanation": "べたべた（副詞）：黏答答。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ねばねば",
+   "reading": "ねばねば",
+   "meaning": "黏稠",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[納豆|なっとう]はねばねばしている。",
+   "example_zh": "納豆黏黏稠稠的。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "べたべた",
+    "ぬるぬる"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03036",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ねばねば」的意思是？",
+    "options": [
+     "隔離",
+     "震撼、動搖",
+     "居住",
+     "黏稠"
+    ],
+    "answer": 3,
+    "explanation": "ねばねば（副詞）：黏稠。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぬるぬる",
+   "reading": "ぬるぬる",
+   "meaning": "滑溜溜、黏滑",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[魚|さかな]の[表面|ひょうめん]がぬるぬるしている。",
+   "example_zh": "魚的表面黏滑滑的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ねばねば",
+    "つるつる"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03037",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぬるぬる」的意思是？",
+    "options": [
+     "每天",
+     "想起",
+     "滑溜溜、黏滑",
+     "升遷"
+    ],
+    "answer": 2,
+    "explanation": "ぬるぬる（副詞）：滑溜溜、黏滑。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぱりぱり",
+   "reading": "ぱりぱり",
+   "meaning": "酥脆",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[焼|や]きたての[皮|かわ]がぱりぱりしておいしい。",
+   "example_zh": "剛烤好的皮酥脆好吃。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "さくさく",
+    "かりかり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03038",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぱりぱり」的意思是？",
+    "options": [
+     "正確",
+     "劇本",
+     "平衡",
+     "酥脆"
+    ],
+    "answer": 3,
+    "explanation": "ぱりぱり（副詞）：酥脆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "さくさく",
+   "reading": "さくさく",
+   "meaning": "酥脆",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "このクッキーはさくさくしている。",
+   "example_zh": "這個餅乾酥酥脆脆的。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぱりぱり",
+    "しゃきしゃき"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03039",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「さくさく」的意思是？",
+    "options": [
+     "生存的意義、人生價值",
+     "作家",
+     "舉辦",
+     "酥脆"
+    ],
+    "answer": 3,
+    "explanation": "さくさく（副詞）：酥脆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "もちもち",
+   "reading": "もちもち",
+   "meaning": "軟Q",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "このパンはもちもちした[食感|しょっかん]だ。",
+   "example_zh": "這個麵包口感軟Q。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ふわふわ",
+    "ぷりぷり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03040",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「もちもち」的意思是？",
+    "options": [
+     "各地",
+     "交流",
+     "禁止進入",
+     "軟Q"
+    ],
+    "answer": 3,
+    "explanation": "もちもち（副詞）：軟Q。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "とろとろ",
+   "reading": "とろとろ",
+   "meaning": "濃稠軟爛",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[卵|たまご]がとろとろのオムライスが[好|す]きだ。",
+   "example_zh": "我喜歡蛋液軟嫩的蛋包飯。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "どろどろ",
+    "ふわふわ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03041",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「とろとろ」的意思是？",
+    "options": [
+     "熟人",
+     "濃稠軟爛",
+     "可憐的、丟臉的",
+     "樸素"
+    ],
+    "answer": 1,
+    "explanation": "とろとろ（副詞）：濃稠軟爛。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ほくほく",
+   "reading": "ほくほく",
+   "meaning": "鬆軟熱呼呼",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[焼|や]き[芋|いも]がほくほくでおいしい。",
+   "example_zh": "烤地瓜鬆軟熱呼呼的很好吃。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ふかふか",
+    "ほかほか"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03042",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ほくほく」的意思是？",
+    "options": [
+     "用盡",
+     "一時性、短暫的",
+     "離職",
+     "鬆軟熱呼呼"
+    ],
+    "answer": 3,
+    "explanation": "ほくほく（副詞）：鬆軟熱呼呼。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぷりぷり",
+   "reading": "ぷりぷり",
+   "meaning": "彈牙Q彈",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "このエビはぷりぷりしている。",
+   "example_zh": "這隻蝦很彈牙。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "もちもち",
+    "こりこり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03043",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぷりぷり」的意思是？",
+    "options": [
+     "彈牙Q彈",
+     "違抗",
+     "尊敬",
+     "日圓貶值"
+    ],
+    "answer": 0,
+    "explanation": "ぷりぷり（副詞）：彈牙Q彈。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "しゃきしゃき",
+   "reading": "しゃきしゃき",
+   "meaning": "清脆爽口",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[野菜|やさい]がしゃきしゃきして[新鮮|しんせん]だ。",
+   "example_zh": "蔬菜清脆爽口很新鮮。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "さくさく",
+    "ぱりぱり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03044",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「しゃきしゃき」的意思是？",
+    "options": [
+     "小氣的",
+     "牙籤",
+     "對策",
+     "清脆爽口"
+    ],
+    "answer": 3,
+    "explanation": "しゃきしゃき（副詞）：清脆爽口。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ふっくら",
+   "reading": "ふっくら",
+   "meaning": "鬆軟、胖嘟嘟",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[焼|や]きたてのパンがふっくらしている。",
+   "example_zh": "剛出爐的麵包很蓬鬆。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ふんわり",
+    "ふわふわ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03045",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ふっくら」的意思是？",
+    "options": [
+     "台（機器）",
+     "漸漸",
+     "鬆軟、胖嘟嘟",
+     "蓋飯・大碗"
+    ],
+    "answer": 2,
+    "explanation": "ふっくら（副詞）：鬆軟、胖嘟嘟。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "こんがり",
+   "reading": "こんがり",
+   "meaning": "烤得恰到好處（金黃）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "パンをこんがり[焼|や]いた。",
+   "example_zh": "把麵包烤得金黃。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "かりかり",
+    "ぱりぱり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03046",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「こんがり」的意思是？",
+    "options": [
+     "食慾",
+     "勉強、極限",
+     "使用費",
+     "烤得恰到好處（金黃）"
+    ],
+    "answer": 3,
+    "explanation": "こんがり（副詞）：烤得恰到好處（金黃）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぐつぐつ",
+   "reading": "ぐつぐつ",
+   "meaning": "咕嘟咕嘟（煮）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[鍋|なべ]の[中|なか]でスープがぐつぐつ[煮|に]えている。",
+   "example_zh": "鍋裡的湯咕嘟咕嘟地煮著。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ことこと",
+    "ぐらぐら"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03047",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぐつぐつ」的意思是？",
+    "options": [
+     "溫度",
+     "咕嘟咕嘟（煮）",
+     "相當、頗",
+     "會計、財務"
+    ],
+    "answer": 1,
+    "explanation": "ぐつぐつ（副詞）：咕嘟咕嘟（煮）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ことこと",
+   "reading": "ことこと",
+   "meaning": "小火慢燉",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[弱火|よわび]でことこと[煮込|にこ]む。",
+   "example_zh": "用小火慢慢燉煮。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぐつぐつ",
+    "とろとろ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03048",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ことこと」的意思是？",
+    "options": [
+     "掛、打（電話）",
+     "小火慢燉",
+     "涼爽的",
+     "迷路的小孩"
+    ],
+    "answer": 1,
+    "explanation": "ことこと（副詞）：小火慢燉。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "じゅうじゅう",
+   "reading": "じゅうじゅう",
+   "meaning": "滋滋（煎烤）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[肉|にく]がじゅうじゅう[焼|や]ける[音|おと]がする。",
+   "example_zh": "傳來肉滋滋烤著的聲音。",
+   "tags": {
+    "domain": [
+     "food"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぐつぐつ",
+    "ぱちぱち"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03049",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「じゅうじゅう」的意思是？",
+    "options": [
+     "遜色、比不上",
+     "構圖",
+     "滋滋（煎烤）",
+     "包裝"
+    ],
+    "answer": 2,
+    "explanation": "じゅうじゅう（副詞）：滋滋（煎烤）。",
+    "auto": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,781 @@
+{
+ "batch": "wF1",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到 1 萬個（N1 分工 F）",
+ "items": [
+  {
+   "word": "把握",
+   "reading": "はあく",
+   "meaning": "掌握、充分理解",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[状況|じょうきょう]を[正確|せいかく]に[把握|はあく]する。",
+   "example_zh": "正確掌握狀況。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "理解",
+    "把持"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02252",
+   "exercise": {
+    "type": "reading",
+    "question": "「把握」的讀音是？",
+    "options": [
+     "はあぐ",
+     "ばあく",
+     "はあく",
+     "もったいない"
+    ],
+    "answer": 2,
+    "explanation": "把握（はあく）：掌握、充分理解。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-00702"
+   ]
+  },
+  {
+   "word": "認識",
+   "reading": "にんしき",
+   "meaning": "認識、看法",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[両者|りょうしゃ]の[認識|にんしき]に[差|さ]がある。",
+   "example_zh": "兩者的認知有落差。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "意識",
+    "識別"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02253",
+   "exercise": {
+    "type": "reading",
+    "question": "「認識」的讀音是？",
+    "options": [
+     "にんっしき",
+     "にんじき",
+     "にんしぎ",
+     "にんしき"
+    ],
+    "answer": 3,
+    "explanation": "認識（にんしき）：認識、看法。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-00700"
+   ]
+  },
+  {
+   "word": "見解",
+   "reading": "けんかい",
+   "meaning": "見解、看法",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[専門家|せんもんか]の[見解|けんかい]が[分|わ]かれている。",
+   "example_zh": "專家的見解分歧。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "見識",
+    "意見"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02254",
+   "exercise": {
+    "type": "reading",
+    "question": "「見解」的讀音是？",
+    "options": [
+     "けんかい",
+     "げんかい",
+     "けんっかい",
+     "けんがい"
+    ],
+    "answer": 0,
+    "explanation": "見解（けんかい）：見解、看法。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-00603"
+   ]
+  },
+  {
+   "word": "軽減",
+   "reading": "けいげん",
+   "meaning": "減輕",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[負担|ふたん]を[軽減|けいげん]する[制度|せいど]。",
+   "example_zh": "減輕負擔的制度。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "削減",
+    "軽視"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02269",
+   "exercise": {
+    "type": "reading",
+    "question": "「軽減」的讀音是？",
+    "options": [
+     "けいげん",
+     "げいげん",
+     "けいけん",
+     "さしゅう"
+    ],
+    "answer": 0,
+    "explanation": "軽減（けいげん）：減輕。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01717"
+   ]
+  },
+  {
+   "word": "風習",
+   "reading": "ふうしゅう",
+   "meaning": "風俗習慣",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "この[村|むら]には[独特|どくとく]の[風習|ふうしゅう]が[残|のこ]っている。",
+   "example_zh": "這個村子保留著獨特的風俗。",
+   "tags": {
+    "domain": [
+     "culture"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "習慣",
+    "風俗"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02276",
+   "exercise": {
+    "type": "reading",
+    "question": "「風習」的讀音是？",
+    "options": [
+     "ふうっしゅう",
+     "ふうしゅう",
+     "ふうじゅう",
+     "ぶうしゅう"
+    ],
+    "answer": 1,
+    "explanation": "風習（ふうしゅう）：風俗習慣。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01948"
+   ]
+  },
+  {
+   "word": "格差",
+   "reading": "かくさ",
+   "meaning": "差距、落差",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[地域|ちいき][間|あいだ]の[格差|かくさ]が[広|ひろ]がっている。",
+   "example_zh": "地區之間的差距正在擴大。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "差",
+    "隔たり"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02293",
+   "exercise": {
+    "type": "reading",
+    "question": "「格差」的讀音是？",
+    "options": [
+     "かくざ",
+     "がくさ",
+     "かくさ",
+     "かっくさ"
+    ],
+    "answer": 2,
+    "explanation": "格差（かくさ）：差距、落差。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-00572"
+   ]
+  },
+  {
+   "word": "堅実",
+   "reading": "けんじつ",
+   "meaning": "穩健、踏實",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[堅実|けんじつ]な[経営|けいえい]で[知|し]られる。",
+   "example_zh": "他以穩健的經營聞名。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "確実",
+    "地道"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02296",
+   "exercise": {
+    "type": "reading",
+    "question": "「堅実」的讀音是？",
+    "options": [
+     "けんじつ",
+     "けんしつ",
+     "げんじつ",
+     "けんじづ"
+    ],
+    "answer": 0,
+    "explanation": "堅実（けんじつ）：穩健、踏實。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01719"
+   ]
+  },
+  {
+   "word": "謙虚",
+   "reading": "けんきょ",
+   "meaning": "謙虛",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[成功|せいこう]しても[謙虚|けんきょ]な[人|ひと]だ。",
+   "example_zh": "即使成功了也很謙虛的人。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "謙遜",
+    "控えめ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02310",
+   "exercise": {
+    "type": "reading",
+    "question": "「謙虚」的讀音是？",
+    "options": [
+     "げんきょ",
+     "けんきょう",
+     "けんきょ",
+     "けんっきょ"
+    ],
+    "answer": 2,
+    "explanation": "謙虚（けんきょ）：謙虛。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-00605"
+   ]
+  },
+  {
+   "word": "寛容",
+   "reading": "かんよう",
+   "meaning": "寬容",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[違|ちが]いに[寛容|かんよう]な[社会|しゃかい]を[目指|めざ]す。",
+   "example_zh": "以寬容差異的社會為目標。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "寛大",
+    "許容"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02311",
+   "exercise": {
+    "type": "reading",
+    "question": "「寛容」的讀音是？",
+    "options": [
+     "がんよう",
+     "かんよう",
+     "かんよ",
+     "ひっこす"
+    ],
+    "answer": 1,
+    "explanation": "寛容（かんよう）：寬容。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01837"
+   ]
+  },
+  {
+   "word": "漂う",
+   "reading": "ただよう",
+   "meaning": "飄蕩、瀰漫",
+   "pos": "動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[部屋|へや]に[コーヒー|こーひー]の[香|かお]りが[漂|ただよ]っている。",
+   "example_zh": "房間裡飄著咖啡香。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "流れる",
+    "浮かぶ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02335",
+   "exercise": {
+    "type": "reading",
+    "question": "「漂う」的讀音是？",
+    "options": [
+     "ただよ",
+     "たたよう",
+     "だだよう",
+     "ただよう"
+    ],
+    "answer": 3,
+    "explanation": "漂う（ただよう）：飄蕩、瀰漫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-02251"
+   ]
+  },
+  {
+   "word": "妨げる",
+   "reading": "さまたげる",
+   "meaning": "妨礙",
+   "pos": "動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[騒音|そうおん]が[睡眠|すいみん]を[妨|さまた]げる。",
+   "example_zh": "噪音妨礙睡眠。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "邪魔",
+    "阻む"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02346",
+   "exercise": {
+    "type": "reading",
+    "question": "「妨げる」的讀音是？",
+    "options": [
+     "さまたげる",
+     "さまたける",
+     "さまだげる",
+     "さまったげる"
+    ],
+    "answer": 0,
+    "explanation": "妨げる（さまたげる）：妨礙。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-00496"
+   ]
+  },
+  {
+   "word": "配慮",
+   "reading": "はいりょ",
+   "meaning": "關照、考量",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[相手|あいて]の[立場|たちば]に[配慮|はいりょ]する。",
+   "example_zh": "顧及對方的立場。",
+   "tags": {
+    "domain": [
+     "business",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "気配り",
+    "考慮"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02352",
+   "exercise": {
+    "type": "reading",
+    "question": "「配慮」的讀音是？",
+    "options": [
+     "ばいりょ",
+     "はいりょう",
+     "しばしば",
+     "はいりょ"
+    ],
+    "answer": 3,
+    "explanation": "配慮（はいりょ）：關照、考量。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-00442"
+   ]
+  },
+  {
+   "word": "戸惑う",
+   "reading": "とまどう",
+   "meaning": "不知所措",
+   "pos": "動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[突然|とつぜん]の[変更|へんこう]に[戸惑|とまど]った。",
+   "example_zh": "對突如其來的變更感到不知所措。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "迷う",
+    "困惑"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02363",
+   "exercise": {
+    "type": "reading",
+    "question": "「戸惑う」的讀音是？",
+    "options": [
+     "どまどう",
+     "とまどう",
+     "とまど",
+     "とまとう"
+    ],
+    "answer": 1,
+    "explanation": "戸惑う（とまどう）：不知所措。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01132"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,803 @@
+{
+ "batch": "wH-fix3",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "分工 H：振假名修正",
+ "items": [
+  {
+   "word": "引き分け",
+   "reading": "ひきわけ",
+   "meaning": "平手",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[試合|しあい]は、[二対二|にたいに]の[引き分|ひきわ]けでした。",
+   "example_zh": "比賽以二比二平手收場。",
+   "tags": {
+    "domain": [
+     "daily",
+     "entertainment"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "勝ち",
+    "負け"
+   ],
+   "id": "V-04092",
+   "exercise": {
+    "type": "reading",
+    "question": "「引き分け」的讀音是？",
+    "options": [
+     "ひきわげ",
+     "ひっきわけ",
+     "ひきわけ",
+     "ひぎわけ"
+    ],
+    "answer": 2,
+    "explanation": "引き分け（ひきわけ）：平手。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "主人公",
+   "reading": "しゅじんこう",
+   "meaning": "主人翁",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[主人公|しゅじんこう]の[気持|きも]ちが、よく[分|わ]かりました。",
+   "example_zh": "我很能理解主角的心情。",
+   "tags": {
+    "domain": [
+     "daily",
+     "entertainment"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "主役",
+    "登場人物"
+   ],
+   "id": "V-04120",
+   "exercise": {
+    "type": "reading",
+    "question": "「主人公」的讀音是？",
+    "options": [
+     "しゅしんこう",
+     "しゅじんこ",
+     "しゅじんごう",
+     "しゅじんこう"
+    ],
+    "answer": 3,
+    "explanation": "主人公（しゅじんこう）：主人翁。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "特技",
+   "reading": "とくぎ",
+   "meaning": "專長",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[私|わたし]の[特技|とくぎ]は、[早|はや]く[走|はし]ることです。",
+   "example_zh": "我的專長是跑得快。",
+   "tags": {
+    "domain": [
+     "daily",
+     "entertainment"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "趣味",
+    "得意"
+   ],
+   "id": "V-04144",
+   "exercise": {
+    "type": "reading",
+    "question": "「特技」的讀音是？",
+    "options": [
+     "とくき",
+     "とうくぎ",
+     "とくぎ",
+     "とぐぎ"
+    ],
+    "answer": 2,
+    "explanation": "特技（とくぎ）：專長。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "自撮り",
+   "reading": "じどり",
+   "meaning": "自拍",
+   "pos": "名サ",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[友達|ともだち]と、[自撮|じど]りをしました。",
+   "example_zh": "和朋友自拍了。",
+   "tags": {
+    "domain": [
+     "daily",
+     "entertainment"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "撮影",
+    "写真"
+   ],
+   "id": "V-04151",
+   "exercise": {
+    "type": "reading",
+    "question": "「自撮り」的讀音是？",
+    "options": [
+     "じとり",
+     "じどうり",
+     "じどり",
+     "しどり"
+    ],
+    "answer": 2,
+    "explanation": "自撮り（じどり）：自拍。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "アニメ",
+   "reading": "あにめ",
+   "meaning": "動畫",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "このアニメは、[世界中|せかいじゅう]で[人気|にんき]があります。",
+   "example_zh": "這部動畫在全世界都很受歡迎。",
+   "tags": {
+    "domain": [
+     "daily",
+     "entertainment"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "漫画",
+    "映画"
+   ],
+   "id": "V-04112",
+   "exercise": {
+    "type": "meaning",
+    "question": "「アニメ」的意思是？",
+    "options": [
+     "動畫",
+     "蓋章（敬語）",
+     "伴手禮",
+     "顯眼"
+    ],
+    "answer": 0,
+    "explanation": "アニメ（名詞）：動畫。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "洗濯物",
+   "reading": "せんたくもの",
+   "meaning": "待洗（已洗）衣物",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[雨|あめ]が[降|ふ]りそうなので、[洗濯物|せんたくもの]を[取り込|とりこ]みます。",
+   "example_zh": "好像要下雨了，所以把衣服收進來。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "洗濯",
+    "衣類"
+   ],
+   "id": "V-04168",
+   "exercise": {
+    "type": "reading",
+    "question": "「洗濯物」的讀音是？",
+    "options": [
+     "せんたっくもの",
+     "せんたぐもの",
+     "せんたくもの",
+     "ぜんたくもの"
+    ],
+    "answer": 2,
+    "explanation": "洗濯物（せんたくもの）：待洗（已洗）衣物。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "回収",
+   "reading": "かいしゅう",
+   "meaning": "回收",
+   "pos": "名サ",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[古新聞|ふるしんぶん]の[回収|かいしゅう]は、[月曜日|げつようび]です。",
+   "example_zh": "舊報紙的回收是星期一。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "収集",
+    "集める"
+   ],
+   "id": "V-04186",
+   "exercise": {
+    "type": "reading",
+    "question": "「回収」的讀音是？",
+    "options": [
+     "かいじゅう",
+     "がいしゅう",
+     "かいしゅう",
+     "かいっしゅう"
+    ],
+    "answer": 2,
+    "explanation": "回収（かいしゅう）：回收。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "可燃ゴミ",
+   "reading": "かねんごみ",
+   "meaning": "可燃垃圾",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[可燃|かねん]ゴミは、[火曜日|かようび]と[金曜日|きんようび]です。",
+   "example_zh": "可燃垃圾是星期二和星期五。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "不燃ゴミ",
+    "資源ゴミ"
+   ],
+   "id": "V-04181",
+   "exercise": {
+    "type": "reading",
+    "question": "「可燃ゴミ」的讀音是？",
+    "options": [
+     "かねんこみ",
+     "がねんごみ",
+     "かねんごうみ",
+     "かねんごみ"
+    ],
+    "answer": 3,
+    "explanation": "可燃ゴミ（かねんごみ）：可燃垃圾。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "サッカー",
+   "reading": "さっかー",
+   "meaning": "足球",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[日曜日|にちようび]に、[友達|ともだち]とサッカーをします。",
+   "example_zh": "星期天和朋友踢足球。",
+   "tags": {
+    "domain": [
+     "daily",
+     "entertainment"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "野球",
+    "テニス"
+   ],
+   "id": "V-04090",
+   "exercise": {
+    "type": "meaning",
+    "question": "「サッカー」的意思是？",
+    "options": [
+     "捷徑",
+     "貴公司（書面）",
+     "破產",
+     "足球"
+    ],
+    "answer": 3,
+    "explanation": "サッカー（名詞）：足球。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "遊園地",
+   "reading": "ゆうえんち",
+   "meaning": "遊樂園",
+   "pos": "名詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[日曜日|にちようび]に、[遊園地|ゆうえんち]に[行|い]きました。",
+   "example_zh": "星期天去了遊樂園。",
+   "tags": {
+    "domain": [
+     "daily",
+     "entertainment"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "公園",
+    "動物園"
+   ],
+   "id": "V-04133",
+   "exercise": {
+    "type": "reading",
+    "question": "「遊園地」的讀音是？",
+    "options": [
+     "ゆうえんぢ",
+     "いぎ",
+     "きゅうきゅう",
+     "ゆうえんち"
+    ],
+    "answer": 3,
+    "explanation": "遊園地（ゆうえんち）：遊樂園。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "座布団",
+   "reading": "ざぶとん",
+   "meaning": "坐墊",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "お[客|きゃく]さんに、[座布団|ざぶとん]を[出|だ]しました。",
+   "example_zh": "拿出坐墊給客人。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "布団",
+    "クッション"
+   ],
+   "id": "V-04475",
+   "exercise": {
+    "type": "reading",
+    "question": "「座布団」的讀音是？",
+    "options": [
+     "ざぶとうん",
+     "さぶとん",
+     "ざぶっとん",
+     "ざぶとん"
+    ],
+    "answer": 3,
+    "explanation": "座布団（ざぶとん）：坐墊。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "日本酒",
+   "reading": "にほんしゅ",
+   "meaning": "日本酒",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[冬|ふゆ]は、[温|あたた]かい[日本酒|にほんしゅ]がおいしいです。",
+   "example_zh": "冬天熱的日本酒很好喝。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "焼酎",
+    "ワイン"
+   ],
+   "id": "V-04523",
+   "exercise": {
+    "type": "reading",
+    "question": "「日本酒」的讀音是？",
+    "options": [
+     "にほうんしゅ",
+     "にほんしゅ",
+     "にほんじゅ",
+     "にほんっしゅ"
+    ],
+    "answer": 1,
+    "explanation": "日本酒（にほんしゅ）：日本酒。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "相撲",
+   "reading": "すもう",
+   "meaning": "相撲",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[相撲|すもう]は、[日本|にほん]の[伝統的|でんとうてき]なスポーツです。",
+   "example_zh": "相撲是日本的傳統運動。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "柔道",
+    "力士"
+   ],
+   "id": "V-04486",
+   "exercise": {
+    "type": "reading",
+    "question": "「相撲」的讀音是？",
+    "options": [
+     "すも",
+     "すもう",
+     "ずもう",
+     "あう"
+    ],
+    "answer": 1,
+    "explanation": "相撲（すもう）：相撲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "滞在",
+   "reading": "たいざい",
+   "meaning": "停留・居留",
+   "pos": "名サ",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[日本|にほん]には、[三|さん]か[月|げつ][滞在|たいざい]する[予定|よてい]です。",
+   "example_zh": "預計在日本停留三個月。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "宿泊",
+    "居住"
+   ],
+   "id": "V-04540",
+   "exercise": {
+    "type": "reading",
+    "question": "「滞在」的讀音是？",
+    "options": [
+     "だいざい",
+     "たいさい",
+     "ひっこす",
+     "たいざい"
+    ],
+    "answer": 3,
+    "explanation": "滞在（たいざい）：停留・居留。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  }
+ ]
+}

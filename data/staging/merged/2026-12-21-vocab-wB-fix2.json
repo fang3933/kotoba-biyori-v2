@@ -1,0 +1,568 @@
+{
+ "batch": "2026-12-21-vocab-wB-fix2",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "wB 振假名修正 2",
+ "items": [
+  {
+   "word": "梅雨",
+   "reading": "つゆ",
+   "meaning": "梅雨",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[梅雨|つゆ]の[間|あいだ]は、[洗濯物|せんたくもの]がなかなか[乾|かわ]かない。",
+   "example_zh": "梅雨期間衣服很難乾。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "梅雨前線",
+    "夕立"
+   ],
+   "id": "V-03614",
+   "exercise": {
+    "type": "reading",
+    "question": "「梅雨」的讀音是？",
+    "options": [
+     "つゆ",
+     "づゆ",
+     "それほど",
+     "りゅうがく"
+    ],
+    "answer": 0,
+    "explanation": "梅雨（つゆ）：梅雨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "取り込む",
+   "reading": "とりこむ",
+   "meaning": "收進、吸收",
+   "pos": "動詞・他動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[雨|あめ]が[降|ふ]り[出|だ]す[前|まえ]に、[洗濯物|せんたくもの]を[取り込|とりこ]んだ。",
+   "example_zh": "下雨前把洗好的衣服收進來了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "spoken",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "取り入れる",
+    "込む"
+   ],
+   "id": "V-04688",
+   "exercise": {
+    "type": "reading",
+    "question": "「取り込む」的讀音是？",
+    "options": [
+     "とりごむ",
+     "とりこうむ",
+     "とりこむ",
+     "とりっこむ"
+    ],
+    "answer": 2,
+    "explanation": "取り込む（とりこむ）：收進、吸收。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "気候",
+   "reading": "きこう",
+   "meaning": "氣候",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[日本|にほん]は、[地域|ちいき]によって[気候|きこう]がかなり[違|ちが]う。",
+   "example_zh": "日本依地區不同，氣候差很多。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "天候",
+    "気温"
+   ],
+   "id": "V-03613",
+   "exercise": {
+    "type": "reading",
+    "question": "「気候」的讀音是？",
+    "options": [
+     "きごう",
+     "きこう",
+     "きっこう",
+     "きこ"
+    ],
+    "answer": 1,
+    "explanation": "気候（きこう）：氣候。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "指輪",
+   "reading": "ゆびわ",
+   "meaning": "戒指",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[結婚|けっこん][記念日|きねんび]に、[指輪|ゆびわ]をプレゼントした。",
+   "example_zh": "結婚紀念日送了戒指。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "腕時計",
+    "指"
+   ],
+   "id": "V-03693",
+   "exercise": {
+    "type": "reading",
+    "question": "「指輪」的讀音是？",
+    "options": [
+     "ゆひわ",
+     "ゆびわ",
+     "とばす",
+     "ながれる"
+    ],
+    "answer": 1,
+    "explanation": "指輪（ゆびわ）：戒指。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "三日月",
+   "reading": "みかづき",
+   "meaning": "新月（眉月）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[空|そら]に、[細|ほそ]い[三日月|みかづき]が[浮|う]かんでいる。",
+   "example_zh": "天空中掛著細細的眉月。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "満月",
+    "半月"
+   ],
+   "id": "V-03633",
+   "exercise": {
+    "type": "reading",
+    "question": "「三日月」的讀音是？",
+    "options": [
+     "みかつき",
+     "みかづき",
+     "みっかづき",
+     "みがづき"
+    ],
+    "answer": 1,
+    "explanation": "三日月（みかづき）：新月（眉月）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "入学式",
+   "reading": "にゅうがくしき",
+   "meaning": "開學典禮",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[桜|さくら]の[下|した]で、[入学|にゅうがく][式|しき]の[写真|しゃしん]を[撮|と]った。",
+   "example_zh": "在櫻花樹下拍了開學典禮的照片。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "卒業式",
+    "入学"
+   ],
+   "id": "V-03752",
+   "exercise": {
+    "type": "reading",
+    "question": "「入学式」的讀音是？",
+    "options": [
+     "にゅうがくじき",
+     "にゅうがっくしき",
+     "にゅうがくしき",
+     "にゅうがくっしき"
+    ],
+    "answer": 2,
+    "explanation": "入学式（にゅうがくしき）：開學典禮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "受け付ける",
+   "reading": "うけつける",
+   "meaning": "受理、接受",
+   "pos": "動詞・他動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[申し込|もうしこ]みは、[明日|あした]の[九|きゅう][時|じ]から[受け付|うけつ]けます。",
+   "example_zh": "報名從明天九點開始受理。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "keigo",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "受け取る",
+    "受ける"
+   ],
+   "id": "V-04674",
+   "exercise": {
+    "type": "reading",
+    "question": "「受け付ける」的讀音是？",
+    "options": [
+     "うけつける",
+     "うけつっける",
+     "うけづける",
+     "うげつける"
+    ],
+    "answer": 0,
+    "explanation": "受け付ける（うけつける）：受理、接受。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "予習",
+   "reading": "よしゅう",
+   "meaning": "預習",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[明日|あした]のテストのために、[新|あたら]しい[単語|たんご]を[予習|よしゅう]した。",
+   "example_zh": "為了明天的考試，預習了新單字。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "復習",
+    "予約"
+   ],
+   "id": "V-02937",
+   "exercise": {
+    "type": "reading",
+    "question": "「予習」的讀音是？",
+    "options": [
+     "よしゅう",
+     "よじゅう",
+     "よっしゅう",
+     "ようしゅう"
+    ],
+    "answer": 0,
+    "explanation": "予習（よしゅう）：預習。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "蝉",
+   "reading": "せみ",
+   "meaning": "蟬",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[夏|なつ]になると、[蝉|せみ]の[声|こえ]が[一日中|いちにちじゅう][聞|き]こえる。",
+   "example_zh": "一到夏天，整天都聽得到蟬鳴。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "蚊",
+    "蛍"
+   ],
+   "id": "V-03656",
+   "exercise": {
+    "type": "reading",
+    "question": "「蝉」的讀音是？",
+    "options": [
+     "ぜみ",
+     "せみ",
+     "おとうさん",
+     "あがめる"
+    ],
+    "answer": 1,
+    "explanation": "蝉（せみ）：蟬。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "逃げ回る",
+   "reading": "にげまわる",
+   "meaning": "四處逃竄",
+   "pos": "動詞・自動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[猫|ねこ]に[追|お]われて、ネズミが[部屋中|へやじゅう]を[逃げ回|にげまわ]った。",
+   "example_zh": "老鼠被貓追著，在整間房裡亂竄。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "逃げる",
+    "追い掛ける"
+   ],
+   "id": "V-04731",
+   "exercise": {
+    "type": "reading",
+    "question": "「逃げ回る」的讀音是？",
+    "options": [
+     "にげまわる",
+     "にけまわる",
+     "なかみ",
+     "こうかん"
+    ],
+    "answer": 0,
+    "explanation": "逃げ回る（にげまわる）：四處逃竄。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  }
+ ]
+}

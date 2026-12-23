@@ -1,0 +1,1880 @@
+{
+ "batch": "wH7",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴增到 1 萬（分工 H：旅遊・生活・科技）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "旅程",
+   "reading": "りょてい",
+   "meaning": "行程",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[旅行|りょこう]の[旅程|りょてい]を、[友達|ともだち]と[相談|そうだん]しました。",
+   "example_zh": "和朋友討論了旅行的行程。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "日程",
+    "予定"
+   ],
+   "id": "V-04525",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「旅程」的讀音是？",
+    "options": [
+     "りょでい",
+     "りょうてい",
+     "りょてい",
+     "りょってい"
+    ],
+    "answer": 2,
+    "explanation": "旅程（りょてい）：行程。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "乗車券",
+   "reading": "じょうしゃけん",
+   "meaning": "乘車票",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[乗車|じょうしゃ][券|けん]と[特急|とっきゅう][券|けん]を、[一緒|いっしょ]に[買|か]いました。",
+   "example_zh": "一起買了乘車票和特急券。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "特急券",
+    "切符"
+   ],
+   "id": "V-04526",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「乗車券」的讀音是？",
+    "options": [
+     "じょうじゃけん",
+     "じょうしゃげん",
+     "じょうしゃけん",
+     "じょしゃけん"
+    ],
+    "answer": 2,
+    "explanation": "乗車券（じょうしゃけん）：乘車票。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "各駅停車",
+   "reading": "かくえきていしゃ",
+   "meaning": "每站停車",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[各駅|かくえき][停車|ていしゃ]は、[時間|じかん]がかかります。",
+   "example_zh": "每站停車的電車很花時間。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "急行",
+    "特急"
+   ],
+   "id": "V-04527",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「各駅停車」的讀音是？",
+    "options": [
+     "かくえぎていしゃ",
+     "かくえっきていしゃ",
+     "かくえきていしゃ",
+     "かくえきでいしゃ"
+    ],
+    "answer": 2,
+    "explanation": "各駅停車（かくえきていしゃ）：每站停車。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "始点",
+   "reading": "してん",
+   "meaning": "起點",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "ここが、[散歩|さんぽ]コースの[始点|してん]です。",
+   "example_zh": "這裡是散步路線的起點。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "終点",
+    "出発点"
+   ],
+   "id": "V-04528",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「始点」的讀音是？",
+    "options": [
+     "しってん",
+     "してん",
+     "しでん",
+     "じてん"
+    ],
+    "answer": 1,
+    "explanation": "始点（してん）：起點。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "終点",
+   "reading": "しゅうてん",
+   "meaning": "終點",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[電車|でんしゃ]は、[終点|しゅうてん]まで[行|い]きます。",
+   "example_zh": "這班電車開到終點。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "始点",
+    "到着"
+   ],
+   "id": "V-04529",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「終点」的讀音是？",
+    "options": [
+     "しゅうってん",
+     "しゅうでん",
+     "じゅうてん",
+     "しゅうてん"
+    ],
+    "answer": 3,
+    "explanation": "終点（しゅうてん）：終點。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ホーム",
+   "reading": "ほーむ",
+   "meaning": "月台",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[電車|でんしゃ]が、ホームに[入|はい]ってきました。",
+   "example_zh": "電車進了月台。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "線路",
+    "改札"
+   ],
+   "id": "V-04530",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ホーム」的意思是？",
+    "options": [
+     "月台",
+     "憎恨",
+     "賠償",
+     "申請、報名"
+    ],
+    "answer": 0,
+    "explanation": "ホーム（名詞）：月台。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "線路",
+   "reading": "せんろ",
+   "meaning": "鐵軌",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[線路|せんろ]に、[物|もの]を[落|お]とさないでください。",
+   "example_zh": "請不要把東西掉到鐵軌上。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "ホーム",
+    "踏切"
+   ],
+   "id": "V-04531",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「線路」的讀音是？",
+    "options": [
+     "ぜんろ",
+     "せんろう",
+     "しかくい",
+     "せんろ"
+    ],
+    "answer": 3,
+    "explanation": "線路（せんろ）：鐵軌。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "サービスエリア",
+   "reading": "さーびすえりあ",
+   "meaning": "休息站",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "サービスエリアで、[休憩|きゅうけい]しました。",
+   "example_zh": "在休息站休息了一下。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "パーキング",
+    "ガソリンスタンド"
+   ],
+   "id": "V-04532",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「サービスエリア」的意思是？",
+    "options": [
+     "股票、股份",
+     "續（飯、茶等）",
+     "滾動、懶散躺著",
+     "休息站"
+    ],
+    "answer": 3,
+    "explanation": "サービスエリア（名詞）：休息站。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ガソリンスタンド",
+   "reading": "がそりんすたんど",
+   "meaning": "加油站",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ガソリンスタンドで、[給油|きゅうゆ]しました。",
+   "example_zh": "在加油站加了油。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "ガソリン",
+    "駐車場"
+   ],
+   "id": "V-04533",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ガソリンスタンド」的意思是？",
+    "options": [
+     "偷懶",
+     "(錢)存下來",
+     "加油站",
+     "食堂"
+    ],
+    "answer": 2,
+    "explanation": "ガソリンスタンド（名詞）：加油站。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "レンタカー",
+   "reading": "れんたかー",
+   "meaning": "租車",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[旅行|りょこう][先|さき]で、レンタカーを[借|か]りました。",
+   "example_zh": "在旅遊地租了車。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "車",
+    "借りる"
+   ],
+   "id": "V-04534",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「レンタカー」的意思是？",
+    "options": [
+     "租車",
+     "放入",
+     "斟酌、酌情",
+     "血壓"
+    ],
+    "answer": 0,
+    "explanation": "レンタカー（名詞）：租車。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "運転免許",
+   "reading": "うんてんめんきょ",
+   "meaning": "駕照",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[来年|らいねん]、[運転|うんてん][免許|めんきょ]を[取|と]るつもりです。",
+   "example_zh": "我打算明年考駕照。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "免許証",
+    "車"
+   ],
+   "id": "V-04535",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「運転免許」的讀音是？",
+    "options": [
+     "うんてんめんきょ",
+     "うんでんめんきょ",
+     "うんてんめんきょう",
+     "うんってんめんきょ"
+    ],
+    "answer": 0,
+    "explanation": "運転免許（うんてんめんきょ）：駕照。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "免許証",
+   "reading": "めんきょしょう",
+   "meaning": "駕照（證件）",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[身分|みぶん][証|しょう]として、[免許|めんきょ][証|しょう]を[見|み]せました。",
+   "example_zh": "把駕照當作身分證出示了。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "運転免許",
+    "パスポート"
+   ],
+   "id": "V-04536",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「免許証」的讀音是？",
+    "options": [
+     "めんきょじょう",
+     "めんっきょしょう",
+     "めんきょしょ",
+     "めんきょしょう"
+    ],
+    "answer": 3,
+    "explanation": "免許証（めんきょしょう）：駕照（證件）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "パスポート",
+   "reading": "ぱすぽーと",
+   "meaning": "護照",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "パスポートの[期限|きげん]が、[切|き]れそうです。",
+   "example_zh": "護照快要過期了。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "ビザ",
+    "身分証"
+   ],
+   "id": "V-04537",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「パスポート」的意思是？",
+    "options": [
+     "護照",
+     "禁止通行",
+     "崩潰",
+     "照護員"
+    ],
+    "answer": 0,
+    "explanation": "パスポート（名詞）：護照。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ビザ",
+   "reading": "びざ",
+   "meaning": "簽證",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[留学|りゅうがく]のために、ビザを[申請|しんせい]しました。",
+   "example_zh": "為了留學申請了簽證。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "パスポート",
+    "在留カード"
+   ],
+   "id": "V-04538",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ビザ」的意思是？",
+    "options": [
+     "事業",
+     "簽證",
+     "宣傳",
+     "小盤子（分食用）"
+    ],
+    "answer": 1,
+    "explanation": "ビザ（名詞）：簽證。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "在留カード",
+   "reading": "ざいりゅうかーど",
+   "meaning": "在留卡",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[在留|ざいりゅう]カードは、いつも[持ち歩|もちある]いてください。",
+   "example_zh": "在留卡請隨時帶在身上。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "ビザ",
+    "パスポート"
+   ],
+   "id": "V-04539",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「在留カード」的讀音是？",
+    "options": [
+     "さいりゅうかーど",
+     "ざいりゅうがーど",
+     "ざいりゅうかーど",
+     "ざいりゅうかーどう"
+    ],
+    "answer": 2,
+    "explanation": "在留カード（ざいりゅうかーど）：在留卡。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "滞在",
+   "reading": "たいざい",
+   "meaning": "停留・居留",
+   "pos": "名サ",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[日本|にっぽん]には、[三|さん]か[月|げつ][滞在|たいざい]する[予定|よてい]です。",
+   "example_zh": "預計在日本停留三個月。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "宿泊",
+    "居住"
+   ],
+   "id": "V-04540",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「滞在」的讀音是？",
+    "options": [
+     "だいざい",
+     "たいさい",
+     "ひっこす",
+     "たいざい"
+    ],
+    "answer": 3,
+    "explanation": "滞在（たいざい）：停留・居留。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "現地",
+   "reading": "げんち",
+   "meaning": "當地",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[現地|げんち]の[人|ひと]に、[道|みち]を[聞|き]きました。",
+   "example_zh": "向當地人問了路。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "地元",
+    "現場"
+   ],
+   "id": "V-04541",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「現地」的讀音是？",
+    "options": [
+     "げんぢ",
+     "げんち",
+     "けんち",
+     "そまつ"
+    ],
+    "answer": 1,
+    "explanation": "現地（げんち）：當地。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "翻訳",
+   "reading": "ほんやく",
+   "meaning": "翻譯",
+   "pos": "名サ",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "アプリで、メニューを[翻訳|ほんやく]しました。",
+   "example_zh": "用應用程式翻譯了菜單。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "通訳",
+    "訳す"
+   ],
+   "id": "V-04542",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「翻訳」的讀音是？",
+    "options": [
+     "ぼんやく",
+     "ほんやぐ",
+     "ほんやく",
+     "ほうんやく"
+    ],
+    "answer": 2,
+    "explanation": "翻訳（ほんやく）：翻譯。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "地図アプリ",
+   "reading": "ちずあぷり",
+   "meaning": "地圖應用程式",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[地図|ちず]アプリを[見|み]ながら、[歩|ある]きました。",
+   "example_zh": "邊看地圖應用程式邊走路。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "地図",
+    "ナビ"
+   ],
+   "id": "V-04543",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「地図アプリ」的讀音是？",
+    "options": [
+     "ちずあっぷり",
+     "ちずあぷり",
+     "ちすあぷり",
+     "ぢずあぷり"
+    ],
+    "answer": 1,
+    "explanation": "地図アプリ（ちずあぷり）：地圖應用程式。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ナビ",
+   "reading": "なび",
+   "meaning": "導航",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[車|くるま]のナビに、[住所|じゅうしょ]を[入力|にゅうりょく]しました。",
+   "example_zh": "在車子的導航輸入了地址。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "地図",
+    "案内"
+   ],
+   "id": "V-04544",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ナビ」的意思是？",
+    "options": [
+     "導航",
+     "郵件、郵政",
+     "戴、蓋、蒙受",
+     "錯誤"
+    ],
+    "answer": 0,
+    "explanation": "ナビ（名詞）：導航。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "Wi-Fi",
+   "reading": "わいふぁい",
+   "meaning": "無線網路",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "このホテルは、Wi-Fiが[無料|むりょう]です。",
+   "example_zh": "這間飯店的無線網路是免費的。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "ネット",
+    "回線"
+   ],
+   "id": "V-04545",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「Wi-Fi」的意思是？",
+    "options": [
+     "冷淡",
+     "無線網路",
+     "不清楚的地方",
+     "過度擁擠"
+    ],
+    "answer": 1,
+    "explanation": "Wi-Fi（名詞）：無線網路。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "SIMカード",
+   "reading": "しむかーど",
+   "meaning": "SIM卡",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[空港|くうこう]で、SIMカードを[買|か]いました。",
+   "example_zh": "在機場買了SIM卡。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "スマホ",
+    "回線"
+   ],
+   "id": "V-04546",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「SIMカード」的意思是？",
+    "options": [
+     "SIM卡",
+     "遠足",
+     "妥協、相處",
+     "投資"
+    ],
+    "answer": 0,
+    "explanation": "SIMカード（名詞）：SIM卡。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "モバイルバッテリー",
+   "reading": "もばいるばってりー",
+   "meaning": "行動電源",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "モバイルバッテリーを、かばんに[入|い]れました。",
+   "example_zh": "把行動電源放進了包包。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "充電",
+    "電池"
+   ],
+   "id": "V-04547",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「モバイルバッテリー」的意思是？",
+    "options": [
+     "行動電源",
+     "繁瑣",
+     "加熱、使溫暖",
+     "月台"
+    ],
+    "answer": 0,
+    "explanation": "モバイルバッテリー（名詞）：行動電源。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "変換プラグ",
+   "reading": "へんかんぷらぐ",
+   "meaning": "轉接頭",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[海外|かいがい][旅行|りょこう]には、[変換|へんかん]プラグが[必要|ひつよう]です。",
+   "example_zh": "出國旅行需要轉接頭。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "コンセント",
+    "充電器"
+   ],
+   "id": "V-04548",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「変換プラグ」的讀音是？",
+    "options": [
+     "へんかんっぷらぐ",
+     "べんかんぷらぐ",
+     "へんかんぷらぐ",
+     "へんっかんぷらぐ"
+    ],
+    "answer": 2,
+    "explanation": "変換プラグ（へんかんぷらぐ）：轉接頭。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "スーツケース",
+   "reading": "すーつけーす",
+   "meaning": "行李箱",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "スーツケースに、[服|ふく]を[詰|つ]めました。",
+   "example_zh": "把衣服塞進了行李箱。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "かばん",
+    "荷物"
+   ],
+   "id": "V-04549",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「スーツケース」的意思是？",
+    "options": [
+     "提心吊膽",
+     "迷惑、使困惑",
+     "敲、拍打",
+     "行李箱"
+    ],
+    "answer": 3,
+    "explanation": "スーツケース（名詞）：行李箱。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "リュック",
+   "reading": "りゅっく",
+   "meaning": "後背包",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[山|やま]に[行|い]くので、リュックを[背負|せお]います。",
+   "example_zh": "因為要去山上，所以背後背包。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "かばん",
+    "バッグ"
+   ],
+   "id": "V-04550",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「リュック」的意思是？",
+    "options": [
+     "新鮮",
+     "後背包",
+     "平常",
+     "照護員"
+    ],
+    "answer": 1,
+    "explanation": "リュック（名詞）：後背包。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "貴重品",
+   "reading": "きちょうひん",
+   "meaning": "貴重物品",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[貴重|きちょう][品|ひん]は、ホテルの[金庫|きんこ]に[預|あず]けました。",
+   "example_zh": "貴重物品寄放在了飯店的保險箱。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "財布",
+    "荷物"
+   ],
+   "id": "V-04551",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「貴重品」的讀音是？",
+    "options": [
+     "きちょひん",
+     "きっちょうひん",
+     "きちょうびん",
+     "きちょうひん"
+    ],
+    "answer": 3,
+    "explanation": "貴重品（きちょうひん）：貴重物品。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "金庫",
+   "reading": "きんこ",
+   "meaning": "保險箱",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "パスポートを、[金庫|きんこ]に[入|い]れました。",
+   "example_zh": "把護照放進了保險箱。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "貴重品",
+    "鍵"
+   ],
+   "id": "V-04552",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「金庫」的讀音是？",
+    "options": [
+     "きんこう",
+     "ぎんこ",
+     "きんご",
+     "きんこ"
+    ],
+    "answer": 3,
+    "explanation": "金庫（きんこ）：保險箱。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "紛失",
+   "reading": "ふんしつ",
+   "meaning": "遺失",
+   "pos": "名サ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[財布|さいふ]を[紛失|ふんしつ]して、[警察|けいさつ]に[届|とど]けました。",
+   "example_zh": "錢包遺失了，所以報了警。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "落とす",
+    "盗難"
+   ],
+   "id": "V-04553",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「紛失」的讀音是？",
+    "options": [
+     "ふんじつ",
+     "ぶんしつ",
+     "ふんしづ",
+     "ふんしつ"
+    ],
+    "answer": 3,
+    "explanation": "紛失（ふんしつ）：遺失。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "落とし物",
+   "reading": "おとしもの",
+   "meaning": "遺失物",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[落とし物|おとしもの]は、[駅|えき]の[事務|じむ][所|しょ]に[届|とど]けます。",
+   "example_zh": "遺失物要交到車站的辦公室。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "忘れ物",
+    "拾う"
+   ],
+   "id": "V-04554",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「落とし物」的讀音是？",
+    "options": [
+     "おどしもの",
+     "おとしもうの",
+     "おとしもの",
+     "おっとしもの"
+    ],
+    "answer": 2,
+    "explanation": "落とし物（おとしもの）：遺失物。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "忘れ物",
+   "reading": "わすれもの",
+   "meaning": "忘記帶的東西",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[電車|でんしゃ]に、[忘れ物|わすれもの]をしました。",
+   "example_zh": "把東西忘在電車上了。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "落とし物",
+    "置き忘れ"
+   ],
+   "id": "V-04555",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「忘れ物」的讀音是？",
+    "options": [
+     "わっすれもの",
+     "わすれもの",
+     "わすれものう",
+     "わずれもの"
+    ],
+    "answer": 1,
+    "explanation": "忘れ物（わすれもの）：忘記帶的東西。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "警察署",
+   "reading": "けいさつしょ",
+   "meaning": "警察局",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[警察|けいさつ][署|しょ]で、[事故|じこ]の[説明|せつめい]をしました。",
+   "example_zh": "在警察局說明了事故。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "交番",
+    "裁判所"
+   ],
+   "id": "V-04556",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「警察署」的讀音是？",
+    "options": [
+     "けいさつっしょ",
+     "けいさつしょ",
+     "けいさつじょ",
+     "けいっさつしょ"
+    ],
+    "answer": 1,
+    "explanation": "警察署（けいさつしょ）：警察局。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "届け出",
+   "reading": "とどけで",
+   "meaning": "申報",
+   "pos": "名サ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[紛失|ふんしつ]の[届け出|とどけで]を、[出|だ]しました。",
+   "example_zh": "提出了遺失申報。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "届ける",
+    "申請"
+   ],
+   "id": "V-04557",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「届け出」的讀音是？",
+    "options": [
+     "とどけて",
+     "どどけで",
+     "とどけで",
+     "とうどけで"
+    ],
+    "answer": 2,
+    "explanation": "届け出（とどけで）：申報。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "再発行",
+   "reading": "さいはっこう",
+   "meaning": "重新核發",
+   "pos": "名サ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "カードの[再|さい][発行|はっこう]を、お[願|ねが]いしました。",
+   "example_zh": "請對方重新核發了卡片。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "発行",
+    "更新"
+   ],
+   "id": "V-04558",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「再発行」的讀音是？",
+    "options": [
+     "さいばっこう",
+     "さいはっごう",
+     "ざいはっこう",
+     "さいはっこう"
+    ],
+    "answer": 3,
+    "explanation": "再発行（さいはっこう）：重新核發。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "番号札",
+   "reading": "ばんごうふだ",
+   "meaning": "號碼牌",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[番号|ばんごう][札|さつ]を[取|と]って、[順番|じゅんばん]を[待|ま]ちます。",
+   "example_zh": "抽號碼牌，等著輪到。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "順番",
+    "整理券"
+   ],
+   "id": "V-04559",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「番号札」的讀音是？",
+    "options": [
+     "はんごうふだ",
+     "ばんごうふた",
+     "ばんごうぶだ",
+     "ばんごうふだ"
+    ],
+    "answer": 3,
+    "explanation": "番号札（ばんごうふだ）：號碼牌。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "整理券",
+   "reading": "せいりけん",
+   "meaning": "號碼牌（整理券）",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[整理|せいり][券|けん]をもらって、[並|なら]びました。",
+   "example_zh": "拿了號碼牌後排隊。",
+   "tags": {
+    "domain": [
+     "travel",
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "番号札",
+    "予約"
+   ],
+   "id": "V-04560",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「整理券」的讀音是？",
+    "options": [
+     "せいりげん",
+     "ぜいりけん",
+     "せいりっけん",
+     "せいりけん"
+    ],
+    "answer": 3,
+    "explanation": "整理券（せいりけん）：號碼牌（整理券）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

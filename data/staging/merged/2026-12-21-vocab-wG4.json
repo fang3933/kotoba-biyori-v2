@@ -1,0 +1,4324 @@
+{
+ "batch": "2026-12-21-vocab-wG4",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增（目標 1 萬）：商務・國際貿易・職場",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "経営者",
+   "reading": "けいえいしゃ",
+   "meaning": "經營者",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[若|わか]い[経営者|けいえいしゃ]が[注目|ちゅうもく]されている。",
+   "example_zh": "年輕的經營者受到矚目。",
+   "confusable": [
+    "社長",
+    "管理者"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04386",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「経営者」的讀音是？",
+    "options": [
+     "けいえいじゃ",
+     "けいえいしゃ",
+     "けいえいっしゃ",
+     "げいえいしゃ"
+    ],
+    "answer": 1,
+    "explanation": "経営者（けいえいしゃ）：經營者。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "創業",
+   "reading": "そうぎょう",
+   "meaning": "創業",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]は[百年前|ひゃくねんまえ]に[創業|そうぎょう]した。",
+   "example_zh": "公司在一百年前創立。",
+   "confusable": [
+    "起業",
+    "設立"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04387",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「創業」的讀音是？",
+    "options": [
+     "そうぎょ",
+     "ぞうぎょう",
+     "そうぎょう",
+     "そうきょう"
+    ],
+    "answer": 2,
+    "explanation": "創業（そうぎょう）：創業。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "起業",
+   "reading": "きぎょう",
+   "meaning": "創業、自行創業",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[大学|だいがく]を[出|で]てすぐ[起業|きぎょう]した。",
+   "example_zh": "大學一畢業就創業了。",
+   "confusable": [
+    "創業",
+    "独立"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04388",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「起業」的讀音是？",
+    "options": [
+     "ききょう",
+     "ぎぎょう",
+     "きぎょ",
+     "きぎょう"
+    ],
+    "answer": 3,
+    "explanation": "起業（きぎょう）：創業、自行創業。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "業務提携",
+   "reading": "ぎょうむていけい",
+   "meaning": "業務合作",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[両社|りょうしゃ]は[業務提携|ぎょうむていけい]を[結|むす]んだ。",
+   "example_zh": "兩家公司簽訂了業務合作。",
+   "confusable": [
+    "資本提携",
+    "提携"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04389",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「業務提携」的讀音是？",
+    "options": [
+     "ぎょうむっていけい",
+     "ぎょうむていけい",
+     "ぎょうむていっけい",
+     "ぎょうむでいけい"
+    ],
+    "answer": 1,
+    "explanation": "業務提携（ぎょうむていけい）：業務合作。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "子会社",
+   "reading": "こがいしゃ",
+   "meaning": "子公司",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[子会社|こがいしゃ]の[社長|しゃちょう]を[務|つと]める。",
+   "example_zh": "擔任子公司的社長。",
+   "confusable": [
+    "親会社",
+    "関連会社"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04390",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「子会社」的讀音是？",
+    "options": [
+     "こがいしゃ",
+     "こがいじゃ",
+     "こかいしゃ",
+     "こがいっしゃ"
+    ],
+    "answer": 0,
+    "explanation": "子会社（こがいしゃ）：子公司。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "親会社",
+   "reading": "おやがいしゃ",
+   "meaning": "母公司",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[親会社|おやがいしゃ]の[指示|しじ]に[従|したが]う。",
+   "example_zh": "遵從母公司的指示。",
+   "confusable": [
+    "子会社",
+    "本社"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04391",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「親会社」的讀音是？",
+    "options": [
+     "おやがいしゃ",
+     "おうやがいしゃ",
+     "おやかいしゃ",
+     "おやがいっしゃ"
+    ],
+    "answer": 0,
+    "explanation": "親会社（おやがいしゃ）：母公司。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "関連会社",
+   "reading": "かんれんがいしゃ",
+   "meaning": "關係企業",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[関連会社|かんれんがいしゃ]に[発注|はっちゅう]する。",
+   "example_zh": "向關係企業下單。",
+   "confusable": [
+    "子会社",
+    "取引先"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04392",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「関連会社」的讀音是？",
+    "options": [
+     "かんれんかいしゃ",
+     "がんれんがいしゃ",
+     "かんれんがいしゃ",
+     "かんれんがいっしゃ"
+    ],
+    "answer": 2,
+    "explanation": "関連会社（かんれんがいしゃ）：關係企業。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "法人",
+   "reading": "ほうじん",
+   "meaning": "法人",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[法人|ほうじん]として[登録|とうろく]する。",
+   "example_zh": "登記為法人。",
+   "confusable": [
+    "個人",
+    "団体"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04393",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「法人」的讀音是？",
+    "options": [
+     "ほじん",
+     "ほうしん",
+     "ほうじん",
+     "ぼうじん"
+    ],
+    "answer": 2,
+    "explanation": "法人（ほうじん）：法人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "資本金",
+   "reading": "しほんきん",
+   "meaning": "資本額",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[資本金|しほんきん]は[一千万円|いっせんまんえん]だ。",
+   "example_zh": "資本額是一千萬圓。",
+   "confusable": [
+    "資金",
+    "元手"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04394",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「資本金」的讀音是？",
+    "options": [
+     "しぼんきん",
+     "じほんきん",
+     "しほんきん",
+     "しほうんきん"
+    ],
+    "answer": 2,
+    "explanation": "資本金（しほんきん）：資本額。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "資本",
+   "reading": "しほん",
+   "meaning": "資本",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[資本|しほん]を[増|ふ]やして[事業|じぎょう]を[広|ひろ]げる。",
+   "example_zh": "增加資本以擴大事業。",
+   "confusable": [
+    "資金",
+    "資産"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04395",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「資本」的讀音是？",
+    "options": [
+     "しほん",
+     "じほん",
+     "しほうん",
+     "しぼん"
+    ],
+    "answer": 0,
+    "explanation": "資本（しほん）：資本。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "配当",
+   "reading": "はいとう",
+   "meaning": "股利、分紅",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[株主|かぶぬし]に[配当|はいとう]を[支払|しはら]う。",
+   "example_zh": "向股東發放股利。",
+   "confusable": [
+    "配分",
+    "利子"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04396",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「配当」的讀音是？",
+    "options": [
+     "はいと",
+     "はいとう",
+     "はいどう",
+     "はいっとう"
+    ],
+    "answer": 1,
+    "explanation": "配当（はいとう）：股利、分紅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "上場",
+   "reading": "じょうじょう",
+   "meaning": "（股票）上市",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]は[来年|らいねん][上場|じょうじょう]する[予定|よてい]だ。",
+   "example_zh": "公司預定明年上市。",
+   "confusable": [
+    "上演",
+    "出場"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04397",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「上場」的讀音是？",
+    "options": [
+     "じょうじょ",
+     "じょうじょう",
+     "じょじょう",
+     "しょうじょう"
+    ],
+    "answer": 1,
+    "explanation": "上場（じょうじょう）：（股票）上市。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "財務",
+   "reading": "ざいむ",
+   "meaning": "財務",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[財務|ざいむ]の[状況|じょうきょう]を[報告|ほうこく]する。",
+   "example_zh": "報告財務狀況。",
+   "confusable": [
+    "会計",
+    "経理"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04398",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「財務」的讀音是？",
+    "options": [
+     "さいむ",
+     "たすかる",
+     "ざいむ",
+     "てんそう"
+    ],
+    "answer": 2,
+    "explanation": "財務（ざいむ）：財務。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "監査",
+   "reading": "かんさ",
+   "meaning": "稽核、審計",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[外部|がいぶ]の[会社|がいしゃ]が[監査|かんさ]を[行|おこな]う。",
+   "example_zh": "由外部公司進行稽核。",
+   "confusable": [
+    "検査",
+    "点検"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04399",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「監査」的讀音是？",
+    "options": [
+     "かんざ",
+     "かんさ",
+     "がんさ",
+     "へらす"
+    ],
+    "answer": 1,
+    "explanation": "監査（かんさ）：稽核、審計。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "帳簿",
+   "reading": "ちょうぼ",
+   "meaning": "帳簿",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[帳簿|ちょうぼ]に[毎日|まいにち][記入|きにゅう]する。",
+   "example_zh": "每天登記在帳簿上。",
+   "confusable": [
+    "台帳",
+    "伝票"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04400",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「帳簿」的讀音是？",
+    "options": [
+     "ぢょうぼ",
+     "ちょうぼ",
+     "ちょうぼう",
+     "ちょうほ"
+    ],
+    "answer": 1,
+    "explanation": "帳簿（ちょうぼ）：帳簿。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "収益",
+   "reading": "しゅうえき",
+   "meaning": "收益",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[事業|じぎょう]で[収益|しゅうえき]を[上|あ]げる。",
+   "example_zh": "透過新事業創造收益。",
+   "confusable": [
+    "利益",
+    "収入"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04401",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「収益」的讀音是？",
+    "options": [
+     "しゅうえぎ",
+     "しゅうえき",
+     "じゅうえき",
+     "せまる"
+    ],
+    "answer": 1,
+    "explanation": "収益（しゅうえき）：收益。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "固定費",
+   "reading": "こていひ",
+   "meaning": "固定成本",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[固定費|こていひ]を[減|へ]らしたい。",
+   "example_zh": "想降低固定成本。",
+   "confusable": [
+    "変動費",
+    "経費"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04402",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「固定費」的讀音是？",
+    "options": [
+     "こていひ",
+     "こっていひ",
+     "こでいひ",
+     "こうていひ"
+    ],
+    "answer": 0,
+    "explanation": "固定費（こていひ）：固定成本。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "変動費",
+   "reading": "へんどうひ",
+   "meaning": "變動成本",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[変動費|へんどうひ]は[売上|うりあげ]に[応|おう]じて[増|ふ]える。",
+   "example_zh": "變動成本隨營業額增加。",
+   "confusable": [
+    "固定費",
+    "原価"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04403",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「変動費」的讀音是？",
+    "options": [
+     "へんとうひ",
+     "へんどひ",
+     "へんどうひ",
+     "べんどうひ"
+    ],
+    "answer": 2,
+    "explanation": "変動費（へんどうひ）：變動成本。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "人件費",
+   "reading": "じんけんひ",
+   "meaning": "人事成本",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[人件費|じんけんひ]が[経費|けいひ]の[半分|はんぶん]を[占|し]める。",
+   "example_zh": "人事成本占了經費的一半。",
+   "confusable": [
+    "給与",
+    "経費"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04404",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「人件費」的讀音是？",
+    "options": [
+     "しんけんひ",
+     "じんげんひ",
+     "じんけんひ",
+     "じんっけんひ"
+    ],
+    "answer": 2,
+    "explanation": "人件費（じんけんひ）：人事成本。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "減価償却",
+   "reading": "げんかしょうきゃく",
+   "meaning": "折舊",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[機械|きかい]の[減価償却|げんかしょうきゃく]を[計算|けいさん]する。",
+   "example_zh": "計算機器的折舊。",
+   "confusable": [
+    "償却",
+    "減価"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04405",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「減価償却」的讀音是？",
+    "options": [
+     "げんかしょうきゃぐ",
+     "げんっかしょうきゃく",
+     "げんかしょうきゃく",
+     "げんかしょうっきゃく"
+    ],
+    "answer": 2,
+    "explanation": "減価償却（げんかしょうきゃく）：折舊。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "負債",
+   "reading": "ふさい",
+   "meaning": "負債",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[負債|ふさい]が[資産|しさん]を[上回|うわまわ]った。",
+   "example_zh": "負債超過了資產。",
+   "confusable": [
+    "債務",
+    "借金"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04406",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「負債」的讀音是？",
+    "options": [
+     "ふっさい",
+     "ふざい",
+     "ふさい",
+     "ぶさい"
+    ],
+    "answer": 2,
+    "explanation": "負債（ふさい）：負債。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "資産",
+   "reading": "しさん",
+   "meaning": "資產",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]の[資産|しさん]を[評価|ひょうか]する。",
+   "example_zh": "評估公司的資產。",
+   "confusable": [
+    "財産",
+    "資本"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04407",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「資産」的讀音是？",
+    "options": [
+     "しさん",
+     "じさん",
+     "しざん",
+     "しっさん"
+    ],
+    "answer": 0,
+    "explanation": "資産（しさん）：資產。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "純資産",
+   "reading": "じゅんしさん",
+   "meaning": "淨資產",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[純資産|じゅんしさん]は[資産|しさん]から[負債|ふさい]を[引|ひ]いた[額|がく]だ。",
+   "example_zh": "淨資產是資產減去負債的金額。",
+   "confusable": [
+    "資産",
+    "負債"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04408",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「純資産」的讀音是？",
+    "options": [
+     "じゅんしさん",
+     "じゅんしざん",
+     "じゅんしっさん",
+     "しゅんしさん"
+    ],
+    "answer": 0,
+    "explanation": "純資産（じゅんしさん）：淨資產。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "流動資産",
+   "reading": "りゅうどうしさん",
+   "meaning": "流動資產",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[現金|げんきん]は[流動資産|りゅうどうしさん]に[入|はい]る。",
+   "example_zh": "現金屬於流動資產。",
+   "confusable": [
+    "固定資産",
+    "資産"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04409",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「流動資産」的讀音是？",
+    "options": [
+     "りゅうどうしさん",
+     "りゅうどうじさん",
+     "りゅうどうしざん",
+     "りゅうとうしさん"
+    ],
+    "answer": 0,
+    "explanation": "流動資産（りゅうどうしさん）：流動資產。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "固定資産",
+   "reading": "こていしさん",
+   "meaning": "固定資產",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[土地|とち]や[建物|たてもの]は[固定資産|こていしさん]だ。",
+   "example_zh": "土地和建築物是固定資產。",
+   "confusable": [
+    "流動資産",
+    "財産"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04410",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「固定資産」的讀音是？",
+    "options": [
+     "こていしさん",
+     "こていしざん",
+     "こっていしさん",
+     "こていしっさん"
+    ],
+    "answer": 0,
+    "explanation": "固定資産（こていしさん）：固定資產。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "損益分岐点",
+   "reading": "そんえきぶんきてん",
+   "meaning": "損益平衡點",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[損益分岐点|そんえきぶんきてん]を[超|こ]えると[黒字|くろじ]になる。",
+   "example_zh": "超過損益平衡點就會轉盈。",
+   "confusable": [
+    "分岐点",
+    "採算"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04411",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「損益分岐点」的讀音是？",
+    "options": [
+     "そんえっきぶんきてん",
+     "そんえきふんきてん",
+     "そんえきぶんきてん",
+     "そんえきぶんきでん"
+    ],
+    "answer": 2,
+    "explanation": "損益分岐点（そんえきぶんきてん）：損益平衡點。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "粗利",
+   "reading": "あらり",
+   "meaning": "毛利",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[粗利|あらり]が[少|すく]ない[商品|しょうひん]は[売|う]りにくい。",
+   "example_zh": "毛利低的商品不好賣。",
+   "confusable": [
+    "利益",
+    "純利益"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04412",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「粗利」的讀音是？",
+    "options": [
+     "かしちん",
+     "あらり",
+     "かいさい",
+     "どたばた"
+    ],
+    "answer": 1,
+    "explanation": "粗利（あらり）：毛利。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "営業利益",
+   "reading": "えいぎょうりえき",
+   "meaning": "營業利益",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[営業利益|えいぎょうりえき]は[前年|ぜんねん]を[上回|うわまわ]った。",
+   "example_zh": "營業利益超過了前一年。",
+   "confusable": [
+    "純利益",
+    "経常利益"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04413",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「営業利益」的讀音是？",
+    "options": [
+     "えいぎょうりえぎ",
+     "えいぎょりえき",
+     "えいぎょうりえき",
+     "えいきょうりえき"
+    ],
+    "answer": 2,
+    "explanation": "営業利益（えいぎょうりえき）：營業利益。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "純利益",
+   "reading": "じゅんりえき",
+   "meaning": "淨利",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[今年|ことし]の[純利益|じゅんりえき]は[三億円|さんおくえん]だ。",
+   "example_zh": "今年的淨利是三億圓。",
+   "confusable": [
+    "営業利益",
+    "粗利"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04414",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「純利益」的讀音是？",
+    "options": [
+     "じゅんりえぎ",
+     "しゅんりえき",
+     "じゅんりえき",
+     "きょうか"
+    ],
+    "answer": 2,
+    "explanation": "純利益（じゅんりえき）：淨利。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "増収",
+   "reading": "ぞうしゅう",
+   "meaning": "營收增加",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[今期|こんき]は[増収|ぞうしゅう][増益|ぞうえき]となった。",
+   "example_zh": "本期營收和獲利都增加了。",
+   "confusable": [
+    "減収",
+    "増益"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04415",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「増収」的讀音是？",
+    "options": [
+     "ぞうっしゅう",
+     "そうしゅう",
+     "ぞしゅう",
+     "ぞうしゅう"
+    ],
+    "answer": 3,
+    "explanation": "増収（ぞうしゅう）：營收增加。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "減収",
+   "reading": "げんしゅう",
+   "meaning": "營收減少",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[円高|えんだか]の[影響|えいきょう]で[減収|げんしゅう]した。",
+   "example_zh": "受日圓升值影響，營收減少了。",
+   "confusable": [
+    "増収",
+    "減益"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04416",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「減収」的讀音是？",
+    "options": [
+     "げんじゅう",
+     "けんしゅう",
+     "げんっしゅう",
+     "げんしゅう"
+    ],
+    "answer": 3,
+    "explanation": "減収（げんしゅう）：營收減少。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "増益",
+   "reading": "ぞうえき",
+   "meaning": "獲利增加",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[三期連続|さんきれんぞく]の[増益|ぞうえき]を[達成|たっせい]した。",
+   "example_zh": "達成連續三期獲利增加。",
+   "confusable": [
+    "減益",
+    "増収"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04417",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「増益」的讀音是？",
+    "options": [
+     "ぞうえき",
+     "ぞえき",
+     "そうえき",
+     "ぞうえぎ"
+    ],
+    "answer": 0,
+    "explanation": "増益（ぞうえき）：獲利增加。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "減益",
+   "reading": "げんえき",
+   "meaning": "獲利減少",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[原材料費|げんざいりょうひ]の[上昇|じょうしょう]で[減益|げんえき]となった。",
+   "example_zh": "因原物料費用上升而獲利減少。",
+   "confusable": [
+    "増益",
+    "減収"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04418",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「減益」的讀音是？",
+    "options": [
+     "けんえき",
+     "げんえぎ",
+     "げんえき",
+     "ぎぞう"
+    ],
+    "answer": 2,
+    "explanation": "減益（げんえき）：獲利減少。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "前年比",
+   "reading": "ぜんねんひ",
+   "meaning": "與前一年相比",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[売上|うりあげ]は[前年比|ぜんねんひ]で[二割|にわり][減|へ]った。",
+   "example_zh": "營業額比前一年減少兩成。",
+   "confusable": [
+    "前月比",
+    "昨年比"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04419",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「前年比」的讀音是？",
+    "options": [
+     "せんねんひ",
+     "ぜんねんひ",
+     "ぜんねんび",
+     "くうしつ"
+    ],
+    "answer": 1,
+    "explanation": "前年比（ぜんねんひ）：與前一年相比。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "前期",
+   "reading": "ぜんき",
+   "meaning": "上一期",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[前期|ぜんき]の[実績|じっせき]と[比|くら]べる。",
+   "example_zh": "與上一期的實績比較。",
+   "confusable": [
+    "今期",
+    "来期"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04420",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「前期」的讀音是？",
+    "options": [
+     "ぜんぎ",
+     "ぜんき",
+     "せんき",
+     "まことに"
+    ],
+    "answer": 1,
+    "explanation": "前期（ぜんき）：上一期。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "今期",
+   "reading": "こんき",
+   "meaning": "本期",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[今期|こんき]の[目標|もくひょう]を[発表|はっぴょう]する。",
+   "example_zh": "發表本期的目標。",
+   "confusable": [
+    "前期",
+    "来期"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04421",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「今期」的讀音是？",
+    "options": [
+     "こんき",
+     "こうんき",
+     "こんぎ",
+     "ごんき"
+    ],
+    "answer": 0,
+    "explanation": "今期（こんき）：本期。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "来期",
+   "reading": "らいき",
+   "meaning": "下一期",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[来期|らいき]の[計画|けいかく]を[立|た]てる。",
+   "example_zh": "擬定下一期的計畫。",
+   "confusable": [
+    "今期",
+    "翌期"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04422",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「来期」的讀音是？",
+    "options": [
+     "らいぎ",
+     "でる",
+     "らいき",
+     "げらく"
+    ],
+    "answer": 2,
+    "explanation": "来期（らいき）：下一期。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "四半期",
+   "reading": "しはんき",
+   "meaning": "季度",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[第|だい][一|いち][四半期|しはんき]の[決算|けっさん]を[発表|はっぴょう]した。",
+   "example_zh": "發表了第一季的決算。",
+   "confusable": [
+    "半期",
+    "年度"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04423",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「四半期」的讀音是？",
+    "options": [
+     "しはんき",
+     "しはんぎ",
+     "しばんき",
+     "じはんき"
+    ],
+    "answer": 0,
+    "explanation": "四半期（しはんき）：季度。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "年度",
+   "reading": "ねんど",
+   "meaning": "年度",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[新年度|しんねんど]は[四月|しがつ]から[始|はじ]まる。",
+   "example_zh": "新年度從四月開始。",
+   "confusable": [
+    "年次",
+    "年間"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04424",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「年度」的讀音是？",
+    "options": [
+     "ねんと",
+     "ねんど",
+     "ねんどう",
+     "きぎょう"
+    ],
+    "answer": 1,
+    "explanation": "年度（ねんど）：年度。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "月次",
+   "reading": "げつじ",
+   "meaning": "每月（的）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[月次|げつじ]の[報告書|ほうこくしょ]を[出|だ]す。",
+   "example_zh": "提交每月的報告書。",
+   "confusable": [
+    "年次",
+    "毎月"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04425",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「月次」的讀音是？",
+    "options": [
+     "げつし",
+     "げづじ",
+     "げつじ",
+     "けつじ"
+    ],
+    "answer": 2,
+    "explanation": "月次（げつじ）：每月（的）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "累計",
+   "reading": "るいけい",
+   "meaning": "累計",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[今年|ことし]の[売上|うりあげ]の[累計|るいけい]を[出|だ]す。",
+   "example_zh": "算出今年營業額的累計。",
+   "confusable": [
+    "合計",
+    "総計"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04426",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「累計」的讀音是？",
+    "options": [
+     "るいげい",
+     "るいけい",
+     "るいっけい",
+     "こんぽん"
+    ],
+    "answer": 1,
+    "explanation": "累計（るいけい）：累計。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "総額",
+   "reading": "そうがく",
+   "meaning": "總額",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[見積|みつも]りの[総額|そうがく]は[百万円|ひゃくまんえん]だ。",
+   "example_zh": "報價總額是一百萬圓。",
+   "confusable": [
+    "合計",
+    "全額"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04427",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「総額」的讀音是？",
+    "options": [
+     "そうかく",
+     "そうがぐ",
+     "そうがく",
+     "ぞうがく"
+    ],
+    "answer": 2,
+    "explanation": "総額（そうがく）：總額。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "小計",
+   "reading": "しょうけい",
+   "meaning": "小計",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[小計|しょうけい]に[消費税|しょうひぜい]を[足|た]す。",
+   "example_zh": "在小計上加消費稅。",
+   "confusable": [
+    "合計",
+    "総計"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04428",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「小計」的讀音是？",
+    "options": [
+     "しょうげい",
+     "しょうけい",
+     "しょうっけい",
+     "しょけい"
+    ],
+    "answer": 1,
+    "explanation": "小計（しょうけい）：小計。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "概算",
+   "reading": "がいさん",
+   "meaning": "概算",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[費用|ひよう]の[概算|がいさん]を[出|だ]してください。",
+   "example_zh": "請算出費用的概算。",
+   "confusable": [
+    "見積もり",
+    "計算"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04429",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「概算」的讀音是？",
+    "options": [
+     "がいっさん",
+     "がいざん",
+     "がいさん",
+     "かいさん"
+    ],
+    "answer": 2,
+    "explanation": "概算（がいさん）：概算。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見込み",
+   "reading": "みこみ",
+   "meaning": "預計、預估",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[来月|らいげつ]には[完成|かんせい]する[見込|みこ]みだ。",
+   "example_zh": "預計下個月完成。",
+   "confusable": [
+    "予想",
+    "可能性"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04430",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見込み」的讀音是？",
+    "options": [
+     "みこみ",
+     "みこうみ",
+     "みっこみ",
+     "みごみ"
+    ],
+    "answer": 0,
+    "explanation": "見込み（みこみ）：預計、預估。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "予測",
+   "reading": "よそく",
+   "meaning": "預測",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[需要|じゅよう]を[予測|よそく]して[生産|せいさん]する。",
+   "example_zh": "預測需求後進行生產。",
+   "confusable": [
+    "予想",
+    "予報"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04431",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「予測」的讀音是？",
+    "options": [
+     "ようそく",
+     "よぞく",
+     "よそく",
+     "よそうく"
+    ],
+    "answer": 2,
+    "explanation": "予測（よそく）：預測。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "計上",
+   "reading": "けいじょう",
+   "meaning": "列入（帳目）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[今月|こんげつ]の[売上|うりあげ]として[計上|けいじょう]する。",
+   "example_zh": "列入本月的營業額。",
+   "confusable": [
+    "記入",
+    "計算"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04432",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「計上」的讀音是？",
+    "options": [
+     "けいじょう",
+     "げいじょう",
+     "けいしょう",
+     "けいじょ"
+    ],
+    "answer": 0,
+    "explanation": "計上（けいじょう）：列入（帳目）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "控除",
+   "reading": "こうじょ",
+   "meaning": "扣除",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[給料|きゅうりょう]から[税金|ぜいきん]が[控除|こうじょ]される。",
+   "example_zh": "稅金從薪水裡被扣除。",
+   "confusable": [
+    "差引",
+    "免除"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04433",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「控除」的讀音是？",
+    "options": [
+     "こうじょ",
+     "こじょ",
+     "こうしょ",
+     "ごうじょ"
+    ],
+    "answer": 0,
+    "explanation": "控除（こうじょ）：扣除。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "源泉徴収",
+   "reading": "げんせんちょうしゅう",
+   "meaning": "扣繳（所得稅）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[年末|ねんまつ]に[源泉徴収|げんせんちょうしゅう]の[書類|しょるい]をもらう。",
+   "example_zh": "年底拿到扣繳憑單。",
+   "confusable": [
+    "徴収",
+    "納税"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04434",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「源泉徴収」的讀音是？",
+    "options": [
+     "けんせんちょうしゅう",
+     "げんせんちょうしゅう",
+     "げんぜんちょうしゅう",
+     "げんせんちょうっしゅう"
+    ],
+    "answer": 1,
+    "explanation": "源泉徴収（げんせんちょうしゅう）：扣繳（所得稅）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "確定申告",
+   "reading": "かくていしんこく",
+   "meaning": "（日本）年度報稅",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[毎年|まいとし]、[確定申告|かくていしんこく]をしている。",
+   "example_zh": "每年都在辦理報稅。",
+   "confusable": [
+    "申告",
+    "納税"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04435",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「確定申告」的讀音是？",
+    "options": [
+     "かくていしんっこく",
+     "かくっていしんこく",
+     "かくでいしんこく",
+     "かくていしんこく"
+    ],
+    "answer": 3,
+    "explanation": "確定申告（かくていしんこく）：（日本）年度報稅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "納税",
+   "reading": "のうぜい",
+   "meaning": "納稅",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[国民|こくみん]には[納税|のうぜい]の[義務|ぎむ]がある。",
+   "example_zh": "國民有納稅的義務。",
+   "confusable": [
+    "課税",
+    "徴税"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04436",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「納税」的讀音是？",
+    "options": [
+     "のうぜい",
+     "のうせい",
+     "のぜい",
+     "りょうがえ"
+    ],
+    "answer": 0,
+    "explanation": "納税（のうぜい）：納稅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "非課税",
+   "reading": "ひかぜい",
+   "meaning": "免課稅",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "この[収入|しゅうにゅう]は[非課税|ひかぜい]だ。",
+   "example_zh": "這筆收入免課稅。",
+   "confusable": [
+    "課税",
+    "免税"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04437",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「非課税」的讀音是？",
+    "options": [
+     "ひかせい",
+     "びかぜい",
+     "ひがぜい",
+     "ひかぜい"
+    ],
+    "answer": 3,
+    "explanation": "非課税（ひかぜい）：免課稅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "税込み",
+   "reading": "ぜいこみ",
+   "meaning": "含稅",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[表示|ひょうじ]の[価格|かかく]は[税込|ぜいこ]みです。",
+   "example_zh": "標示的價格是含稅價。",
+   "confusable": [
+    "税抜き",
+    "込み"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04438",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「税込み」的讀音是？",
+    "options": [
+     "ぜいこみ",
+     "ぜいごみ",
+     "ぜいっこみ",
+     "せいこみ"
+    ],
+    "answer": 0,
+    "explanation": "税込み（ぜいこみ）：含稅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "税抜き",
+   "reading": "ぜいぬき",
+   "meaning": "未稅",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[税抜|ぜいぬ]きで[千円|せんえん]です。",
+   "example_zh": "未稅一千圓。",
+   "confusable": [
+    "税込み",
+    "抜き"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04439",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「税抜き」的讀音是？",
+    "options": [
+     "ぜいぬぎ",
+     "せいぬき",
+     "ぜいぬき",
+     "あなた"
+    ],
+    "answer": 2,
+    "explanation": "税抜き（ぜいぬき）：未稅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "法務",
+   "reading": "ほうむ",
+   "meaning": "法務",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[法務|ほうむ][部|ぶ]に[契約書|けいやくしょ]を[確認|かくにん]してもらう。",
+   "example_zh": "請法務部確認合約書。",
+   "confusable": [
+    "総務",
+    "法律"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04440",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「法務」的讀音是？",
+    "options": [
+     "ぼうむ",
+     "ほむ",
+     "ゆうじん",
+     "ほうむ"
+    ],
+    "answer": 3,
+    "explanation": "法務（ほうむ）：法務。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "法令",
+   "reading": "ほうれい",
+   "meaning": "法令",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[法令|ほうれい]を[守|まも]って[営業|えいぎょう]する。",
+   "example_zh": "遵守法令經營。",
+   "confusable": [
+    "法律",
+    "条例"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04441",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「法令」的讀音是？",
+    "options": [
+     "ほうれい",
+     "ほれい",
+     "ぼうれい",
+     "ぎゃくてん"
+    ],
+    "answer": 0,
+    "explanation": "法令（ほうれい）：法令。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "遵守",
+   "reading": "じゅんしゅ",
+   "meaning": "遵守",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[社員|しゃいん]は[規則|きそく]を[遵守|じゅんしゅ]しなければならない。",
+   "example_zh": "員工必須遵守規定。",
+   "confusable": [
+    "守る",
+    "順守"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04442",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「遵守」的讀音是？",
+    "options": [
+     "じゅんしゅ",
+     "しゅんしゅ",
+     "じゅんじゅ",
+     "じゅんっしゅ"
+    ],
+    "answer": 0,
+    "explanation": "遵守（じゅんしゅ）：遵守。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "認可",
+   "reading": "にんか",
+   "meaning": "核准、許可",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[国|くに]の[認可|にんか]を[受|う]けて[営業|えいぎょう]している。",
+   "example_zh": "取得國家核准後營業。",
+   "confusable": [
+    "許可",
+    "認証"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04443",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「認可」的讀音是？",
+    "options": [
+     "にんが",
+     "こじんじょうほう",
+     "こうへい",
+     "にんか"
+    ],
+    "answer": 3,
+    "explanation": "認可（にんか）：核准、許可。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "届出",
+   "reading": "とどけで",
+   "meaning": "申報、備案",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[役所|やくしょ]に[届出|とどけで]を[出|だ]す。",
+   "example_zh": "向機關提出申報。",
+   "confusable": [
+    "申請",
+    "報告"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04444",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「届出」的讀音是？",
+    "options": [
+     "ととけで",
+     "とうどけで",
+     "とどげで",
+     "とどけで"
+    ],
+    "answer": 3,
+    "explanation": "届出（とどけで）：申報、備案。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "登記",
+   "reading": "とうき",
+   "meaning": "登記",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]の[登記|とうき]を[済|す]ませる。",
+   "example_zh": "辦完公司登記。",
+   "confusable": [
+    "登録",
+    "記録"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04445",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「登記」的讀音是？",
+    "options": [
+     "どうき",
+     "とうき",
+     "とき",
+     "とうぎ"
+    ],
+    "answer": 1,
+    "explanation": "登記（とうき）：登記。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "署名",
+   "reading": "しょめい",
+   "meaning": "簽名、署名",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[書類|しょるい]の[最後|さいご]に[署名|しょめい]する。",
+   "example_zh": "在文件最後簽名。",
+   "confusable": [
+    "サイン",
+    "記名"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04446",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「署名」的讀音是？",
+    "options": [
+     "しょうめい",
+     "じょめい",
+     "たもつ",
+     "しょめい"
+    ],
+    "answer": 3,
+    "explanation": "署名（しょめい）：簽名、署名。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "捺印",
+   "reading": "なついん",
+   "meaning": "蓋章",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[契約書|けいやくしょ]に[捺印|なついん]する。",
+   "example_zh": "在合約書上蓋章。",
+   "confusable": [
+    "押印",
+    "署名"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04447",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「捺印」的讀音是？",
+    "options": [
+     "なついん",
+     "なっついん",
+     "なづいん",
+     "たんてき"
+    ],
+    "answer": 0,
+    "explanation": "捺印（なついん）：蓋章。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "訴訟",
+   "reading": "そしょう",
+   "meaning": "訴訟",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]は[訴訟|そしょう]を[起|お]こされた。",
+   "example_zh": "公司被提起了訴訟。",
+   "confusable": [
+    "裁判",
+    "紛争"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04448",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「訴訟」的讀音是？",
+    "options": [
+     "そうしょう",
+     "そしょ",
+     "そしょう",
+     "ぞしょう"
+    ],
+    "answer": 2,
+    "explanation": "訴訟（そしょう）：訴訟。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "紛争",
+   "reading": "ふんそう",
+   "meaning": "糾紛",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[取引|とりひき]の[紛争|ふんそう]を[解決|かいけつ]する。",
+   "example_zh": "解決交易糾紛。",
+   "confusable": [
+    "争い",
+    "対立"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04449",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「紛争」的讀音是？",
+    "options": [
+     "ふんぞう",
+     "ふんそう",
+     "ぶんそう",
+     "ふんっそう"
+    ],
+    "answer": 1,
+    "explanation": "紛争（ふんそう）：糾紛。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "仲裁",
+   "reading": "ちゅうさい",
+   "meaning": "仲裁",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[第三者|だいさんしゃ]が[仲裁|ちゅうさい]に[入|はい]る。",
+   "example_zh": "由第三方介入仲裁。",
+   "confusable": [
+    "調停",
+    "仲介"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04450",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「仲裁」的讀音是？",
+    "options": [
+     "ちゅうざい",
+     "ちゅうさい",
+     "ぢゅうさい",
+     "ちゅうっさい"
+    ],
+    "answer": 1,
+    "explanation": "仲裁（ちゅうさい）：仲裁。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "和解",
+   "reading": "わかい",
+   "meaning": "和解",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[両者|りょうしゃ]は[話|はな]し[合|あ]いで[和解|わかい]した。",
+   "example_zh": "雙方透過協商達成和解。",
+   "confusable": [
+    "示談",
+    "仲直り"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04451",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「和解」的讀音是？",
+    "options": [
+     "わがい",
+     "わかい",
+     "わっかい",
+     "あしからず"
+    ],
+    "answer": 1,
+    "explanation": "和解（わかい）：和解。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "著作権",
+   "reading": "ちょさくけん",
+   "meaning": "著作權",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[著作権|ちょさくけん]を[侵害|しんがい]してはいけない。",
+   "example_zh": "不可以侵害著作權。",
+   "confusable": [
+    "特許権",
+    "版権"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04452",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「著作権」的讀音是？",
+    "options": [
+     "ちょさくけん",
+     "ちょうさくけん",
+     "ちょさっくけん",
+     "ちょさくっけん"
+    ],
+    "answer": 0,
+    "explanation": "著作権（ちょさくけん）：著作權。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "知的財産",
+   "reading": "ちてきざいさん",
+   "meaning": "智慧財產",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[知的財産|ちてきざいさん]を[守|まも]る。",
+   "example_zh": "保護智慧財產。",
+   "confusable": [
+    "特許",
+    "著作権"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04453",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「知的財産」的讀音是？",
+    "options": [
+     "ちできざいさん",
+     "ちてきざいさん",
+     "ちてきざいざん",
+     "ちってきざいさん"
+    ],
+    "answer": 1,
+    "explanation": "知的財産（ちてきざいさん）：智慧財產。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "機密",
+   "reading": "きみつ",
+   "meaning": "機密",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]の[機密|きみつ]を[外|そと]に[漏|も]らさない。",
+   "example_zh": "不對外洩漏公司機密。",
+   "confusable": [
+    "秘密",
+    "極秘"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04454",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「機密」的讀音是？",
+    "options": [
+     "きみづ",
+     "きみつ",
+     "ぎみつ",
+     "ねらう"
+    ],
+    "answer": 1,
+    "explanation": "機密（きみつ）：機密。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "守秘義務",
+   "reading": "しゅひぎむ",
+   "meaning": "保密義務",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[社員|しゃいん]は[守秘義務|しゅひぎむ]を[負|お]う。",
+   "example_zh": "員工負有保密義務。",
+   "confusable": [
+    "機密",
+    "責任"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04455",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「守秘義務」的讀音是？",
+    "options": [
+     "しゅびぎむ",
+     "じゅひぎむ",
+     "しゅひぎむ",
+     "しゅひきむ"
+    ],
+    "answer": 2,
+    "explanation": "守秘義務（しゅひぎむ）：保密義務。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "個人情報",
+   "reading": "こじんじょうほう",
+   "meaning": "個人資料",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[個人情報|こじんじょうほう]の[管理|かんり]に[注意|ちゅうい]する。",
+   "example_zh": "注意個人資料的管理。",
+   "confusable": [
+    "個人",
+    "情報"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04456",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「個人情報」的讀音是？",
+    "options": [
+     "こしんじょうほう",
+     "こじんじょうほう",
+     "こじんしょうほう",
+     "こじんじょうぼう"
+    ],
+    "answer": 1,
+    "explanation": "個人情報（こじんじょうほう）：個人資料。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "情報漏洩",
+   "reading": "じょうほうろうえい",
+   "meaning": "資訊外洩",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[情報漏洩|じょうほうろうえい]を[防|ふせ]ぐ[対策|たいさく]を[取|と]る。",
+   "example_zh": "採取防止資訊外洩的對策。",
+   "confusable": [
+    "漏洩",
+    "流出"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04457",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「情報漏洩」的讀音是？",
+    "options": [
+     "じょうほうろえい",
+     "じょほうろうえい",
+     "じょうぼうろうえい",
+     "じょうほうろうえい"
+    ],
+    "answer": 3,
+    "explanation": "情報漏洩（じょうほうろうえい）：資訊外洩。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "販促",
+   "reading": "はんそく",
+   "meaning": "促銷（販促）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[販促|はんそく]キャンペーンを[行|おこな]う。",
+   "example_zh": "舉辦促銷活動。",
+   "confusable": [
+    "宣伝",
+    "販売"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04458",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「販促」的讀音是？",
+    "options": [
+     "はんそく",
+     "はんそぐ",
+     "ばんそく",
+     "はんっそく"
+    ],
+    "answer": 0,
+    "explanation": "販促（はんそく）：促銷（販促）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "顧客",
+   "reading": "こきゃく",
+   "meaning": "顧客",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[顧客|こきゃく]の[声|こえ]を[聞|き]く。",
+   "example_zh": "傾聽顧客的聲音。",
+   "confusable": [
+    "客",
+    "取引先"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04459",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「顧客」的讀音是？",
+    "options": [
+     "こきゃく",
+     "こきゃぐ",
+     "こっきゃく",
+     "こぎゃく"
+    ],
+    "answer": 0,
+    "explanation": "顧客（こきゃく）：顧客。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "差別化",
+   "reading": "さべつか",
+   "meaning": "差異化",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[他社|たしゃ]と[差別化|さべつか]を[図|はか]る。",
+   "example_zh": "設法與其他公司做出差異化。",
+   "confusable": [
+    "区別",
+    "特色"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04460",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「差別化」的讀音是？",
+    "options": [
+     "ざべつか",
+     "さべっつか",
+     "さべつか",
+     "さべづか"
+    ],
+    "answer": 2,
+    "explanation": "差別化（さべつか）：差異化。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "市場調査",
+   "reading": "しじょうちょうさ",
+   "meaning": "市場調查",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[発売|はつばい]の[前|まえ]に[市場調査|しじょうちょうさ]を[行|おこな]う。",
+   "example_zh": "上市前進行市場調查。",
+   "confusable": [
+    "アンケート",
+    "調査"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04461",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「市場調査」的讀音是？",
+    "options": [
+     "しじょうちょうさ",
+     "じじょうちょうさ",
+     "しじょちょうさ",
+     "しじょうちょうざ"
+    ],
+    "answer": 0,
+    "explanation": "市場調査（しじょうちょうさ）：市場調查。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "知名度",
+   "reading": "ちめいど",
+   "meaning": "知名度",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[商品|しょうひん]の[知名度|ちめいど]を[上|あ]げる。",
+   "example_zh": "提升商品的知名度。",
+   "confusable": [
+    "認知度",
+    "人気"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04462",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「知名度」的讀音是？",
+    "options": [
+     "ちめいど",
+     "ちめいと",
+     "ちめいどう",
+     "ぢめいど"
+    ],
+    "answer": 0,
+    "explanation": "知名度（ちめいど）：知名度。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "集客",
+   "reading": "しゅうきゃく",
+   "meaning": "招攬客人",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "イベントで[集客|しゅうきゃく]する。",
+   "example_zh": "透過活動招攬客人。",
+   "confusable": [
+    "来客",
+    "宣伝"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04463",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「集客」的讀音是？",
+    "options": [
+     "しゅうっきゃく",
+     "しゅうぎゃく",
+     "しゅうきゃく",
+     "じゅうきゃく"
+    ],
+    "answer": 2,
+    "explanation": "集客（しゅうきゃく）：招攬客人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "来店",
+   "reading": "らいてん",
+   "meaning": "到店",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[来店|らいてん]したお[客様|きゃくさま]に[粗品|そしな]を[渡|わた]す。",
+   "example_zh": "送小禮物給來店的客人。",
+   "confusable": [
+    "来場",
+    "来訪"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04464",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「来店」的讀音是？",
+    "options": [
+     "らいてん",
+     "らいでん",
+     "らいってん",
+     "あんないじょ"
+    ],
+    "answer": 0,
+    "explanation": "来店（らいてん）：到店。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "保守",
+   "reading": "ほしゅ",
+   "meaning": "維護、保養",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[機械|きかい]の[保守|ほしゅ][点検|てんけん]を[行|おこな]う。",
+   "example_zh": "進行機器的維護檢查。",
+   "confusable": [
+    "保全",
+    "維持"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04465",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「保守」的讀音是？",
+    "options": [
+     "ほっしゅ",
+     "ほじゅ",
+     "ほしゅ",
+     "ほうしゅ"
+    ],
+    "answer": 2,
+    "explanation": "保守（ほしゅ）：維護、保養。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "運用",
+   "reading": "うんよう",
+   "meaning": "運用、營運",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[資金|しきん]を[運用|うんよう]する。",
+   "example_zh": "運用資金。",
+   "confusable": [
+    "運営",
+    "活用"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04466",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「運用」的讀音是？",
+    "options": [
+     "うんよ",
+     "すどまり",
+     "あさい",
+     "うんよう"
+    ],
+    "answer": 3,
+    "explanation": "運用（うんよう）：運用、營運。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "暗号化",
+   "reading": "あんごうか",
+   "meaning": "加密",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "データを[暗号化|あんごうか]して[送|おく]る。",
+   "example_zh": "把資料加密後傳送。",
+   "confusable": [
+    "暗号",
+    "保護"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04467",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「暗号化」的讀音是？",
+    "options": [
+     "あんごうか",
+     "あんごうが",
+     "あんごか",
+     "あんこうか"
+    ],
+    "answer": 0,
+    "explanation": "暗号化（あんごうか）：加密。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "移行",
+   "reading": "いこう",
+   "meaning": "遷移、轉移",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[環境|かんきょう]に[移行|いこう]する。",
+   "example_zh": "遷移到新的環境。",
+   "confusable": [
+    "移動",
+    "転換"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04468",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「移行」的讀音是？",
+    "options": [
+     "いごう",
+     "いっこう",
+     "いこう",
+     "いこ"
+    ],
+    "answer": 2,
+    "explanation": "移行（いこう）：遷移、轉移。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

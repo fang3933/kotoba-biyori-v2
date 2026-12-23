@@ -1,0 +1,232 @@
+{
+ "batch": "2026-12-21-vocab-wB-fix1",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "wB 振假名修正",
+ "items": [
+  {
+   "word": "乾く",
+   "reading": "かわく",
+   "meaning": "變乾",
+   "pos": "動詞・自動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[天気|てんき]がいいので、[洗濯物|せんたくもの]がすぐ[乾|かわ]いた。",
+   "example_zh": "天氣好，洗的衣服很快就乾了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "乾かす",
+    "渇く"
+   ],
+   "id": "V-02183",
+   "exercise": {
+    "type": "reading",
+    "question": "「乾く」的讀音是？",
+    "options": [
+     "かわく",
+     "がわく",
+     "かわぐ",
+     "へやだい"
+    ],
+    "answer": 0,
+    "explanation": "乾く（かわく）：變乾。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "燃やす",
+   "reading": "もやす",
+   "meaning": "燃燒、燒掉",
+   "pos": "動詞・他動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[燃|も]やすごみは、[月曜日|げつようび]と[木曜日|もくようび]に[出|だ]します。",
+   "example_zh": "可燃垃圾在週一和週四丟。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "燃える",
+    "焼く"
+   ],
+   "id": "V-02185",
+   "exercise": {
+    "type": "reading",
+    "question": "「燃やす」的讀音是？",
+    "options": [
+     "もやず",
+     "もうやす",
+     "もやす",
+     "かち"
+    ],
+    "answer": 2,
+    "explanation": "燃やす（もやす）：燃燒、燒掉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "起こす",
+   "reading": "おこす",
+   "meaning": "叫醒、引起",
+   "pos": "動詞・他動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[明日|あした]は[六時|ろくじ]に[起|お]こしてくれる？",
+   "example_zh": "明天可以六點叫我起床嗎？",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "起きる",
+    "興す"
+   ],
+   "id": "V-02192",
+   "exercise": {
+    "type": "reading",
+    "question": "「起こす」的讀音是？",
+    "options": [
+     "おこす",
+     "おこうす",
+     "おっこす",
+     "おごす"
+    ],
+    "answer": 0,
+    "explanation": "起こす（おこす）：叫醒、引起。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "泊まる",
+   "reading": "とまる",
+   "meaning": "住宿、過夜",
+   "pos": "動詞・自動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[京都|きょうと]では、[古|ふる]い[旅館|りょかん]に[二晩|ふたばん][泊|と]まった。",
+   "example_zh": "在京都住了兩晚的老旅館。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "止まる",
+    "留まる"
+   ],
+   "id": "V-02249",
+   "exercise": {
+    "type": "reading",
+    "question": "「泊まる」的讀音是？",
+    "options": [
+     "とうまる",
+     "どまる",
+     "まさか",
+     "とまる"
+    ],
+    "answer": 3,
+    "explanation": "泊まる（とまる）：住宿、過夜。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  }
+ ]
+}

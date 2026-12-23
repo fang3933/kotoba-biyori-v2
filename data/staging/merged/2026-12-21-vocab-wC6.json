@@ -1,0 +1,3374 @@
+{
+ "batch": "vocab-wC6",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增分工 C（N3 形容詞・副詞・擬聲擬態・外來語・慣用表現）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "手軽",
+   "reading": "てがる",
+   "meaning": "簡便、輕鬆",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[手軽|てがる]に[作|つく]れる[料理|りょうり]を[探|さが]している。",
+   "example_zh": "我在找能輕鬆做好的料理。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "簡単",
+    "気軽"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03874",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手軽」的讀音是？",
+    "options": [
+     "てかる",
+     "てがる",
+     "でがる",
+     "はっぴょう"
+    ],
+    "answer": 1,
+    "explanation": "手軽（てがる）：簡便、輕鬆。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気軽",
+   "reading": "きがる",
+   "meaning": "輕鬆、不拘束",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[分|わ]からないことは[気軽|きがる]に[聞|き]いてください。",
+   "example_zh": "有不懂的事請隨意詢問。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "手軽",
+    "気楽"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03875",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気軽」的讀音是？",
+    "options": [
+     "きがる",
+     "きかる",
+     "ぎがる",
+     "ていたい"
+    ],
+    "answer": 0,
+    "explanation": "気軽（きがる）：輕鬆、不拘束。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手頃",
+   "reading": "てごろ",
+   "meaning": "合適、價格適中",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[手頃|てごろ]な[値段|ねだん]のお[土産|みやげ]を[探|さが]した。",
+   "example_zh": "找了價格適中的伴手禮。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "適当",
+    "お得"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03876",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手頃」的讀音是？",
+    "options": [
+     "てごろ",
+     "てごうろ",
+     "てごろう",
+     "てころ"
+    ],
+    "answer": 0,
+    "explanation": "手頃（てごろ）：合適、價格適中。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "身近",
+   "reading": "みぢか",
+   "meaning": "身邊的、切身的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[環境|かんきょう][問題|もんだい]は[身近|みぢか]な[問題|もんだい]だ。",
+   "example_zh": "環境問題是切身的問題。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "近い",
+    "手近"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03877",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「身近」的讀音是？",
+    "options": [
+     "みちか",
+     "みぢが",
+     "みぢか",
+     "こぐ"
+    ],
+    "answer": 2,
+    "explanation": "身近（みぢか）：身邊的、切身的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気まま",
+   "reading": "きまま",
+   "meaning": "隨心所欲",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[一人|ひとり]で[気|き]ままに[旅行|りょこう]するのが[好|す]きだ。",
+   "example_zh": "我喜歡一個人隨心所欲地旅行。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "自由",
+    "勝手"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03878",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気まま」的讀音是？",
+    "options": [
+     "ぎまま",
+     "くばる",
+     "きまま",
+     "にゅうがくしき"
+    ],
+    "answer": 2,
+    "explanation": "気まま（きまま）：隨心所欲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "頑固",
+   "reading": "がんこ",
+   "meaning": "頑固",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[祖父|そふ]は[頑固|がんこ]で[人|ひと]の[意見|いけん]を[聞|き]かない。",
+   "example_zh": "祖父很頑固，聽不進別人的意見。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "頭が固い",
+    "強情"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03879",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「頑固」的讀音是？",
+    "options": [
+     "がんこ",
+     "かんこ",
+     "がんご",
+     "がんこう"
+    ],
+    "answer": 0,
+    "explanation": "頑固（がんこ）：頑固。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "短気",
+   "reading": "たんき",
+   "meaning": "急性子",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[短気|たんき]なので、すぐ[怒|おこ]る。",
+   "example_zh": "他是急性子，動不動就生氣。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "気が短い",
+    "せっかち"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03880",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「短気」的讀音是？",
+    "options": [
+     "だんき",
+     "たんぎ",
+     "たんき",
+     "つまらない"
+    ],
+    "answer": 2,
+    "explanation": "短気（たんき）：急性子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "無邪気",
+   "reading": "むじゃき",
+   "meaning": "天真無邪",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[子|こ]どもの[無邪気|むじゃき]な[笑顔|えがお]に[癒|いや]された。",
+   "example_zh": "被孩子天真無邪的笑容療癒了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "純粋",
+    "素直"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03881",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「無邪気」的讀音是？",
+    "options": [
+     "むじゃぎ",
+     "むしゃき",
+     "むじゃき",
+     "ぶらぶら"
+    ],
+    "answer": 2,
+    "explanation": "無邪気（むじゃき）：天真無邪。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "純粋",
+   "reading": "じゅんすい",
+   "meaning": "純粹、純真",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]は[純粋|じゅんすい]な[心|こころ]を[持|も]っている。",
+   "example_zh": "她擁有純真的心。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "無邪気",
+    "単純"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03882",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「純粋」的讀音是？",
+    "options": [
+     "しゅんすい",
+     "じゅんずい",
+     "じゅんっすい",
+     "じゅんすい"
+    ],
+    "answer": 3,
+    "explanation": "純粋（じゅんすい）：純粹、純真。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "素朴",
+   "reading": "そぼく",
+   "meaning": "樸素、純樸",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[町|まち]には[素朴|そぼく]な[暮|く]らしが[残|のこ]っている。",
+   "example_zh": "這個城鎮還保留著純樸的生活。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "質素",
+    "地味"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03883",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「素朴」的讀音是？",
+    "options": [
+     "そぼく",
+     "ぞぼく",
+     "そうぼく",
+     "そほく"
+    ],
+    "answer": 0,
+    "explanation": "素朴（そぼく）：樸素、純樸。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "誠実",
+   "reading": "せいじつ",
+   "meaning": "誠實、誠懇",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[誠実|せいじつ]な[対応|たいおう]に[感謝|かんしゃ]しています。",
+   "example_zh": "感謝您誠懇的應對。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "正直",
+    "真面目"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03884",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「誠実」的讀音是？",
+    "options": [
+     "ぜいじつ",
+     "せいしつ",
+     "せいじつ",
+     "せいじづ"
+    ],
+    "answer": 2,
+    "explanation": "誠実（せいじつ）：誠實、誠懇。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "勤勉",
+   "reading": "きんべん",
+   "meaning": "勤勉",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[日本人|にほんじん]は[勤勉|きんべん]だと[言|い]われることが[多|おお]い。",
+   "example_zh": "常有人說日本人很勤勉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "真面目",
+    "熱心"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03885",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「勤勉」的讀音是？",
+    "options": [
+     "きんへん",
+     "ぎんべん",
+     "ごうか",
+     "きんべん"
+    ],
+    "answer": 3,
+    "explanation": "勤勉（きんべん）：勤勉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "不器用",
+   "reading": "ぶきよう",
+   "meaning": "笨拙、不靈巧",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[私|わたし]は[不器用|ぶきよう]で[料理|りょうり]が[苦手|にがて]だ。",
+   "example_zh": "我手很笨，不擅長做菜。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "器用",
+    "下手"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03886",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「不器用」的讀音是？",
+    "options": [
+     "ぶきよ",
+     "ぶきよう",
+     "ふきよう",
+     "ぶぎよう"
+    ],
+    "answer": 1,
+    "explanation": "不器用（ぶきよう）：笨拙、不靈巧。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "繊細",
+   "reading": "せんさい",
+   "meaning": "纖細、細膩",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]は[繊細|せんさい]な[心|こころ]の[持|も]ち[主|ぬし]だ。",
+   "example_zh": "她擁有細膩的心。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "敏感",
+    "細やか"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03887",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「繊細」的讀音是？",
+    "options": [
+     "せんざい",
+     "ぜんさい",
+     "せんっさい",
+     "せんさい"
+    ],
+    "answer": 3,
+    "explanation": "繊細（せんさい）：纖細、細膩。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "華やか",
+   "reading": "はなやか",
+   "meaning": "華麗、絢爛",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[祭|まつ]りの[会場|かいじょう]は[華|はな]やかに[飾|かざ]られていた。",
+   "example_zh": "祭典會場裝飾得很華麗。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "派手",
+    "賑やか"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03888",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「華やか」的讀音是？",
+    "options": [
+     "はなやが",
+     "ばなやか",
+     "えん",
+     "はなやか"
+    ],
+    "answer": 3,
+    "explanation": "華やか（はなやか）：華麗、絢爛。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "爽やか",
+   "reading": "さわやか",
+   "meaning": "清爽",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[朝|あさ]の[空気|くうき]が[爽|さわ]やかだ。",
+   "example_zh": "早晨的空氣很清爽。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "清らか",
+    "涼しい"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03889",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「爽やか」的讀音是？",
+    "options": [
+     "さわやか",
+     "ざわやか",
+     "さわやが",
+     "ごあいこ"
+    ],
+    "answer": 0,
+    "explanation": "爽やか（さわやか）：清爽。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "滑らか",
+   "reading": "なめらか",
+   "meaning": "滑順、流暢",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "このクリームは[滑|なめ]らかで[食|た]べやすい。",
+   "example_zh": "這個奶油很滑順，容易入口。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "つるつる",
+    "すべすべ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03890",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「滑らか」的讀音是？",
+    "options": [
+     "なめらが",
+     "かっとう",
+     "ようちえん",
+     "なめらか"
+    ],
+    "answer": 3,
+    "explanation": "滑らか（なめらか）：滑順、流暢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "鮮やか",
+   "reading": "あざやか",
+   "meaning": "鮮明、漂亮",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[秋|あき]の[山|やま]が[鮮|あざ]やかな[赤|あか]に[染|そ]まった。",
+   "example_zh": "秋天的山染上了鮮豔的紅色。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "はっきり",
+    "華やか"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03891",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「鮮やか」的讀音是？",
+    "options": [
+     "あざやが",
+     "あさやか",
+     "あざやか",
+     "ゆでる"
+    ],
+    "answer": 2,
+    "explanation": "鮮やか（あざやか）：鮮明、漂亮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "派手",
+   "reading": "はで",
+   "meaning": "華麗、花俏",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[服|ふく]は[私|わたし]には[派手|はで]すぎる。",
+   "example_zh": "這件衣服對我來說太花俏了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "地味",
+    "華やか"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03892",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「派手」的讀音是？",
+    "options": [
+     "はで",
+     "はて",
+     "ばで",
+     "しさく"
+    ],
+    "answer": 0,
+    "explanation": "派手（はで）：華麗、花俏。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "上品",
+   "reading": "じょうひん",
+   "meaning": "高雅、有品味",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]の[話|はな]し[方|かた]はとても[上品|じょうひん]だ。",
+   "example_zh": "她說話的方式非常高雅。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "下品",
+    "優雅"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03893",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「上品」的讀音是？",
+    "options": [
+     "しょうひん",
+     "じょひん",
+     "じょうひん",
+     "じょうびん"
+    ],
+    "answer": 2,
+    "explanation": "上品（じょうひん）：高雅、有品味。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "下品",
+   "reading": "げひん",
+   "meaning": "低俗、粗俗",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[下品|げひん]な[言葉|ことば]を[使|つか]わないようにしている。",
+   "example_zh": "我盡量不使用粗俗的言詞。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "上品",
+    "失礼"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03894",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「下品」的讀音是？",
+    "options": [
+     "げびん",
+     "けひん",
+     "ひやす",
+     "げひん"
+    ],
+    "answer": 3,
+    "explanation": "下品（げひん）：低俗、粗俗。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "急激",
+   "reading": "きゅうげき",
+   "meaning": "急遽、劇烈",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[気温|きおん]の[急激|きゅうげき]な[変化|へんか]に[注意|ちゅうい]してください。",
+   "example_zh": "請注意氣溫的劇烈變化。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "急速",
+    "激しい"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03895",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「急激」的讀音是？",
+    "options": [
+     "きゅうけき",
+     "ぎゅうげき",
+     "きゅうげぎ",
+     "きゅうげき"
+    ],
+    "answer": 3,
+    "explanation": "急激（きゅうげき）：急遽、劇烈。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "急速",
+   "reading": "きゅうそく",
+   "meaning": "快速、迅速",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[技術|ぎじゅつ]が[急速|きゅうそく]に[進歩|しんぽ]している。",
+   "example_zh": "技術正快速進步。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "急激",
+    "速やか"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03896",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「急速」的讀音是？",
+    "options": [
+     "きゅうっそく",
+     "きゅうそぐ",
+     "きゅうそうく",
+     "きゅうそく"
+    ],
+    "answer": 3,
+    "explanation": "急速（きゅうそく）：快速、迅速。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "微妙",
+   "reading": "びみょう",
+   "meaning": "微妙",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[二|ふた]つの[色|いろ]は[微妙|びみょう]に[違|ちが]う。",
+   "example_zh": "這兩種顏色有微妙的不同。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "曖昧",
+    "細か"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03897",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「微妙」的讀音是？",
+    "options": [
+     "びみょ",
+     "ひみょう",
+     "びみょう",
+     "ひとつ"
+    ],
+    "answer": 2,
+    "explanation": "微妙（びみょう）：微妙。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "絶妙",
+   "reading": "ぜつみょう",
+   "meaning": "絕妙",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[絶妙|ぜつみょう]なタイミングで[電話|でんわ]が[鳴|な]った。",
+   "example_zh": "電話在絕妙的時機響了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "見事",
+    "微妙"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03898",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「絶妙」的讀音是？",
+    "options": [
+     "ぜづみょう",
+     "せつみょう",
+     "ぜつみょう",
+     "ぜっつみょう"
+    ],
+    "answer": 2,
+    "explanation": "絶妙（ぜつみょう）：絕妙。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "鈍感",
+   "reading": "どんかん",
+   "meaning": "遲鈍、不敏感",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[人|ひと]の[気持|きも]ちに[鈍感|どんかん]だ。",
+   "example_zh": "他對別人的心情很遲鈍。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "敏感",
+    "鈍い"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03899",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「鈍感」的讀音是？",
+    "options": [
+     "どんかん",
+     "どんっかん",
+     "とんかん",
+     "どんがん"
+    ],
+    "answer": 0,
+    "explanation": "鈍感（どんかん）：遲鈍、不敏感。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "鮮明",
+   "reading": "せんめい",
+   "meaning": "鮮明、清晰",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[子|こ]どもの[頃|ころ]の[記憶|きおく]が[鮮明|せんめい]に[残|のこ]っている。",
+   "example_zh": "小時候的記憶仍清晰地留著。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "はっきり",
+    "明確"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03900",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「鮮明」的讀音是？",
+    "options": [
+     "ぜんめい",
+     "せんめい",
+     "あがめる",
+     "しゃつ"
+    ],
+    "answer": 1,
+    "explanation": "鮮明（せんめい）：鮮明、清晰。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "陽気",
+   "reading": "ようき",
+   "meaning": "開朗、活潑",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[陽気|ようき]な[性格|せいかく]で、[誰|だれ]とでも[仲良|なかよ]くなれる。",
+   "example_zh": "他個性開朗，和誰都能變成好朋友。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "明るい",
+    "元気"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03901",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「陽気」的讀音是？",
+    "options": [
+     "ようぎ",
+     "よき",
+     "なげる",
+     "ようき"
+    ],
+    "answer": 3,
+    "explanation": "陽気（ようき）：開朗、活潑。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "呑気",
+   "reading": "のんき",
+   "meaning": "悠哉、無憂無慮",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[試験|しけん]の[前|まえ]なのに、[彼|かれ]は[呑気|のんき]に[遊|あそ]んでいる。",
+   "example_zh": "明明考試在即，他卻悠哉地玩著。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "気楽",
+    "のんびり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03902",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「呑気」的讀音是？",
+    "options": [
+     "のんぎ",
+     "のうんき",
+     "のんき",
+     "しょうみきげん"
+    ],
+    "answer": 2,
+    "explanation": "呑気（のんき）：悠哉、無憂無慮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "格別",
+   "reading": "かくべつ",
+   "meaning": "格外、特別",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[仕事|しごと]の[後|あと]のビールは[格別|かくべつ]だ。",
+   "example_zh": "工作後的啤酒格外美味。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "特別",
+    "特に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03903",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「格別」的讀音是？",
+    "options": [
+     "かくべつ",
+     "かくへつ",
+     "がくべつ",
+     "かっくべつ"
+    ],
+    "answer": 0,
+    "explanation": "格別（かくべつ）：格外、特別。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "冷淡",
+   "reading": "れいたん",
+   "meaning": "冷淡",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[私|わたし]に[冷淡|れいたん]な[態度|たいど]をとった。",
+   "example_zh": "他對我態度冷淡。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "冷たい",
+    "冷静"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03904",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「冷淡」的讀音是？",
+    "options": [
+     "れいったん",
+     "れいだん",
+     "さいきどう",
+     "れいたん"
+    ],
+    "answer": 3,
+    "explanation": "冷淡（れいたん）：冷淡。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "冷酷",
+   "reading": "れいこく",
+   "meaning": "冷酷",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[冷酷|れいこく]な[判断|はんだん]を[下|くだ]さなければならなかった。",
+   "example_zh": "不得不下了冷酷的判斷。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "冷淡",
+    "残酷"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03905",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「冷酷」的讀音是？",
+    "options": [
+     "れいこく",
+     "れいごく",
+     "れいっこく",
+     "れいこうく"
+    ],
+    "answer": 0,
+    "explanation": "冷酷（れいこく）：冷酷。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "残酷",
+   "reading": "ざんこく",
+   "meaning": "殘酷",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[戦争|せんそう]の[残酷|ざんこく]さを[伝|つた]える[映画|えいが]だ。",
+   "example_zh": "這是傳達戰爭殘酷的電影。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ひどい",
+    "冷酷"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03906",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「残酷」的讀音是？",
+    "options": [
+     "ざんこぐ",
+     "さんこく",
+     "ざんごく",
+     "ざんこく"
+    ],
+    "answer": 3,
+    "explanation": "残酷（ざんこく）：殘酷。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "粗末",
+   "reading": "そまつ",
+   "meaning": "粗糙、簡陋",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[食|た]べ[物|もの]を[粗末|そまつ]にしてはいけない。",
+   "example_zh": "不可以糟蹋食物。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "質素",
+    "大切"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03907",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「粗末」的讀音是？",
+    "options": [
+     "そまづ",
+     "そまつ",
+     "ぞまつ",
+     "そうまつ"
+    ],
+    "answer": 1,
+    "explanation": "粗末（そまつ）：粗糙、簡陋。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "乱雑",
+   "reading": "らんざつ",
+   "meaning": "雜亂",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[机|つくえ]の[上|うえ]が[乱雑|らんざつ]で[書類|しょるい]が[見|み]つからない。",
+   "example_zh": "桌上雜亂，找不到文件。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "散らかる",
+    "整理"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03908",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「乱雑」的讀音是？",
+    "options": [
+     "らんざつ",
+     "らんざづ",
+     "らんさつ",
+     "すぎる"
+    ],
+    "answer": 0,
+    "explanation": "乱雑（らんざつ）：雜亂。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "容易",
+   "reading": "ようい",
+   "meaning": "容易",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[問題|もんだい]は[容易|ようい]には[解決|かいけつ]できない。",
+   "example_zh": "這個問題不容易解決。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "簡単",
+    "易しい"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03909",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「容易」的讀音是？",
+    "options": [
+     "よい",
+     "まずしい",
+     "からい",
+     "ようい"
+    ],
+    "answer": 3,
+    "explanation": "容易（ようい）：容易。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "単調",
+   "reading": "たんちょう",
+   "meaning": "單調",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[毎日|まいにち][単調|たんちょう]な[作業|さぎょう]の[繰|く]り[返|かえ]しだ。",
+   "example_zh": "每天都是單調作業的重複。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "退屈",
+    "同じ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03910",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「単調」的讀音是？",
+    "options": [
+     "だんちょう",
+     "たんちょ",
+     "たんちょう",
+     "たんぢょう"
+    ],
+    "answer": 2,
+    "explanation": "単調（たんちょう）：單調。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "特殊",
+   "reading": "とくしゅ",
+   "meaning": "特殊",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[特殊|とくしゅ]な[技術|ぎじゅつ]が[必要|ひつよう]な[仕事|しごと]だ。",
+   "example_zh": "這是需要特殊技術的工作。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "特別",
+    "特有"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03911",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「特殊」的讀音是？",
+    "options": [
+     "どくしゅ",
+     "とくじゅ",
+     "とくしゅ",
+     "とうくしゅ"
+    ],
+    "answer": 2,
+    "explanation": "特殊（とくしゅ）：特殊。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "正常",
+   "reading": "せいじょう",
+   "meaning": "正常",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[体温|たいおん]は[正常|せいじょう]でした。",
+   "example_zh": "體溫正常。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "異常",
+    "普通"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03912",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「正常」的讀音是？",
+    "options": [
+     "せいじょ",
+     "ぜいじょう",
+     "せいしょう",
+     "せいじょう"
+    ],
+    "answer": 3,
+    "explanation": "正常（せいじょう）：正常。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "平凡",
+   "reading": "へいぼん",
+   "meaning": "平凡",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[平凡|へいぼん]な[毎日|まいにち]が[一番|いちばん][幸|しあわ]せだと[思|おも]う。",
+   "example_zh": "我覺得平凡的每一天最幸福。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "普通",
+    "非凡"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03913",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「平凡」的讀音是？",
+    "options": [
+     "へいほん",
+     "へいぼん",
+     "べいぼん",
+     "へいぼうん"
+    ],
+    "answer": 1,
+    "explanation": "平凡（へいぼん）：平凡。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "公平",
+   "reading": "こうへい",
+   "meaning": "公平",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[全員|ぜんいん]に[公平|こうへい]にチャンスを[与|あた]える。",
+   "example_zh": "公平地給予所有人機會。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "平等",
+    "不公平"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03914",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「公平」的讀音是？",
+    "options": [
+     "こへい",
+     "ごうへい",
+     "こうべい",
+     "こうへい"
+    ],
+    "answer": 3,
+    "explanation": "公平（こうへい）：公平。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "不公平",
+   "reading": "ふこうへい",
+   "meaning": "不公平",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[先|さき]に[選|えら]べるのは[不公平|ふこうへい]だ。",
+   "example_zh": "能先選擇是不公平的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "公平",
+    "ずるい"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03915",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「不公平」的讀音是？",
+    "options": [
+     "ふごうへい",
+     "ふこへい",
+     "ふこうへい",
+     "ふっこうへい"
+    ],
+    "answer": 2,
+    "explanation": "不公平（ふこうへい）：不公平。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "正当",
+   "reading": "せいとう",
+   "meaning": "正當",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[正当|せいとう]な[理由|りゆう]がなければ[断|ことわ]れない。",
+   "example_zh": "沒有正當理由就不能拒絕。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "当然",
+    "妥当"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03916",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「正当」的讀音是？",
+    "options": [
+     "せいとう",
+     "せいどう",
+     "ぜいとう",
+     "せいっとう"
+    ],
+    "answer": 0,
+    "explanation": "正当（せいとう）：正當。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "不自然",
+   "reading": "ふしぜん",
+   "meaning": "不自然",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[説明|せつめい]はどこか[不自然|ふしぜん]だった。",
+   "example_zh": "他的說明有些不自然。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "自然",
+    "変"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03917",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「不自然」的讀音是？",
+    "options": [
+     "ぶしぜん",
+     "ふしせん",
+     "ふじぜん",
+     "ふしぜん"
+    ],
+    "answer": 3,
+    "explanation": "不自然（ふしぜん）：不自然。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "偶然",
+   "reading": "ぐうぜん",
+   "meaning": "偶然",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[駅|えき]で[偶然|ぐうぜん][友|とも]だちに[会|あ]った。",
+   "example_zh": "在車站偶然遇到了朋友。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "たまたま",
+    "必然"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03918",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「偶然」的讀音是？",
+    "options": [
+     "ぐうせん",
+     "ぐうぜん",
+     "くうぜん",
+     "ぞくする"
+    ],
+    "answer": 1,
+    "explanation": "偶然（ぐうぜん）：偶然。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "必然",
+   "reading": "ひつぜん",
+   "meaning": "必然",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[結果|けっか]は[必然|ひつぜん]だったと[思|おも]う。",
+   "example_zh": "我認為這個結果是必然的。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "偶然",
+    "当然"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03919",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「必然」的讀音是？",
+    "options": [
+     "ひつせん",
+     "びつぜん",
+     "ひつぜん",
+     "ひづぜん"
+    ],
+    "answer": 2,
+    "explanation": "必然（ひつぜん）：必然。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "万全",
+   "reading": "ばんぜん",
+   "meaning": "萬全",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[台風|たいふう]に[備|そな]えて[万全|ばんぜん]の[準備|じゅんび]をした。",
+   "example_zh": "為了因應颱風做好了萬全的準備。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "完全",
+    "十分"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03920",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「万全」的讀音是？",
+    "options": [
+     "はんぜん",
+     "ばんぜん",
+     "ばんせん",
+     "おじいさん"
+    ],
+    "answer": 1,
+    "explanation": "万全（ばんぜん）：萬全。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "完璧",
+   "reading": "かんぺき",
+   "meaning": "完美、完善",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[発音|はつおん]は[完璧|かんぺき]だ。",
+   "example_zh": "他的發音很完美。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "完全",
+    "理想的"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03921",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「完璧」的讀音是？",
+    "options": [
+     "かんっぺき",
+     "かんぺき",
+     "がんぺき",
+     "かんぺぎ"
+    ],
+    "answer": 1,
+    "explanation": "完璧（かんぺき）：完美、完善。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "不完全",
+   "reading": "ふかんぜん",
+   "meaning": "不完全",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[資料|しりょう]はまだ[不完全|ふかんぜん]だ。",
+   "example_zh": "這份資料還不完整。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "完全",
+    "不十分"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03922",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「不完全」的讀音是？",
+    "options": [
+     "ぶかんぜん",
+     "ふかんぜん",
+     "ふかんせん",
+     "ふがんぜん"
+    ],
+    "answer": 1,
+    "explanation": "不完全（ふかんぜん）：不完全。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "不十分",
+   "reading": "ふじゅうぶん",
+   "meaning": "不充分",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[説明|せつめい]が[不十分|ふじゅうぶん]で[誤解|ごかい]された。",
+   "example_zh": "說明不夠充分，被誤解了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "十分",
+    "不足"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03923",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「不十分」的讀音是？",
+    "options": [
+     "ふじゅうふん",
+     "ふしゅうぶん",
+     "ふじゅうぶん",
+     "ぶじゅうぶん"
+    ],
+    "answer": 2,
+    "explanation": "不十分（ふじゅうぶん）：不充分。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "無数",
+   "reading": "むすう",
+   "meaning": "無數",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[夜空|よぞら]には[無数|むすう]の[星|ほし]が[輝|かがや]いていた。",
+   "example_zh": "夜空中閃耀著無數的星星。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "たくさん",
+    "数え切れない"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03924",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「無数」的讀音是？",
+    "options": [
+     "むっすう",
+     "むずう",
+     "いっぱん",
+     "むすう"
+    ],
+    "answer": 3,
+    "explanation": "無数（むすう）：無數。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "抽象的",
+   "reading": "ちゅうしょうてき",
+   "meaning": "抽象的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[説明|せつめい]が[抽象的|ちゅうしょうてき]で[分|わ]かりにくい。",
+   "example_zh": "說明太抽象，不容易懂。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "具体的",
+    "観念的"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03925",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「抽象的」的讀音是？",
+    "options": [
+     "ちゅうじょうてき",
+     "ぢゅうしょうてき",
+     "ちゅうしょうてき",
+     "ちゅうしょうってき"
+    ],
+    "answer": 2,
+    "explanation": "抽象的（ちゅうしょうてき）：抽象的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "理想的",
+   "reading": "りそうてき",
+   "meaning": "理想的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[部屋|へや]は[一人暮|ひとりぐ]らしに[理想的|りそうてき]だ。",
+   "example_zh": "這個房間很適合一個人住。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "理想",
+    "最適"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03926",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「理想的」的讀音是？",
+    "options": [
+     "りそうてき",
+     "りそうでき",
+     "りそうってき",
+     "りそてき"
+    ],
+    "answer": 0,
+    "explanation": "理想的（りそうてき）：理想的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "現実的",
+   "reading": "げんじつてき",
+   "meaning": "現實的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "もっと[現実的|げんじつてき]な[計画|けいかく]を[立|た]てよう。",
+   "example_zh": "來擬定更現實的計畫吧。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "具体的",
+    "理想的"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03927",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「現実的」的讀音是？",
+    "options": [
+     "げんじつってき",
+     "げんじつてき",
+     "げんじつでき",
+     "げんじっつてき"
+    ],
+    "answer": 1,
+    "explanation": "現実的（げんじつてき）：現實的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "個人的",
+   "reading": "こじんてき",
+   "meaning": "個人的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "これは[個人的|こじんてき]な[意見|いけん]です。",
+   "example_zh": "這是個人的意見。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "私的",
+    "一般的"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03928",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「個人的」的讀音是？",
+    "options": [
+     "こじんてき",
+     "こうじんてき",
+     "ごじんてき",
+     "こじんってき"
+    ],
+    "answer": 0,
+    "explanation": "個人的（こじんてき）：個人的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "国際的",
+   "reading": "こくさいてき",
+   "meaning": "國際性的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]は[国際的|こくさいてき]に[活躍|かつやく]している。",
+   "example_zh": "她活躍於國際舞台。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "世界的",
+    "グローバル"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03929",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「国際的」的讀音是？",
+    "options": [
+     "こくさいてき",
+     "こうくさいてき",
+     "こくさいでき",
+     "こっくさいてき"
+    ],
+    "answer": 0,
+    "explanation": "国際的（こくさいてき）：國際性的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "感情的",
+   "reading": "かんじょうてき",
+   "meaning": "情緒化的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[感情的|かんじょうてき]にならずに[話|はな]し[合|あ]おう。",
+   "example_zh": "別情緒化，好好談談吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "冷静",
+    "論理的"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03930",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「感情的」的讀音是？",
+    "options": [
+     "かんじょうてき",
+     "かんじょうってき",
+     "かんじょうてぎ",
+     "かんじょうでき"
+    ],
+    "answer": 0,
+    "explanation": "感情的（かんじょうてき）：情緒化的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "合理的",
+   "reading": "ごうりてき",
+   "meaning": "合理的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[合理的|ごうりてき]な[方法|ほうほう]で[費用|ひよう]を[減|へ]らす。",
+   "example_zh": "用合理的方法減少費用。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "論理的",
+    "効率的"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03931",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「合理的」的讀音是？",
+    "options": [
+     "ごうりてき",
+     "ごうりってき",
+     "ごりてき",
+     "こうりてき"
+    ],
+    "answer": 0,
+    "explanation": "合理的（ごうりてき）：合理的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "主観的",
+   "reading": "しゅかんてき",
+   "meaning": "主觀的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "これは[主観的|しゅかんてき]な[意見|いけん]にすぎない。",
+   "example_zh": "這不過是主觀的意見。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "客観的",
+    "個人的"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03932",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「主観的」的讀音是？",
+    "options": [
+     "しゅかんてき",
+     "じゅかんてき",
+     "しゅかんってき",
+     "しゅがんてき"
+    ],
+    "answer": 0,
+    "explanation": "主観的（しゅかんてき）：主觀的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "楽観的",
+   "reading": "らっかんてき",
+   "meaning": "樂觀的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[何|なに][事|こと]も[楽観的|らっかんてき]に[考|かんが]える。",
+   "example_zh": "他凡事都樂觀思考。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "悲観的",
+    "前向き"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03933",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「楽観的」的讀音是？",
+    "options": [
+     "らっかんてき",
+     "らかんてき",
+     "らっかんてぎ",
+     "らっがんてき"
+    ],
+    "answer": 0,
+    "explanation": "楽観的（らっかんてき）：樂觀的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "悲観的",
+   "reading": "ひかんてき",
+   "meaning": "悲觀的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[悲観的|ひかんてき]になりすぎないほうがいい。",
+   "example_zh": "不要太悲觀比較好。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "楽観的",
+    "否定的"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03934",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「悲観的」的讀音是？",
+    "options": [
+     "ひかんでき",
+     "びかんてき",
+     "ひがんてき",
+     "ひかんてき"
+    ],
+    "answer": 3,
+    "explanation": "悲観的（ひかんてき）：悲觀的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "日常的",
+   "reading": "にちじょうてき",
+   "meaning": "日常的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[運動|うんどう]を[日常的|にちじょうてき]に[続|つづ]けている。",
+   "example_zh": "我持續把運動當作日常習慣。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "普段",
+    "習慣的"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03935",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「日常的」的讀音是？",
+    "options": [
+     "にちじょうてぎ",
+     "にちじょうてき",
+     "にぢじょうてき",
+     "にちじょてき"
+    ],
+    "answer": 1,
+    "explanation": "日常的（にちじょうてき）：日常的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "科学的",
+   "reading": "かがくてき",
+   "meaning": "科學的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[科学的|かがくてき]な[根拠|こんきょ]が[必要|ひつよう]だ。",
+   "example_zh": "需要科學根據。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "論理的",
+    "客観的"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03936",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「科学的」的讀音是？",
+    "options": [
+     "かがぐてき",
+     "かがくてき",
+     "かがくてぎ",
+     "かがっくてき"
+    ],
+    "answer": 1,
+    "explanation": "科学的（かがくてき）：科學的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "経済的",
+   "reading": "けいざいてき",
+   "meaning": "經濟的、省錢的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "まとめて[買|か]うほうが[経済的|けいざいてき]だ。",
+   "example_zh": "一起買比較划算。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "安い",
+    "お得"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03937",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「経済的」的讀音是？",
+    "options": [
+     "けいざいでき",
+     "けいさいてき",
+     "けいざいてぎ",
+     "けいざいてき"
+    ],
+    "answer": 3,
+    "explanation": "経済的（けいざいてき）：經濟的、省錢的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "文化的",
+   "reading": "ぶんかてき",
+   "meaning": "文化的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[京都|きょうと]は[文化的|ぶんかてき]な[価値|かち]が[高|たか]い[町|まち]だ。",
+   "example_zh": "京都是文化價值很高的城市。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "伝統的",
+    "歴史的"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03938",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「文化的」的讀音是？",
+    "options": [
+     "ぶんかてき",
+     "ぶんかてぎ",
+     "ぶんっかてき",
+     "ふんかてき"
+    ],
+    "answer": 0,
+    "explanation": "文化的（ぶんかてき）：文化的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "社会的",
+   "reading": "しゃかいてき",
+   "meaning": "社會的",
+   "pos": "な形容詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[企業|きぎょう]には[社会的|しゃかいてき]な[責任|せきにん]がある。",
+   "example_zh": "企業有社會責任。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "公的",
+    "一般的"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03939",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「社会的」的讀音是？",
+    "options": [
+     "しゃかいてき",
+     "じゃかいてき",
+     "しゃかいてぎ",
+     "しゃかいってき"
+    ],
+    "answer": 0,
+    "explanation": "社会的（しゃかいてき）：社會的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

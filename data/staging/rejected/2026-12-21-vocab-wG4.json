@@ -1,0 +1,480 @@
+{
+ "batch": "2026-12-21-vocab-wG4",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增（目標 1 萬）：商務・國際貿易・職場",
+ "items": [
+  {
+   "word": "経営者",
+   "reading": "けいえいしゃ",
+   "meaning": "經營者",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[若|わか]い[経営者|けいえいしゃ]が[注目|ちゅうもく]されている。",
+   "example_zh": "年輕的經營者受到矚目。",
+   "confusable": [
+    "社長",
+    "管理者"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04386",
+   "exercise": {
+    "type": "reading",
+    "question": "「経営者」的讀音是？",
+    "options": [
+     "けいえいじゃ",
+     "けいえいしゃ",
+     "けいえいっしゃ",
+     "げいえいしゃ"
+    ],
+    "answer": 1,
+    "explanation": "経営者（けいえいしゃ）：經營者。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04356"
+   ]
+  },
+  {
+   "word": "資産",
+   "reading": "しさん",
+   "meaning": "資產",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]の[資産|しさん]を[評価|ひょうか]する。",
+   "example_zh": "評估公司的資產。",
+   "confusable": [
+    "財産",
+    "資本"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04407",
+   "exercise": {
+    "type": "reading",
+    "question": "「資産」的讀音是？",
+    "options": [
+     "しさん",
+     "じさん",
+     "しざん",
+     "しっさん"
+    ],
+    "answer": 0,
+    "explanation": "資産（しさん）：資產。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04256"
+   ]
+  },
+  {
+   "word": "年度",
+   "reading": "ねんど",
+   "meaning": "年度",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[新年度|しんねんど]は[四月|しがつ]から[始|はじ]まる。",
+   "example_zh": "新年度從四月開始。",
+   "confusable": [
+    "年次",
+    "年間"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04424",
+   "exercise": {
+    "type": "reading",
+    "question": "「年度」的讀音是？",
+    "options": [
+     "ねんと",
+     "ねんど",
+     "ねんどう",
+     "きぎょう"
+    ],
+    "answer": 1,
+    "explanation": "年度（ねんど）：年度。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04319"
+   ]
+  },
+  {
+   "word": "総額",
+   "reading": "そうがく",
+   "meaning": "總額",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[見積|みつも]りの[総額|そうがく]は[百万円|ひゃくまんえん]だ。",
+   "example_zh": "報價總額是一百萬圓。",
+   "confusable": [
+    "合計",
+    "全額"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04427",
+   "exercise": {
+    "type": "reading",
+    "question": "「総額」的讀音是？",
+    "options": [
+     "そうかく",
+     "そうがぐ",
+     "そうがく",
+     "ぞうがく"
+    ],
+    "answer": 2,
+    "explanation": "総額（そうがく）：總額。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04239"
+   ]
+  },
+  {
+   "word": "訴訟",
+   "reading": "そしょう",
+   "meaning": "訴訟",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]は[訴訟|そしょう]を[起|お]こされた。",
+   "example_zh": "公司被提起了訴訟。",
+   "confusable": [
+    "裁判",
+    "紛争"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04448",
+   "exercise": {
+    "type": "reading",
+    "question": "「訴訟」的讀音是？",
+    "options": [
+     "そうしょう",
+     "そしょ",
+     "そしょう",
+     "ぞしょう"
+    ],
+    "answer": 2,
+    "explanation": "訴訟（そしょう）：訴訟。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04255"
+   ]
+  },
+  {
+   "word": "紛争",
+   "reading": "ふんそう",
+   "meaning": "糾紛",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[取引|とりひき]の[紛争|ふんそう]を[解決|かいけつ]する。",
+   "example_zh": "解決交易糾紛。",
+   "confusable": [
+    "争い",
+    "対立"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04449",
+   "exercise": {
+    "type": "reading",
+    "question": "「紛争」的讀音是？",
+    "options": [
+     "ふんぞう",
+     "ふんそう",
+     "ぶんそう",
+     "ふんっそう"
+    ],
+    "answer": 1,
+    "explanation": "紛争（ふんそう）：糾紛。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04236"
+   ]
+  },
+  {
+   "word": "和解",
+   "reading": "わかい",
+   "meaning": "和解",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[両者|りょうしゃ]は[話|はな]し[合|あ]いで[和解|わかい]した。",
+   "example_zh": "雙方透過協商達成和解。",
+   "confusable": [
+    "示談",
+    "仲直り"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04451",
+   "exercise": {
+    "type": "reading",
+    "question": "「和解」的讀音是？",
+    "options": [
+     "わがい",
+     "わかい",
+     "わっかい",
+     "あしからず"
+    ],
+    "answer": 1,
+    "explanation": "和解（わかい）：和解。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04301"
+   ]
+  },
+  {
+   "word": "保守",
+   "reading": "ほしゅ",
+   "meaning": "維護、保養",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[機械|きかい]の[保守|ほしゅ][点検|てんけん]を[行|おこな]う。",
+   "example_zh": "進行機器的維護檢查。",
+   "confusable": [
+    "保全",
+    "維持"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04465",
+   "exercise": {
+    "type": "reading",
+    "question": "「保守」的讀音是？",
+    "options": [
+     "ほっしゅ",
+     "ほじゅ",
+     "ほしゅ",
+     "ほうしゅ"
+    ],
+    "answer": 2,
+    "explanation": "保守（ほしゅ）：維護、保養。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04051"
+   ]
+  }
+ ]
+}

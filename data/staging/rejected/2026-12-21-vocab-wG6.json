@@ -1,0 +1,126 @@
+{
+ "batch": "2026-12-21-vocab-wG6",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增（目標 1 萬）：商務・國際貿易・職場",
+ "items": [
+  {
+   "word": "接待",
+   "reading": "せったい",
+   "meaning": "招待、應酬",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[取引先|とりひきさき]を[接待|せったい]する。",
+   "example_zh": "招待客戶。",
+   "confusable": [
+    "歓待",
+    "接客"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05626",
+   "exercise": {
+    "type": "reading",
+    "question": "「接待」的讀音是？",
+    "options": [
+     "せっだい",
+     "せったい",
+     "せたい",
+     "ぜったい"
+    ],
+    "answer": 1,
+    "explanation": "接待（せったい）：招待、應酬。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-05327"
+   ]
+  },
+  {
+   "word": "同行",
+   "reading": "どうこう",
+   "meaning": "同行、陪同",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[先輩|せんぱい]の[営業|えいぎょう]に[同行|どうこう]する。",
+   "example_zh": "陪同前輩跑業務。",
+   "confusable": [
+    "同伴",
+    "随行"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05640",
+   "exercise": {
+    "type": "reading",
+    "question": "「同行」的讀音是？",
+    "options": [
+     "どこう",
+     "どうっこう",
+     "どうこう",
+     "どうごう"
+    ],
+    "answer": 2,
+    "explanation": "同行（どうこう）：同行、陪同。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-05211"
+   ]
+  }
+ ]
+}

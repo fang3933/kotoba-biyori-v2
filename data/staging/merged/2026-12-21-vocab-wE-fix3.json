@@ -1,0 +1,120 @@
+{
+ "batch": "wE-fix3",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "分工E 振假名修正",
+ "items": [
+  {
+   "word": "湿る",
+   "reading": "しめる",
+   "meaning": "潮濕",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[洗濯物|せんたくもの]が[湿|しめ]ったままで、[嫌|いや]なにおいがする。",
+   "example_zh": "洗好的衣物一直是潮濕的，散發出討厭的味道。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "濡れる",
+    "乾く"
+   ],
+   "id": "V-03207",
+   "exercise": {
+    "type": "reading",
+    "question": "「湿る」的讀音是？",
+    "options": [
+     "じめる",
+     "ほぞん",
+     "ほんしゃ",
+     "しめる"
+    ],
+    "answer": 3,
+    "explanation": "湿る（しめる）：潮濕。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "勤まる",
+   "reading": "つとまる",
+   "meaning": "勝任",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "こんな[難|むずか]しい[仕事|しごと]が、[私|わたし]に[勤|つと]まるでしょうか。",
+   "example_zh": "這麼困難的工作，我能勝任嗎？",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "務まる",
+    "勤める"
+   ],
+   "id": "V-03265",
+   "exercise": {
+    "type": "reading",
+    "question": "「勤まる」的讀音是？",
+    "options": [
+     "つとまる",
+     "づとまる",
+     "つとうまる",
+     "つっとまる"
+    ],
+    "answer": 0,
+    "explanation": "勤まる（つとまる）：勝任。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  }
+ ]
+}

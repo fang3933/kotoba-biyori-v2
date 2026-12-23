@@ -1,0 +1,185 @@
+{
+ "batch": "wH1",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴增到 1 萬（分工 H：旅遊・生活・科技）",
+ "items": [
+  {
+   "word": "運賃",
+   "reading": "うんちん",
+   "meaning": "車資・運費",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[子|こ]どもの[運賃|うんちん]は[半額|はんがく]です。",
+   "example_zh": "小孩的車資是半價。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "料金",
+    "切符"
+   ],
+   "id": "V-02464",
+   "exercise": {
+    "type": "reading",
+    "question": "「運賃」的讀音是？",
+    "options": [
+     "うんぢん",
+     "うんちん",
+     "うんっちん",
+     "かわる"
+    ],
+    "answer": 1,
+    "explanation": "運賃（うんちん）：車資・運費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-02376"
+   ]
+  },
+  {
+   "word": "税関",
+   "reading": "ぜいかん",
+   "meaning": "海關",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[税関|ぜいかん]で、[荷物|にもつ]を[調|しら]べられました。",
+   "example_zh": "在海關被檢查了行李。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "入国",
+    "検査"
+   ],
+   "id": "V-02494",
+   "exercise": {
+    "type": "reading",
+    "question": "「税関」的讀音是？",
+    "options": [
+     "せいかん",
+     "ぜいかん",
+     "ぜいっかん",
+     "ぜいがん"
+    ],
+    "answer": 1,
+    "explanation": "税関（ぜいかん）：海關。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-02371"
+   ]
+  },
+  {
+   "word": "布団",
+   "reading": "ふとん",
+   "meaning": "被褥",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[旅館|りょかん]の[人|ひと]が、[布団|ふとん]を[敷|し]いてくれました。",
+   "example_zh": "旅館的人幫我鋪好了被褥。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "毛布",
+    "枕"
+   ],
+   "id": "V-02517",
+   "exercise": {
+    "type": "reading",
+    "question": "「布団」的讀音是？",
+    "options": [
+     "ふとうん",
+     "ぶとん",
+     "ふっとん",
+     "ふとん"
+    ],
+    "answer": 3,
+    "explanation": "布団（ふとん）：被褥。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-02143"
+   ]
+  }
+ ]
+}

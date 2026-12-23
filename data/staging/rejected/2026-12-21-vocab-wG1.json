@@ -1,0 +1,548 @@
+{
+ "batch": "2026-12-21-vocab-wG1",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增（目標 1 萬）：商務・國際貿易・職場",
+ "items": [
+  {
+   "word": "輸入",
+   "reading": "ゆにゅう",
+   "meaning": "進口",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[原料|げんりょう]はすべて[輸入|ゆにゅう]に[頼|たよ]っている。",
+   "example_zh": "原料全都仰賴進口。",
+   "confusable": [
+    "輸出",
+    "輸送"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02369",
+   "exercise": {
+    "type": "reading",
+    "question": "「輸入」的讀音是？",
+    "options": [
+     "おみまい",
+     "かつよう",
+     "ひこうき",
+     "ゆにゅう"
+    ],
+    "answer": 3,
+    "explanation": "輸入（ゆにゅう）：進口。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01920"
+   ]
+  },
+  {
+   "word": "関税",
+   "reading": "かんぜい",
+   "meaning": "關稅",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "この[商品|しょうひん]には[関税|かんぜい]がかかる。",
+   "example_zh": "這項商品要課關稅。",
+   "confusable": [
+    "税関",
+    "消費税"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02372",
+   "exercise": {
+    "type": "reading",
+    "question": "「関税」的讀音是？",
+    "options": [
+     "かんぜい",
+     "かんせい",
+     "がんぜい",
+     "さいぶ"
+    ],
+    "answer": 0,
+    "explanation": "関税（かんぜい）：關稅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01919"
+   ]
+  },
+  {
+   "word": "為替",
+   "reading": "かわせ",
+   "meaning": "匯兌、匯率",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[為替|かわせ]の[変動|へんどう]で[利益|りえき]が[減|へ]った。",
+   "example_zh": "因為匯率變動，利潤減少了。",
+   "confusable": [
+    "決済",
+    "送金"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02379",
+   "exercise": {
+    "type": "reading",
+    "question": "「為替」的讀音是？",
+    "options": [
+     "かわぜ",
+     "かわせ",
+     "がわせ",
+     "しはらいきじつ"
+    ],
+    "answer": 1,
+    "explanation": "為替（かわせ）：匯兌、匯率。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01926"
+   ]
+  },
+  {
+   "word": "市場",
+   "reading": "しじょう",
+   "meaning": "市場（經濟用語）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[海外|かいがい][市場|しじょう]に[進出|しんしゅつ]したい。",
+   "example_zh": "想進軍海外市場。",
+   "confusable": [
+    "需要",
+    "相場"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02409",
+   "exercise": {
+    "type": "reading",
+    "question": "「市場」的讀音是？",
+    "options": [
+     "ししょう",
+     "しじょう",
+     "しじょ",
+     "じじょう"
+    ],
+    "answer": 1,
+    "explanation": "市場（しじょう）：市場（經濟用語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01921"
+   ]
+  },
+  {
+   "word": "黒字",
+   "reading": "くろじ",
+   "meaning": "盈餘、順差",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[今年|ことし]はやっと[黒字|くろじ]になった。",
+   "example_zh": "今年終於轉盈了。",
+   "confusable": [
+    "赤字",
+    "利益"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02415",
+   "exercise": {
+    "type": "reading",
+    "question": "「黒字」的讀音是？",
+    "options": [
+     "くろし",
+     "くろうじ",
+     "くろじ",
+     "ぐろじ"
+    ],
+    "answer": 2,
+    "explanation": "黒字（くろじ）：盈餘、順差。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01927"
+   ]
+  },
+  {
+   "word": "経費",
+   "reading": "けいひ",
+   "meaning": "經費、開銷",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[出張|しゅっちょう]の[経費|けいひ]を[精算|せいさん]する。",
+   "example_zh": "結算出差的經費。",
+   "confusable": [
+    "費用",
+    "予算"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02417",
+   "exercise": {
+    "type": "reading",
+    "question": "「経費」的讀音是？",
+    "options": [
+     "けいび",
+     "げいひ",
+     "けいひ",
+     "ふれる"
+    ],
+    "answer": 2,
+    "explanation": "経費（けいひ）：經費、開銷。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01918"
+   ]
+  },
+  {
+   "word": "融資",
+   "reading": "ゆうし",
+   "meaning": "融資、貸款",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[銀行|ぎんこう]から[融資|ゆうし]を[受|う]ける。",
+   "example_zh": "從銀行獲得融資。",
+   "confusable": [
+    "投資",
+    "出資"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02421",
+   "exercise": {
+    "type": "reading",
+    "question": "「融資」的讀音是？",
+    "options": [
+     "ゆうじ",
+     "ゆうし",
+     "こいしい",
+     "きぼ"
+    ],
+    "answer": 1,
+    "explanation": "融資（ゆうし）：融資、貸款。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01912"
+   ]
+  },
+  {
+   "word": "株式",
+   "reading": "かぶしき",
+   "meaning": "股份、股票",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[株式|かぶしき][会社|がいしゃ]に[変更|へんこう]した。",
+   "example_zh": "變更為股份有限公司。",
+   "confusable": [
+    "株主",
+    "債券"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02423",
+   "exercise": {
+    "type": "reading",
+    "question": "「株式」的讀音是？",
+    "options": [
+     "かふしき",
+     "かぶしぎ",
+     "かぶっしき",
+     "かぶしき"
+    ],
+    "answer": 3,
+    "explanation": "株式（かぶしき）：股份、股票。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01925"
+   ]
+  },
+  {
+   "word": "投資",
+   "reading": "とうし",
+   "meaning": "投資",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[設備|せつび]に[投資|とうし]する。",
+   "example_zh": "對新設備進行投資。",
+   "confusable": [
+    "融資",
+    "出資"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02425",
+   "exercise": {
+    "type": "reading",
+    "question": "「投資」的讀音是？",
+    "options": [
+     "どうし",
+     "とうじ",
+     "とし",
+     "とうし"
+    ],
+    "answer": 3,
+    "explanation": "投資（とうし）：投資。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-01913"
+   ]
+  }
+ ]
+}

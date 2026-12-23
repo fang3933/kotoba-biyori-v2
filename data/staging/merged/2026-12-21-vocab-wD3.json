@@ -1,0 +1,671 @@
+{
+ "batch": "wD3",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到一萬個（分工D：N2名詞・サ変）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "実態",
+   "reading": "じったい",
+   "meaning": "實際情況",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[調査|ちょうさ]で[若者|わかもの]の[働|はたら]き[方|かた]の[実態|じったい]が[分|わ]かった。",
+   "example_zh": "調查弄清楚了年輕人工作方式的實際情況。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "実体",
+    "状態"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03861",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「実態」的讀音是？",
+    "options": [
+     "じっだい",
+     "しったい",
+     "じたい",
+     "じったい"
+    ],
+    "answer": 3,
+    "explanation": "実態（じったい）：實際情況。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "背景",
+   "reading": "はいけい",
+   "meaning": "背景",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[事件|じけん]の[背景|はいけい]には[長|なが]い[対立|たいりつ]があった。",
+   "example_zh": "事件的背景有長期的對立。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "景色",
+    "背後"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03862",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「背景」的讀音是？",
+    "options": [
+     "はいげい",
+     "はいっけい",
+     "ばいけい",
+     "はいけい"
+    ],
+    "answer": 3,
+    "explanation": "背景（はいけい）：背景。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "動機",
+   "reading": "どうき",
+   "meaning": "動機",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]がそれをした[動機|どうき]がまだ[分|わ]からない。",
+   "example_zh": "還不知道他那樣做的動機。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "動向",
+    "機会"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03863",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「動機」的讀音是？",
+    "options": [
+     "どき",
+     "どうぎ",
+     "とうき",
+     "どうき"
+    ],
+    "answer": 3,
+    "explanation": "動機（どうき）：動機。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "前提",
+   "reading": "ぜんてい",
+   "meaning": "前提",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[全員|ぜんいん]が[出席|しゅっせき]することを[前提|ぜんてい]に[話|はなし]を[進|すす]めた。",
+   "example_zh": "以全員出席為前提進行了討論。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "提案",
+    "前日"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03864",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「前提」的讀音是？",
+    "options": [
+     "ぜんでい",
+     "ぜんってい",
+     "ぜんてい",
+     "せんてい"
+    ],
+    "answer": 2,
+    "explanation": "前提（ぜんてい）：前提。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "意図",
+   "reading": "いと",
+   "meaning": "意圖",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]の[発言|はつげん]の[意図|いと]が[分|わ]からなかった。",
+   "example_zh": "不明白她發言的意圖。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "意思",
+    "企図"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03865",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「意図」的讀音是？",
+    "options": [
+     "いと",
+     "いとう",
+     "いど",
+     "りよう"
+    ],
+    "answer": 0,
+    "explanation": "意図（いと）：意圖。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "功績",
+   "reading": "こうせき",
+   "meaning": "功績",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[町|まち]の[発展|はってん]に[大|おお]きな[功績|こうせき]を[残|のこ]した。",
+   "example_zh": "他為城鎮的發展留下了很大的功績。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "成績",
+    "功労"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03866",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「功績」的讀音是？",
+    "options": [
+     "ごうせき",
+     "こうっせき",
+     "こうせき",
+     "こうぜき"
+    ],
+    "answer": 2,
+    "explanation": "功績（こうせき）：功績。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "損益",
+   "reading": "そんえき",
+   "meaning": "損益",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[今期|こんき]の[損益|そんえき]を[計算|けいさん]している。",
+   "example_zh": "正在計算本期的損益。",
+   "tags": {
+    "domain": [
+     "economy"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "利益",
+    "損害"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03867",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「損益」的讀音是？",
+    "options": [
+     "そうんえき",
+     "そんえき",
+     "そんえぎ",
+     "ぞんえき"
+    ],
+    "answer": 1,
+    "explanation": "損益（そんえき）：損益。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "採算",
+   "reading": "さいさん",
+   "meaning": "盈虧核算",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[採算|さいさん]が[合|あ]わないので[計画|けいかく]をやめた。",
+   "example_zh": "因為不划算，所以放棄了計畫。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "算数",
+    "採用"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03868",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「採算」的讀音是？",
+    "options": [
+     "ざいさん",
+     "さいさん",
+     "さいっさん",
+     "さいざん"
+    ],
+    "answer": 1,
+    "explanation": "採算（さいさん）：盈虧核算。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見積",
+   "reading": "みつもり",
+   "meaning": "估價",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[工事|こうじ]の[見積|みつもり]を[三|さん][社|しゃ]に[頼|たの]んだ。",
+   "example_zh": "請三家公司估算了工程的價格。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "見込み",
+    "見本"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03869",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見積」的讀音是？",
+    "options": [
+     "みつもうり",
+     "みづもり",
+     "みっつもり",
+     "みつもり"
+    ],
+    "answer": 3,
+    "explanation": "見積（みつもり）：估價。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "低下",
+   "reading": "ていか",
+   "meaning": "下降",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[集中|しゅうちゅう][力|りょく]の[低下|ていか]を[感|かん]じて[休憩|きゅうけい]した。",
+   "example_zh": "感覺到專注力下降而休息了。",
+   "tags": {
+    "domain": [
+     "economy"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "下降",
+    "低迷"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03870",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「低下」的讀音是？",
+    "options": [
+     "ていが",
+     "でいか",
+     "ほこる",
+     "ていか"
+    ],
+    "answer": 3,
+    "explanation": "低下（ていか）：下降。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "上昇",
+   "reading": "じょうしょう",
+   "meaning": "上升",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[今年|ことし]は[物|もの]の[値段|ねだん]が[大|おお]きく[上昇|じょうしょう]した。",
+   "example_zh": "今年物價大幅上漲。",
+   "tags": {
+    "domain": [
+     "economy"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "向上",
+    "上達"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03871",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「上昇」的讀音是？",
+    "options": [
+     "じょうしょ",
+     "じょしょう",
+     "しょうしょう",
+     "じょうしょう"
+    ],
+    "answer": 3,
+    "explanation": "上昇（じょうしょう）：上升。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "急増",
+   "reading": "きゅうぞう",
+   "meaning": "急增",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[外国|がいこく][人|にん]の[観光|かんこう][客|きゃく]が[急増|きゅうぞう]している。",
+   "example_zh": "外國觀光客正在急增。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "増加",
+    "急速"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03872",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「急増」的讀音是？",
+    "options": [
+     "きゅうぞ",
+     "きゅうぞう",
+     "きゅうそう",
+     "ぎゅうぞう"
+    ],
+    "answer": 1,
+    "explanation": "急増（きゅうぞう）：急增。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "激減",
+   "reading": "げきげん",
+   "meaning": "劇減",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[人気|にんき]がなくなって[客|きゃく]が[激減|げきげん]した。",
+   "example_zh": "失去人氣，客人銳減。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "減少",
+    "急減"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03873",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「激減」的讀音是？",
+    "options": [
+     "けきげん",
+     "げっきげん",
+     "げぎげん",
+     "げきげん"
+    ],
+    "answer": 3,
+    "explanation": "激減（げきげん）：劇減。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

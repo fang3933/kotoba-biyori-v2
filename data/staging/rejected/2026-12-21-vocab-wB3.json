@@ -1,0 +1,775 @@
+{
+ "batch": "2026-12-21-vocab-wB3",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增至 1 萬（分工 B：N3 名詞與動詞）",
+ "items": [
+  {
+   "word": "猛暑",
+   "reading": "もうしょ",
+   "meaning": "酷暑",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[猛暑|もうしょ]が[続|つづ]くので、[水分|すいぶん]をこまめにとっている。",
+   "example_zh": "酷暑持續著，所以勤補充水分。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "酷暑",
+    "猛烈"
+   ],
+   "id": "V-03615",
+   "exercise": {
+    "type": "reading",
+    "question": "「猛暑」的讀音是？",
+    "options": [
+     "もうしょう",
+     "もうしょ",
+     "もうっしょ",
+     "もうじょ"
+    ],
+    "answer": 1,
+    "explanation": "猛暑（もうしょ）：酷暑。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03551"
+   ]
+  },
+  {
+   "word": "霜",
+   "reading": "しも",
+   "meaning": "霜",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[寒|さむ]い[朝|あさ]は、[畑|はたけ]に[白|しろ]い[霜|しも]が[降|お]りていた。",
+   "example_zh": "寒冷的早晨，田裡結了白霜。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "霧",
+    "霜柱"
+   ],
+   "id": "V-03617",
+   "exercise": {
+    "type": "reading",
+    "question": "「霜」的讀音是？",
+    "options": [
+     "しもう",
+     "じも",
+     "しも",
+     "じじつ"
+    ],
+    "answer": 2,
+    "explanation": "霜（しも）：霜。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03550"
+   ]
+  },
+  {
+   "word": "霧",
+   "reading": "きり",
+   "meaning": "霧",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[山|やま]の[道|みち]は、[濃|こ]い[霧|きり]で[何|なん]も[見|み]えなかった。",
+   "example_zh": "山路被濃霧籠罩，什麼都看不見。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "霞",
+    "霜"
+   ],
+   "id": "V-03618",
+   "exercise": {
+    "type": "reading",
+    "question": "「霧」的讀音是？",
+    "options": [
+     "ぎり",
+     "ろくが",
+     "きょうてい",
+     "きり"
+    ],
+    "answer": 3,
+    "explanation": "霧（きり）：霧。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03549"
+   ]
+  },
+  {
+   "word": "骨折",
+   "reading": "こっせつ",
+   "meaning": "骨折",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "スキーで[転|ころ]んで、[足|あし]を[骨折|こっせつ]した。",
+   "example_zh": "滑雪跌倒，腳骨折了。",
+   "tags": {
+    "domain": [
+     "health"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "捻挫",
+    "怪我"
+   ],
+   "id": "V-03723",
+   "exercise": {
+    "type": "reading",
+    "question": "「骨折」的讀音是？",
+    "options": [
+     "こっせつ",
+     "こうっせつ",
+     "こせつ",
+     "こっせづ"
+    ],
+    "answer": 0,
+    "explanation": "骨折（こっせつ）：骨折。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03560"
+   ]
+  },
+  {
+   "word": "頭痛",
+   "reading": "ずつう",
+   "meaning": "頭痛",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[朝|あさ]から[頭痛|ずつう]がして、[薬|くすり]を[飲|の]んだ。",
+   "example_zh": "從早上就頭痛，吃了藥。",
+   "tags": {
+    "domain": [
+     "health"
+    ],
+    "register": "plain",
+    "style": "spoken",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "腹痛",
+    "頭"
+   ],
+   "id": "V-03726",
+   "exercise": {
+    "type": "reading",
+    "question": "「頭痛」的讀音是？",
+    "options": [
+     "すつう",
+     "ずつう",
+     "ずっつう",
+     "ずづう"
+    ],
+    "answer": 1,
+    "explanation": "頭痛（ずつう）：頭痛。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03570"
+   ]
+  },
+  {
+   "word": "腹痛",
+   "reading": "ふくつう",
+   "meaning": "腹痛",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[食|た]べすぎて、[腹痛|はらいた]に[悩|なや]まされた。",
+   "example_zh": "吃太多，被肚子痛折磨。",
+   "tags": {
+    "domain": [
+     "health"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "頭痛",
+    "胃痛"
+   ],
+   "id": "V-03727",
+   "exercise": {
+    "type": "reading",
+    "question": "「腹痛」的讀音是？",
+    "options": [
+     "ふくつう",
+     "ふくっつう",
+     "ぶくつう",
+     "ふぐつう"
+    ],
+    "answer": 0,
+    "explanation": "腹痛（ふくつう）：腹痛。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03569"
+   ]
+  },
+  {
+   "word": "吐き気",
+   "reading": "はきけ",
+   "meaning": "噁心",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[車|くるま]に[酔|よ]って、[吐き気|はきけ]がしてきた。",
+   "example_zh": "暈車，開始想吐。",
+   "tags": {
+    "domain": [
+     "health"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "吐く",
+    "気分"
+   ],
+   "id": "V-03728",
+   "exercise": {
+    "type": "reading",
+    "question": "「吐き気」的讀音是？",
+    "options": [
+     "ばきけ",
+     "はきげ",
+     "はきけ",
+     "はぎけ"
+    ],
+    "answer": 2,
+    "explanation": "吐き気（はきけ）：噁心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03565"
+   ]
+  },
+  {
+   "word": "下痢",
+   "reading": "げり",
+   "meaning": "腹瀉",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[冷|つめ]たいものを[飲|の]みすぎて、[下痢|げり]をした。",
+   "example_zh": "冷飲喝太多，拉肚子了。",
+   "tags": {
+    "domain": [
+     "health"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "便秘",
+    "腹痛"
+   ],
+   "id": "V-03729",
+   "exercise": {
+    "type": "reading",
+    "question": "「下痢」的讀音是？",
+    "options": [
+     "けり",
+     "どうじに",
+     "げり",
+     "わすれる"
+    ],
+    "answer": 2,
+    "explanation": "下痢（げり）：腹瀉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03567"
+   ]
+  },
+  {
+   "word": "便秘",
+   "reading": "べんぴ",
+   "meaning": "便秘",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[野菜|やさい]を[食|た]べないと、[便秘|べんぴ]になりやすい。",
+   "example_zh": "不吃蔬菜容易便秘。",
+   "tags": {
+    "domain": [
+     "health"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "下痢",
+    "不便"
+   ],
+   "id": "V-03730",
+   "exercise": {
+    "type": "reading",
+    "question": "「便秘」的讀音是？",
+    "options": [
+     "べんぴ",
+     "へんぴ",
+     "しゅだん",
+     "やや"
+    ],
+    "answer": 0,
+    "explanation": "便秘（べんぴ）：便秘。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03568"
+   ]
+  },
+  {
+   "word": "花粉症",
+   "reading": "かふんしょう",
+   "meaning": "花粉症",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[春|はる]は、[花粉|かふん][症|しょう]で[目|め]が[痒|かゆ]くなる。",
+   "example_zh": "春天因花粉症眼睛會癢。",
+   "tags": {
+    "domain": [
+     "health"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "アレルギー",
+    "風邪"
+   ],
+   "id": "V-03732",
+   "exercise": {
+    "type": "reading",
+    "question": "「花粉症」的讀音是？",
+    "options": [
+     "かふんしょう",
+     "かぶんしょう",
+     "かふんっしょう",
+     "がふんしょう"
+    ],
+    "answer": 0,
+    "explanation": "花粉症（かふんしょう）：花粉症。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03553"
+   ]
+  },
+  {
+   "word": "過労",
+   "reading": "かろう",
+   "meaning": "過勞",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[過労|かろう]で[倒|たお]れる[人|ひと]が、[社会|しゃかい][問題|もんだい]になっている。",
+   "example_zh": "因過勞倒下的人成了社會問題。",
+   "tags": {
+    "domain": [
+     "health"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "疲労",
+    "残業"
+   ],
+   "id": "V-03737",
+   "exercise": {
+    "type": "reading",
+    "question": "「過労」的讀音是？",
+    "options": [
+     "がろう",
+     "かろ",
+     "なぐる",
+     "かろう"
+    ],
+    "answer": 3,
+    "explanation": "過労（かろう）：過勞。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03352"
+   ]
+  },
+  {
+   "word": "定年",
+   "reading": "ていねん",
+   "meaning": "退休年齡",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[父|ちち]は、[来年|らいねん]の[春|はる]に[定年|ていねん]を[迎|むか]える。",
+   "example_zh": "爸爸明年春天迎來退休。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "退職",
+    "年齢"
+   ],
+   "id": "V-03774",
+   "exercise": {
+    "type": "reading",
+    "question": "「定年」的讀音是？",
+    "options": [
+     "でいねん",
+     "ていねん",
+     "よろん",
+     "すばらしい"
+    ],
+    "answer": 1,
+    "explanation": "定年（ていねん）：退休年齡。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03349"
+   ]
+  },
+  {
+   "word": "受注",
+   "reading": "じゅちゅう",
+   "meaning": "接單",
+   "pos": "名詞・サ變動詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[機械|きかい]の[受注|じゅちゅう]が、[先月|せんげつ]から[増|ふ]えている。",
+   "example_zh": "新機器的訂單從上個月開始增加。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "発注",
+    "注文"
+   ],
+   "id": "V-03777",
+   "exercise": {
+    "type": "reading",
+    "question": "「受注」的讀音是？",
+    "options": [
+     "じゅぢゅう",
+     "じゅちゅう",
+     "しゅちゅう",
+     "じゅっちゅう"
+    ],
+    "answer": 1,
+    "explanation": "受注（じゅちゅう）：接單。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03318"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "batch": "wE-fix5",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "分工E 振假名修正",
+ "items": [
+  {
+   "word": "なんとか",
+   "reading": "なんとか",
+   "meaning": "設法、勉強",
+   "pos": "副詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "なんとか、[今日中|きょうじゅう]に[終|お]わらせたい。",
+   "example_zh": "我想設法在今天內結束。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "どうにか",
+    "何とか"
+   ],
+   "id": "V-05476",
+   "exercise": {
+    "type": "meaning",
+    "question": "「なんとか」的意思是？",
+    "options": [
+     "設法、勉強",
+     "有耐心、不急",
+     "出席",
+     "送貨地點、交貨對象"
+    ],
+    "answer": 0,
+    "explanation": "なんとか（副詞）：設法、勉強。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "一石二鳥",
+   "reading": "いっせきにちょう",
+   "meaning": "一石二鳥",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[歩|ある]いて[通勤|つうきん]すれば、[運動|うんどう]にもなって[一石二鳥|いっせきにちょう]だ。",
+   "example_zh": "走路通勤同時也能運動，一石二鳥。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "一挙両得",
+    "一朝一夕"
+   ],
+   "id": "V-05737",
+   "exercise": {
+    "type": "reading",
+    "question": "「一石二鳥」的讀音是？",
+    "options": [
+     "いっせきにっちょう",
+     "いっせきにぢょう",
+     "いっせきにちょう",
+     "いせきにちょう"
+    ],
+    "answer": 2,
+    "explanation": "一石二鳥（いっせきにちょう）：一石二鳥。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "十中八九",
+   "reading": "じっちゅうはっく",
+   "meaning": "十之八九",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "この[天気|てんき]では、[十中八九|じっちゅうはっく]、[雨|あめ]になるだろう。",
+   "example_zh": "這種天氣，十之八九會下雨。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "十人十色",
+    "八方美人"
+   ],
+   "id": "V-05741",
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「十中八九」的讀音是？",
+    "options": [
+     "じっちゅうはっぐ",
+     "しっちゅうはっく",
+     "じっちゅうはく",
+     "じっちゅうはっく"
+    ],
+    "answer": 3,
+    "explanation": "十中八九（じっちゅうはっく）：十之八九。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "一期一会",
+   "reading": "いちごいちえ",
+   "meaning": "一期一會",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[茶道|さどう]の[心得|こころえ]として、[一期一会|いちごいちえ]を[大切|たいせつ]にする。",
+   "example_zh": "身為茶道的心得，珍惜一期一會。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "一生懸命",
+    "一石二鳥"
+   ],
+   "id": "V-05746",
+   "exercise": {
+    "type": "reading",
+    "question": "「一期一会」的讀音是？",
+    "options": [
+     "いちごいっちえ",
+     "いちごういちえ",
+     "いちこいちえ",
+     "いちごいちえ"
+    ],
+    "answer": 3,
+    "explanation": "一期一会（いちごいちえ）：一期一會。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "七転び八起き",
+   "reading": "ななころびやおき",
+   "meaning": "七起八落、屢仆屢起",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[人生|じんせい]は、[七転|ななころ]び[八起|やお]きの[連続|れんぞく]だ。",
+   "example_zh": "人生就是不斷地跌倒再爬起來。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "七転八倒",
+    "不屈"
+   ],
+   "id": "V-05750",
+   "exercise": {
+    "type": "reading",
+    "question": "「七転び八起き」的讀音是？",
+    "options": [
+     "ななころうびやおき",
+     "ななころびやおき",
+     "ななころびやおうき",
+     "ななっころびやおき"
+    ],
+    "answer": 1,
+    "explanation": "七転び八起き（ななころびやおき）：七起八落、屢仆屢起。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "石の上にも三年",
+   "reading": "いしのうえにもさんねん",
+   "meaning": "功到自然成",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[石|いし]の[上|うえ]にも[三年|さんねん]と[言|い]うから、もう[少|すこ]し[続|つづ]けてみよう。",
+   "example_zh": "俗話說功到自然成，再繼續一陣子看看吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "急がば回れ",
+    "七転び八起き"
+   ],
+   "id": "V-05775",
+   "exercise": {
+    "type": "reading",
+    "question": "「石の上にも三年」的讀音是？",
+    "options": [
+     "いしのえにもさんねん",
+     "いしのうえにもさんねん",
+     "いしのうえにもっさんねん",
+     "いしのうえにもざんねん"
+    ],
+    "answer": 1,
+    "explanation": "石の上にも三年（いしのうえにもさんねん）：功到自然成。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "弘法にも筆の誤り",
+   "reading": "こうぼうにもふでのあやまり",
+   "meaning": "人有失手",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[弘法|こうぼう]にも[筆|ふで]の[誤|あやま]りで、[先生|せんせい]が[漢字|かんじ]を[間違|まちが]えた。",
+   "example_zh": "聖人也有疏漏，老師把漢字寫錯了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "猿も木から落ちる",
+    "河童の川流れ"
+   ],
+   "id": "V-05777",
+   "exercise": {
+    "type": "reading",
+    "question": "「弘法にも筆の誤り」的讀音是？",
+    "options": [
+     "こうぼうにもふでのあやまり",
+     "こうほうにもふでのあやまり",
+     "こぼうにもふでのあやまり",
+     "こうぼうにもふでのうあやまり"
+    ],
+    "answer": 0,
+    "explanation": "弘法にも筆の誤り（こうぼうにもふでのあやまり）：人有失手。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "気に障る",
+   "reading": "きにさわる",
+   "meaning": "惹人不快",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[私|わたし]の[言|い]い[方|かた]が[気|き]に[障|さわ]ったなら、[謝|あやま]ります。",
+   "example_zh": "如果我的說法惹你不快，我道歉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気にする",
+    "気に入る"
+   ],
+   "id": "V-05578",
+   "exercise": {
+    "type": "reading",
+    "question": "「気に障る」的讀音是？",
+    "options": [
+     "きにっさわる",
+     "きにざわる",
+     "きにさわる",
+     "ぎにさわる"
+    ],
+    "answer": 2,
+    "explanation": "気に障る（きにさわる）：惹人不快。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  }
+ ]
+}

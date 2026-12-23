@@ -1,0 +1,346 @@
+{
+ "batch": "wFfix1",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "N1 分工 F：片假名誤標振假名修正",
+ "items": [
+  {
+   "word": "一過性",
+   "reading": "いっかせい",
+   "meaning": "一時性、短暫的",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "これは[一過性|いっかせい]のブームにすぎない。",
+   "example_zh": "這只是一時性的熱潮。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "一時的",
+    "瞬間的"
+   ],
+   "review_status": "auto_checked",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02301",
+   "exercise": {
+    "type": "reading",
+    "question": "「一過性」的讀音是？",
+    "options": [
+     "いっかせい",
+     "いかせい",
+     "いっがせい",
+     "いっかっせい"
+    ],
+    "answer": 0,
+    "explanation": "一過性（いっかせい）：一時性、短暫的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "捏造",
+   "reading": "ねつぞう",
+   "meaning": "捏造",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "データを[捏造|ねつぞう]した[研究者|けんきゅうしゃ]が[処分|しょぶん]された。",
+   "example_zh": "捏造數據的研究者被處分了。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "改竄",
+    "偽造"
+   ],
+   "review_status": "auto_checked",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03336",
+   "exercise": {
+    "type": "reading",
+    "question": "「捏造」的讀音是？",
+    "options": [
+     "ねっつぞう",
+     "ねつそう",
+     "ねつぞう",
+     "ねつぞ"
+    ],
+    "answer": 2,
+    "explanation": "捏造（ねつぞう）：捏造。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "降格",
+   "reading": "こうかく",
+   "meaning": "降級、降職",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "ミスの[責任|せきにん]で[課長|かちょう]から[降格|こうかく]された。",
+   "example_zh": "因失誤責任從課長被降職。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "昇格",
+    "降級"
+   ],
+   "review_status": "auto_checked",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03347",
+   "exercise": {
+    "type": "reading",
+    "question": "「降格」的讀音是？",
+    "options": [
+     "こうかく",
+     "こうがく",
+     "ごうかく",
+     "こかく"
+    ],
+    "answer": 0,
+    "explanation": "降格（こうかく）：降級、降職。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "膨大",
+   "reading": "ぼうだい",
+   "meaning": "龐大、大量",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[膨大|ぼうだい]なデータを[処理|しょり]する。",
+   "example_zh": "處理龐大的數據。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "莫大",
+    "大量"
+   ],
+   "review_status": "auto_checked",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03409",
+   "exercise": {
+    "type": "reading",
+    "question": "「膨大」的讀音是？",
+    "options": [
+     "ぼうたい",
+     "ほうだい",
+     "ぼうだい",
+     "ぼだい"
+    ],
+    "answer": 2,
+    "explanation": "膨大（ぼうだい）：龐大、大量。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "歴然",
+   "reading": "れきぜん",
+   "meaning": "明顯、顯然",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[二|ふた]つのチームの[実力|じつりょく]の[差|さ]は[歴然|れきぜん]としている。",
+   "example_zh": "兩隊的實力差距顯而易見。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "明白",
+    "明らか"
+   ],
+   "review_status": "auto_checked",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03421",
+   "exercise": {
+    "type": "reading",
+    "question": "「歴然」的讀音是？",
+    "options": [
+     "れきせん",
+     "れぎぜん",
+     "れっきぜん",
+     "れきぜん"
+    ],
+    "answer": 3,
+    "explanation": "歴然（れきぜん）：明顯、顯然。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "一目瞭然",
+   "reading": "いちもくりょうぜん",
+   "meaning": "一目瞭然",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "グラフを[見|み]れば[一目瞭然|いちもくりょうぜん]だ。",
+   "example_zh": "看圖表就一目瞭然。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "明白",
+    "歴然"
+   ],
+   "review_status": "auto_checked",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03422",
+   "exercise": {
+    "type": "reading",
+    "question": "「一目瞭然」的讀音是？",
+    "options": [
+     "いちもくりょうせん",
+     "いぢもくりょうぜん",
+     "いちもくりょうぜん",
+     "いっちもくりょうぜん"
+    ],
+    "answer": 2,
+    "explanation": "一目瞭然（いちもくりょうぜん）：一目瞭然。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  }
+ ]
+}

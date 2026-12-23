@@ -1,0 +1,1977 @@
+{
+ "batch": "wA3",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到一萬個（分工 A：N5/N4 補缺）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "来る",
+   "reading": "くる",
+   "meaning": "來",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[友達|ともだち]が[家|いえ]に[来|き]ます。",
+   "example_zh": "朋友來我家。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "行く",
+    "帰る"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02728",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「来る」的讀音是？",
+    "options": [
+     "ぐる",
+     "だいりてん",
+     "よごす",
+     "くる"
+    ],
+    "answer": 3,
+    "explanation": "来る（くる）：來。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "書く",
+   "reading": "かく",
+   "meaning": "寫",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[友達|ともだち]に[手紙|てがみ]を[書|か]きます。",
+   "example_zh": "寫信給朋友。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "描く",
+    "掛く"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02729",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「書く」的讀音是？",
+    "options": [
+     "かく",
+     "かぐ",
+     "がく",
+     "もとめる"
+    ],
+    "answer": 0,
+    "explanation": "書く（かく）：寫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "飲む",
+   "reading": "のむ",
+   "meaning": "喝",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[毎朝|まいあさ]コーヒーを[飲|の]みます。",
+   "example_zh": "每天早上喝咖啡。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "読む",
+    "飲み"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02730",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「飲む」的讀音是？",
+    "options": [
+     "のむ",
+     "のうむ",
+     "かかえる",
+     "わりかん"
+    ],
+    "answer": 0,
+    "explanation": "飲む（のむ）：喝。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "無くす",
+   "reading": "なくす",
+   "meaning": "弄丟",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[電車|でんしゃ]で[傘|かさ]をなくしました。",
+   "example_zh": "把傘弄丟在電車上。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "落とす",
+    "忘れる"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02731",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「無くす」的讀音是？",
+    "options": [
+     "なくす",
+     "なぐす",
+     "なっくす",
+     "なくず"
+    ],
+    "answer": 0,
+    "explanation": "無くす（なくす）：弄丟。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "落ちる",
+   "reading": "おちる",
+   "meaning": "掉落",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[机|つくえ]から[本|ほん]が[落|お]ちました。",
+   "example_zh": "書從桌上掉下來了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "落とす",
+    "降りる"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02732",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「落ちる」的讀音是？",
+    "options": [
+     "おっちる",
+     "おぢる",
+     "おうちる",
+     "おちる"
+    ],
+    "answer": 3,
+    "explanation": "落ちる（おちる）：掉落。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "置く",
+   "reading": "おく",
+   "meaning": "放置",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "かばんを[椅子|いす]の[上|うえ]に[置|お]きます。",
+   "example_zh": "把包包放在椅子上。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "奥",
+    "起く"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02733",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「置く」的讀音是？",
+    "options": [
+     "おうく",
+     "おぐ",
+     "おく",
+     "きのう"
+    ],
+    "answer": 2,
+    "explanation": "置く（おく）：放置。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "押す",
+   "reading": "おす",
+   "meaning": "推；按",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "ボタンを[押|お]してください。",
+   "example_zh": "請按按鈕。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "引く",
+    "推す"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02734",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「押す」的讀音是？",
+    "options": [
+     "おず",
+     "おす",
+     "おうす",
+     "かんしん"
+    ],
+    "answer": 1,
+    "explanation": "押す（おす）：推；按。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "引く",
+   "reading": "ひく",
+   "meaning": "拉；查（字典）",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "ドアを[引|ひ]いて[開|あ]けます。",
+   "example_zh": "拉開門。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "弾く",
+    "押す"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02735",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「引く」的讀音是？",
+    "options": [
+     "ひく",
+     "ひぐ",
+     "びく",
+     "おみまい"
+    ],
+    "answer": 0,
+    "explanation": "引く（ひく）：拉；查（字典）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "弾く",
+   "reading": "ひく",
+   "meaning": "彈（樂器）",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[姉|あね]はピアノを[弾|ひ]きます。",
+   "example_zh": "姊姊彈鋼琴。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "引く",
+    "吹く"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02736",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「弾く」的讀音是？",
+    "options": [
+     "ひぐ",
+     "びく",
+     "ひく",
+     "かんり"
+    ],
+    "answer": 2,
+    "explanation": "弾く（ひく）：彈（樂器）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "吹く",
+   "reading": "ふく",
+   "meaning": "吹",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[今日|きょう]は[強|つよ]い[風|かぜ]が[吹|ふ]いています。",
+   "example_zh": "今天吹著強風。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "拭く",
+    "弾く"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02737",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「吹く」的讀音是？",
+    "options": [
+     "ふぐ",
+     "ぶく",
+     "せいかつひ",
+     "ふく"
+    ],
+    "answer": 3,
+    "explanation": "吹く（ふく）：吹。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "吸う",
+   "reading": "すう",
+   "meaning": "吸；抽（菸）",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "この[部屋|へや]でたばこを[吸|す]わないでください。",
+   "example_zh": "請不要在這個房間抽菸。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "吹く",
+    "飲む"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02738",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「吸う」的讀音是？",
+    "options": [
+     "すう",
+     "ずう",
+     "こちょう",
+     "つねに"
+    ],
+    "answer": 0,
+    "explanation": "吸う（すう）：吸；抽（菸）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "習う",
+   "reading": "ならう",
+   "meaning": "學習（跟人學）",
+   "pos": "動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[毎週|まいしゅう]ピアノを[習|なら]っています。",
+   "example_zh": "每週都在學鋼琴。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "学ぶ",
+    "倣う"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02739",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「習う」的讀音是？",
+    "options": [
+     "ならう",
+     "いりょう",
+     "ひはん",
+     "ぶんめい"
+    ],
+    "answer": 0,
+    "explanation": "習う（ならう）：學習（跟人學）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "散歩",
+   "reading": "さんぽ",
+   "meaning": "散步",
+   "pos": "名詞・サ變動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[晩ご飯|ばんごはん]のあとで[散歩|さんぽ]します。",
+   "example_zh": "晚餐後去散步。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "運動",
+    "旅行"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02740",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「散歩」的讀音是？",
+    "options": [
+     "さんぽ",
+     "ざんぽ",
+     "さんぽう",
+     "おそれいる"
+    ],
+    "answer": 0,
+    "explanation": "散歩（さんぽ）：散步。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "買い物",
+   "reading": "かいもの",
+   "meaning": "購物",
+   "pos": "名詞・サ變動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[週末|しゅうまつ]はデパートで[買い物|かいもの]をします。",
+   "example_zh": "週末在百貨公司購物。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "買う",
+    "買い物"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02741",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「買い物」的讀音是？",
+    "options": [
+     "かいもうの",
+     "かいもの",
+     "かいものう",
+     "がいもの"
+    ],
+    "answer": 1,
+    "explanation": "買い物（かいもの）：購物。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "食堂",
+   "reading": "しょくどう",
+   "meaning": "食堂",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[学生|がくせい][食堂|しょくどう]で[昼ご飯|ひるごはん]を[食|た]べました。",
+   "example_zh": "在學生食堂吃了午餐。",
+   "tags": {
+    "domain": [
+     "daily",
+     "school"
+    ]
+   },
+   "confusable": [
+    "食事",
+    "レストラン"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02742",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「食堂」的讀音是？",
+    "options": [
+     "しょうくどう",
+     "しょっくどう",
+     "じょくどう",
+     "しょくどう"
+    ],
+    "answer": 3,
+    "explanation": "食堂（しょくどう）：食堂。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "喫茶店",
+   "reading": "きっさてん",
+   "meaning": "咖啡廳",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[喫茶|きっさ][店|てん]で[友達|ともだち]と[話|はな]しました。",
+   "example_zh": "在咖啡廳和朋友聊天。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "カフェ",
+    "食堂"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02743",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「喫茶店」的讀音是？",
+    "options": [
+     "きっざてん",
+     "きっさてん",
+     "きっさでん",
+     "きさてん"
+    ],
+    "answer": 1,
+    "explanation": "喫茶店（きっさてん）：咖啡廳。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "レストラン",
+   "reading": "レストラン",
+   "meaning": "餐廳",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[駅|えき]の[近|ちか]くにいいレストランがあります。",
+   "example_zh": "車站附近有不錯的餐廳。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "食堂",
+    "喫茶店"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02744",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「レストラン」的意思是？",
+    "options": [
+     "批准、核准",
+     "貢獻",
+     "餐廳",
+     "捷徑"
+    ],
+    "answer": 2,
+    "explanation": "レストラン（名詞）：餐廳。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "デパート",
+   "reading": "デパート",
+   "meaning": "百貨公司",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "デパートで[服|ふく]を[買|か]いました。",
+   "example_zh": "在百貨公司買了衣服。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "スーパー",
+    "店"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02745",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「デパート」的意思是？",
+    "options": [
+     "疼痛",
+     "百貨公司",
+     "無聊的",
+     "悠閒地"
+    ],
+    "answer": 1,
+    "explanation": "デパート（名詞）：百貨公司。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "コンビニ",
+   "reading": "コンビニ",
+   "meaning": "便利商店",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[夜|よる]、コンビニでおにぎりを[買|か]いました。",
+   "example_zh": "晚上在便利商店買了飯糰。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "スーパー",
+    "売店"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02746",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「コンビニ」的意思是？",
+    "options": [
+     "輕鬆",
+     "萬一",
+     "奶奶；老太太",
+     "便利商店"
+    ],
+    "answer": 3,
+    "explanation": "コンビニ（名詞）：便利商店。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "おにぎり",
+   "reading": "おにぎり",
+   "meaning": "飯糰",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[昼ご飯|ひるごはん]におにぎりを[二|ふた]つ[食|た]べました。",
+   "example_zh": "午餐吃了兩個飯糰。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "弁当",
+    "寿司"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02747",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「おにぎり」的意思是？",
+    "options": [
+     "臥室",
+     "否定",
+     "飯糰",
+     "說不定、該不會"
+    ],
+    "answer": 2,
+    "explanation": "おにぎり（名詞）：飯糰。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "寿司",
+   "reading": "すし",
+   "meaning": "壽司",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[友達|ともだち]と[寿司|すし]を[食|た]べに[行|い]きました。",
+   "example_zh": "和朋友去吃了壽司。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "刺身",
+    "おにぎり"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02748",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「寿司」的讀音是？",
+    "options": [
+     "すじ",
+     "ずし",
+     "すぐれる",
+     "すし"
+    ],
+    "answer": 3,
+    "explanation": "寿司（すし）：壽司。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "カレー",
+   "reading": "カレー",
+   "meaning": "咖哩",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[今日|きょう]の[晩ご飯|ばんごはん]はカレーです。",
+   "example_zh": "今天的晚餐是咖哩。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "スープ",
+    "ラーメン"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02749",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「カレー」的意思是？",
+    "options": [
+     "計量",
+     "咖哩",
+     "響",
+     "麻煩、煩人"
+    ],
+    "answer": 1,
+    "explanation": "カレー（名詞）：咖哩。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ラーメン",
+   "reading": "ラーメン",
+   "meaning": "拉麵",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[寒|さむ]い[日|ひ]はラーメンが[食|た]べたくなります。",
+   "example_zh": "天冷的日子會想吃拉麵。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "うどん",
+    "そば"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02750",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ラーメン」的意思是？",
+    "options": [
+     "作家",
+     "肥皂",
+     "拉麵",
+     "看得見"
+    ],
+    "answer": 2,
+    "explanation": "ラーメン（名詞）：拉麵。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "うどん",
+   "reading": "うどん",
+   "meaning": "烏龍麵",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[昼ご飯|ひるごはん]はうどんにしました。",
+   "example_zh": "午餐決定吃烏龍麵。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "そば",
+    "ラーメン"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02751",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「うどん」的意思是？",
+    "options": [
+     "捷徑",
+     "稱讚",
+     "可怕的",
+     "烏龍麵"
+    ],
+    "answer": 3,
+    "explanation": "うどん（名詞）：烏龍麵。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "サンドイッチ",
+   "reading": "サンドイッチ",
+   "meaning": "三明治",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[朝ご飯|あさごはん]にサンドイッチを[食|た]べました。",
+   "example_zh": "早餐吃了三明治。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "パン",
+    "ハンバーガー"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02752",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「サンドイッチ」的意思是？",
+    "options": [
+     "三明治",
+     "股東",
+     "呼吸",
+     "悠閒地"
+    ],
+    "answer": 0,
+    "explanation": "サンドイッチ（名詞）：三明治。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "サラダ",
+   "reading": "サラダ",
+   "meaning": "沙拉",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[野菜|やさい]のサラダを[作|つく]りました。",
+   "example_zh": "做了蔬菜沙拉。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "スープ",
+    "野菜"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02753",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「サラダ」的意思是？",
+    "options": [
+     "投訴、抱怨",
+     "沙拉",
+     "黑板",
+     "樓梯"
+    ],
+    "answer": 1,
+    "explanation": "サラダ（名詞）：沙拉。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "スープ",
+   "reading": "スープ",
+   "meaning": "湯",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[熱|あつ]いスープを[飲|の]んで[温|あたた]まりました。",
+   "example_zh": "喝了熱湯暖和身子。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "サラダ",
+    "味噌汁"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02754",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「スープ」的意思是？",
+    "options": [
+     "末端",
+     "不久、即將",
+     "湯",
+     "給予"
+    ],
+    "answer": 2,
+    "explanation": "スープ（名詞）：湯。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "味噌汁",
+   "reading": "みそしる",
+   "meaning": "味噌湯",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[朝ご飯|あさごはん]にご[飯|はん]と[味噌|みそ][汁|しる]を[食|た]べます。",
+   "example_zh": "早餐吃飯和味噌湯。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "スープ",
+    "味噌"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02755",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「味噌汁」的讀音是？",
+    "options": [
+     "みそっしる",
+     "みそしる",
+     "みそうしる",
+     "みそじる"
+    ],
+    "answer": 1,
+    "explanation": "味噌汁（みそしる）：味噌湯。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "スプーン",
+   "reading": "スプーン",
+   "meaning": "湯匙",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "スプーンでスープを[飲|の]みます。",
+   "example_zh": "用湯匙喝湯。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "フォーク",
+    "ナイフ"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02756",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「スプーン」的意思是？",
+    "options": [
+     "絕美風景",
+     "糾葛、內心衝突",
+     "湯匙",
+     "原產地"
+    ],
+    "answer": 2,
+    "explanation": "スプーン（名詞）：湯匙。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "フォーク",
+   "reading": "フォーク",
+   "meaning": "叉子",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "フォークでケーキを[食|た]べます。",
+   "example_zh": "用叉子吃蛋糕。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "スプーン",
+    "ナイフ"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02757",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「フォーク」的意思是？",
+    "options": [
+     "擦拭",
+     "叉子",
+     "大雨",
+     "起因於"
+    ],
+    "answer": 1,
+    "explanation": "フォーク（名詞）：叉子。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ナイフ",
+   "reading": "ナイフ",
+   "meaning": "刀子",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "ナイフで[肉|にく]を[切|き]ります。",
+   "example_zh": "用刀子切肉。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "フォーク",
+    "包丁"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02758",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ナイフ」的意思是？",
+    "options": [
+     "受教、學習",
+     "避開",
+     "運氣",
+     "刀子"
+    ],
+    "answer": 3,
+    "explanation": "ナイフ（名詞）：刀子。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "箸",
+   "reading": "はし",
+   "meaning": "筷子",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[日本|にっぽん][人|にん]は[箸|はし]でご[飯|はん]を[食|た]べます。",
+   "example_zh": "日本人用筷子吃飯。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "橋",
+    "端"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02759",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「箸」的讀音是？",
+    "options": [
+     "はし",
+     "ばし",
+     "はじ",
+     "てすうりょう"
+    ],
+    "answer": 0,
+    "explanation": "箸（はし）：筷子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "皿",
+   "reading": "さら",
+   "meaning": "盤子",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "テーブルに[皿|さら]を[並|なら]べます。",
+   "example_zh": "把盤子排在桌上。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "茶碗",
+    "更"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02760",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「皿」的讀音是？",
+    "options": [
+     "さら",
+     "ざら",
+     "くつした",
+     "こうよう"
+    ],
+    "answer": 0,
+    "explanation": "皿（さら）：盤子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "コップ",
+   "reading": "コップ",
+   "meaning": "杯子",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "コップに[水|みず]を[入|い]れます。",
+   "example_zh": "把水倒進杯子裡。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "カップ",
+    "茶碗"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02761",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「コップ」的意思是？",
+    "options": [
+     "治療費",
+     "杯子",
+     "美髮師",
+     "自由"
+    ],
+    "answer": 1,
+    "explanation": "コップ（名詞）：杯子。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "茶碗",
+   "reading": "ちゃわん",
+   "meaning": "飯碗",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[茶碗|ちゃわん]にご[飯|はん]を[入|い]れてください。",
+   "example_zh": "請把飯盛進碗裡。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "皿",
+    "コップ"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02762",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「茶碗」的讀音是？",
+    "options": [
+     "ちゃわん",
+     "ぢゃわん",
+     "つける",
+     "したく"
+    ],
+    "answer": 0,
+    "explanation": "茶碗（ちゃわん）：飯碗。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "どんどん",
+   "reading": "どんどん",
+   "meaning": "接連不斷地；越來越",
+   "pos": "副詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[日本|にっぽん][語|ご]がどんどん[上手|じょうず]になります。",
+   "example_zh": "日文越來越好。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "だんだん",
+    "ぐんぐん"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02763",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「どんどん」的意思是？",
+    "options": [
+     "相信",
+     "付款",
+     "澀的、沉穩的",
+     "接連不斷地；越來越"
+    ],
+    "answer": 3,
+    "explanation": "どんどん（副詞）：接連不斷地；越來越。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "いろいろ",
+   "reading": "いろいろ",
+   "meaning": "各式各樣",
+   "pos": "形容動詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[店|みせ]にはいろいろな[種類|しゅるい]のパンがあります。",
+   "example_zh": "店裡有各種麵包。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "様々",
+    "色々"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02764",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「いろいろ」的意思是？",
+    "options": [
+     "表達",
+     "各式各樣",
+     "記者",
+     "締結"
+    ],
+    "answer": 1,
+    "explanation": "いろいろ（形容動詞）：各式各樣。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "初めて",
+   "reading": "はじめて",
+   "meaning": "第一次",
+   "pos": "副詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[日本|にっぽん]へ[来|き]たのは[初|はじ]めてです。",
+   "example_zh": "我是第一次來日本。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "初め",
+    "最初"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02765",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「初めて」的讀音是？",
+    "options": [
+     "はじめで",
+     "はしめて",
+     "ばじめて",
+     "はじめて"
+    ],
+    "answer": 3,
+    "explanation": "初めて（はじめて）：第一次。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "すぐに",
+   "reading": "すぐに",
+   "meaning": "立刻",
+   "pos": "副詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[分|わ]からないときはすぐに[聞|き]いてください。",
+   "example_zh": "不懂的時候請馬上問。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "すぐ",
+    "さっそく"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02766",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「すぐに」的意思是？",
+    "options": [
+     "趕緊",
+     "削減；削",
+     "立刻",
+     "中止"
+    ],
+    "answer": 2,
+    "explanation": "すぐに（副詞）：立刻。",
+    "auto": true
+   }
+  }
+ ]
+}

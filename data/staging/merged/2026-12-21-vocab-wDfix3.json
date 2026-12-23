@@ -1,0 +1,697 @@
+{
+ "batch": "wDfix3",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "分工D 修正（振假名／confusable）",
+ "items": [
+  {
+   "word": "全体",
+   "reading": "ぜんたい",
+   "meaning": "整體",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ][全体|ぜんたい]で[新|あたら]しい[目標|もくひょう]に[取|と]り[組|く]む。",
+   "example_zh": "整個公司致力於新的目標。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "全部",
+    "全員"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03985",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「全体」的讀音是？",
+    "options": [
+     "ぜんったい",
+     "せんたい",
+     "ぜんだい",
+     "ぜんたい"
+    ],
+    "answer": 3,
+    "explanation": "全体（ぜんたい）：整體。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "団体",
+   "reading": "だんたい",
+   "meaning": "團體",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[旅行|りょこう]は[団体|だんたい]で[申|もう]し[込|こ]むと[安|やす]くなる。",
+   "example_zh": "旅行以團體報名會比較便宜。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated",
+    "register": "keigo",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "集団",
+    "組織"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03995",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「団体」的讀音是？",
+    "options": [
+     "だんだい",
+     "だんたい",
+     "たんたい",
+     "だんったい"
+    ],
+    "answer": 1,
+    "explanation": "団体（だんたい）：團體。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "地元",
+   "reading": "じもと",
+   "meaning": "當地、本地",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[休|やす]みの[日|ひ]は[地元|じもと]の[店|みせ]で[買|か]い[物|もの]をする。",
+   "example_zh": "假日在當地的店購物。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "故郷",
+    "地域"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03998",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「地元」的讀音是？",
+    "options": [
+     "じもど",
+     "じもと",
+     "しもと",
+     "じもとう"
+    ],
+    "answer": 1,
+    "explanation": "地元（じもと）：當地、本地。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "従来",
+   "reading": "じゅうらい",
+   "meaning": "以往",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[従来|じゅうらい]の[方法|ほうほう]では[間|ま]に[合|あ]わなくなった。",
+   "example_zh": "以往的方法已經來不及了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "以前",
+    "従事"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04006",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「従来」的讀音是？",
+    "options": [
+     "しゅうらい",
+     "じゅうらい",
+     "あぷり",
+     "おぎなう"
+    ],
+    "answer": 1,
+    "explanation": "従来（じゅうらい）：以往。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "軍事",
+   "reading": "ぐんじ",
+   "meaning": "軍事",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[軍事|ぐんじ]の[問題|もんだい]は[国際|こくさい][会議|かいぎ]でも[話|はな]し[合|あ]われた。",
+   "example_zh": "軍事問題也在國際會議上被討論。",
+   "tags": {
+    "domain": [
+     "politics"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "戦争",
+    "事業"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04033",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「軍事」的讀音是？",
+    "options": [
+     "くんじ",
+     "ぐんし",
+     "じつげん",
+     "ぐんじ"
+    ],
+    "answer": 3,
+    "explanation": "軍事（ぐんじ）：軍事。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "大使",
+   "reading": "たいし",
+   "meaning": "大使",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[日本|にほん]の[大使|たいし]が[会議|かいぎ]に[出席|しゅっせき]した。",
+   "example_zh": "日本大使出席了會議。",
+   "tags": {
+    "domain": [
+     "politics"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "公使",
+    "大臣"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04067",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「大使」的讀音是？",
+    "options": [
+     "たいし",
+     "たいじ",
+     "だいし",
+     "あっさり"
+    ],
+    "answer": 0,
+    "explanation": "大使（たいし）：大使。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "延長",
+   "reading": "えんちょう",
+   "meaning": "延長",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[試合|しあい]は[引|ひ]き[分|わ]けで[延長|えんちょう]になった。",
+   "example_zh": "比賽平手而進入延長賽。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "延期",
+    "長期"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04075",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「延長」的讀音是？",
+    "options": [
+     "えんちょう",
+     "えんちょ",
+     "えんっちょう",
+     "えんぢょう"
+    ],
+    "answer": 0,
+    "explanation": "延長（えんちょう）：延長。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "文書",
+   "reading": "ぶんしょ",
+   "meaning": "文件",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[大切|たいせつ]な[文書|ぶんしょ]は[鍵|かぎ]のある[引|ひ]き[出|だ]しに[入|い]れる。",
+   "example_zh": "重要文件放進有鎖的抽屜。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "書類",
+    "文章"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04085",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「文書」的讀音是？",
+    "options": [
+     "ぶんじょ",
+     "ぶんしょ",
+     "ふんしょ",
+     "ぶんしょう"
+    ],
+    "answer": 1,
+    "explanation": "文書（ぶんしょ）：文件。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "組合",
+   "reading": "くみあい",
+   "meaning": "工會、組合",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[労働|ろうどう][者|しゃ]は[組合|くみあい]を[作|つく]って[会社|かいしゃ]と[話|はな]し[合|あ]った。",
+   "example_zh": "勞工成立工會與公司協商。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "協会",
+    "組織"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04237",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「組合」的讀音是？",
+    "options": [
+     "ぐみあい",
+     "くみあい",
+     "しょうじ",
+     "おんなのひと"
+    ],
+    "answer": 1,
+    "explanation": "組合（くみあい）：工會、組合。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "表現",
+   "reading": "ひょうげん",
+   "meaning": "表達、表現",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[気持|きも]ちを[日本|にほん][語|ご]で[表現|ひょうげん]するのは[難|むずか]しい。",
+   "example_zh": "用日語表達心情很難。",
+   "tags": {
+    "domain": [
+     "culture"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "表示",
+    "発表"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04249",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「表現」的讀音是？",
+    "options": [
+     "ひょうげん",
+     "びょうげん",
+     "ひょうけん",
+     "ひょげん"
+    ],
+    "answer": 0,
+    "explanation": "表現（ひょうげん）：表達、表現。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "進出",
+   "reading": "しんしゅつ",
+   "meaning": "進軍、進入",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[日本|にほん]の[会社|かいしゃ]が[海外|かいがい]の[市場|しじょう]へ[進出|しんしゅつ]した。",
+   "example_zh": "日本公司進入了海外市場。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "進歩",
+    "出身"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04261",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「進出」的讀音是？",
+    "options": [
+     "しんしゅづ",
+     "じんしゅつ",
+     "しんしゅつ",
+     "しんじゅつ"
+    ],
+    "answer": 2,
+    "explanation": "進出（しんしゅつ）：進軍、進入。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "首都",
+   "reading": "しゅと",
+   "meaning": "首都",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[日本|にほん]の[首都|しゅと]は[東京|とうきょう]だ。",
+   "example_zh": "日本的首都是東京。",
+   "tags": {
+    "domain": [
+     "politics"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "都市",
+    "首相"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04272",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「首都」的讀音是？",
+    "options": [
+     "しゅと",
+     "じゅと",
+     "しゅとう",
+     "しゅど"
+    ],
+    "answer": 0,
+    "explanation": "首都（しゅと）：首都。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "日常",
+   "reading": "にちじょう",
+   "meaning": "日常",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[日常|にちじょう]の[会話|かいわ]なら[日本|にほん][語|ご]で[困|こま]らない。",
+   "example_zh": "日常對話的話，用日語沒問題。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "普段",
+    "平常"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04331",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「日常」的讀音是？",
+    "options": [
+     "にっちじょう",
+     "にちしょう",
+     "にぢじょう",
+     "にちじょう"
+    ],
+    "answer": 3,
+    "explanation": "日常（にちじょう）：日常。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

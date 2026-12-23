@@ -1,0 +1,426 @@
+{
+ "batch": "wF3",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到 1 萬個（N1 分工 F）",
+ "items": [
+  {
+   "word": "理念",
+   "reading": "りねん",
+   "meaning": "理念",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]の[経営|けいえい][理念|りねん]を[掲|かか]げる。",
+   "example_zh": "揭示公司的經營理念。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "信念",
+    "思想"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04254",
+   "exercise": {
+    "type": "reading",
+    "question": "「理念」的讀音是？",
+    "options": [
+     "ふせぐ",
+     "りねん",
+     "すーぱー",
+     "てんかん"
+    ],
+    "answer": 1,
+    "explanation": "理念（りねん）：理念。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04349"
+   ]
+  },
+  {
+   "word": "意向",
+   "reading": "いこう",
+   "meaning": "意向",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[本人|ほんにん]の[意向|いこう]を[確認|かくにん]する。",
+   "example_zh": "確認本人的意向。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "意図",
+    "考え"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04267",
+   "exercise": {
+    "type": "reading",
+    "question": "「意向」的讀音是？",
+    "options": [
+     "いっこう",
+     "いこ",
+     "いこう",
+     "いごう"
+    ],
+    "answer": 2,
+    "explanation": "意向（いこう）：意向。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04008"
+   ]
+  },
+  {
+   "word": "独自",
+   "reading": "どくじ",
+   "meaning": "獨特、自己的",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[独自|どくじ]の[方法|ほうほう]で[問題|もんだい]を[解決|かいけつ]した。",
+   "example_zh": "用自己獨特的方法解決了問題。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "独特",
+    "固有"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04304",
+   "exercise": {
+    "type": "reading",
+    "question": "「独自」的讀音是？",
+    "options": [
+     "とくじ",
+     "どくじ",
+     "どっくじ",
+     "どくし"
+    ],
+    "answer": 1,
+    "explanation": "独自（どくじ）：獨特、自己的。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04222"
+   ]
+  },
+  {
+   "word": "特殊",
+   "reading": "とくしゅ",
+   "meaning": "特殊",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[特殊|とくしゅ]な[事情|じじょう]がある[場合|ばあい]は[相談|そうだん]してください。",
+   "example_zh": "有特殊情況時請洽詢。",
+   "tags": {
+    "domain": [
+     "business",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "keigo",
+    "similar": []
+   },
+   "confusable": [
+    "特別",
+    "特異"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04308",
+   "exercise": {
+    "type": "reading",
+    "question": "「特殊」的讀音是？",
+    "options": [
+     "とっくしゅ",
+     "とくしゅ",
+     "とくじゅ",
+     "とくっしゅ"
+    ],
+    "answer": 1,
+    "explanation": "特殊（とくしゅ）：特殊。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-03911"
+   ]
+  },
+  {
+   "word": "決意",
+   "reading": "けつい",
+   "meaning": "決心",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[留学|りゅうがく]を[決意|けつい]した。",
+   "example_zh": "他下定決心要留學。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "決心",
+    "決断"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04324",
+   "exercise": {
+    "type": "reading",
+    "question": "「決意」的讀音是？",
+    "options": [
+     "けづい",
+     "けっつい",
+     "けつい",
+     "げつい"
+    ],
+    "answer": 2,
+    "explanation": "決意（けつい）：決心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04339"
+   ]
+  },
+  {
+   "word": "不信",
+   "reading": "ふしん",
+   "meaning": "不信任",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[政治|せいじ]への[不信|ふしん]が[高|たか]まっている。",
+   "example_zh": "對政治的不信任感升高了。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "不審",
+    "疑い"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04338",
+   "exercise": {
+    "type": "reading",
+    "question": "「不信」的讀音是？",
+    "options": [
+     "ふじん",
+     "ふっしん",
+     "ぶしん",
+     "ふしん"
+    ],
+    "answer": 3,
+    "explanation": "不信（ふしん）：不信任。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04274"
+   ]
+  },
+  {
+   "word": "名誉",
+   "reading": "めいよ",
+   "meaning": "名譽",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[名誉|めいよ]を[傷|きず]つけられて[訴|うった]えた。",
+   "example_zh": "名譽受損而提告。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated",
+    "register": "plain",
+    "similar": []
+   },
+   "confusable": [
+    "栄誉",
+    "誉れ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04378",
+   "exercise": {
+    "type": "reading",
+    "question": "「名誉」的讀音是？",
+    "options": [
+     "めいよう",
+     "めんぼく",
+     "めいよ",
+     "ほうもん"
+    ],
+    "answer": 2,
+    "explanation": "名誉（めいよ）：名譽。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04060"
+   ]
+  }
+ ]
+}

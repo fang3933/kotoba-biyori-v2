@@ -1,0 +1,3527 @@
+{
+ "batch": "wE5",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到 1 萬（分工 E：N2 動詞・形容詞・副詞・接続詞・慣用句）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "足を運ぶ",
+   "reading": "あしをはこぶ",
+   "meaning": "親自前往",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[現地|げんち]まで[足|あし]を[運|はこ]んで、[状況|じょうきょう]を[確|たし]かめた。",
+   "example_zh": "我親自前往當地確認了狀況。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "足を引っ張る",
+    "足が出る"
+   ],
+   "id": "V-05521",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「足を運ぶ」的讀音是？",
+    "options": [
+     "あしをばこぶ",
+     "あしをはごぶ",
+     "あしをはこぶ",
+     "あしをはこうぶ"
+    ],
+    "answer": 2,
+    "explanation": "足を運ぶ（あしをはこぶ）：親自前往。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "足を引っ張る",
+   "reading": "あしをひっぱる",
+   "meaning": "扯後腿",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[自分|じぶん]のミスでチームの[足|あし]を[引っ張|ひっぱ]ってしまった。",
+   "example_zh": "我因為自己的失誤拖累了團隊。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "足を運ぶ",
+    "足が出る"
+   ],
+   "id": "V-05522",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「足を引っ張る」的讀音是？",
+    "options": [
+     "あじをひっぱる",
+     "あしをひっぱる",
+     "あしをひぱる",
+     "あっしをひっぱる"
+    ],
+    "answer": 1,
+    "explanation": "足を引っ張る（あしをひっぱる）：扯後腿。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "足が出る",
+   "reading": "あしがでる",
+   "meaning": "超出預算",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[旅行|りょこう]の[費用|ひよう]が、[予算|よさん]より[足|あし]が[出|で]てしまった。",
+   "example_zh": "旅行費用超出了預算。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "足を運ぶ",
+    "足を引っ張る"
+   ],
+   "id": "V-05523",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「足が出る」的讀音是？",
+    "options": [
+     "あしがでる",
+     "あじがでる",
+     "あっしがでる",
+     "あしかでる"
+    ],
+    "answer": 0,
+    "explanation": "足が出る（あしがでる）：超出預算。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "頭が下がる",
+   "reading": "あたまがさがる",
+   "meaning": "令人敬佩",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[毎日|まいにち]ボランティアを[続|つづ]ける[姿|すがた]には、[頭|あたま]が[下|さ]がる。",
+   "example_zh": "看到他每天持續做志工的身影，令人敬佩。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "頭を下げる",
+    "頭を抱える"
+   ],
+   "id": "V-05524",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「頭が下がる」的讀音是？",
+    "options": [
+     "あたまがさがる",
+     "あたまがっさがる",
+     "あたまかさがる",
+     "あたまがざがる"
+    ],
+    "answer": 0,
+    "explanation": "頭が下がる（あたまがさがる）：令人敬佩。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "頭を下げる",
+   "reading": "あたまをさげる",
+   "meaning": "低頭、道歉、拜託",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[失敗|しっぱい]を[認|みと]めて、[深|ふか]く[頭|あたま]を[下|さ]げた。",
+   "example_zh": "他承認失敗，深深低頭道歉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "頭が下がる",
+    "頭を抱える"
+   ],
+   "id": "V-05525",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「頭を下げる」的讀音是？",
+    "options": [
+     "あたまをざげる",
+     "あたまをさげる",
+     "あったまをさげる",
+     "あたまをさける"
+    ],
+    "answer": 1,
+    "explanation": "頭を下げる（あたまをさげる）：低頭、道歉、拜託。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "頭を抱える",
+   "reading": "あたまをかかえる",
+   "meaning": "傷腦筋",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[予想|よそう][外|がい]の[問題|もんだい]に、みんなが[頭|あたま]を[抱|かか]えている。",
+   "example_zh": "大家都為意想不到的問題傷透腦筋。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "頭を下げる",
+    "頭が痛い"
+   ],
+   "id": "V-05526",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「頭を抱える」的讀音是？",
+    "options": [
+     "あたまをかっかえる",
+     "あたまをかがえる",
+     "あだまをかかえる",
+     "あたまをかかえる"
+    ],
+    "answer": 3,
+    "explanation": "頭を抱える（あたまをかかえる）：傷腦筋。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "頭が痛い",
+   "reading": "あたまがいたい",
+   "meaning": "頭痛、煩惱",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[子供|こども]の[成績|せいせき]のことで、[頭|あたま]が[痛|いた]い。",
+   "example_zh": "為了孩子的成績很頭痛。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "頭を抱える",
+    "耳が痛い"
+   ],
+   "id": "V-05527",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「頭が痛い」的讀音是？",
+    "options": [
+     "あたまがいだい",
+     "あったまがいたい",
+     "あだまがいたい",
+     "あたまがいたい"
+    ],
+    "answer": 3,
+    "explanation": "頭が痛い（あたまがいたい）：頭痛、煩惱。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "耳が痛い",
+   "reading": "みみがいたい",
+   "meaning": "刺耳、被說中痛處",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[先生|せんせい]の[言|い]うことは、[耳|みみ]が[痛|いた]い[話|はなし]ばかりだ。",
+   "example_zh": "老師說的盡是些刺耳的話。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "頭が痛い",
+    "耳を貸す"
+   ],
+   "id": "V-05528",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「耳が痛い」的讀音是？",
+    "options": [
+     "みみがいったい",
+     "みみがいたい",
+     "みみがいだい",
+     "みみかいたい"
+    ],
+    "answer": 1,
+    "explanation": "耳が痛い（みみがいたい）：刺耳、被說中痛處。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "耳を貸す",
+   "reading": "みみをかす",
+   "meaning": "聽取、願意聽",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は、[他人|たにん]の[意見|いけん]にまったく[耳|みみ]を[貸|か]さない。",
+   "example_zh": "他完全不聽別人的意見。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "耳が痛い",
+    "耳にする"
+   ],
+   "id": "V-05529",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「耳を貸す」的讀音是？",
+    "options": [
+     "みみをがす",
+     "みみをっかす",
+     "みみをかず",
+     "みみをかす"
+    ],
+    "answer": 3,
+    "explanation": "耳を貸す（みみをかす）：聽取、願意聽。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "耳にする",
+   "reading": "みみにする",
+   "meaning": "聽到",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[最近|さいきん]、[妙|みょう]なうわさを[耳|みみ]にした。",
+   "example_zh": "我最近聽到了奇怪的傳聞。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "耳を貸す",
+    "耳に入る"
+   ],
+   "id": "V-05530",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「耳にする」的讀音是？",
+    "options": [
+     "みみにっする",
+     "みみにする",
+     "みみにずる",
+     "えんしゅつ"
+    ],
+    "answer": 1,
+    "explanation": "耳にする（みみにする）：聽到。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "目が高い",
+   "reading": "めがたかい",
+   "meaning": "眼光好",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "この[絵|え]を[選|えら]ぶとは、お[目|め]が[高|たか]いですね。",
+   "example_zh": "選了這幅畫，您真有眼光。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "目が利く",
+    "目がない"
+   ],
+   "id": "V-05531",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「目が高い」的讀音是？",
+    "options": [
+     "めがたかい",
+     "めがたがい",
+     "めがだかい",
+     "めかたかい"
+    ],
+    "answer": 0,
+    "explanation": "目が高い（めがたかい）：眼光好。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "目がない",
+   "reading": "めがない",
+   "meaning": "極愛、無法抗拒",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[私|わたくし]は、[甘|あま]いものには[目|め]がない。",
+   "example_zh": "我對甜食毫無抵抗力。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "目が高い",
+    "目が回る"
+   ],
+   "id": "V-05532",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「目がない」的讀音是？",
+    "options": [
+     "めかない",
+     "よわい",
+     "めがない",
+     "あいて"
+    ],
+    "answer": 2,
+    "explanation": "目がない（めがない）：極愛、無法抗拒。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "目が回る",
+   "reading": "めがまわる",
+   "meaning": "忙得團團轉、頭暈",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[年末|ねんまつ]は、[目|め]が[回|まわ]るほど[忙|いそが]しい。",
+   "example_zh": "年底忙得團團轉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "目がない",
+    "目を回す"
+   ],
+   "id": "V-05533",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「目が回る」的讀音是？",
+    "options": [
+     "めがまわる",
+     "めかまわる",
+     "ごにゅうきん",
+     "おく"
+    ],
+    "answer": 0,
+    "explanation": "目が回る（めがまわる）：忙得團團轉、頭暈。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "目を通す",
+   "reading": "めをとおす",
+   "meaning": "過目、瀏覽",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[会議|かいぎ]の[前|まえ]に、[資料|しりょう]に[目|め]を[通|とお]しておいてください。",
+   "example_zh": "開會前請先看過資料。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "目を向ける",
+    "目に付く"
+   ],
+   "id": "V-05534",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「目を通す」的讀音是？",
+    "options": [
+     "めをとおず",
+     "めをとおうす",
+     "めをとおす",
+     "めをどおす"
+    ],
+    "answer": 2,
+    "explanation": "目を通す（めをとおす）：過目、瀏覽。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "目に付く",
+   "reading": "めにつく",
+   "meaning": "顯眼、引人注意",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "ゴミが[目|め]に[付|つ]いて、[気分|きぶん]が[悪|わる]くなった。",
+   "example_zh": "垃圾很顯眼，讓人心情變差。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "目を通す",
+    "目立つ"
+   ],
+   "id": "V-05535",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「目に付く」的讀音是？",
+    "options": [
+     "めにつぐ",
+     "めにっつく",
+     "めにづく",
+     "めにつく"
+    ],
+    "answer": 3,
+    "explanation": "目に付く（めにつく）：顯眼、引人注意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "目を向ける",
+   "reading": "めをむける",
+   "meaning": "把目光轉向、關注",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[企業|きぎょう]は、[環境|かんきょう][問題|もんだい]にも[目|め]を[向|む]けるべきだ。",
+   "example_zh": "企業也該關注環境問題。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "目を通す",
+    "目に付く"
+   ],
+   "id": "V-05536",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「目を向ける」的讀音是？",
+    "options": [
+     "めをむげる",
+     "めをむっける",
+     "てらす",
+     "めをむける"
+    ],
+    "answer": 3,
+    "explanation": "目を向ける（めをむける）：把目光轉向、關注。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "鼻が高い",
+   "reading": "はながたかい",
+   "meaning": "驕傲、得意",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[息子|むすこ]が[優勝|ゆうしょう]して、[親|おや]として[鼻|はな]が[高|たか]い。",
+   "example_zh": "兒子奪冠，身為父母很驕傲。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "鼻につく",
+    "顔が広い"
+   ],
+   "id": "V-05537",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「鼻が高い」的讀音是？",
+    "options": [
+     "はなかたかい",
+     "はながたっかい",
+     "はながったかい",
+     "はながたかい"
+    ],
+    "answer": 3,
+    "explanation": "鼻が高い（はながたかい）：驕傲、得意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "鼻につく",
+   "reading": "はなにつく",
+   "meaning": "令人生厭",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[自慢|じまん][話|はなし]は、だんだん[鼻|はな]につく。",
+   "example_zh": "他的自誇漸漸讓人生厭。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "鼻が高い",
+    "気に障る"
+   ],
+   "id": "V-05538",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「鼻につく」的讀音是？",
+    "options": [
+     "はなにづく",
+     "ばなにつく",
+     "はなにっつく",
+     "はなにつく"
+    ],
+    "answer": 3,
+    "explanation": "鼻につく（はなにつく）：令人生厭。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "顔が広い",
+   "reading": "かおがひろい",
+   "meaning": "交遊廣闊",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[顔|かお]が[広|ひろ]いので、いろいろな[人|ひと]を[紹介|しょうかい]してくれる。",
+   "example_zh": "他交遊廣闊，會介紹各種人給我。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "顔が立つ",
+    "顔が利く"
+   ],
+   "id": "V-05539",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「顔が広い」的讀音是？",
+    "options": [
+     "かおがひろうい",
+     "かおがひろい",
+     "かおがびろい",
+     "がおがひろい"
+    ],
+    "answer": 1,
+    "explanation": "顔が広い（かおがひろい）：交遊廣闊。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "顔が立つ",
+   "reading": "かおがたつ",
+   "meaning": "有面子",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "あなたが[来|き]てくれれば、[私|わたくし]の[顔|かお]が[立|た]つ。",
+   "example_zh": "你要是能來，我就有面子了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "顔が広い",
+    "顔を立てる"
+   ],
+   "id": "V-05540",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「顔が立つ」的讀音是？",
+    "options": [
+     "かおがたつ",
+     "かおがたづ",
+     "かおうがたつ",
+     "かおがだつ"
+    ],
+    "answer": 0,
+    "explanation": "顔が立つ（かおがたつ）：有面子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "顔を立てる",
+   "reading": "かおをたてる",
+   "meaning": "給面子",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[先輩|せんぱい]の[顔|かお]を[立|た]てて、その[場|ば]は[黙|だま]っていた。",
+   "example_zh": "我給學長面子，當場保持沉默。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "顔が立つ",
+    "顔が利く"
+   ],
+   "id": "V-05541",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「顔を立てる」的讀音是？",
+    "options": [
+     "かおをたってる",
+     "がおをたてる",
+     "かおをたでる",
+     "かおをたてる"
+    ],
+    "answer": 3,
+    "explanation": "顔を立てる（かおをたてる）：給面子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "顔を出す",
+   "reading": "かおをだす",
+   "meaning": "露面、到場",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[仕事|しごと]の[帰|かえ]りに、[飲み会|のみかい]に[顔|かお]を[出|だ]した。",
+   "example_zh": "下班後我到飲酒聚會露了個臉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "顔を合わせる",
+    "顔が広い"
+   ],
+   "id": "V-05542",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「顔を出す」的讀音是？",
+    "options": [
+     "かおをたす",
+     "かおをだす",
+     "がおをだす",
+     "かおうをだす"
+    ],
+    "answer": 1,
+    "explanation": "顔を出す（かおをだす）：露面、到場。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "口が堅い",
+   "reading": "くちがかたい",
+   "meaning": "守口如瓶",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[口|くち]が[堅|かた]いから、[安心|あんしん]して[話|はな]せる。",
+   "example_zh": "他守口如瓶，可以放心說。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "口が軽い",
+    "口が悪い"
+   ],
+   "id": "V-05543",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「口が堅い」的讀音是？",
+    "options": [
+     "くっちがかたい",
+     "くちががたい",
+     "くちがかたい",
+     "くぢがかたい"
+    ],
+    "answer": 2,
+    "explanation": "口が堅い（くちがかたい）：守口如瓶。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "口が軽い",
+   "reading": "くちがかるい",
+   "meaning": "大嘴巴",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[口|くち]が[軽|かる]い[人|ひと]には、[秘密|ひみつ]を[話|はな]さないほうがいい。",
+   "example_zh": "不要對大嘴巴說秘密比較好。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "口が堅い",
+    "口が悪い"
+   ],
+   "id": "V-05544",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「口が軽い」的讀音是？",
+    "options": [
+     "くちかかるい",
+     "くぢがかるい",
+     "くちがっかるい",
+     "くちがかるい"
+    ],
+    "answer": 3,
+    "explanation": "口が軽い（くちがかるい）：大嘴巴。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "口が悪い",
+   "reading": "くちがわるい",
+   "meaning": "說話刻薄",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[祖母|そぼ]は[口|くち]が[悪|わる]いが、[本当|ほんとう]は[優|やさ]しい[人|ひと]だ。",
+   "example_zh": "奶奶說話刻薄，其實是個溫柔的人。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "口が軽い",
+    "口が堅い"
+   ],
+   "id": "V-05545",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「口が悪い」的讀音是？",
+    "options": [
+     "くちかわるい",
+     "くぢがわるい",
+     "くっちがわるい",
+     "くちがわるい"
+    ],
+    "answer": 3,
+    "explanation": "口が悪い（くちがわるい）：說話刻薄。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "口を出す",
+   "reading": "くちをだす",
+   "meaning": "插嘴、干涉",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[他人|たにん]の[仕事|しごと]に、むやみに[口|くち]を[出|だ]さないでください。",
+   "example_zh": "請不要隨便干涉別人的工作。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "口を挟む",
+    "手を出す"
+   ],
+   "id": "V-05546",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「口を出す」的讀音是？",
+    "options": [
+     "くちをたす",
+     "くぢをだす",
+     "くちをだす",
+     "くちをだず"
+    ],
+    "answer": 2,
+    "explanation": "口を出す（くちをだす）：插嘴、干涉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手を出す",
+   "reading": "てをだす",
+   "meaning": "插手、動手",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[事業|じぎょう]に、[手|て]を[出|だ]すのはまだ[早|はや]い。",
+   "example_zh": "現在插手新事業還太早。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "手を貸す",
+    "手を引く"
+   ],
+   "id": "V-05547",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手を出す」的讀音是？",
+    "options": [
+     "でをだす",
+     "てをたす",
+     "てをだす",
+     "てをだず"
+    ],
+    "answer": 2,
+    "explanation": "手を出す（てをだす）：插手、動手。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手を貸す",
+   "reading": "てをかす",
+   "meaning": "幫忙",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[重|おも]い[荷物|にもつ]を[持|も]っていたので、[手|て]を[貸|か]した。",
+   "example_zh": "他拿著很重的行李，所以我幫了忙。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "手を出す",
+    "手を引く"
+   ],
+   "id": "V-05548",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手を貸す」的讀音是？",
+    "options": [
+     "てをかす",
+     "てをがす",
+     "てをかず",
+     "てをっかす"
+    ],
+    "answer": 0,
+    "explanation": "手を貸す（てをかす）：幫忙。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手を引く",
+   "reading": "てをひく",
+   "meaning": "撒手、退出",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]は、[赤字|あかじ]の[事業|じぎょう]から[手|て]を[引|ひ]くことにした。",
+   "example_zh": "公司決定從虧損的事業撤手。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "手を出す",
+    "手を貸す"
+   ],
+   "id": "V-05549",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手を引く」的讀音是？",
+    "options": [
+     "てをひぐ",
+     "でをひく",
+     "てをびく",
+     "てをひく"
+    ],
+    "answer": 3,
+    "explanation": "手を引く（てをひく）：撒手、退出。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手に入れる",
+   "reading": "てにいれる",
+   "meaning": "得到、入手",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "ずっと[欲|ほ]しかった[本|ほん]を、やっと[手|て]に[入|い]れた。",
+   "example_zh": "我終於得到了一直想要的書。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "手に入る",
+    "手に取る"
+   ],
+   "id": "V-05550",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手に入れる」的讀音是？",
+    "options": [
+     "でにいれる",
+     "てにいれる",
+     "へんかく",
+     "あたまがさがる"
+    ],
+    "answer": 1,
+    "explanation": "手に入れる（てにいれる）：得到、入手。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手に入る",
+   "reading": "てにはいる",
+   "meaning": "到手、能買到",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "この[部品|ぶひん]は、[国内|こくない]では[手|て]に[入|はい]らない。",
+   "example_zh": "這個零件在國內買不到。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "手に入れる",
+    "手に取る"
+   ],
+   "id": "V-05551",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手に入る」的讀音是？",
+    "options": [
+     "てにはいる",
+     "でにはいる",
+     "てにばいる",
+     "わすれる"
+    ],
+    "answer": 0,
+    "explanation": "手に入る（てにはいる）：到手、能買到。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手に付かない",
+   "reading": "てにつかない",
+   "meaning": "無心做(事)",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[心配|しんぱい][事|こと]があって、[仕事|しごと]が[手|て]に[付|つ]かない。",
+   "example_zh": "因為有煩心事，沒辦法專心工作。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "手が空く",
+    "手が回らない"
+   ],
+   "id": "V-05552",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手に付かない」的讀音是？",
+    "options": [
+     "てにつっかない",
+     "てにつかない",
+     "でにつかない",
+     "てにっつかない"
+    ],
+    "answer": 1,
+    "explanation": "手に付かない（てにつかない）：無心做(事)。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手が回らない",
+   "reading": "てがまわらない",
+   "meaning": "忙不過來",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[人手|ひとで]が[足|た]りなくて、[掃除|そうじ]まで[手|て]が[回|まわ]らない。",
+   "example_zh": "人手不足，連打掃都顧不上。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "手が空く",
+    "手に付かない"
+   ],
+   "id": "V-05553",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手が回らない」的讀音是？",
+    "options": [
+     "でがまわらない",
+     "てがまわらない",
+     "てかまわらない",
+     "こちょう"
+    ],
+    "answer": 1,
+    "explanation": "手が回らない（てがまわらない）：忙不過來。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手が空く",
+   "reading": "てがあく",
+   "meaning": "有空閒",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[手|て]が[空|あ]いたら、こちらを[手伝|てつだ]ってください。",
+   "example_zh": "有空的話，請過來幫忙。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "手が回らない",
+    "手が離せない"
+   ],
+   "id": "V-05554",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手が空く」的讀音是？",
+    "options": [
+     "てがあく",
+     "でがあく",
+     "てがあぐ",
+     "てかあく"
+    ],
+    "answer": 0,
+    "explanation": "手が空く（てがあく）：有空閒。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手が離せない",
+   "reading": "てがはなせない",
+   "meaning": "走不開",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[今|いま]、[手|て]が[離|はな]せないので、あとで[電話|でんわ]します。",
+   "example_zh": "我現在走不開，晚點再打電話。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "手が空く",
+    "手が回らない"
+   ],
+   "id": "V-05555",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手が離せない」的讀音是？",
+    "options": [
+     "てがばなせない",
+     "でがはなせない",
+     "てがはなっせない",
+     "てがはなせない"
+    ],
+    "answer": 3,
+    "explanation": "手が離せない（てがはなせない）：走不開。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "腰を据える",
+   "reading": "こしをすえる",
+   "meaning": "穩下心來、定下心",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[腰|こし]を[据|す]えて、じっくり[研究|けんきゅう]に[取り組|とりく]みたい。",
+   "example_zh": "我想靜下心來，認真投入研究。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "腰を折る",
+    "腰が低い"
+   ],
+   "id": "V-05556",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「腰を据える」的讀音是？",
+    "options": [
+     "こしをずえる",
+     "こしをすえる",
+     "こしをっすえる",
+     "ごしをすえる"
+    ],
+    "answer": 1,
+    "explanation": "腰を据える（こしをすえる）：穩下心來、定下心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "腰を折る",
+   "reading": "こしをおる",
+   "meaning": "打斷(話頭)",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[話|はなし]の[腰|こし]を[折|お]って、すみません。",
+   "example_zh": "不好意思打斷您的話。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "腰を据える",
+    "話の腰"
+   ],
+   "id": "V-05557",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「腰を折る」的讀音是？",
+    "options": [
+     "こしをおうる",
+     "こうしをおる",
+     "こじをおる",
+     "こしをおる"
+    ],
+    "answer": 3,
+    "explanation": "腰を折る（こしをおる）：打斷(話頭)。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "腰が低い",
+   "reading": "こしがひくい",
+   "meaning": "謙虛、態度客氣",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[社長|しゃちょう]なのに、[誰|だれ]に[対|たい]しても[腰|こし]が[低|ひく]い。",
+   "example_zh": "明明是社長，對誰都很謙虛。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "腰が重い",
+    "頭が低い"
+   ],
+   "id": "V-05558",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「腰が低い」的讀音是？",
+    "options": [
+     "こしがひぐい",
+     "ごしがひくい",
+     "こしがひくい",
+     "こじがひくい"
+    ],
+    "answer": 2,
+    "explanation": "腰が低い（こしがひくい）：謙虛、態度客氣。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "腰が重い",
+   "reading": "こしがおもい",
+   "meaning": "不願動身、行動遲緩",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は、[面倒|めんどう]なことになると[腰|こし]が[重|おも]い。",
+   "example_zh": "他一遇到麻煩事就行動遲緩。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "腰が低い",
+    "腰を上げる"
+   ],
+   "id": "V-05559",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「腰が重い」的讀音是？",
+    "options": [
+     "こしがおもい",
+     "こっしがおもい",
+     "こうしがおもい",
+     "こしかおもい"
+    ],
+    "answer": 0,
+    "explanation": "腰が重い（こしがおもい）：不願動身、行動遲緩。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "胸を打つ",
+   "reading": "むねをうつ",
+   "meaning": "打動人心",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]のスピーチは、[多|おお]くの[人|ひと]の[胸|むね]を[打|う]った。",
+   "example_zh": "她的演講打動了許多人。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "胸が痛む",
+    "胸を張る"
+   ],
+   "id": "V-05560",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「胸を打つ」的讀音是？",
+    "options": [
+     "むねをうつ",
+     "むねをうづ",
+     "おこたる",
+     "がか"
+    ],
+    "answer": 0,
+    "explanation": "胸を打つ（むねをうつ）：打動人心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "胸を張る",
+   "reading": "むねをはる",
+   "meaning": "挺起胸膛、自豪",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[努力|どりょく]したのだから、[胸|むね]を[張|は]って[帰|かえ]ろう。",
+   "example_zh": "你已經努力過了，就抬頭挺胸回去吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "胸を打つ",
+    "胸が痛む"
+   ],
+   "id": "V-05561",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「胸を張る」的讀音是？",
+    "options": [
+     "むねをばる",
+     "とうし",
+     "むねをはる",
+     "きんべん"
+    ],
+    "answer": 2,
+    "explanation": "胸を張る（むねをはる）：挺起胸膛、自豪。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "胸が痛む",
+   "reading": "むねがいたむ",
+   "meaning": "心痛",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[被災|ひさい][地|ち]の[映像|えいぞう]を[見|み]て、[胸|むね]が[痛|いた]んだ。",
+   "example_zh": "看到災區的影像，我感到心痛。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "胸を打つ",
+    "心が痛む"
+   ],
+   "id": "V-05562",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「胸が痛む」的讀音是？",
+    "options": [
+     "むねがいったむ",
+     "むねかいたむ",
+     "むねがいたむ",
+     "むねがいだむ"
+    ],
+    "answer": 2,
+    "explanation": "胸が痛む（むねがいたむ）：心痛。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "肩を持つ",
+   "reading": "かたをもつ",
+   "meaning": "偏袒、袒護",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[親|おや]はいつも、[弟|おとうと]の[肩|かた]を[持|も]つ。",
+   "example_zh": "父母總是偏袒弟弟。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "肩を並べる",
+    "肩の荷が下りる"
+   ],
+   "id": "V-05563",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「肩を持つ」的讀音是？",
+    "options": [
+     "かったをもつ",
+     "かだをもつ",
+     "かたをもつ",
+     "がたをもつ"
+    ],
+    "answer": 2,
+    "explanation": "肩を持つ（かたをもつ）：偏袒、袒護。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "肩を並べる",
+   "reading": "かたをならべる",
+   "meaning": "並駕齊驅",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "この[会社|かいしゃ]は、[大手|おおて]と[肩|かた]を[並|なら]べるまでに[成長|せいちょう]した。",
+   "example_zh": "這家公司成長到足以與大企業並駕齊驅。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "肩を持つ",
+    "肩の荷が下りる"
+   ],
+   "id": "V-05564",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「肩を並べる」的讀音是？",
+    "options": [
+     "かたをならべる",
+     "がたをならべる",
+     "かだをならべる",
+     "かったをならべる"
+    ],
+    "answer": 0,
+    "explanation": "肩を並べる（かたをならべる）：並駕齊驅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "肩の荷が下りる",
+   "reading": "かたのにがおりる",
+   "meaning": "卸下重擔",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[仕事|しごと]が[終|お]わって、[肩|かた]の[荷|に]が[下|お]りた。",
+   "example_zh": "工作結束，卸下了重擔。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "肩を持つ",
+    "肩を並べる"
+   ],
+   "id": "V-05565",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「肩の荷が下りる」的讀音是？",
+    "options": [
+     "かたのにがおうりる",
+     "かったのにがおりる",
+     "がたのにがおりる",
+     "かたのにがおりる"
+    ],
+    "answer": 3,
+    "explanation": "肩の荷が下りる（かたのにがおりる）：卸下重擔。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気が合う",
+   "reading": "きがあう",
+   "meaning": "合得來",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]とは、なぜか[気|き]が[合|あ]う。",
+   "example_zh": "不知為何，我和他很合得來。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気が利く",
+    "気が済む"
+   ],
+   "id": "V-05566",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気が合う」的讀音是？",
+    "options": [
+     "きかあう",
+     "ぎがあう",
+     "かんむりょう",
+     "きがあう"
+    ],
+    "answer": 3,
+    "explanation": "気が合う（きがあう）：合得來。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気が利く",
+   "reading": "きがきく",
+   "meaning": "細心、機靈",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "あの[店員|てんいん]さんは、[気|き]が[利|き]いて[感|かん]じがいい。",
+   "example_zh": "那位店員很細心，給人好印象。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気が合う",
+    "気が済む"
+   ],
+   "id": "V-05567",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気が利く」的讀音是？",
+    "options": [
+     "きがきぐ",
+     "きがぎく",
+     "きがきく",
+     "きかきく"
+    ],
+    "answer": 2,
+    "explanation": "気が利く（きがきく）：細心、機靈。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気が済む",
+   "reading": "きがすむ",
+   "meaning": "心安、滿意",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[言|い]いたいことを[言|い]ったら、[気|き]が[済|す]んだ。",
+   "example_zh": "把想說的話說出來後，心裡舒坦了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気が合う",
+    "気が利く"
+   ],
+   "id": "V-05568",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気が済む」的讀音是？",
+    "options": [
+     "きかすむ",
+     "きがすむ",
+     "きがずむ",
+     "きがっすむ"
+    ],
+    "answer": 1,
+    "explanation": "気が済む（きがすむ）：心安、滿意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気が重い",
+   "reading": "きがおもい",
+   "meaning": "心情沉重",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[明日|あす]の[面接|めんせつ]を[思|おも]うと、[気|き]が[重|おも]い。",
+   "example_zh": "想到明天的面試，心情就沉重。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気が軽い",
+    "気が進まない"
+   ],
+   "id": "V-05569",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気が重い」的讀音是？",
+    "options": [
+     "きがおもい",
+     "きかおもい",
+     "きがおもうい",
+     "ぎがおもい"
+    ],
+    "answer": 0,
+    "explanation": "気が重い（きがおもい）：心情沉重。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気が進まない",
+   "reading": "きがすすまない",
+   "meaning": "提不起勁",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "あまり[気|き]が[進|すす]まないが、[誘|さそ]いを[受|う]けた。",
+   "example_zh": "雖然不太想去，我還是接受了邀約。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気が重い",
+    "気が向く"
+   ],
+   "id": "V-05570",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気が進まない」的讀音是？",
+    "options": [
+     "きかすすまない",
+     "ぎがすすまない",
+     "きがすっすまない",
+     "きがすすまない"
+    ],
+    "answer": 3,
+    "explanation": "気が進まない（きがすすまない）：提不起勁。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気が向く",
+   "reading": "きがむく",
+   "meaning": "有興致",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[気|き]が[向|む]いたら、いつでも[遊|あそ]びに[来|き]てください。",
+   "example_zh": "有興致的話，隨時來玩吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気が進まない",
+    "気が付く"
+   ],
+   "id": "V-05571",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気が向く」的讀音是？",
+    "options": [
+     "きがむぐ",
+     "きかむく",
+     "きがむく",
+     "ぎがむく"
+    ],
+    "answer": 2,
+    "explanation": "気が向く（きがむく）：有興致。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気に入る",
+   "reading": "きにいる",
+   "meaning": "喜歡、中意",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "この[店|みせ]の[雰囲気|ふんいき]が[気|き]に[入|はい]った。",
+   "example_zh": "我喜歡這家店的氣氛。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気になる",
+    "気に掛ける"
+   ],
+   "id": "V-05572",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気に入る」的讀音是？",
+    "options": [
+     "きにいる",
+     "ぎにいる",
+     "さんぎょう",
+     "あしからず"
+    ],
+    "answer": 0,
+    "explanation": "気に入る（きにいる）：喜歡、中意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気になる",
+   "reading": "きになる",
+   "meaning": "在意、掛心",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[試験|しけん]の[結果|けっか]が[気|き]になって、[眠|ねむ]れない。",
+   "example_zh": "我很在意考試結果，睡不著。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気に入る",
+    "気に掛ける"
+   ],
+   "id": "V-05573",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気になる」的讀音是？",
+    "options": [
+     "きになる",
+     "ぎになる",
+     "じゅうじゅう",
+     "つぶす"
+    ],
+    "answer": 0,
+    "explanation": "気になる（きになる）：在意、掛心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気に掛ける",
+   "reading": "きにかける",
+   "meaning": "掛念、放在心上",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[先生|せんせい]は、いつも[生徒|せいと]のことを[気|き]に[掛|か]けている。",
+   "example_zh": "老師總是掛念著學生。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気になる",
+    "気を付ける"
+   ],
+   "id": "V-05574",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気に掛ける」的讀音是？",
+    "options": [
+     "きにっかける",
+     "きにかける",
+     "きにかっける",
+     "きにかげる"
+    ],
+    "answer": 1,
+    "explanation": "気に掛ける（きにかける）：掛念、放在心上。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気を付ける",
+   "reading": "きをつける",
+   "meaning": "小心、注意",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[夜道|よみち]は[暗|くら]いので、[気|き]を[付|つ]けてください。",
+   "example_zh": "夜路很暗，請小心。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気に掛ける",
+    "気が付く"
+   ],
+   "id": "V-05575",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気を付ける」的讀音是？",
+    "options": [
+     "きをつっける",
+     "きをっつける",
+     "きをつける",
+     "きをつげる"
+    ],
+    "answer": 2,
+    "explanation": "気を付ける（きをつける）：小心、注意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気が付く",
+   "reading": "きがつく",
+   "meaning": "注意到、察覺",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[電車|でんしゃ]を[降|お]りてから、[傘|かさ]を[忘|わす]れたことに[気|き]が[付|つ]いた。",
+   "example_zh": "下了電車後，我才發現忘了拿傘。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気を付ける",
+    "気が向く"
+   ],
+   "id": "V-05576",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気が付く」的讀音是？",
+    "options": [
+     "きがつく",
+     "きがづく",
+     "きがっつく",
+     "きがつぐ"
+    ],
+    "answer": 0,
+    "explanation": "気が付く（きがつく）：注意到、察覺。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気にする",
+   "reading": "きにする",
+   "meaning": "介意",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[失敗|しっぱい]しても、あまり[気|き]にしないでください。",
+   "example_zh": "就算失敗了，也請別太介意。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気になる",
+    "気に障る"
+   ],
+   "id": "V-05577",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気にする」的讀音是？",
+    "options": [
+     "きにする",
+     "きにっする",
+     "きにずる",
+     "ぎにする"
+    ],
+    "answer": 0,
+    "explanation": "気にする（きにする）：介意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気に障る",
+   "reading": "きにさわる",
+   "meaning": "惹人不快",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[私|わたくし]の[言|い]い[方|かた]が[気|き]に[障|さわ]ったなら、[謝|あやま]ります。",
+   "example_zh": "如果我的說法惹你不快，我道歉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気にする",
+    "気に入る"
+   ],
+   "id": "V-05578",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気に障る」的讀音是？",
+    "options": [
+     "きにっさわる",
+     "きにざわる",
+     "きにさわる",
+     "ぎにさわる"
+    ],
+    "answer": 2,
+    "explanation": "気に障る（きにさわる）：惹人不快。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気を取られる",
+   "reading": "きをとられる",
+   "meaning": "分心、被吸引",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "スマホに[気|き]を[取|と]られて、[駅|えき]を[乗り過|のりす]ごした。",
+   "example_zh": "我被手機吸引了注意力，坐過了站。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気を取り直す",
+    "気を配る"
+   ],
+   "id": "V-05579",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気を取られる」的讀音是？",
+    "options": [
+     "ぎをとられる",
+     "きをとられる",
+     "きをどられる",
+     "きをっとられる"
+    ],
+    "answer": 1,
+    "explanation": "気を取られる（きをとられる）：分心、被吸引。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気を取り直す",
+   "reading": "きをとりなおす",
+   "meaning": "重新振作",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[落ち込|おちこ]んだが、[気|き]を[取り直|とりなお]して[再|ふたた]び[挑戦|ちょうせん]した。",
+   "example_zh": "雖然沮喪，我還是重新振作再次挑戰。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気を取られる",
+    "気を配る"
+   ],
+   "id": "V-05580",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気を取り直す」的讀音是？",
+    "options": [
+     "ぎをとりなおす",
+     "きをとりなおす",
+     "きをっとりなおす",
+     "きをとうりなおす"
+    ],
+    "answer": 1,
+    "explanation": "気を取り直す（きをとりなおす）：重新振作。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気を配る",
+   "reading": "きをくばる",
+   "meaning": "留意、照料",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "お[客|きゃく][様|さま]が[快適|かいてき]に[過|す]ごせるよう、[細|こま]かい[点|てん]まで[気|き]を[配|くば]る。",
+   "example_zh": "為了讓客人舒適，連細節都用心照料。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気を遣う",
+    "気を取られる"
+   ],
+   "id": "V-05581",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気を配る」的讀音是？",
+    "options": [
+     "きをくばる",
+     "きをぐばる",
+     "きをっくばる",
+     "ぎをくばる"
+    ],
+    "answer": 0,
+    "explanation": "気を配る（きをくばる）：留意、照料。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気を遣う",
+   "reading": "きをつかう",
+   "meaning": "費心、顧慮",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[職場|しょくば]では、[人間|にんげん][関係|かんけい]に[気|き]を[遣|つか]う。",
+   "example_zh": "在新職場，我要費心顧慮人際關係。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気を配る",
+    "気を許す"
+   ],
+   "id": "V-05582",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気を遣う」的讀音是？",
+    "options": [
+     "きをつかう",
+     "ぎをつかう",
+     "きをづかう",
+     "きをつっかう"
+    ],
+    "answer": 0,
+    "explanation": "気を遣う（きをつかう）：費心、顧慮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気を許す",
+   "reading": "きをゆるす",
+   "meaning": "放鬆戒心",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[親友|しんゆう]の[前|まえ]では、すっかり[気|き]を[許|ゆる]して[話|はな]せる。",
+   "example_zh": "在摯友面前，我能完全放鬆地聊天。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気を遣う",
+    "気を抜く"
+   ],
+   "id": "V-05583",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気を許す」的讀音是？",
+    "options": [
+     "ぎをゆるす",
+     "きをゆるず",
+     "きをゆるす",
+     "ひじょう"
+    ],
+    "answer": 2,
+    "explanation": "気を許す（きをゆるす）：放鬆戒心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気を抜く",
+   "reading": "きをぬく",
+   "meaning": "鬆懈",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[試合|しあい]は[最後|さいご]まで、[気|き]を[抜|ぬ]いてはいけない。",
+   "example_zh": "比賽直到最後都不能鬆懈。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気を許す",
+    "気を引き締める"
+   ],
+   "id": "V-05584",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気を抜く」的讀音是？",
+    "options": [
+     "ぎをぬく",
+     "きをぬぐ",
+     "きをぬく",
+     "しんぶん"
+    ],
+    "answer": 2,
+    "explanation": "気を抜く（きをぬく）：鬆懈。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "気を引き締める",
+   "reading": "きをひきしめる",
+   "meaning": "打起精神",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[新|しん][年度|ねんど]が[始|はじ]まったので、[気|き]を[引き締|ひきし]めて[頑張|がんば]ろう。",
+   "example_zh": "新年度開始了，打起精神努力吧。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "気を抜く",
+    "気を取り直す"
+   ],
+   "id": "V-05585",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「気を引き締める」的讀音是？",
+    "options": [
+     "きをひきしめる",
+     "ぎをひきしめる",
+     "きをひぎしめる",
+     "きをひっきしめる"
+    ],
+    "answer": 0,
+    "explanation": "気を引き締める（きをひきしめる）：打起精神。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "心が躍る",
+   "reading": "こころがおどる",
+   "meaning": "心情雀躍",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[初|はじ]めての[海外|かいがい][旅行|りょこう]に、[心|こころ]が[躍|おど]る。",
+   "example_zh": "對第一次的出國旅行，心情雀躍。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "心が弾む",
+    "胸が躍る"
+   ],
+   "id": "V-05586",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「心が躍る」的讀音是？",
+    "options": [
+     "こころうがおどる",
+     "ごころがおどる",
+     "こころがおどる",
+     "こころがおとる"
+    ],
+    "answer": 2,
+    "explanation": "心が躍る（こころがおどる）：心情雀躍。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "心を打たれる",
+   "reading": "こころをうたれる",
+   "meaning": "深受感動",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "その[映画|えいが]のラストシーンに、[心|こころ]を[打|う]たれた。",
+   "example_zh": "我被那部電影的最後一幕深深打動。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "胸を打つ",
+    "心に響く"
+   ],
+   "id": "V-05587",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「心を打たれる」的讀音是？",
+    "options": [
+     "こころうをうたれる",
+     "こっころをうたれる",
+     "こころをうたれる",
+     "こころをうだれる"
+    ],
+    "answer": 2,
+    "explanation": "心を打たれる（こころをうたれる）：深受感動。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "心に響く",
+   "reading": "こころにひびく",
+   "meaning": "打動心靈",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[先生|せんせい]の[言葉|ことば]が、[心|こころ]に[響|ひび]いた。",
+   "example_zh": "老師的話打動了我的心。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "心を打たれる",
+    "心に残る"
+   ],
+   "id": "V-05588",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「心に響く」的讀音是？",
+    "options": [
+     "こころうにひびく",
+     "こころにひびぐ",
+     "こころにひびく",
+     "ここうろにひびく"
+    ],
+    "answer": 2,
+    "explanation": "心に響く（こころにひびく）：打動心靈。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "心に残る",
+   "reading": "こころにのこる",
+   "meaning": "留在心中",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[学生|がくせい][時代|じだい]の[旅|たび]は、[今|いま]でも[心|こころ]に[残|のこ]っている。",
+   "example_zh": "學生時代的旅行，至今仍留在我心中。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "心に響く",
+    "心に浮かぶ"
+   ],
+   "id": "V-05589",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「心に残る」的讀音是？",
+    "options": [
+     "こころにのこる",
+     "ここうろにのこる",
+     "こころうにのこる",
+     "こころにのこうる"
+    ],
+    "answer": 0,
+    "explanation": "心に残る（こころにのこる）：留在心中。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

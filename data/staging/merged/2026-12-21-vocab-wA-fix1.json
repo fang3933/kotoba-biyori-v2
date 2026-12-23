@@ -1,0 +1,401 @@
+{
+ "batch": "wA-fix1",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "振假名修正",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "彼",
+   "reading": "かれ",
+   "meaning": "他；男朋友",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[私|わたし]の[同|おな]じクラスです。",
+   "example_zh": "他和我同班。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "confusable": [
+    "彼女",
+    "私"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02122",
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "exercise": {
+    "type": "reading",
+    "question": "「彼」的讀音是？",
+    "options": [
+     "がれ",
+     "ぶか",
+     "かれ",
+     "きょくめん"
+    ],
+    "answer": 2,
+    "explanation": "彼（かれ）：他；男朋友。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "私",
+   "reading": "わたし",
+   "meaning": "我",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[私|わたし]は[台湾|たいわん]から[来|き]ました。",
+   "example_zh": "我來自台灣。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "confusable": [
+    "僕",
+    "私たち"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02124",
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "exercise": {
+    "type": "reading",
+    "question": "「私」的讀音是？",
+    "options": [
+     "わたし",
+     "わったし",
+     "わだし",
+     "わたじ"
+    ],
+    "answer": 0,
+    "explanation": "私（わたし）：我。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "部屋",
+   "reading": "へや",
+   "meaning": "房間",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[私|わたし]の[部屋|へや]は[二|に][階|かい]にあります。",
+   "example_zh": "我的房間在二樓。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "confusable": [
+    "屋",
+    "家"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02134",
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "exercise": {
+    "type": "reading",
+    "question": "「部屋」的讀音是？",
+    "options": [
+     "べや",
+     "すぐ",
+     "へや",
+     "みみ"
+    ],
+    "answer": 2,
+    "explanation": "部屋（へや）：房間。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "家",
+   "reading": "いえ",
+   "meaning": "家；房子",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[駅|えき]から[家|いえ]まで[十分|じっぷん]かかります。",
+   "example_zh": "從車站到家要十分鐘。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "confusable": [
+    "家庭",
+    "うち"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02135",
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "exercise": {
+    "type": "reading",
+    "question": "「家」的讀音是？",
+    "options": [
+     "しょくむ",
+     "いえ",
+     "かお",
+     "みごと"
+    ],
+    "answer": 1,
+    "explanation": "家（いえ）：家；房子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "箸",
+   "reading": "はし",
+   "meaning": "筷子",
+   "pos": "名詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[日本人|にほんじん]は[箸|はし]でご[飯|はん]を[食|た]べます。",
+   "example_zh": "日本人用筷子吃飯。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "confusable": [
+    "橋",
+    "端"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02759",
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "exercise": {
+    "type": "reading",
+    "question": "「箸」的讀音是？",
+    "options": [
+     "はし",
+     "ばし",
+     "はじ",
+     "てすうりょう"
+    ],
+    "answer": 0,
+    "explanation": "箸（はし）：筷子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "どんどん",
+   "reading": "どんどん",
+   "meaning": "接連不斷地；越來越",
+   "pos": "副詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[日本|にほん][語|ご]がどんどん[上手|じょうず]になります。",
+   "example_zh": "日文越來越好。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "confusable": [
+    "だんだん",
+    "ぐんぐん"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02763",
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "exercise": {
+    "type": "meaning",
+    "question": "「どんどん」的意思是？",
+    "options": [
+     "相信",
+     "付款",
+     "澀的、沉穩的",
+     "接連不斷地；越來越"
+    ],
+    "answer": 3,
+    "explanation": "どんどん（副詞）：接連不斷地；越來越。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "初めて",
+   "reading": "はじめて",
+   "meaning": "第一次",
+   "pos": "副詞",
+   "level": "N5",
+   "lesson_days": [],
+   "example": "[日本|にほん]へ[来|き]たのは[初|はじ]めてです。",
+   "example_zh": "我是第一次來日本。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "polite",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "confusable": [
+    "初め",
+    "最初"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N5 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02765",
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "exercise": {
+    "type": "reading",
+    "question": "「初めて」的讀音是？",
+    "options": [
+     "はじめで",
+     "はしめて",
+     "ばじめて",
+     "はじめて"
+    ],
+    "answer": 3,
+    "explanation": "初めて（はじめて）：第一次。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

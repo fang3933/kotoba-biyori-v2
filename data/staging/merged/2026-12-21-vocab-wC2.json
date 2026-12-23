@@ -1,0 +1,5873 @@
+{
+ "batch": "vocab-wC2",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增分工 C（N3 形容詞・副詞・擬聲擬態・外來語・慣用表現）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "ちょうど",
+   "reading": "ちょうど",
+   "meaning": "剛好、正好",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[駅|えき]に[着|つ]いたとき、[電車|でんしゃ]がちょうど[来|き]た。",
+   "example_zh": "到車站時，電車剛好來了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぴったり",
+    "さっき"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02613",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ちょうど」的意思是？",
+    "options": [
+     "剛好、正好",
+     "回電、回覆",
+     "觀光導覽",
+     "他；男朋友"
+    ],
+    "answer": 0,
+    "explanation": "ちょうど（副詞）：剛好、正好。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ずっと",
+   "reading": "ずっと",
+   "meaning": "一直、遠比",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[昨日|きのう]から[雨|あめ]がずっと[降|ふ]っている。",
+   "example_zh": "從昨天起雨就一直下。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "もっと",
+    "いつも"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02614",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ずっと」的意思是？",
+    "options": [
+     "債務",
+     "擅長",
+     "一直、遠比",
+     "生鏽"
+    ],
+    "answer": 2,
+    "explanation": "ずっと（副詞）：一直、遠比。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "さっき",
+   "reading": "さっき",
+   "meaning": "剛才",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "さっき[山田|やまだ]さんから[電話|でんわ]がありました。",
+   "example_zh": "剛才山田先生（小姐）有來電。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "先ほど",
+    "今"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02615",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「さっき」的意思是？",
+    "options": [
+     "運輸、運送",
+     "角色、任務",
+     "突然",
+     "剛才"
+    ],
+    "answer": 3,
+    "explanation": "さっき（副詞）：剛才。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "もうすぐ",
+   "reading": "もうすぐ",
+   "meaning": "快要、再過不久",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "もうすぐ[電車|でんしゃ]が[来|き]ます。",
+   "example_zh": "電車快來了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "やがて",
+    "そろそろ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02616",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「もうすぐ」的意思是？",
+    "options": [
+     "父母",
+     "大半",
+     "快要、再過不久",
+     "自豪、以…為傲"
+    ],
+    "answer": 2,
+    "explanation": "もうすぐ（副詞）：快要、再過不久。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "やっと",
+   "reading": "やっと",
+   "meaning": "終於（好不容易）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[長|なが]い[工事|こうじ]がやっと[終|お]わった。",
+   "example_zh": "漫長的工程終於結束了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ようやく",
+    "ついに"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02617",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「やっと」的意思是？",
+    "options": [
+     "降價、減價",
+     "終於（好不容易）",
+     "完成、執行",
+     "送貨地點、交貨對象"
+    ],
+    "answer": 1,
+    "explanation": "やっと（副詞）：終於（好不容易）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ようやく",
+   "reading": "ようやく",
+   "meaning": "終於、好不容易才",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[三|さん]か[月|げつ]かかって、ようやく[日本語|にほんご]に[慣|な]れた。",
+   "example_zh": "花了三個月，終於習慣日語了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "やっと",
+    "とうとう"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02618",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ようやく」的意思是？",
+    "options": [
+     "一時性、短暫的",
+     "機器",
+     "心情",
+     "終於、好不容易才"
+    ],
+    "answer": 3,
+    "explanation": "ようやく（副詞）：終於、好不容易才。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "とうとう",
+   "reading": "とうとう",
+   "meaning": "終於（到頭來）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[待|ま]っていた[新商品|しんしょうひん]がとうとう[発売|はつばい]された。",
+   "example_zh": "等待已久的新商品終於上市了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ついに",
+    "やっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02619",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「とうとう」的意思是？",
+    "options": [
+     "銷路",
+     "終於（到頭來）",
+     "多樣",
+     "姪女、外甥女"
+    ],
+    "answer": 1,
+    "explanation": "とうとう（副詞）：終於（到頭來）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ついに",
+   "reading": "ついに",
+   "meaning": "終於、最後",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]はついに[夢|ゆめ]を[叶|かな]えた。",
+   "example_zh": "他終於實現了夢想。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "とうとう",
+    "結局"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02620",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ついに」的意思是？",
+    "options": [
+     "終於、最後",
+     "藥費",
+     "批准、核准",
+     "肥皂"
+    ],
+    "answer": 0,
+    "explanation": "ついに（副詞）：終於、最後。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "たちまち",
+   "reading": "たちまち",
+   "meaning": "轉眼間、立刻",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[新商品|しんしょうひん]はたちまち[売|う]り[切|き]れた。",
+   "example_zh": "新商品轉眼間就賣光了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "すぐに",
+    "さっそく"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02621",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「たちまち」的意思是？",
+    "options": [
+     "告誡、警惕",
+     "資金",
+     "轉眼間、立刻",
+     "年輕有活力"
+    ],
+    "answer": 2,
+    "explanation": "たちまち（副詞）：轉眼間、立刻。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "まるで",
+   "reading": "まるで",
+   "meaning": "簡直、宛如",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう]はまるで[夏|なつ]のように[暑|あつ]い。",
+   "example_zh": "今天熱得像夏天一樣。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "あたかも",
+    "ちょうど"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02622",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「まるで」的意思是？",
+    "options": [
+     "簡直、宛如",
+     "割、剪",
+     "反覆",
+     "查收"
+    ],
+    "answer": 0,
+    "explanation": "まるで（副詞）：簡直、宛如。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "たとえば",
+   "reading": "たとえば",
+   "meaning": "例如",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[好|す]きな[食|た]べ[物|もの]、たとえば[寿司|すし]や[天ぷら|てんぷら]を[教|おし]えてください。",
+   "example_zh": "請告訴我你喜歡的食物，例如壽司或天婦羅。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "例えば",
+    "つまり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02623",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「たとえば」的意思是？",
+    "options": [
+     "例如",
+     "伴手禮",
+     "發展",
+     "昨天"
+    ],
+    "answer": 0,
+    "explanation": "たとえば（副詞）：例如。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "きっと",
+   "reading": "きっと",
+   "meaning": "一定、想必",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[明日|あした]はきっと[晴|は]れるでしょう。",
+   "example_zh": "明天一定會放晴吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "たぶん",
+    "かならず"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02624",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「きっと」的意思是？",
+    "options": [
+     "用餐",
+     "保險費",
+     "一定、想必",
+     "減少"
+    ],
+    "answer": 2,
+    "explanation": "きっと（副詞）：一定、想必。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "たぶん",
+   "reading": "たぶん",
+   "meaning": "大概、也許",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]はたぶん[来|こ]ないと[思|おも]います。",
+   "example_zh": "我想他大概不會來。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "きっと",
+    "おそらく"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02625",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「たぶん」的意思是？",
+    "options": [
+     "不甘心",
+     "我（男性）",
+     "受教、學習",
+     "大概、也許"
+    ],
+    "answer": 3,
+    "explanation": "たぶん（副詞）：大概、也許。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "かならず",
+   "reading": "かならず",
+   "meaning": "一定、務必",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[約束|やくそく]は[必|かなら]ず[守|まも]ります。",
+   "example_zh": "約定我一定遵守。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "きっと",
+    "ぜひ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02626",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「かならず」的意思是？",
+    "options": [
+     "一定、務必",
+     "地圖",
+     "有利",
+     "場面"
+    ],
+    "answer": 0,
+    "explanation": "かならず（副詞）：一定、務必。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぜひ",
+   "reading": "ぜひ",
+   "meaning": "務必、一定要",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[京都|きょうと]にはぜひ[行|い]ってみてください。",
+   "example_zh": "請務必去京都看看。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "かならず",
+    "きっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02627",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぜひ」的意思是？",
+    "options": [
+     "鞋子",
+     "溫泉",
+     "相當、頗",
+     "務必、一定要"
+    ],
+    "answer": 3,
+    "explanation": "ぜひ（副詞）：務必、一定要。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "どうしても",
+   "reading": "どうしても",
+   "meaning": "無論如何、怎麼也",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "どうしてもこの[問題|もんだい]が[解|と]けない。",
+   "example_zh": "怎麼也解不開這個問題。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "なんとか",
+    "とても"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02628",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「どうしても」的意思是？",
+    "options": [
+     "憤慨",
+     "時刻",
+     "無論如何、怎麼也",
+     "更加"
+    ],
+    "answer": 2,
+    "explanation": "どうしても（副詞）：無論如何、怎麼也。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "とりあえず",
+   "reading": "とりあえず",
+   "meaning": "首先、暫且",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "とりあえず[生|なま]ビールをお[願|ねが]いします。",
+   "example_zh": "先來杯生啤酒。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "まず",
+    "ひとまず"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02629",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「とりあえず」的意思是？",
+    "options": [
+     "剪票口",
+     "首先、暫且",
+     "自信",
+     "贏"
+    ],
+    "answer": 1,
+    "explanation": "とりあえず（副詞）：首先、暫且。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一応",
+   "reading": "いちおう",
+   "meaning": "姑且、以防萬一",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[念|ねん]のため、[一応|いちおう][確認|かくにん]しておきます。",
+   "example_zh": "為保險起見，我先確認一下。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "とりあえず",
+    "ひとまず"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02630",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一応」的讀音是？",
+    "options": [
+     "いっちおう",
+     "いちお",
+     "いちおう",
+     "いぢおう"
+    ],
+    "answer": 2,
+    "explanation": "一応（いちおう）：姑且、以防萬一。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "実は",
+   "reading": "じつは",
+   "meaning": "其實",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[実|じつ]は[来月|らいげつ]、[引|ひ]っ[越|こ]すことになりました。",
+   "example_zh": "其實我下個月要搬家了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "実に",
+    "本当は"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02631",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「実は」的讀音是？",
+    "options": [
+     "しつは",
+     "じづは",
+     "じつは",
+     "じっつは"
+    ],
+    "answer": 2,
+    "explanation": "実は（じつは）：其實。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "案の定",
+   "reading": "あんのじょう",
+   "meaning": "果然、不出所料",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[案|あん]の[定|じょう]、[電車|でんしゃ]は[遅|おく]れていた。",
+   "example_zh": "不出所料，電車誤點了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "やはり",
+    "やっぱり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02632",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「案の定」的讀音是？",
+    "options": [
+     "あんのじょ",
+     "あんのうじょう",
+     "あんのじょう",
+     "あんのしょう"
+    ],
+    "answer": 2,
+    "explanation": "案の定（あんのじょう）：果然、不出所料。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "相当",
+   "reading": "そうとう",
+   "meaning": "相當",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう]の[試験|しけん]は[相当|そうとう][難|むずか]しかった。",
+   "example_zh": "今天的考試相當難。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "かなり",
+    "ずいぶん"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02633",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「相当」的讀音是？",
+    "options": [
+     "そうとう",
+     "そうっとう",
+     "そうどう",
+     "そとう"
+    ],
+    "answer": 0,
+    "explanation": "相当（そうとう）：相當。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "かなり",
+   "reading": "かなり",
+   "meaning": "相當、頗",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]はかなり[日本語|にほんご]が[上手|じょうず]になった。",
+   "example_zh": "他的日語進步了不少。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "相当",
+    "ずいぶん"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02634",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「かなり」的意思是？",
+    "options": [
+     "相當、頗",
+     "刪除",
+     "感性",
+     "親切、和藹（態度）"
+    ],
+    "answer": 0,
+    "explanation": "かなり（副詞）：相當、頗。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ずいぶん",
+   "reading": "ずいぶん",
+   "meaning": "相當、很",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[久|ひさ]しぶりに[会|あ]ったら、ずいぶん[変|か]わっていた。",
+   "example_zh": "隔了很久再見面，變了好多。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "かなり",
+    "だいぶ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02635",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ずいぶん」的意思是？",
+    "options": [
+     "投、扔",
+     "企劃",
+     "相當、很",
+     "洗"
+    ],
+    "answer": 2,
+    "explanation": "ずいぶん（副詞）：相當、很。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "だいぶ",
+   "reading": "だいぶ",
+   "meaning": "相當、頗為",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[風邪|かぜ]はだいぶよくなりました。",
+   "example_zh": "感冒好很多了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ずいぶん",
+    "かなり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02636",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「だいぶ」的意思是？",
+    "options": [
+     "熱鬧",
+     "新的",
+     "相當、頗為",
+     "入口"
+    ],
+    "answer": 2,
+    "explanation": "だいぶ（副詞）：相當、頗為。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "決して",
+   "reading": "けっして",
+   "meaning": "絕對（不）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[決|けっ]してあきらめないでください。",
+   "example_zh": "請絕對不要放棄。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "絶対に",
+    "少しも"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02637",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「決して」的讀音是？",
+    "options": [
+     "げっして",
+     "けっしで",
+     "けして",
+     "けっして"
+    ],
+    "answer": 3,
+    "explanation": "決して（けっして）：絕對（不）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "少しも",
+   "reading": "すこしも",
+   "meaning": "一點也（不）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[少|すこ]しも[反省|はんせい]していない。",
+   "example_zh": "他一點也沒有反省。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ちっとも",
+    "全然"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02638",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「少しも」的讀音是？",
+    "options": [
+     "すこっしも",
+     "すっこしも",
+     "ずこしも",
+     "すこしも"
+    ],
+    "answer": 3,
+    "explanation": "少しも（すこしも）：一點也（不）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ちっとも",
+   "reading": "ちっとも",
+   "meaning": "一點也（不）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[勉強|べんきょう]してもちっとも[覚|おぼ]えられない。",
+   "example_zh": "再怎麼讀也完全記不住。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "少しも",
+    "全然"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02639",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ちっとも」的意思是？",
+    "options": [
+     "內閣",
+     "符合、相當",
+     "笑容",
+     "一點也（不）"
+    ],
+    "answer": 3,
+    "explanation": "ちっとも（副詞）：一點也（不）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "めったに",
+   "reading": "めったに",
+   "meaning": "很少（接否定）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[私|わたし]はめったに[外食|がいしょく]しません。",
+   "example_zh": "我很少外食。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "たまに",
+    "ほとんど"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02640",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「めったに」的意思是？",
+    "options": [
+     "很少（接否定）",
+     "方法",
+     "小偷",
+     "姪女、外甥女"
+    ],
+    "answer": 0,
+    "explanation": "めったに（副詞）：很少（接否定）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "たまに",
+   "reading": "たまに",
+   "meaning": "偶爾",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "たまに[友|とも]だちと[映画|えいが]を[見|み]に[行|い]く。",
+   "example_zh": "偶爾會和朋友去看電影。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "めったに",
+    "時々"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02641",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「たまに」的意思是？",
+    "options": [
+     "奪取",
+     "偶爾",
+     "地圖",
+     "手機；攜帶"
+    ],
+    "answer": 1,
+    "explanation": "たまに（副詞）：偶爾。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "普段",
+   "reading": "ふだん",
+   "meaning": "平常",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[普段|ふだん]は[自転車|じてんしゃ]で[通勤|つうきん]しています。",
+   "example_zh": "平常騎自行車通勤。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "いつも",
+    "日頃"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02642",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「普段」的讀音是？",
+    "options": [
+     "ふたん",
+     "ぶだん",
+     "ふだん",
+     "はらう"
+    ],
+    "answer": 2,
+    "explanation": "普段（ふだん）：平常。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "いつか",
+   "reading": "いつか",
+   "meaning": "某天、總有一天",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "いつか[世界|せかい]を[旅|たび]してみたい。",
+   "example_zh": "總有一天想環遊世界。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "そのうち",
+    "いつも"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02643",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「いつか」的意思是？",
+    "options": [
+     "黃色的",
+     "虛假",
+     "間接",
+     "某天、總有一天"
+    ],
+    "answer": 3,
+    "explanation": "いつか（副詞）：某天、總有一天。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "そのうち",
+   "reading": "そのうち",
+   "meaning": "過些時候、不久",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "そのうち[遊|あそ]びに[来|き]てください。",
+   "example_zh": "改天請來玩。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "いつか",
+    "やがて"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02644",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「そのうち」的意思是？",
+    "options": [
+     "確認",
+     "管理職",
+     "批准、核准",
+     "過些時候、不久"
+    ],
+    "answer": 3,
+    "explanation": "そのうち（副詞）：過些時候、不久。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "やがて",
+   "reading": "やがて",
+   "meaning": "不久、終於",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[雨|あめ]はやがて[止|や]むでしょう。",
+   "example_zh": "雨不久就會停吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "そのうち",
+    "まもなく"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02645",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「やがて」的意思是？",
+    "options": [
+     "頭銜",
+     "實現",
+     "特別、尤其",
+     "不久、終於"
+    ],
+    "answer": 3,
+    "explanation": "やがて（副詞）：不久、終於。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "先ほど",
+   "reading": "さきほど",
+   "meaning": "剛才（較正式）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[先|さき]ほどのご[質問|しつもん]にお[答|こた]えします。",
+   "example_zh": "回答您剛才的問題。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "さっき",
+    "後ほど"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02646",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「先ほど」的讀音是？",
+    "options": [
+     "さぎほど",
+     "さきほど",
+     "ざきほど",
+     "さきぼど"
+    ],
+    "answer": 1,
+    "explanation": "先ほど（さきほど）：剛才（較正式）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "後ほど",
+   "reading": "のちほど",
+   "meaning": "稍後",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[詳|くわ]しくは[後|のち]ほどご[連絡|れんらく]いたします。",
+   "example_zh": "詳情稍後再與您聯絡。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "あとで",
+    "先ほど"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02647",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「後ほど」的讀音是？",
+    "options": [
+     "のちほど",
+     "のちほと",
+     "のっちほど",
+     "のちほうど"
+    ],
+    "answer": 0,
+    "explanation": "後ほど（のちほど）：稍後。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "思い切り",
+   "reading": "おもいきり",
+   "meaning": "盡情地、用力地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう]は[思|おも]い[切|き]り[遊|あそ]びたい。",
+   "example_zh": "今天想盡情地玩。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "思いっきり",
+    "力いっぱい"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02648",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「思い切り」的讀音是？",
+    "options": [
+     "おもういきり",
+     "おもいっきり",
+     "おうもいきり",
+     "おもいきり"
+    ],
+    "answer": 3,
+    "explanation": "思い切り（おもいきり）：盡情地、用力地。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "思わず",
+   "reading": "おもわず",
+   "meaning": "不由得",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[感動|かんどう]して、[思|おも]わず[涙|なみだ]が[出|で]た。",
+   "example_zh": "被感動，不由得流下淚來。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "つい",
+    "うっかり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02649",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「思わず」的讀音是？",
+    "options": [
+     "おもわず",
+     "おうもわず",
+     "おもうわず",
+     "おもわす"
+    ],
+    "answer": 0,
+    "explanation": "思わず（おもわず）：不由得。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "つい",
+   "reading": "つい",
+   "meaning": "不知不覺、忍不住",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[甘|あま]いものを[見|み]ると、つい[買|か]ってしまう。",
+   "example_zh": "一看到甜食就忍不住買了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "思わず",
+    "うっかり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02650",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「つい」的意思是？",
+    "options": [
+     "水煮",
+     "不知不覺、忍不住",
+     "菜單",
+     "映照、放映"
+    ],
+    "answer": 1,
+    "explanation": "つい（副詞）：不知不覺、忍不住。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "あくまで",
+   "reading": "あくまで",
+   "meaning": "始終、徹底",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "これはあくまで[私|わたし]の[意見|いけん]です。",
+   "example_zh": "這終究只是我個人的意見。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "どこまでも",
+    "ただ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02651",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「あくまで」的意思是？",
+    "options": [
+     "媽媽",
+     "價值觀",
+     "課稅",
+     "始終、徹底"
+    ],
+    "answer": 3,
+    "explanation": "あくまで（副詞）：始終、徹底。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "あえて",
+   "reading": "あえて",
+   "meaning": "特意、硬要",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]はあえて[難|むずか]しい[道|みち]を[選|えら]んだ。",
+   "example_zh": "他特意選了困難的路。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "わざと",
+    "思い切って"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02652",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「あえて」的意思是？",
+    "options": [
+     "地點",
+     "緊；辛苦",
+     "特意、硬要",
+     "有點冷的"
+    ],
+    "answer": 2,
+    "explanation": "あえて（副詞）：特意、硬要。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "いちいち",
+   "reading": "いちいち",
+   "meaning": "一一、逐一",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[細|こま]かいことまでいちいち[注意|ちゅうい]されて[疲|つか]れた。",
+   "example_zh": "連細節都被一一提醒，覺得很累。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "それぞれ",
+    "一つ一つ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02653",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「いちいち」的意思是？",
+    "options": [
+     "認識",
+     "混合、摻雜",
+     "早晚、改天",
+     "一一、逐一"
+    ],
+    "answer": 3,
+    "explanation": "いちいち（副詞）：一一、逐一。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一度に",
+   "reading": "いちどに",
+   "meaning": "一次、同時",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[荷物|にもつ]が[多|おお]くて、[一度|いちど]に[運|はこ]べない。",
+   "example_zh": "行李太多，無法一次搬完。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "一気に",
+    "同時に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02654",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一度に」的讀音是？",
+    "options": [
+     "いぢどに",
+     "いちとに",
+     "いっちどに",
+     "いちどに"
+    ],
+    "answer": 3,
+    "explanation": "一度に（いちどに）：一次、同時。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一気に",
+   "reading": "いっきに",
+   "meaning": "一口氣",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[宿題|しゅくだい]を[一気|いっき]に[終|お]わらせた。",
+   "example_zh": "一口氣把作業寫完了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "一度に",
+    "すぐに"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02655",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一気に」的讀音是？",
+    "options": [
+     "いっぎに",
+     "いきに",
+     "いっきに",
+     "こうせい"
+    ],
+    "answer": 2,
+    "explanation": "一気に（いっきに）：一口氣。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "徐々に",
+   "reading": "じょじょに",
+   "meaning": "逐漸",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[体調|たいちょう]は[徐々|じょじょ]に[良|よ]くなってきた。",
+   "example_zh": "身體狀況逐漸好起來了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "だんだん",
+    "少しずつ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02656",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「徐々に」的讀音是？",
+    "options": [
+     "しょじょに",
+     "じょうじょに",
+     "じょじょうに",
+     "じょじょに"
+    ],
+    "answer": 3,
+    "explanation": "徐々に（じょじょに）：逐漸。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "だんだん",
+   "reading": "だんだん",
+   "meaning": "漸漸",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[日|ひ]が[暮|く]れて、だんだん[寒|さむ]くなってきた。",
+   "example_zh": "天黑了，漸漸變冷了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "徐々に",
+    "次第に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02657",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「だんだん」的意思是？",
+    "options": [
+     "漸漸",
+     "親切、和藹（態度）",
+     "飛機",
+     "一個"
+    ],
+    "answer": 0,
+    "explanation": "だんだん（副詞）：漸漸。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ますます",
+   "reading": "ますます",
+   "meaning": "越來越",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[雨|あめ]はますます[強|つよ]くなってきた。",
+   "example_zh": "雨變得越來越大。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "さらに",
+    "だんだん"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02658",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ますます」的意思是？",
+    "options": [
+     "黃色的",
+     "越來越",
+     "事前商討",
+     "臨時"
+    ],
+    "answer": 1,
+    "explanation": "ますます（副詞）：越來越。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "さらに",
+   "reading": "さらに",
+   "meaning": "更加、進而",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[売上|うりあげ]は[先月|せんげつ]よりさらに[伸|の]びた。",
+   "example_zh": "銷售額比上個月更進一步成長。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ますます",
+    "もっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02659",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「さらに」的意思是？",
+    "options": [
+     "以外",
+     "更加、進而",
+     "預約",
+     "趕緊"
+    ],
+    "answer": 1,
+    "explanation": "さらに（副詞）：更加、進而。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一層",
+   "reading": "いっそう",
+   "meaning": "更加",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今後|こんご]は[一層|いっそう][努力|どりょく]いたします。",
+   "example_zh": "今後會更加努力。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "さらに",
+    "ますます"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02660",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一層」的讀音是？",
+    "options": [
+     "いっぞう",
+     "いそう",
+     "いっそ",
+     "いっそう"
+    ],
+    "answer": 3,
+    "explanation": "一層（いっそう）：更加。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "もっと",
+   "reading": "もっと",
+   "meaning": "更、再多",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "もっとゆっくり[話|はな]してください。",
+   "example_zh": "請說得再慢一點。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "さらに",
+    "ずっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02661",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「もっと」的意思是？",
+    "options": [
+     "假裝、打扮",
+     "繼續",
+     "更、再多",
+     "考慮"
+    ],
+    "answer": 2,
+    "explanation": "もっと（副詞）：更、再多。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "まあまあ",
+   "reading": "まあまあ",
+   "meaning": "還可以、普普通通",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう]の[試験|しけん]はまあまあでした。",
+   "example_zh": "今天的考試還算可以。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "そこそこ",
+    "ふつう"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02662",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「まあまあ」的意思是？",
+    "options": [
+     "還可以、普普通通",
+     "節制；在即",
+     "商業",
+     "採訪"
+    ],
+    "answer": 0,
+    "explanation": "まあまあ（副詞）：還可以、普普通通。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "そこそこ",
+   "reading": "そこそこ",
+   "meaning": "還算、差不多",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[店|みせ]は[値段|ねだん]もそこそこで、[味|あじ]もいい。",
+   "example_zh": "這家店價格適中，味道也不錯。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "まあまあ",
+    "ほどほど"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02663",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「そこそこ」的意思是？",
+    "options": [
+     "局面",
+     "大致、大概",
+     "還算、差不多",
+     "安全"
+    ],
+    "answer": 2,
+    "explanation": "そこそこ（副詞）：還算、差不多。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ほんの",
+   "reading": "ほんの",
+   "meaning": "僅僅、一點點",
+   "pos": "連體詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ほんの[気持|きも]ちですが、どうぞ。",
+   "example_zh": "只是一點心意，請收下。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "わずか",
+    "ごく"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02664",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ほんの」的意思是？",
+    "options": [
+     "停止",
+     "各地",
+     "僅僅、一點點",
+     "返鄉"
+    ],
+    "answer": 2,
+    "explanation": "ほんの（連體詞）：僅僅、一點點。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ごく",
+   "reading": "ごく",
+   "meaning": "極、非常",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "これはごく[普通|ふつう]の[風邪|かぜ]です。",
+   "example_zh": "這只是很普通的感冒。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ほんの",
+    "非常"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02665",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ごく」的意思是？",
+    "options": [
+     "極、非常",
+     "處理",
+     "星期三",
+     "投訴、抱怨"
+    ],
+    "answer": 0,
+    "explanation": "ごく（副詞）：極、非常。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "わずか",
+   "reading": "わずか",
+   "meaning": "僅僅、一點",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[残|のこ]りはわずか[三日|みっか]しかない。",
+   "example_zh": "只剩下短短三天。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ほんの",
+    "少し"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02666",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「わずか」的意思是？",
+    "options": [
+     "藍色的",
+     "僅僅、一點",
+     "解釋",
+     "適用、符合"
+    ],
+    "answer": 1,
+    "explanation": "わずか（副詞）：僅僅、一點。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ほとんど",
+   "reading": "ほとんど",
+   "meaning": "幾乎、大部分",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[宿題|しゅくだい]はほとんど[終|お]わった。",
+   "example_zh": "作業幾乎寫完了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "だいたい",
+    "たいてい"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02667",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ほとんど」的意思是？",
+    "options": [
+     "預防",
+     "幾乎、大部分",
+     "因此、所以",
+     "補充"
+    ],
+    "answer": 1,
+    "explanation": "ほとんど（副詞）：幾乎、大部分。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "およそ",
+   "reading": "およそ",
+   "meaning": "大約、大概",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[駅|えき]から[会社|かいしゃ]まで、およそ[十分|じゅっぷん]かかる。",
+   "example_zh": "從車站到公司大約要十分鐘。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "おおよそ",
+    "約"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02668",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「およそ」的意思是？",
+    "options": [
+     "大約、大概",
+     "結帳；會計",
+     "成績",
+     "鹹的"
+    ],
+    "answer": 0,
+    "explanation": "およそ（副詞）：大約、大概。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "大体",
+   "reading": "だいたい",
+   "meaning": "大致、大概",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[事情|じじょう]は[大体|だいたい][分|わ]かりました。",
+   "example_zh": "情況大致了解了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ほとんど",
+    "およそ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02669",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「大体」的讀音是？",
+    "options": [
+     "だいったい",
+     "たいたい",
+     "だいたい",
+     "だいだい"
+    ],
+    "answer": 2,
+    "explanation": "大体（だいたい）：大致、大概。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "大抵",
+   "reading": "たいてい",
+   "meaning": "大多、通常",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[日曜日|にちようび]は[大抵|たいてい][家|いえ]にいます。",
+   "example_zh": "星期日大多待在家。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ほとんど",
+    "いつも"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02670",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「大抵」的讀音是？",
+    "options": [
+     "たいってい",
+     "だいてい",
+     "たいてい",
+     "たいでい"
+    ],
+    "answer": 2,
+    "explanation": "大抵（たいてい）：大多、通常。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "何しろ",
+   "reading": "なにしろ",
+   "meaning": "總之、畢竟",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[何|なに]しろ[忙|いそが]しくて[休|やす]む[暇|ひま]もない。",
+   "example_zh": "總之忙得連休息的時間都沒有。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "とにかく",
+    "どうせ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02671",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「何しろ」的讀音是？",
+    "options": [
+     "なにっしろ",
+     "なにしろう",
+     "なにしろ",
+     "なにじろ"
+    ],
+    "answer": 2,
+    "explanation": "何しろ（なにしろ）：總之、畢竟。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "要するに",
+   "reading": "ようするに",
+   "meaning": "總之、簡而言之",
+   "pos": "接続詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[要|よう]するに、もう[少|すこ]し[時間|じかん]が[必要|ひつよう]だということです。",
+   "example_zh": "簡單說，就是還需要多一點時間。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "つまり",
+    "すなわち"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02672",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「要するに」的讀音是？",
+    "options": [
+     "ようずるに",
+     "ようっするに",
+     "よするに",
+     "ようするに"
+    ],
+    "answer": 3,
+    "explanation": "要するに（ようするに）：總之、簡而言之。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "つまり",
+   "reading": "つまり",
+   "meaning": "也就是說",
+   "pos": "接続詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[私|わたし]の[父|ちち]の[弟|おとうと]、つまり[叔父|おじ]です。",
+   "example_zh": "他是我父親的弟弟，也就是叔叔。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "すなわち",
+    "要するに"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02673",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「つまり」的意思是？",
+    "options": [
+     "回國",
+     "履歷表",
+     "交際費",
+     "也就是說"
+    ],
+    "answer": 3,
+    "explanation": "つまり（接続詞）：也就是說。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "すなわち",
+   "reading": "すなわち",
+   "meaning": "即、也就是",
+   "pos": "接続詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[日本|にほん]の[首都|しゅと]、すなわち[東京|とうきょう]は[人口|じんこう]が[多|おお]い。",
+   "example_zh": "日本的首都，也就是東京，人口很多。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "つまり",
+    "即ち"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02674",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「すなわち」的意思是？",
+    "options": [
+     "地圖",
+     "歸還、退還",
+     "即、也就是",
+     "手續"
+    ],
+    "answer": 2,
+    "explanation": "すなわち（接続詞）：即、也就是。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "しかも",
+   "reading": "しかも",
+   "meaning": "而且、並且",
+   "pos": "接続詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[店|みせ]は[安|やす]くて、しかもおいしい。",
+   "example_zh": "這家店便宜，而且好吃。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "さらに",
+    "そのうえ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02675",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「しかも」的意思是？",
+    "options": [
+     "而且、並且",
+     "圖書館",
+     "手術",
+     "停電"
+    ],
+    "answer": 0,
+    "explanation": "しかも（接続詞）：而且、並且。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ただし",
+   "reading": "ただし",
+   "meaning": "但是、不過（附帶條件）",
+   "pos": "接続詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[参加|さんか]は[自由|じゆう]です。ただし、[事前|じぜん]に[連絡|れんらく]してください。",
+   "example_zh": "參加是自由的，不過請事先聯絡。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "しかし",
+    "もっとも"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02676",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ただし」的意思是？",
+    "options": [
+     "但是、不過（附帶條件）",
+     "實現",
+     "擅長",
+     "加"
+    ],
+    "answer": 0,
+    "explanation": "ただし（接続詞）：但是、不過（附帶條件）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ところで",
+   "reading": "ところで",
+   "meaning": "對了、話說回來",
+   "pos": "接続詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ところで、[来週|らいしゅう]の[予定|よてい]はどうですか。",
+   "example_zh": "對了，下週的行程如何？",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "さて",
+    "それで"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02677",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ところで」的意思是？",
+    "options": [
+     "鉛筆",
+     "畫家",
+     "附著、沾上",
+     "對了、話說回來"
+    ],
+    "answer": 3,
+    "explanation": "ところで（接続詞）：對了、話說回來。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "さて",
+   "reading": "さて",
+   "meaning": "那麼（轉換話題）",
+   "pos": "接続詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "さて、[次|つぎ]の[議題|ぎだい]に[移|うつ]りましょう。",
+   "example_zh": "那麼，我們進入下一個議題吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ところで",
+    "では"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02678",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「さて」的意思是？",
+    "options": [
+     "盡頭",
+     "提交",
+     "寄放、託付",
+     "那麼（轉換話題）"
+    ],
+    "answer": 3,
+    "explanation": "さて（接続詞）：那麼（轉換話題）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "そこで",
+   "reading": "そこで",
+   "meaning": "因此、於是",
+   "pos": "接続詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[売|う]り[上|あ]げが[落|お]ちた。そこで、[新|あたら]しい[広告|こうこく]を[出|だ]すことにした。",
+   "example_zh": "銷售額下滑了。因此決定投放新的廣告。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "それで",
+    "したがって"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02679",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「そこで」的意思是？",
+    "options": [
+     "漸漸",
+     "藥費",
+     "因此、於是",
+     "前例"
+    ],
+    "answer": 2,
+    "explanation": "そこで（接続詞）：因此、於是。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "したがって",
+   "reading": "したがって",
+   "meaning": "因此、所以",
+   "pos": "接続詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[費用|ひよう]が[増|ふ]えた。したがって、[計画|けいかく]を[見直|みなお]す。",
+   "example_zh": "費用增加了。因此要重新檢討計畫。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ゆえに",
+    "そこで"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02680",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「したがって」的意思是？",
+    "options": [
+     "憎恨",
+     "因此、所以",
+     "課題",
+     "概要"
+    ],
+    "answer": 1,
+    "explanation": "したがって（接続詞）：因此、所以。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "なぜなら",
+   "reading": "なぜなら",
+   "meaning": "因為（理由是）",
+   "pos": "接続詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[計画|けいかく]を[変更|へんこう]した。なぜなら、[予算|よさん]が[足|た]りなかったからだ。",
+   "example_zh": "我們變更了計畫。因為預算不足。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "というのは",
+    "だから"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02681",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「なぜなら」的意思是？",
+    "options": [
+     "一味地、一心一意",
+     "因為（理由是）",
+     "傾向",
+     "纏繞；牽涉"
+    ],
+    "answer": 1,
+    "explanation": "なぜなら（接続詞）：因為（理由是）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一方",
+   "reading": "いっぽう",
+   "meaning": "另一方面",
+   "pos": "接続詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[都会|とかい]は[便利|べんり]だ。[一方|いっぽう]、[物価|ぶっか]が[高|たか]い。",
+   "example_zh": "都市很方便，另一方面物價很高。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "反対に",
+    "逆に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02682",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一方」的讀音是？",
+    "options": [
+     "いっぽう",
+     "いぽう",
+     "いっぽ",
+     "りゃくす"
+    ],
+    "answer": 0,
+    "explanation": "一方（いっぽう）：另一方面。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "逆に",
+   "reading": "ぎゃくに",
+   "meaning": "反過來、相反地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[褒|ほ]めたつもりが、[逆|ぎゃく]に[怒|おこ]らせてしまった。",
+   "example_zh": "本想稱讚，反而惹他生氣了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "反対に",
+    "かえって"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02683",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「逆に」的讀音是？",
+    "options": [
+     "ぎゃっくに",
+     "ぎゃぐに",
+     "きゃくに",
+     "ぎゃくに"
+    ],
+    "answer": 3,
+    "explanation": "逆に（ぎゃくに）：反過來、相反地。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "同時に",
+   "reading": "どうじに",
+   "meaning": "同時",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[仕事|しごと]を[始|はじ]めると[同時|どうじ]に、[引|ひ]っ[越|こ]しもした。",
+   "example_zh": "開始新工作的同時，也搬了家。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "一緒に",
+    "それと共に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02684",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「同時に」的讀音是？",
+    "options": [
+     "どじに",
+     "どうしに",
+     "とうじに",
+     "どうじに"
+    ],
+    "answer": 3,
+    "explanation": "同時に（どうじに）：同時。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "特に",
+   "reading": "とくに",
+   "meaning": "特別、尤其",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今年|ことし]の[夏|なつ]は[特|とく]に[暑|あつ]かった。",
+   "example_zh": "今年夏天特別熱。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "とりわけ",
+    "特別"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02685",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「特に」的讀音是？",
+    "options": [
+     "とうくに",
+     "とぐに",
+     "とくに",
+     "とっくに"
+    ],
+    "answer": 2,
+    "explanation": "特に（とくに）：特別、尤其。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "主として",
+   "reading": "しゅとして",
+   "meaning": "主要",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[会社|かいしゃ]は[主|しゅ]として[海外|かいがい]に[製品|せいひん]を[売|う]っている。",
+   "example_zh": "這家公司主要向海外銷售產品。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "主に",
+    "おもに"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02686",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「主として」的讀音是？",
+    "options": [
+     "しゅとして",
+     "しゅとうして",
+     "しゅとっして",
+     "しゅどして"
+    ],
+    "answer": 0,
+    "explanation": "主として（しゅとして）：主要。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "全く",
+   "reading": "まったく",
+   "meaning": "完全、真是",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[全|まった]く[知|し]らなかった。",
+   "example_zh": "完全不知道。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "全然",
+    "実に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02687",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「全く」的讀音是？",
+    "options": [
+     "まっだく",
+     "まったく",
+     "まったぐ",
+     "またく"
+    ],
+    "answer": 1,
+    "explanation": "全く（まったく）：完全、真是。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "実に",
+   "reading": "じつに",
+   "meaning": "實在、確實",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[演奏|えんそう]は[実|じつ]に[見事|みごと]だった。",
+   "example_zh": "他的演奏實在精彩。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "全く",
+    "とても"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02688",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「実に」的讀音是？",
+    "options": [
+     "しつに",
+     "じづに",
+     "じつに",
+     "じっつに"
+    ],
+    "answer": 2,
+    "explanation": "実に（じつに）：實在、確實。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "確かに",
+   "reading": "たしかに",
+   "meaning": "的確、確實",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[確|たし]かに、おっしゃるとおりです。",
+   "example_zh": "的確如您所說。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "もちろん",
+    "実に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02689",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「確かに」的讀音是？",
+    "options": [
+     "たしかに",
+     "たしがに",
+     "たっしかに",
+     "たじかに"
+    ],
+    "answer": 0,
+    "explanation": "確かに（たしかに）：的確、確實。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "もちろん",
+   "reading": "もちろん",
+   "meaning": "當然",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[手伝|てつだ]いますよ。もちろんです。",
+   "example_zh": "我會幫忙喔。當然。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "当然",
+    "無論"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02690",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「もちろん」的意思是？",
+    "options": [
+     "猶豫不決",
+     "不知不覺",
+     "當然",
+     "舉辦"
+    ],
+    "answer": 2,
+    "explanation": "もちろん（副詞）：當然。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "無論",
+   "reading": "むろん",
+   "meaning": "當然、不用說",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[無論|むろん]、[費用|ひよう]は[当社|とうしゃ]が[負担|ふたん]します。",
+   "example_zh": "費用當然由敝公司負擔。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "もちろん",
+    "当然"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02691",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「無論」的讀音是？",
+    "options": [
+     "むろうん",
+     "ふれる",
+     "むろん",
+     "おおみそか"
+    ],
+    "answer": 2,
+    "explanation": "無論（むろん）：當然、不用說。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "何とか",
+   "reading": "なんとか",
+   "meaning": "設法、勉強",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[忙|いそが]しいが、[何|なん]とか[間|ま]に[合|あ]った。",
+   "example_zh": "雖然很忙，還是勉強趕上了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "どうにか",
+    "やっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02692",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「何とか」的讀音是？",
+    "options": [
+     "なんとうか",
+     "なんとか",
+     "なんっとか",
+     "なんどか"
+    ],
+    "answer": 1,
+    "explanation": "何とか（なんとか）：設法、勉強。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "どうにか",
+   "reading": "どうにか",
+   "meaning": "好歹、勉強",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "どうにか[終電|しゅうでん]に[間|ま]に[合|あ]った。",
+   "example_zh": "好歹趕上了末班車。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "何とか",
+    "やっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02693",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「どうにか」的意思是？",
+    "options": [
+     "實現",
+     "好歹、勉強",
+     "強硬",
+     "誠實"
+    ],
+    "answer": 1,
+    "explanation": "どうにか（副詞）：好歹、勉強。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "せいぜい",
+   "reading": "せいぜい",
+   "meaning": "至多、頂多",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[店|みせ]の[客|きゃく]は[多|おお]くても、せいぜい[十人|じゅうにん]だ。",
+   "example_zh": "這家店的客人最多頂多十個人。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "多くても",
+    "たかだか"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02694",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「せいぜい」的意思是？",
+    "options": [
+     "至多、頂多",
+     "回程",
+     "寄送",
+     "政治"
+    ],
+    "answer": 0,
+    "explanation": "せいぜい（副詞）：至多、頂多。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "精一杯",
+   "reading": "せいいっぱい",
+   "meaning": "竭盡全力",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[精一杯|せいいっぱい][頑張|がんば]ったが、[結果|けっか]は[出|で]なかった。",
+   "example_zh": "雖然盡了全力，卻沒有結果。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "一生懸命",
+    "力いっぱい"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02695",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「精一杯」的讀音是？",
+    "options": [
+     "せいいっぱい",
+     "せいいぱい",
+     "ぜいいっぱい",
+     "はれる"
+    ],
+    "answer": 0,
+    "explanation": "精一杯（せいいっぱい）：竭盡全力。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "さすが",
+   "reading": "さすが",
+   "meaning": "不愧是",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "さすがプロだ。[演奏|えんそう]が[素晴|すば]らしい。",
+   "example_zh": "不愧是專業人士，演奏太棒了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "やはり",
+    "実に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02696",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「さすが」的意思是？",
+    "options": [
+     "不愧是",
+     "確認",
+     "不同；錯誤",
+     "凌亂"
+    ],
+    "answer": 0,
+    "explanation": "さすが（副詞）：不愧是。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "やはり",
+   "reading": "やはり",
+   "meaning": "果然、還是",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[迷|まよ]ったが、やはりこの[道|みち]に[進|すす]むことにした。",
+   "example_zh": "雖然猶豫過，還是決定走這條路。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "やっぱり",
+    "結局"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02697",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「やはり」的意思是？",
+    "options": [
+     "果然、還是",
+     "付款",
+     "貨物裝卸",
+     "節省"
+    ],
+    "answer": 0,
+    "explanation": "やはり（副詞）：果然、還是。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "やっぱり",
+   "reading": "やっぱり",
+   "meaning": "果然、還是（口語）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう]は[寒|さむ]いから、やっぱり[家|いえ]にいよう。",
+   "example_zh": "今天很冷，還是待在家吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "やはり",
+    "さすが"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02698",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「やっぱり」的意思是？",
+    "options": [
+     "批准、核准",
+     "盡可能",
+     "贈送",
+     "果然、還是（口語）"
+    ],
+    "answer": 3,
+    "explanation": "やっぱり（副詞）：果然、還是（口語）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "どうせ",
+   "reading": "どうせ",
+   "meaning": "反正",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "どうせ[行|い]くなら、[早|はや]いほうがいい。",
+   "example_zh": "反正都要去，早點去比較好。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "いずれ",
+    "結局"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02699",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「どうせ」的意思是？",
+    "options": [
+     "推進",
+     "粗暴",
+     "反正",
+     "進入"
+    ],
+    "answer": 2,
+    "explanation": "どうせ（副詞）：反正。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "どうやら",
+   "reading": "どうやら",
+   "meaning": "似乎、看來",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "どうやら[風邪|かぜ]を[引|ひ]いたようだ。",
+   "example_zh": "看來好像是感冒了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "どうも",
+    "たぶん"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02700",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「どうやら」的意思是？",
+    "options": [
+     "似乎、看來",
+     "單據、傳票",
+     "意見",
+     "兼任、兼顧"
+    ],
+    "answer": 0,
+    "explanation": "どうやら（副詞）：似乎、看來。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "とにかく",
+   "reading": "とにかく",
+   "meaning": "總之、無論如何",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "とにかく[一度|いちど][試|ため]してみよう。",
+   "example_zh": "總之先試一次看看。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ともかく",
+    "何しろ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02701",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「とにかく」的意思是？",
+    "options": [
+     "夫妻",
+     "總之、無論如何",
+     "期待",
+     "見解"
+    ],
+    "answer": 1,
+    "explanation": "とにかく（副詞）：總之、無論如何。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ともかく",
+   "reading": "ともかく",
+   "meaning": "姑且不論、總之",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[結果|けっか]はともかく、[努力|どりょく]は[認|みと]めるべきだ。",
+   "example_zh": "結果姑且不論，努力是應該被肯定的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "とにかく",
+    "さておき"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02702",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ともかく」的意思是？",
+    "options": [
+     "晚餐",
+     "激烈",
+     "例如",
+     "姑且不論、總之"
+    ],
+    "answer": 3,
+    "explanation": "ともかく（副詞）：姑且不論、總之。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ひょっとして",
+   "reading": "ひょっとして",
+   "meaning": "說不定、該不會",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ひょっとして、[山田|やまだ]さんではありませんか。",
+   "example_zh": "您該不會是山田先生（小姐）吧？",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "もしかして",
+    "まさか"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02703",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ひょっとして」的意思是？",
+    "options": [
+     "變髒",
+     "移動、轉移",
+     "說不定、該不會",
+     "犧牲"
+    ],
+    "answer": 2,
+    "explanation": "ひょっとして（副詞）：說不定、該不會。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "万一",
+   "reading": "まんいち",
+   "meaning": "萬一",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[万一|まんいち]の[場合|ばあい]に[備|そな]えて、[保険|ほけん]に[入|はい]る。",
+   "example_zh": "為了預防萬一，投保保險。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "もしも",
+    "いざという時"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02704",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「万一」的讀音是？",
+    "options": [
+     "まんいぢ",
+     "はいたつ",
+     "まんいち",
+     "ぎりぎり"
+    ],
+    "answer": 2,
+    "explanation": "万一（まんいち）：萬一。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "いまだに",
+   "reading": "いまだに",
+   "meaning": "至今仍",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[彼|かれ]のことがいまだに[忘|わす]れられない。",
+   "example_zh": "至今仍然忘不了他。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "依然として",
+    "まだ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02705",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「いまだに」的意思是？",
+    "options": [
+     "快要、再過不久",
+     "露天溫泉",
+     "至今仍",
+     "直飛班機"
+    ],
+    "answer": 2,
+    "explanation": "いまだに（副詞）：至今仍。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "依然として",
+   "reading": "いぜんとして",
+   "meaning": "依然",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[問題|もんだい]は[依然|いぜん]として[解決|かいけつ]していない。",
+   "example_zh": "問題依然沒有解決。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "相変わらず",
+    "いまだに"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02706",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「依然として」的讀音是？",
+    "options": [
+     "いぜんとうして",
+     "いぜんとっして",
+     "いぜんとして",
+     "いぜんっとして"
+    ],
+    "answer": 2,
+    "explanation": "依然として（いぜんとして）：依然。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一向に",
+   "reading": "いっこうに",
+   "meaning": "完全（不）、絲毫",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[薬|くすり]を[飲|の]んでも、[一向|いっこう]に[良|よ]くならない。",
+   "example_zh": "吃了藥也完全沒有好轉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "全然",
+    "さっぱり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02707",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一向に」的讀音是？",
+    "options": [
+     "いっごうに",
+     "いこうに",
+     "いっこに",
+     "いっこうに"
+    ],
+    "answer": 3,
+    "explanation": "一向に（いっこうに）：完全（不）、絲毫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "さほど",
+   "reading": "さほど",
+   "meaning": "並不太（接否定）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "その[問題|もんだい]はさほど[難|むずか]しくない。",
+   "example_zh": "那個問題並不太難。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "それほど",
+    "あまり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02708",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「さほど」的意思是？",
+    "options": [
+     "現場",
+     "跡象、氣息",
+     "並不太（接否定）",
+     "適用、符合"
+    ],
+    "answer": 2,
+    "explanation": "さほど（副詞）：並不太（接否定）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "それほど",
+   "reading": "それほど",
+   "meaning": "那麼、並不那麼",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう]はそれほど[寒|さむ]くない。",
+   "example_zh": "今天沒有那麼冷。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "さほど",
+    "あまり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02709",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「それほど」的意思是？",
+    "options": [
+     "貢獻",
+     "不安",
+     "刪除",
+     "那麼、並不那麼"
+    ],
+    "answer": 3,
+    "explanation": "それほど（副詞）：那麼、並不那麼。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ろくに",
+   "reading": "ろくに",
+   "meaning": "沒好好地（接否定）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[忙|いそが]しくて、ろくに[食事|しょくじ]もできなかった。",
+   "example_zh": "太忙了，連像樣的一餐都沒吃。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ほとんど",
+    "十分に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02710",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ろくに」的意思是？",
+    "options": [
+     "沒好好地（接否定）",
+     "穿（鞋、褲）",
+     "僅僅、一點",
+     "感想"
+    ],
+    "answer": 0,
+    "explanation": "ろくに（副詞）：沒好好地（接否定）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "到底",
+   "reading": "とうてい",
+   "meaning": "無論如何也（接否定）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[今日|きょう][中|なか]に[終|お]わらせるのは[到底|とうてい][無理|むり]だ。",
+   "example_zh": "今天之內完成怎麼也不可能。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "とても",
+    "決して"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02711",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「到底」的讀音是？",
+    "options": [
+     "とうてい",
+     "とうでい",
+     "とうってい",
+     "とてい"
+    ],
+    "answer": 0,
+    "explanation": "到底（とうてい）：無論如何也（接否定）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一切",
+   "reading": "いっさい",
+   "meaning": "一切、完全（接否定）",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "この[件|けん]については[一切|いっさい][関係|かんけい]ありません。",
+   "example_zh": "關於這件事完全沒有關係。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "全然",
+    "すべて"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02712",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一切」的讀音是？",
+    "options": [
+     "いっざい",
+     "いさい",
+     "いっさい",
+     "はな"
+    ],
+    "answer": 2,
+    "explanation": "一切（いっさい）：一切、完全（接否定）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "最低",
+   "reading": "さいてい",
+   "meaning": "最差、至少",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[最低|さいてい]でも[三時間|さんじかん]は[勉強|べんきょう]したい。",
+   "example_zh": "至少也想讀三個小時。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "最高",
+    "せめて"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02713",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「最低」的讀音是？",
+    "options": [
+     "さいでい",
+     "さいってい",
+     "さいてい",
+     "ざいてい"
+    ],
+    "answer": 2,
+    "explanation": "最低（さいてい）：最差、至少。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "まず",
+   "reading": "まず",
+   "meaning": "首先",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "まず[手|て]を[洗|あら]ってから、[食事|しょくじ]にしましょう。",
+   "example_zh": "先洗手，再來吃飯吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "最初に",
+    "先に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02714",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「まず」的意思是？",
+    "options": [
+     "漸漸",
+     "任職、上班",
+     "首先",
+     "低的"
+    ],
+    "answer": 2,
+    "explanation": "まず（副詞）：首先。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "前もって",
+   "reading": "まえもって",
+   "meaning": "事先",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[参加|さんか]できない[場合|ばあい]は、[前|まえ]もって[連絡|れんらく]してください。",
+   "example_zh": "不能參加的話，請事先聯絡。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "あらかじめ",
+    "事前に"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02715",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「前もって」的讀音是？",
+    "options": [
+     "まえもうって",
+     "まえもっで",
+     "まえもて",
+     "まえもって"
+    ],
+    "answer": 3,
+    "explanation": "前もって（まえもって）：事先。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "すっかり",
+   "reading": "すっかり",
+   "meaning": "完全、徹底",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[宿題|しゅくだい]のことをすっかり[忘|わす]れていた。",
+   "example_zh": "完全忘了作業的事。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "全く",
+    "すべて"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02716",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「すっかり」的意思是？",
+    "options": [
+     "改變（他動）",
+     "完全、徹底",
+     "糧食",
+     "抵達"
+    ],
+    "answer": 1,
+    "explanation": "すっかり（副詞）：完全、徹底。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぐっすり",
+   "reading": "ぐっすり",
+   "meaning": "熟睡地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[昨夜|ゆうべ]はぐっすり[眠|ねむ]れた。",
+   "example_zh": "昨晚睡得很熟。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ゆっくり",
+    "ぐったり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02717",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぐっすり」的意思是？",
+    "options": [
+     "變乾",
+     "裝船",
+     "追蹤",
+     "熟睡地"
+    ],
+    "answer": 3,
+    "explanation": "ぐっすり（副詞）：熟睡地。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "しっかり",
+   "reading": "しっかり",
+   "meaning": "牢牢地、好好地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[荷物|にもつ]をしっかり[持|も]ってください。",
+   "example_zh": "請拿好行李。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "きちんと",
+    "ちゃんと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02718",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「しっかり」的意思是？",
+    "options": [
+     "生氣",
+     "牢牢地、好好地",
+     "坦率",
+     "申請"
+    ],
+    "answer": 1,
+    "explanation": "しっかり（副詞）：牢牢地、好好地。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "きちんと",
+   "reading": "きちんと",
+   "meaning": "整齊、確實",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[部屋|へや]をきちんと[片付|かたづ]けなさい。",
+   "example_zh": "把房間好好整理乾淨。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ちゃんと",
+    "しっかり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02719",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「きちんと」的意思是？",
+    "options": [
+     "毆打",
+     "考察、研究",
+     "整齊、確實",
+     "美麗的"
+    ],
+    "answer": 2,
+    "explanation": "きちんと（副詞）：整齊、確實。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "はっきり",
+   "reading": "はっきり",
+   "meaning": "清楚地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[山|やま]がはっきり[見|み]える。",
+   "example_zh": "山看得很清楚。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "くっきり",
+    "きっぱり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02720",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「はっきり」的意思是？",
+    "options": [
+     "估價、報價單",
+     "清楚地",
+     "聽得見",
+     "觀眾"
+    ],
+    "answer": 1,
+    "explanation": "はっきり（副詞）：清楚地。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "のんびり",
+   "reading": "のんびり",
+   "meaning": "悠閒地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[休日|きゅうじつ]は[家|いえ]でのんびり[過|す]ごしたい。",
+   "example_zh": "假日想在家悠閒度過。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ゆっくり",
+    "ぼんやり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02721",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「のんびり」的意思是？",
+    "options": [
+     "座位",
+     "確認",
+     "巡查（警察）",
+     "悠閒地"
+    ],
+    "answer": 3,
+    "explanation": "のんびり（副詞）：悠閒地。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ぎっしり",
+   "reading": "ぎっしり",
+   "meaning": "滿滿地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[予定|よてい]がぎっしり[詰|つ]まっている。",
+   "example_zh": "行程排得滿滿的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "びっしり",
+    "ずらり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02722",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ぎっしり」的意思是？",
+    "options": [
+     "妨礙",
+     "朋友（較正式）",
+     "滿滿地",
+     "請款"
+    ],
+    "answer": 2,
+    "explanation": "ぎっしり（副詞）：滿滿地。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ずらり",
+   "reading": "ずらり",
+   "meaning": "成排地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[店|みせ]の[前|まえ]に[人|ひと]がずらりと[並|なら]んでいた。",
+   "example_zh": "店前排了一長排人。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぎっしり",
+    "ずらっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02723",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ずらり」的意思是？",
+    "options": [
+     "希望",
+     "慰勞",
+     "收費",
+     "成排地"
+    ],
+    "answer": 3,
+    "explanation": "ずらり（副詞）：成排地。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "びっしり",
+   "reading": "びっしり",
+   "meaning": "密密麻麻地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ノートに[文字|もじ]がびっしり[書|か]いてある。",
+   "example_zh": "筆記本上密密麻麻寫滿了字。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ぎっしり",
+    "ずらり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02724",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「びっしり」的意思是？",
+    "options": [
+     "過去",
+     "收穫",
+     "密密麻麻地",
+     "靠近"
+    ],
+    "answer": 2,
+    "explanation": "びっしり（副詞）：密密麻麻地。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "さっぱり",
+   "reading": "さっぱり",
+   "meaning": "完全（不）、清爽",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[説明|せつめい]を[聞|き]いても、さっぱり[分|わ]からない。",
+   "example_zh": "聽了說明還是完全不懂。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "全然",
+    "すっきり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02725",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「さっぱり」的意思是？",
+    "options": [
+     "敲、拍打",
+     "完全（不）、清爽",
+     "世代",
+     "獎金（比賽等）"
+    ],
+    "answer": 1,
+    "explanation": "さっぱり（副詞）：完全（不）、清爽。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "すっきり",
+   "reading": "すっきり",
+   "meaning": "清爽、舒暢",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[部屋|へや]を[片付|かたづ]けて、すっきりした。",
+   "example_zh": "整理好房間，覺得很清爽。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "さっぱり",
+    "ほっと"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02726",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「すっきり」的意思是？",
+    "options": [
+     "學校",
+     "事到如今",
+     "清爽、舒暢",
+     "使用"
+    ],
+    "answer": 2,
+    "explanation": "すっきり（副詞）：清爽、舒暢。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ゆっくり",
+   "reading": "ゆっくり",
+   "meaning": "慢慢地、悠閒地",
+   "pos": "副詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "ゆっくり[休|やす]んでください。",
+   "example_zh": "請好好休息。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "のんびり",
+    "ゆったり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N3 程度常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-02727",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ゆっくり」的意思是？",
+    "options": [
+     "致詞；問候",
+     "少女",
+     "憤慨",
+     "慢慢地、悠閒地"
+    ],
+    "answer": 3,
+    "explanation": "ゆっくり（副詞）：慢慢地、悠閒地。",
+    "auto": true
+   }
+  }
+ ]
+}

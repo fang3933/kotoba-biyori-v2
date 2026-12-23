@@ -1,0 +1,3180 @@
+{
+ "batch": "2026-12-21-vocab-wG6",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增（目標 1 萬）：商務・國際貿易・職場",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "出張費",
+   "reading": "しゅっちょうひ",
+   "meaning": "出差費",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[出張費|しゅっちょうひ]は[後|あと]で[精算|せいさん]する。",
+   "example_zh": "出差費之後再核銷。",
+   "confusable": [
+    "旅費",
+    "経費"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05593",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「出張費」的讀音是？",
+    "options": [
+     "じゅっちょうひ",
+     "しゅっちょうひ",
+     "しゅちょうひ",
+     "しゅっちょひ"
+    ],
+    "answer": 1,
+    "explanation": "出張費（しゅっちょうひ）：出差費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "宿泊費",
+   "reading": "しゅくはくひ",
+   "meaning": "住宿費",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[宿泊費|しゅくはくひ]は[会社|かいしゃ]が[負担|ふたん]する。",
+   "example_zh": "住宿費由公司負擔。",
+   "confusable": [
+    "交通費",
+    "出張費"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05594",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「宿泊費」的讀音是？",
+    "options": [
+     "しゅぐはくひ",
+     "しゅくばくひ",
+     "しゅくはくひ",
+     "しゅくはぐひ"
+    ],
+    "answer": 2,
+    "explanation": "宿泊費（しゅくはくひ）：住宿費。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "立て替え",
+   "reading": "たてかえ",
+   "meaning": "代墊",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[交通費|こうつうひ]を[立|た]て[替|か]えておいた。",
+   "example_zh": "先代墊了交通費。",
+   "confusable": [
+    "仮払い",
+    "精算"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05595",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「立て替え」的讀音是？",
+    "options": [
+     "たてがえ",
+     "たてっかえ",
+     "たでかえ",
+     "たてかえ"
+    ],
+    "answer": 3,
+    "explanation": "立て替え（たてかえ）：代墊。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "仮払い",
+   "reading": "かりばらい",
+   "meaning": "暫付、預支",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[出張|しゅっちょう]の[前|まえ]に[仮払|かりばら]いを[受|う]ける。",
+   "example_zh": "出差前先預支款項。",
+   "confusable": [
+    "前払い",
+    "立て替え"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05596",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「仮払い」的讀音是？",
+    "options": [
+     "かりはらい",
+     "がりばらい",
+     "かりばらい",
+     "ぷりぷり"
+    ],
+    "answer": 2,
+    "explanation": "仮払い（かりばらい）：暫付、預支。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "備品",
+   "reading": "びひん",
+   "meaning": "辦公設備、備品",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[備品|びひん]の[管理|かんり]を[任|まか]される。",
+   "example_zh": "被交付管理備品。",
+   "confusable": [
+    "消耗品",
+    "設備"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05597",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「備品」的讀音是？",
+    "options": [
+     "ひひん",
+     "びびん",
+     "びひん",
+     "こーす"
+    ],
+    "answer": 2,
+    "explanation": "備品（びひん）：辦公設備、備品。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "消耗品",
+   "reading": "しょうもうひん",
+   "meaning": "耗材、消耗品",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[事務所|じむしょ]の[消耗品|しょうもうひん]を[注文|ちゅうもん]する。",
+   "example_zh": "訂購辦公室的耗材。",
+   "confusable": [
+    "備品",
+    "事務用品"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05598",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「消耗品」的讀音是？",
+    "options": [
+     "しょうもうひん",
+     "しょうもひん",
+     "しょもうひん",
+     "しょうもうびん"
+    ],
+    "answer": 0,
+    "explanation": "消耗品（しょうもうひん）：耗材、消耗品。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "事務用品",
+   "reading": "じむようひん",
+   "meaning": "辦公用品",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[事務用品|じむようひん]は[総務|そうむ]で[管理|かんり]している。",
+   "example_zh": "辦公用品由總務管理。",
+   "confusable": [
+    "文房具",
+    "備品"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05599",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「事務用品」的讀音是？",
+    "options": [
+     "じむよひん",
+     "じむようひん",
+     "じむようびん",
+     "しむようひん"
+    ],
+    "answer": 1,
+    "explanation": "事務用品（じむようひん）：辦公用品。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "原本",
+   "reading": "げんぽん",
+   "meaning": "正本、原件",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[契約書|けいやくしょ]の[原本|げんぽん]を[提出|ていしゅつ]する。",
+   "example_zh": "提交合約書的正本。",
+   "confusable": [
+    "写し",
+    "副本"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05600",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「原本」的讀音是？",
+    "options": [
+     "げんぽん",
+     "げんっぽん",
+     "げんぽうん",
+     "けんぽん"
+    ],
+    "answer": 0,
+    "explanation": "原本（げんぽん）：正本、原件。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "写し",
+   "reading": "うつし",
+   "meaning": "影本、副本",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[免許証|めんきょしょう]の[写|うつ]しを[取|と]る。",
+   "example_zh": "影印駕照。",
+   "confusable": [
+    "原本",
+    "コピー"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05601",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「写し」的讀音是？",
+    "options": [
+     "うつじ",
+     "うつし",
+     "うっつし",
+     "うづし"
+    ],
+    "answer": 1,
+    "explanation": "写し（うつし）：影本、副本。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "控え",
+   "reading": "ひかえ",
+   "meaning": "留底、副本",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[領収書|りょうしゅうしょ]の[控|ひか]えを[保管|ほかん]する。",
+   "example_zh": "保管收據的留底聯。",
+   "confusable": [
+    "写し",
+    "予備"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05602",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「控え」的讀音是？",
+    "options": [
+     "ひっかえ",
+     "びかえ",
+     "ひかえ",
+     "ひがえ"
+    ],
+    "answer": 2,
+    "explanation": "控え（ひかえ）：留底、副本。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "複写",
+   "reading": "ふくしゃ",
+   "meaning": "影印、複寫",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[資料|しりょう]を[複写|ふくしゃ]して[配|くば]る。",
+   "example_zh": "影印資料並發放。",
+   "confusable": [
+    "コピー",
+    "転写"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05603",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「複写」的讀音是？",
+    "options": [
+     "ふくじゃ",
+     "ふくっしゃ",
+     "ふくしゃ",
+     "ふっくしゃ"
+    ],
+    "answer": 2,
+    "explanation": "複写（ふくしゃ）：影印、複寫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "押印",
+   "reading": "おういん",
+   "meaning": "蓋章",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[申請書|しんせいしょ]に[押印|おういん]する。",
+   "example_zh": "在申請書上蓋章。",
+   "confusable": [
+    "捺印",
+    "署名"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05604",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「押印」的讀音是？",
+    "options": [
+     "おういん",
+     "おいん",
+     "ふうちょう",
+     "けいしき"
+    ],
+    "answer": 0,
+    "explanation": "押印（おういん）：蓋章。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "印紙",
+   "reading": "いんし",
+   "meaning": "印花稅票",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[契約書|けいやくしょ]に[印紙|いんし]を[貼|は]る。",
+   "example_zh": "在合約書上貼印花稅票。",
+   "confusable": [
+    "切手",
+    "収入印紙"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05605",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「印紙」的讀音是？",
+    "options": [
+     "いんじ",
+     "いんし",
+     "けんよう",
+     "しはらい"
+    ],
+    "answer": 1,
+    "explanation": "印紙（いんし）：印花稅票。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "郵送",
+   "reading": "ゆうそう",
+   "meaning": "郵寄",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[書類|しょるい]を[郵送|ゆうそう]する。",
+   "example_zh": "郵寄文件。",
+   "confusable": [
+    "発送",
+    "送付"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05606",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「郵送」的讀音是？",
+    "options": [
+     "ゆうそ",
+     "ゆうそう",
+     "ゆうぞう",
+     "ゆうっそう"
+    ],
+    "answer": 1,
+    "explanation": "郵送（ゆうそう）：郵寄。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "返送",
+   "reading": "へんそう",
+   "meaning": "寄回",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[署名|しょめい]した[書類|しょるい]を[返送|へんそう]してください。",
+   "example_zh": "請將簽名後的文件寄回。",
+   "confusable": [
+    "返却",
+    "送付"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05607",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「返送」的讀音是？",
+    "options": [
+     "へんっそう",
+     "へんそう",
+     "へんぞう",
+     "べんそう"
+    ],
+    "answer": 1,
+    "explanation": "返送（へんそう）：寄回。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "同封",
+   "reading": "どうふう",
+   "meaning": "附在信封內",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[請求書|せいきゅうしょ]を[同封|どうふう]しました。",
+   "example_zh": "信封內附上了請款單。",
+   "confusable": [
+    "添付",
+    "別添"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05608",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「同封」的讀音是？",
+    "options": [
+     "どうぶう",
+     "どふう",
+     "どうふう",
+     "とうふう"
+    ],
+    "answer": 2,
+    "explanation": "同封（どうふう）：附在信封內。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "別添",
+   "reading": "べってん",
+   "meaning": "另附",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[詳細|しょうさい]は[別添|べってん]の[資料|しりょう]をご[覧|らん]ください。",
+   "example_zh": "詳情請見另附資料。",
+   "confusable": [
+    "添付",
+    "同封"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05609",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「別添」的讀音是？",
+    "options": [
+     "べっでん",
+     "べってん",
+     "べてん",
+     "へってん"
+    ],
+    "answer": 1,
+    "explanation": "別添（べってん）：另附。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "添え状",
+   "reading": "そえじょう",
+   "meaning": "附函",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[履歴書|りれきしょ]に[添|そ]え[状|じょう]を[付|つ]ける。",
+   "example_zh": "在履歷表附上附函。",
+   "confusable": [
+    "送り状",
+    "手紙"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05610",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「添え状」的讀音是？",
+    "options": [
+     "そえじょう",
+     "そえじょ",
+     "ぞえじょう",
+     "そえしょう"
+    ],
+    "answer": 0,
+    "explanation": "添え状（そえじょう）：附函。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "送付",
+   "reading": "そうふ",
+   "meaning": "寄送、送交",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[見積書|みつもりしょ]を[送付|そうふ]いたします。",
+   "example_zh": "將寄送報價單。",
+   "confusable": [
+    "送信",
+    "郵送"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05611",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「送付」的讀音是？",
+    "options": [
+     "そうぶ",
+     "ぞうふ",
+     "そうふ",
+     "そふ"
+    ],
+    "answer": 2,
+    "explanation": "送付（そうふ）：寄送、送交。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "通達",
+   "reading": "つうたつ",
+   "meaning": "通知（上對下）、公告",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[社内|しゃない]に[通達|つうたつ]を[出|だ]す。",
+   "example_zh": "在公司內部發出通知。",
+   "confusable": [
+    "通知",
+    "伝達"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05612",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「通達」的讀音是？",
+    "options": [
+     "づうたつ",
+     "つうたつ",
+     "つうだつ",
+     "つうたづ"
+    ],
+    "answer": 1,
+    "explanation": "通達（つうたつ）：通知（上對下）、公告。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "告知",
+   "reading": "こくち",
+   "meaning": "告知、公告",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[新|あたら]しいルールを[社員|しゃいん]に[告知|こくち]する。",
+   "example_zh": "向員工告知新規定。",
+   "confusable": [
+    "通知",
+    "知らせ"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05613",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「告知」的讀音是？",
+    "options": [
+     "こくぢ",
+     "こくち",
+     "こぐち",
+     "ごくち"
+    ],
+    "answer": 1,
+    "explanation": "告知（こくち）：告知、公告。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "周知",
+   "reading": "しゅうち",
+   "meaning": "周知、讓大家知道",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[変更|へんこう]を[全員|ぜんいん]に[周知|しゅうち]する。",
+   "example_zh": "讓全員都知道這項變更。",
+   "confusable": [
+    "告知",
+    "通達"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05614",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「周知」的讀音是？",
+    "options": [
+     "しゅうち",
+     "じゅうち",
+     "しゅうぢ",
+     "こうさつ"
+    ],
+    "answer": 0,
+    "explanation": "周知（しゅうち）：周知、讓大家知道。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "案内状",
+   "reading": "あんないじょう",
+   "meaning": "邀請函、通知函",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[展示会|てんじかい]の[案内状|あんないじょう]を[送|おく]る。",
+   "example_zh": "寄出展覽會的邀請函。",
+   "confusable": [
+    "招待状",
+    "通知"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05615",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「案内状」的讀音是？",
+    "options": [
+     "あんないじょう",
+     "あんないしょう",
+     "あんないじょ",
+     "こうてん"
+    ],
+    "answer": 0,
+    "explanation": "案内状（あんないじょう）：邀請函、通知函。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "招待状",
+   "reading": "しょうたいじょう",
+   "meaning": "邀請函",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[取引先|とりひきさき]に[招待状|しょうたいじょう]を[送|おく]った。",
+   "example_zh": "寄了邀請函給客戶。",
+   "confusable": [
+    "案内状",
+    "招待"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05616",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「招待状」的讀音是？",
+    "options": [
+     "じょうたいじょう",
+     "しょうたいじょ",
+     "しょたいじょう",
+     "しょうたいじょう"
+    ],
+    "answer": 3,
+    "explanation": "招待状（しょうたいじょう）：邀請函。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "招集",
+   "reading": "しょうしゅう",
+   "meaning": "召集",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[株主|かぶぬし][総会|そうかい]を[招集|しょうしゅう]する。",
+   "example_zh": "召集股東大會。",
+   "confusable": [
+    "召喚",
+    "集合"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05617",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「招集」的讀音是？",
+    "options": [
+     "しょうしゅう",
+     "じょうしゅう",
+     "しょしゅう",
+     "しょうじゅう"
+    ],
+    "answer": 0,
+    "explanation": "招集（しょうしゅう）：召集。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "共催",
+   "reading": "きょうさい",
+   "meaning": "共同主辦",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[二|ふた]つの[会社|かいしゃ]が[共催|きょうさい]した。",
+   "example_zh": "兩家公司共同主辦。",
+   "confusable": [
+    "主催",
+    "協賛"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05618",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「共催」的讀音是？",
+    "options": [
+     "きょさい",
+     "きょうさい",
+     "きょうっさい",
+     "ぎょうさい"
+    ],
+    "answer": 1,
+    "explanation": "共催（きょうさい）：共同主辦。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "協賛",
+   "reading": "きょうさん",
+   "meaning": "贊助",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[多|おお]くの[企業|きぎょう]が[大会|たいかい]に[協賛|きょうさん]した。",
+   "example_zh": "許多企業贊助了這次大會。",
+   "confusable": [
+    "後援",
+    "賛同"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05619",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「協賛」的讀音是？",
+    "options": [
+     "きょさん",
+     "ぎょうさん",
+     "きょうざん",
+     "きょうさん"
+    ],
+    "answer": 3,
+    "explanation": "協賛（きょうさん）：贊助。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "展示会",
+   "reading": "てんじかい",
+   "meaning": "展覽會",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[展示会|てんじかい]に[新製品|しんせいひん]を[出品|しゅっぴん]する。",
+   "example_zh": "在展覽會展出新產品。",
+   "confusable": [
+    "見本市",
+    "博覧会"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05620",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「展示会」的讀音是？",
+    "options": [
+     "でんじかい",
+     "てんしかい",
+     "てんじがい",
+     "てんじかい"
+    ],
+    "answer": 3,
+    "explanation": "展示会（てんじかい）：展覽會。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見本市",
+   "reading": "みほんいち",
+   "meaning": "商展、貿易展",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[国際|こくさい][見本市|みほんいち]で[商談|しょうだん]をした。",
+   "example_zh": "在國際商展洽談了生意。",
+   "confusable": [
+    "展示会",
+    "市場"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05621",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見本市」的讀音是？",
+    "options": [
+     "みほんいち",
+     "みほんいぢ",
+     "みぼんいち",
+     "みほうんいち"
+    ],
+    "answer": 0,
+    "explanation": "見本市（みほんいち）：商展、貿易展。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "出展",
+   "reading": "しゅってん",
+   "meaning": "參展",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[来月|らいげつ]の[展示会|てんじかい]に[出展|しゅってん]する。",
+   "example_zh": "將參加下個月的展覽。",
+   "confusable": [
+    "出品",
+    "出店"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05622",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「出展」的讀音是？",
+    "options": [
+     "しゅっでん",
+     "しゅってん",
+     "じゅってん",
+     "しゅてん"
+    ],
+    "answer": 1,
+    "explanation": "出展（しゅってん）：參展。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "説明会",
+   "reading": "せつめいかい",
+   "meaning": "說明會",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ][説明会|せつめいかい]に[参加|さんか]する。",
+   "example_zh": "參加公司說明會。",
+   "confusable": [
+    "発表会",
+    "講演会"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05623",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「説明会」的讀音是？",
+    "options": [
+     "ぜつめいかい",
+     "せっつめいかい",
+     "せつめいっかい",
+     "せつめいかい"
+    ],
+    "answer": 3,
+    "explanation": "説明会（せつめいかい）：說明會。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "来客",
+   "reading": "らいきゃく",
+   "meaning": "來客、訪客",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[午後|ごご]は[来客|らいきゃく]の[予定|よてい]がある。",
+   "example_zh": "下午預定有客人來訪。",
+   "confusable": [
+    "訪問者",
+    "客"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05624",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「来客」的讀音是？",
+    "options": [
+     "らいぎゃく",
+     "らいきゃぐ",
+     "らいきゃく",
+     "らいっきゃく"
+    ],
+    "answer": 2,
+    "explanation": "来客（らいきゃく）：來客、訪客。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "応接室",
+   "reading": "おうせつしつ",
+   "meaning": "會客室",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[客様|きゃくさま]を[応接室|おうせつしつ]に[案内|あんない]する。",
+   "example_zh": "帶客人到會客室。",
+   "confusable": [
+    "会議室",
+    "待合室"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05625",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「応接室」的讀音是？",
+    "options": [
+     "おうっせつしつ",
+     "おうせつしつ",
+     "おうせづしつ",
+     "おうせつしづ"
+    ],
+    "answer": 1,
+    "explanation": "応接室（おうせつしつ）：會客室。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "接待",
+   "reading": "せったい",
+   "meaning": "招待、應酬",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[取引先|とりひきさき]を[接待|せったい]する。",
+   "example_zh": "招待客戶。",
+   "confusable": [
+    "歓待",
+    "接客"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05626",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「接待」的讀音是？",
+    "options": [
+     "せっだい",
+     "せったい",
+     "せたい",
+     "ぜったい"
+    ],
+    "answer": 1,
+    "explanation": "接待（せったい）：招待、應酬。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "会食",
+   "reading": "かいしょく",
+   "meaning": "聚餐、餐敘",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[取引先|とりひきさき]と[会食|かいしょく]する。",
+   "example_zh": "與客戶餐敘。",
+   "confusable": [
+    "食事会",
+    "宴会"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05627",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「会食」的讀音是？",
+    "options": [
+     "がいしょく",
+     "かいしょぐ",
+     "かいしょく",
+     "かいっしょく"
+    ],
+    "answer": 2,
+    "explanation": "会食（かいしょく）：聚餐、餐敘。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "懇親会",
+   "reading": "こんしんかい",
+   "meaning": "聯誼會",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[展示会|てんじかい]の[後|あと]に[懇親会|こんしんかい]がある。",
+   "example_zh": "展覽會後有聯誼會。",
+   "confusable": [
+    "歓迎会",
+    "親睦会"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05628",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「懇親会」的讀音是？",
+    "options": [
+     "こんしんかい",
+     "こんしんっかい",
+     "こんしんがい",
+     "ごんしんかい"
+    ],
+    "answer": 0,
+    "explanation": "懇親会（こんしんかい）：聯誼會。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歓迎会",
+   "reading": "かんげいかい",
+   "meaning": "歡迎會",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[新入社員|しんにゅうしゃいん]の[歓迎会|かんげいかい]を[開|ひら]く。",
+   "example_zh": "舉辦新進員工的歡迎會。",
+   "confusable": [
+    "送別会",
+    "懇親会"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05629",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歓迎会」的讀音是？",
+    "options": [
+     "がんげいかい",
+     "かんけいかい",
+     "かんげいかい",
+     "かんげいがい"
+    ],
+    "answer": 2,
+    "explanation": "歓迎会（かんげいかい）：歡迎會。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "忘年会",
+   "reading": "ぼうねんかい",
+   "meaning": "尾牙、年終聚餐",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[十二月|じゅうにがつ]は[忘年会|ぼうねんかい]が[多|おお]い。",
+   "example_zh": "十二月有很多尾牙聚餐。",
+   "confusable": [
+    "新年会",
+    "懇親会"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05630",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「忘年会」的讀音是？",
+    "options": [
+     "ぼうねんかい",
+     "ぼうねんっかい",
+     "ほうねんかい",
+     "ぼうねんがい"
+    ],
+    "answer": 0,
+    "explanation": "忘年会（ぼうねんかい）：尾牙、年終聚餐。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "新年会",
+   "reading": "しんねんかい",
+   "meaning": "新年聚會",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[一月|いちがつ]に[新年会|しんねんかい]を[開|ひら]いた。",
+   "example_zh": "一月舉辦了新年聚會。",
+   "confusable": [
+    "忘年会",
+    "歓迎会"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05631",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「新年会」的讀音是？",
+    "options": [
+     "しんねんかい",
+     "しんねんっかい",
+     "しんねんがい",
+     "じんねんかい"
+    ],
+    "answer": 0,
+    "explanation": "新年会（しんねんかい）：新年聚會。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "幹事",
+   "reading": "かんじ",
+   "meaning": "幹事（聚會籌辦人）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[飲|の]み[会|かい]の[幹事|かんじ]を[頼|たの]まれた。",
+   "example_zh": "被拜託擔任聚餐的幹事。",
+   "confusable": [
+    "世話人",
+    "担当"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05632",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「幹事」的讀音是？",
+    "options": [
+     "かんし",
+     "がんじ",
+     "かんじ",
+     "くどい"
+    ],
+    "answer": 2,
+    "explanation": "幹事（かんじ）：幹事（聚會籌辦人）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "接客",
+   "reading": "せっきゃく",
+   "meaning": "接待顧客",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[接客|せっきゃく]の[研修|けんしゅう]を[受|う]ける。",
+   "example_zh": "接受接客培訓。",
+   "confusable": [
+    "応対",
+    "接待"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05633",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「接客」的讀音是？",
+    "options": [
+     "せっきゃく",
+     "ぜっきゃく",
+     "せきゃく",
+     "せっぎゃく"
+    ],
+    "answer": 0,
+    "explanation": "接客（せっきゃく）：接待顧客。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "来賓",
+   "reading": "らいひん",
+   "meaning": "來賓",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[来賓|らいひん]として[式|しき]に[招|まね]かれた。",
+   "example_zh": "以來賓身分被邀請參加典禮。",
+   "confusable": [
+    "客",
+    "招待客"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05634",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「来賓」的讀音是？",
+    "options": [
+     "らいびん",
+     "おれる",
+     "さまたげる",
+     "らいひん"
+    ],
+    "answer": 3,
+    "explanation": "来賓（らいひん）：來賓。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "手土産",
+   "reading": "てみやげ",
+   "meaning": "伴手禮",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[取引先|とりひきさき]への[手土産|てみやげ]を[選|えら]ぶ。",
+   "example_zh": "挑選送客戶的伴手禮。",
+   "confusable": [
+    "お土産",
+    "贈り物"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05635",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「手土産」的讀音是？",
+    "options": [
+     "てみやけ",
+     "てみやげ",
+     "でみやげ",
+     "ふしょう"
+    ],
+    "answer": 1,
+    "explanation": "手土産（てみやげ）：伴手禮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "挨拶回り",
+   "reading": "あいさつまわり",
+   "meaning": "拜訪致意",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[新任|しんにん]の[挨拶回|あいさつまわ]りに[行|い]く。",
+   "example_zh": "去進行新任的拜訪致意。",
+   "confusable": [
+    "訪問",
+    "表敬"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05636",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「挨拶回り」的讀音是？",
+    "options": [
+     "あいざつまわり",
+     "あいさっつまわり",
+     "あいさつまわり",
+     "あいっさつまわり"
+    ],
+    "answer": 2,
+    "explanation": "挨拶回り（あいさつまわり）：拜訪致意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "初対面",
+   "reading": "しょたいめん",
+   "meaning": "初次見面",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[初対面|しょたいめん]の[人|ひと]と[名刺|めいし]を[交換|こうかん]した。",
+   "example_zh": "和初次見面的人交換了名片。",
+   "confusable": [
+    "初めて",
+    "顔合わせ"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05637",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「初対面」的讀音是？",
+    "options": [
+     "しょたいめん",
+     "しょだいめん",
+     "しょうたいめん",
+     "しょったいめん"
+    ],
+    "answer": 0,
+    "explanation": "初対面（しょたいめん）：初次見面。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "面会",
+   "reading": "めんかい",
+   "meaning": "會面、會客",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[社長|しゃちょう]との[面会|めんかい]を[申|もう]し[込|こ]む。",
+   "example_zh": "申請與社長會面。",
+   "confusable": [
+    "面接",
+    "面談"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05638",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「面会」的讀音是？",
+    "options": [
+     "めんかい",
+     "めんがい",
+     "めんっかい",
+     "ねがい"
+    ],
+    "answer": 0,
+    "explanation": "面会（めんかい）：會面、會客。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "面談",
+   "reading": "めんだん",
+   "meaning": "面談",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[上司|じょうし]と[面談|めんだん]する。",
+   "example_zh": "與上司面談。",
+   "confusable": [
+    "面接",
+    "面会"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05639",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「面談」的讀音是？",
+    "options": [
+     "めんたん",
+     "むねん",
+     "ちゅうもく",
+     "めんだん"
+    ],
+    "answer": 3,
+    "explanation": "面談（めんだん）：面談。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "同行",
+   "reading": "どうこう",
+   "meaning": "同行、陪同",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[先輩|せんぱい]の[営業|えいぎょう]に[同行|どうこう]する。",
+   "example_zh": "陪同前輩跑業務。",
+   "confusable": [
+    "同伴",
+    "随行"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05640",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「同行」的讀音是？",
+    "options": [
+     "どこう",
+     "どうっこう",
+     "どうこう",
+     "どうごう"
+    ],
+    "answer": 2,
+    "explanation": "同行（どうこう）：同行、陪同。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "同席",
+   "reading": "どうせき",
+   "meaning": "同席、在場",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[商談|しょうだん]に[課長|かちょう]も[同席|どうせき]する。",
+   "example_zh": "課長也會同席商談。",
+   "confusable": [
+    "出席",
+    "列席"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05641",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「同席」的讀音是？",
+    "options": [
+     "どせき",
+     "どうせき",
+     "どうっせき",
+     "とうせき"
+    ],
+    "answer": 1,
+    "explanation": "同席（どうせき）：同席、在場。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "立ち会い",
+   "reading": "たちあい",
+   "meaning": "在場見證",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[検査|けんさ]に[立|た]ち[会|あ]う[人|ひと]が[必要|ひつよう]だ。",
+   "example_zh": "檢驗需要有人在場見證。",
+   "confusable": [
+    "同席",
+    "見届け"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05642",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「立ち会い」的讀音是？",
+    "options": [
+     "だちあい",
+     "たちあい",
+     "たぢあい",
+     "たっちあい"
+    ],
+    "answer": 1,
+    "explanation": "立ち会い（たちあい）：在場見證。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "出迎え",
+   "reading": "でむかえ",
+   "meaning": "迎接",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[空港|くうこう]までお[客様|きゃくさま]を[出迎|でむか]えに[行|い]く。",
+   "example_zh": "去機場迎接客人。",
+   "confusable": [
+    "見送り",
+    "迎え"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05643",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「出迎え」的讀音是？",
+    "options": [
+     "てむかえ",
+     "でむがえ",
+     "でむっかえ",
+     "でむかえ"
+    ],
+    "answer": 3,
+    "explanation": "出迎え（でむかえ）：迎接。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見送り",
+   "reading": "みおくり",
+   "meaning": "送行",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[駅|えき]まで[見送|みおく]りに[行|い]った。",
+   "example_zh": "去車站送行了。",
+   "confusable": [
+    "出迎え",
+    "送別"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05644",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見送り」的讀音是？",
+    "options": [
+     "みおぐり",
+     "みおくり",
+     "みおっくり",
+     "みおうくり"
+    ],
+    "answer": 1,
+    "explanation": "見送り（みおくり）：送行。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "同時通訳",
+   "reading": "どうじつうやく",
+   "meaning": "同步口譯",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[国際|こくさい][会議|かいぎ]で[同時通訳|どうじつうやく]をする。",
+   "example_zh": "在國際會議中擔任同步口譯。",
+   "confusable": [
+    "逐次通訳",
+    "通訳"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05645",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「同時通訳」的讀音是？",
+    "options": [
+     "どうじっつうやく",
+     "どうしつうやく",
+     "どうじつうやぐ",
+     "どうじつうやく"
+    ],
+    "answer": 3,
+    "explanation": "同時通訳（どうじつうやく）：同步口譯。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "時差",
+   "reading": "じさ",
+   "meaning": "時差",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[台湾|たいわん]と[日本|にほん]の[時差|じさ]は[一時間|いちじかん]だ。",
+   "example_zh": "台灣與日本的時差是一小時。",
+   "confusable": [
+    "時間",
+    "差"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05646",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「時差」的讀音是？",
+    "options": [
+     "じさ",
+     "しさ",
+     "じざ",
+     "こい"
+    ],
+    "answer": 0,
+    "explanation": "時差（じさ）：時差。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "駐在",
+   "reading": "ちゅうざい",
+   "meaning": "駐派（外地）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[三年間|さんねんかん]、[台湾|たいわん]に[駐在|ちゅうざい]した。",
+   "example_zh": "在台灣駐派了三年。",
+   "confusable": [
+    "赴任",
+    "滞在"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05647",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「駐在」的讀音是？",
+    "options": [
+     "ちゅうさい",
+     "ぢゅうざい",
+     "ちゅうざい",
+     "ひっぱる"
+    ],
+    "answer": 2,
+    "explanation": "駐在（ちゅうざい）：駐派（外地）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "駐在員",
+   "reading": "ちゅうざいいん",
+   "meaning": "駐外人員",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[海外|かいがい]の[駐在員|ちゅうざいいん]として[働|はたら]く。",
+   "example_zh": "以駐外人員身分工作。",
+   "confusable": [
+    "出張者",
+    "社員"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05648",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「駐在員」的讀音是？",
+    "options": [
+     "ちゅうさいいん",
+     "ぢゅうざいいん",
+     "ちゅうざいいん",
+     "うろうろ"
+    ],
+    "answer": 2,
+    "explanation": "駐在員（ちゅうざいいん）：駐外人員。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "赴任",
+   "reading": "ふにん",
+   "meaning": "赴任",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[来月|らいげつ]、[新|あたら]しい[支店|してん]に[赴任|ふにん]する。",
+   "example_zh": "下個月前往新分店赴任。",
+   "confusable": [
+    "着任",
+    "転勤"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05649",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「赴任」的讀音是？",
+    "options": [
+     "ぶにん",
+     "とりあつかう",
+     "はんせい",
+     "ふにん"
+    ],
+    "answer": 3,
+    "explanation": "赴任（ふにん）：赴任。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "帰任",
+   "reading": "きにん",
+   "meaning": "返任",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[海外|かいがい]から[本社|ほんしゃ]に[帰任|きにん]した。",
+   "example_zh": "從海外調回總公司。",
+   "confusable": [
+    "赴任",
+    "帰国"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05650",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「帰任」的讀音是？",
+    "options": [
+     "きにん",
+     "ぎにん",
+     "りょうど",
+     "かいたい"
+    ],
+    "answer": 0,
+    "explanation": "帰任（きにん）：返任。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "現地法人",
+   "reading": "げんちほうじん",
+   "meaning": "當地子公司（法人）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[海外|かいがい]に[現地法人|げんちほうじん]を[設立|せつりつ]する。",
+   "example_zh": "在海外設立當地法人。",
+   "confusable": [
+    "子会社",
+    "支社"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05651",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「現地法人」的讀音是？",
+    "options": [
+     "げんちほうじん",
+     "げんちぼうじん",
+     "けんちほうじん",
+     "げんちほじん"
+    ],
+    "answer": 0,
+    "explanation": "現地法人（げんちほうじん）：當地子公司（法人）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "拡張",
+   "reading": "かくちょう",
+   "meaning": "擴張、擴建",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[工場|こうじょう]を[拡張|かくちょう]する[計画|けいかく]がある。",
+   "example_zh": "有擴建工廠的計畫。",
+   "confusable": [
+    "拡大",
+    "増設"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05652",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「拡張」的讀音是？",
+    "options": [
+     "かくちょう",
+     "かくっちょう",
+     "かくぢょう",
+     "かくちょ"
+    ],
+    "answer": 0,
+    "explanation": "拡張（かくちょう）：擴張、擴建。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "閉鎖",
+   "reading": "へいさ",
+   "meaning": "關閉",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[赤字|あかじ]の[店|みせ]を[閉鎖|へいさ]する。",
+   "example_zh": "關閉虧損的店。",
+   "confusable": [
+    "閉店",
+    "閉館"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05653",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「閉鎖」的讀音是？",
+    "options": [
+     "べいさ",
+     "へいざ",
+     "へいさ",
+     "しゅうのう"
+    ],
+    "answer": 2,
+    "explanation": "閉鎖（へいさ）：關閉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

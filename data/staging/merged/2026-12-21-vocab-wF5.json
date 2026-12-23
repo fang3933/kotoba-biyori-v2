@@ -1,0 +1,6163 @@
+{
+ "batch": "wF5",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到 1 萬個（N1 分工 F）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "自業自得",
+   "reading": "じごうじとく",
+   "meaning": "自作自受",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[失敗|しっぱい]したのは[準備|じゅんび][不足|ふそく]で[自業自得|じごうじとく]だ。",
+   "example_zh": "失敗是因為準備不足，自作自受。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "因果応報",
+    "自己責任"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05255",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「自業自得」的讀音是？",
+    "options": [
+     "じごうじとく",
+     "じこうじとく",
+     "しごうじとく",
+     "じごじとく"
+    ],
+    "answer": 0,
+    "explanation": "自業自得（じごうじとく）：自作自受。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "臨機応変",
+   "reading": "りんきおうへん",
+   "meaning": "隨機應變",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[状況|じょうきょう]に[応|おう]じて[臨機応変|りんきおうへん]に[対応|たいおう]する。",
+   "example_zh": "依狀況隨機應變。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "柔軟",
+    "機転"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05256",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「臨機応変」的讀音是？",
+    "options": [
+     "りんっきおうへん",
+     "りんきおうべん",
+     "りんきおうへん",
+     "りんぎおうへん"
+    ],
+    "answer": 2,
+    "explanation": "臨機応変（りんきおうへん）：隨機應變。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "四苦八苦",
+   "reading": "しくはっく",
+   "meaning": "千辛萬苦",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[宿題|しゅくだい]に[四苦八苦|しくはっく]している。",
+   "example_zh": "為功課絞盡腦汁。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "苦労",
+    "悪戦苦闘"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05257",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「四苦八苦」的讀音是？",
+    "options": [
+     "じくはっく",
+     "しくはく",
+     "しっくはっく",
+     "しくはっく"
+    ],
+    "answer": 3,
+    "explanation": "四苦八苦（しくはっく）：千辛萬苦。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "試行錯誤",
+   "reading": "しこうさくご",
+   "meaning": "反覆試驗",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[試行錯誤|しこうさくご]を[重|かさ]ねて[完成|かんせい]させた。",
+   "example_zh": "經過反覆試驗而完成。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "模索",
+    "実験"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05258",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「試行錯誤」的讀音是？",
+    "options": [
+     "しこうさくご",
+     "しこうさぐご",
+     "じこうさくご",
+     "しっこうさくご"
+    ],
+    "answer": 0,
+    "explanation": "試行錯誤（しこうさくご）：反覆試驗。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "前代未聞",
+   "reading": "ぜんだいみもん",
+   "meaning": "前所未聞",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[前代未聞|ぜんだいみもん]の[不祥事|ふしょうじ]が[起|お]きた。",
+   "example_zh": "發生了前所未聞的醜聞。",
+   "tags": {
+    "domain": [
+     "reading",
+     "news"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "空前",
+    "前例のない"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05259",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「前代未聞」的讀音是？",
+    "options": [
+     "ぜんだいみもうん",
+     "ぜんだいみもん",
+     "ぜんたいみもん",
+     "せんだいみもん"
+    ],
+    "answer": 1,
+    "explanation": "前代未聞（ぜんだいみもん）：前所未聞。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "異口同音",
+   "reading": "いくどうおん",
+   "meaning": "異口同聲",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[全員|ぜんいん]が[異口同音|いくどうおん]に[賛成|さんせい]した。",
+   "example_zh": "全員異口同聲地贊成。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "満場一致",
+    "口を揃えて"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05260",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「異口同音」的讀音是？",
+    "options": [
+     "いくどうおうん",
+     "いくとうおん",
+     "いくどおん",
+     "いくどうおん"
+    ],
+    "answer": 3,
+    "explanation": "異口同音（いくどうおん）：異口同聲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "以心伝心",
+   "reading": "いしんでんしん",
+   "meaning": "心有靈犀",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[長年|ながねん]の[友人|ゆうじん]とは[以心伝心|いしんでんしん]で[通|つう]じ[合|あ]う。",
+   "example_zh": "與多年的朋友心有靈犀。",
+   "tags": {
+    "domain": [
+     "reading",
+     "culture"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "阿吽の呼吸",
+    "心が通う"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05261",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「以心伝心」的讀音是？",
+    "options": [
+     "いしんでんじん",
+     "いしんでんしん",
+     "いっしんでんしん",
+     "いしんてんしん"
+    ],
+    "answer": 1,
+    "explanation": "以心伝心（いしんでんしん）：心有靈犀。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "起死回生",
+   "reading": "きしかいせい",
+   "meaning": "起死回生",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[起死回生|きしかいせい]の[一打|いちだ]を[放|はな]った。",
+   "example_zh": "打出了起死回生的一擊。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "逆転",
+    "挽回"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05262",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「起死回生」的讀音是？",
+    "options": [
+     "きしっかいせい",
+     "きっしかいせい",
+     "きしかいっせい",
+     "きしかいせい"
+    ],
+    "answer": 3,
+    "explanation": "起死回生（きしかいせい）：起死回生。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "本末転倒",
+   "reading": "ほんまつてんとう",
+   "meaning": "本末倒置",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[睡眠|すいみん]を[削|けず]って[健康|けんこう]を[損|そこ]なうのは[本末転倒|ほんまつてんとう]だ。",
+   "example_zh": "犧牲睡眠而損害健康是本末倒置。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "主客転倒",
+    "筋違い"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05263",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「本末転倒」的讀音是？",
+    "options": [
+     "ほんまつてんとう",
+     "ほんまづてんとう",
+     "ほんまつでんとう",
+     "ぼんまつてんとう"
+    ],
+    "answer": 0,
+    "explanation": "本末転倒（ほんまつてんとう）：本末倒置。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一長一短",
+   "reading": "いっちょういったん",
+   "meaning": "各有優缺點",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "どちらの[案|あん]にも[一長一短|いっちょういったん]がある。",
+   "example_zh": "兩個方案各有優缺點。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "長所と短所",
+    "両刃の剣"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05264",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一長一短」的讀音是？",
+    "options": [
+     "いっちょいったん",
+     "いっぢょういったん",
+     "いちょういったん",
+     "いっちょういったん"
+    ],
+    "answer": 3,
+    "explanation": "一長一短（いっちょういったん）：各有優缺點。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一朝一夕",
+   "reading": "いっちょういっせき",
+   "meaning": "一朝一夕",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[語学|ごがく]の[上達|じょうたつ]は[一朝一夕|いっちょういっせき]にはいかない。",
+   "example_zh": "語言的進步不是一朝一夕的事。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "短期間",
+    "一朝"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05265",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一朝一夕」的讀音是？",
+    "options": [
+     "いっちょういっせき",
+     "いっぢょういっせき",
+     "いっちょういせき",
+     "いちょういっせき"
+    ],
+    "answer": 0,
+    "explanation": "一朝一夕（いっちょういっせき）：一朝一夕。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "日進月歩",
+   "reading": "にっしんげっぽ",
+   "meaning": "日新月異",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[技術|ぎじゅつ]は[日進月歩|にっしんげっぽ]で[進化|しんか]している。",
+   "example_zh": "技術日新月異地進化。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "進歩",
+    "日々進化"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05266",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「日進月歩」的讀音是？",
+    "options": [
+     "にっしんげっぽ",
+     "にっしんげぽ",
+     "にっしんげっぽう",
+     "にっじんげっぽ"
+    ],
+    "answer": 0,
+    "explanation": "日進月歩（にっしんげっぽ）：日新月異。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "質実剛健",
+   "reading": "しつじつごうけん",
+   "meaning": "樸實剛健",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[質実剛健|しつじつごうけん]な[校風|こうふう]で[知|し]られる[学校|がっこう]だ。",
+   "example_zh": "是以樸實剛健的校風聞名的學校。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "質素",
+    "堅実"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05267",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「質実剛健」的讀音是？",
+    "options": [
+     "しつしつごうけん",
+     "しつじつごうけん",
+     "しつじづごうけん",
+     "しつじつごうっけん"
+    ],
+    "answer": 1,
+    "explanation": "質実剛健（しつじつごうけん）：樸實剛健。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "温故知新",
+   "reading": "おんこちしん",
+   "meaning": "溫故知新",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[歴史|れきし]から[学|まな]ぶのは[温故知新|おんこちしん]の[精神|せいしん]だ。",
+   "example_zh": "從歷史學習是溫故知新的精神。",
+   "tags": {
+    "domain": [
+     "reading",
+     "culture"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "故事成語",
+    "古きを知る"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05268",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「温故知新」的讀音是？",
+    "options": [
+     "おんこちしん",
+     "おうんこちしん",
+     "おんっこちしん",
+     "おんごちしん"
+    ],
+    "answer": 0,
+    "explanation": "温故知新（おんこちしん）：溫故知新。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "公明正大",
+   "reading": "こうめいせいだい",
+   "meaning": "光明正大",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[選考|せんこう]は[公明正大|こうめいせいだい]に[行|おこな]われた。",
+   "example_zh": "甄選公正光明地進行。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "公正",
+    "正々堂々"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05269",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「公明正大」的讀音是？",
+    "options": [
+     "ごうめいせいだい",
+     "こうめいせいたい",
+     "こうめいっせいだい",
+     "こうめいせいだい"
+    ],
+    "answer": 3,
+    "explanation": "公明正大（こうめいせいだい）：光明正大。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "勧善懲悪",
+   "reading": "かんぜんちょうあく",
+   "meaning": "勸善懲惡",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[勧善懲悪|かんぜんちょうあく]の[物語|ものがたり]が[人気|にんき]だ。",
+   "example_zh": "勸善懲惡的故事很受歡迎。",
+   "tags": {
+    "domain": [
+     "culture",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "因果応報",
+    "正義"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05270",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「勧善懲悪」的讀音是？",
+    "options": [
+     "かんぜんちょうあく",
+     "がんぜんちょうあく",
+     "かんぜんっちょうあく",
+     "かんぜんぢょうあく"
+    ],
+    "answer": 0,
+    "explanation": "勧善懲悪（かんぜんちょうあく）：勸善懲惡。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "弱肉強食",
+   "reading": "じゃくにくきょうしょく",
+   "meaning": "弱肉強食",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[自然|しぜん]の[世界|せかい]は[弱肉強食|じゃくにくきょうしょく]だ。",
+   "example_zh": "自然界是弱肉強食。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "適者生存",
+    "競争"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05271",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「弱肉強食」的讀音是？",
+    "options": [
+     "じゃくにくきょしょく",
+     "じゃくにくきょうっしょく",
+     "じゃくにくっきょうしょく",
+     "じゃくにくきょうしょく"
+    ],
+    "answer": 3,
+    "explanation": "弱肉強食（じゃくにくきょうしょく）：弱肉強食。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "支離滅裂",
+   "reading": "しりめつれつ",
+   "meaning": "支離破碎、語無倫次",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[話|はなし]は[支離滅裂|しりめつれつ]で[理解|りかい]できない。",
+   "example_zh": "他的話語無倫次無法理解。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "めちゃくちゃ",
+    "脈絡がない"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05272",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「支離滅裂」的讀音是？",
+    "options": [
+     "しりめつれつ",
+     "しりめっつれつ",
+     "しりめづれつ",
+     "じりめつれつ"
+    ],
+    "answer": 0,
+    "explanation": "支離滅裂（しりめつれつ）：支離破碎、語無倫次。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "優柔不断",
+   "reading": "ゆうじゅうふだん",
+   "meaning": "優柔寡斷",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[優柔不断|ゆうじゅうふだん]で[何|なに]も[決|き]められない。",
+   "example_zh": "他優柔寡斷什麼都決定不了。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "決断力がない",
+    "煮え切らない"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05273",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「優柔不断」的讀音是？",
+    "options": [
+     "ゆうじゅうぶだん",
+     "ゆうじゅうふだん",
+     "ゆうしゅうふだん",
+     "ゆうじゅうふたん"
+    ],
+    "answer": 1,
+    "explanation": "優柔不断（ゆうじゅうふだん）：優柔寡斷。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "傍若無人",
+   "reading": "ぼうじゃくぶじん",
+   "meaning": "旁若無人",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[傍若無人|ぼうじゃくぶじん]な[振|ふ]る[舞|ま]いに[周|まわ]りが[眉|まゆ]をひそめた。",
+   "example_zh": "旁若無人的舉止讓周圍的人皺起眉頭。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "横柄",
+    "無遠慮"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05274",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「傍若無人」的讀音是？",
+    "options": [
+     "ぼうじゃくぶしん",
+     "ぼうじゃくぶじん",
+     "ぼうしゃくぶじん",
+     "ぼうじゃっくぶじん"
+    ],
+    "answer": 1,
+    "explanation": "傍若無人（ぼうじゃくぶじん）：旁若無人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "悪戦苦闘",
+   "reading": "あくせんくとう",
+   "meaning": "苦戰、艱苦奮鬥",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[新|あたら]しいシステムの[導入|どうにゅう]に[悪戦苦闘|あくせんくとう]した。",
+   "example_zh": "為導入新系統而苦戰。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "四苦八苦",
+    "奮闘"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05275",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「悪戦苦闘」的讀音是？",
+    "options": [
+     "あくせんっくとう",
+     "あくぜんくとう",
+     "あくせんくっとう",
+     "あくせんくとう"
+    ],
+    "answer": 3,
+    "explanation": "悪戦苦闘（あくせんくとう）：苦戰、艱苦奮鬥。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "暗中模索",
+   "reading": "あんちゅうもさく",
+   "meaning": "暗中摸索",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[暗中模索|あんちゅうもさく]の[状態|じょうたい]が[続|つづ]いている。",
+   "example_zh": "持續處於暗中摸索的狀態。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "手探り",
+    "試行錯誤"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05276",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「暗中模索」的讀音是？",
+    "options": [
+     "あんちゅうもざく",
+     "あんちゅうもさく",
+     "あんっちゅうもさく",
+     "あんちゅうもっさく"
+    ],
+    "answer": 1,
+    "explanation": "暗中模索（あんちゅうもさく）：暗中摸索。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "針小棒大",
+   "reading": "しんしょうぼうだい",
+   "meaning": "誇大其詞",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[事実|じじつ]を[針小棒大|しんしょうぼうだい]に[伝|つた]えるのはよくない。",
+   "example_zh": "誇大其詞地傳達事實不好。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "大げさ",
+    "誇張"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05277",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「針小棒大」的讀音是？",
+    "options": [
+     "しんじょうぼうだい",
+     "じんしょうぼうだい",
+     "しんしょうぼだい",
+     "しんしょうぼうだい"
+    ],
+    "answer": 3,
+    "explanation": "針小棒大（しんしょうぼうだい）：誇大其詞。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "大器晩成",
+   "reading": "たいきばんせい",
+   "meaning": "大器晚成",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[大器晩成|たいきばんせい][型|かた]の[選手|せんしゅ]だ。",
+   "example_zh": "他是大器晚成型的選手。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "遅咲き",
+    "苦労人"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05278",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「大器晩成」的讀音是？",
+    "options": [
+     "たいきはんせい",
+     "たいきばんぜい",
+     "だいきばんせい",
+     "たいきばんせい"
+    ],
+    "answer": 3,
+    "explanation": "大器晩成（たいきばんせい）：大器晚成。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "付和雷同",
+   "reading": "ふわらいどう",
+   "meaning": "隨聲附和",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[付和雷同|ふわらいどう]せずに[自分|じぶん]の[意見|いけん]を[持|も]とう。",
+   "example_zh": "不要隨聲附和，要有自己的意見。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "同調",
+    "迎合"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05279",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「付和雷同」的讀音是？",
+    "options": [
+     "ふわらいとう",
+     "ぶわらいどう",
+     "ふわらいど",
+     "ふわらいどう"
+    ],
+    "answer": 3,
+    "explanation": "付和雷同（ふわらいどう）：隨聲附和。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "不言実行",
+   "reading": "ふげんじっこう",
+   "meaning": "不言而行",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[不言実行|ふげんじっこう]の[人|ひと]だ。",
+   "example_zh": "他是默默實踐的人。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "有言実行",
+    "黙々と"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05280",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「不言実行」的讀音是？",
+    "options": [
+     "ふげんじっこう",
+     "ふげんじこう",
+     "ふげんじっごう",
+     "ぶげんじっこう"
+    ],
+    "answer": 0,
+    "explanation": "不言実行（ふげんじっこう）：不言而行。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "有名無実",
+   "reading": "ゆうめいむじつ",
+   "meaning": "有名無實",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[規則|きそく]があっても[有名無実|ゆうめいむじつ]だ。",
+   "example_zh": "即使有規定也形同虛設。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "形骸化",
+    "空洞"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05281",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「有名無実」的讀音是？",
+    "options": [
+     "ゆうめいむしつ",
+     "ゆうめいむじづ",
+     "れいぎ",
+     "ゆうめいむじつ"
+    ],
+    "answer": 3,
+    "explanation": "有名無実（ゆうめいむじつ）：有名無實。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "理路整然",
+   "reading": "りろせいぜん",
+   "meaning": "條理分明",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[主張|しゅちょう]は[理路整然|りろせいぜん]としている。",
+   "example_zh": "他的主張條理分明。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "論理的",
+    "筋が通る"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05282",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「理路整然」的讀音是？",
+    "options": [
+     "りろうせいぜん",
+     "りろぜいぜん",
+     "りろせいせん",
+     "りろせいぜん"
+    ],
+    "answer": 3,
+    "explanation": "理路整然（りろせいぜん）：條理分明。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "満場一致",
+   "reading": "まんじょういっち",
+   "meaning": "全場一致",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[提案|ていあん]は[満場一致|まんじょういっち]で[可決|かけつ]された。",
+   "example_zh": "提案全場一致通過。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "全員一致",
+    "異論なし"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05283",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「満場一致」的讀音是？",
+    "options": [
+     "まんじょういっぢ",
+     "まんじょいっち",
+     "まんじょういち",
+     "まんじょういっち"
+    ],
+    "answer": 3,
+    "explanation": "満場一致（まんじょういっち）：全場一致。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "用意周到",
+   "reading": "よういしゅうとう",
+   "meaning": "準備周到",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[用意周到|よういしゅうとう]に[準備|じゅんび]を[進|すす]めた。",
+   "example_zh": "他周全地推進了準備。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "抜かりない",
+    "万全"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05284",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「用意周到」的讀音是？",
+    "options": [
+     "よういしゅうっとう",
+     "よういっしゅうとう",
+     "よういしゅうとう",
+     "よいしゅうとう"
+    ],
+    "answer": 2,
+    "explanation": "用意周到（よういしゅうとう）：準備周到。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "四面楚歌",
+   "reading": "しめんそか",
+   "meaning": "四面楚歌",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[会社|かいしゃ]は[四面楚歌|しめんそか]の[状況|じょうきょう]に[陥|おちい]った。",
+   "example_zh": "公司陷入了四面楚歌的狀況。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "孤立無援",
+    "苦境"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05285",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「四面楚歌」的讀音是？",
+    "options": [
+     "しめんそが",
+     "しめんそか",
+     "しめんぞか",
+     "じめんそか"
+    ],
+    "answer": 1,
+    "explanation": "四面楚歌（しめんそか）：四面楚歌。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "右往左往",
+   "reading": "うおうさおう",
+   "meaning": "驚慌失措、團團轉",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[突然|とつぜん]の[停電|ていでん]で[皆|みな]が[右往左往|うおうさおう]した。",
+   "example_zh": "因突然停電大家驚慌失措。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "うろたえる",
+    "混乱"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05286",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「右往左往」的讀音是？",
+    "options": [
+     "うおうさお",
+     "うおうさおう",
+     "うおうっさおう",
+     "うおさおう"
+    ],
+    "answer": 1,
+    "explanation": "右往左往（うおうさおう）：驚慌失措、團團轉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "七転八倒",
+   "reading": "しちてんばっとう",
+   "meaning": "痛得打滾",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[激|はげ]しい[痛|いた]みに[七転八倒|しちてんばっとう]した。",
+   "example_zh": "因劇痛而打滾。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "のたうち回る",
+    "悶絶"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05287",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「七転八倒」的讀音是？",
+    "options": [
+     "しちってんばっとう",
+     "しちてんばっとう",
+     "しちてんばっどう",
+     "じちてんばっとう"
+    ],
+    "answer": 1,
+    "explanation": "七転八倒（しちてんばっとう）：痛得打滾。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一心不乱",
+   "reading": "いっしんふらん",
+   "meaning": "專心致志",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[一心不乱|いっしんふらん]に[勉強|べんきょう]に[打|う]ち[込|こ]んだ。",
+   "example_zh": "專心致志地埋頭用功。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "無我夢中",
+    "没頭"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05288",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一心不乱」的讀音是？",
+    "options": [
+     "いっしんぶらん",
+     "いっしんふらん",
+     "いしんふらん",
+     "いっじんふらん"
+    ],
+    "answer": 1,
+    "explanation": "一心不乱（いっしんふらん）：專心致志。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一念発起",
+   "reading": "いちねんほっき",
+   "meaning": "下定決心",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[一念発起|いちねんほっき]して[大学|だいがく]に[入|はい]り[直|なお]した。",
+   "example_zh": "他下定決心重新上大學。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "決心",
+    "奮起"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05289",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一念発起」的讀音是？",
+    "options": [
+     "いぢねんほっき",
+     "いちねんほっき",
+     "いちねんほき",
+     "いっちねんほっき"
+    ],
+    "answer": 1,
+    "explanation": "一念発起（いちねんほっき）：下定決心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一挙両得",
+   "reading": "いっきょりょうとく",
+   "meaning": "一舉兩得",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[運動|うんどう]しながら[通勤|つうきん]できて[一挙両得|いっきょりょうとく]だ。",
+   "example_zh": "邊運動邊通勤，一舉兩得。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "一石二鳥",
+    "得"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05290",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一挙両得」的讀音是？",
+    "options": [
+     "いっきょりょうとく",
+     "いっきょうりょうとく",
+     "いっきょりょうっとく",
+     "いっきょりょとく"
+    ],
+    "answer": 0,
+    "explanation": "一挙両得（いっきょりょうとく）：一舉兩得。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "因果応報",
+   "reading": "いんがおうほう",
+   "meaning": "因果報應",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[悪事|あくじ]を[重|かさ]ねた[彼|かれ]は[因果応報|いんがおうほう]の[結末|けつまつ]を[迎|むか]えた。",
+   "example_zh": "作惡多端的他迎來了因果報應的結局。",
+   "tags": {
+    "domain": [
+     "reading",
+     "culture"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "自業自得",
+    "報い"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05291",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「因果応報」的讀音是？",
+    "options": [
+     "いんがおうぼう",
+     "いんかおうほう",
+     "いんがおほう",
+     "いんがおうほう"
+    ],
+    "answer": 3,
+    "explanation": "因果応報（いんがおうほう）：因果報應。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "無我夢中",
+   "reading": "むがむちゅう",
+   "meaning": "忘我、拚命",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[無我夢中|むがむちゅう]で[走|はし]って[電車|でんしゃ]に[間|ま]に[合|あ]った。",
+   "example_zh": "拚命跑而趕上了電車。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "夢中",
+    "必死"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05292",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「無我夢中」的讀音是？",
+    "options": [
+     "むかむちゅう",
+     "むがむっちゅう",
+     "むがむぢゅう",
+     "むがむちゅう"
+    ],
+    "answer": 3,
+    "explanation": "無我夢中（むがむちゅう）：忘我、拚命。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "十人十色",
+   "reading": "じゅうにんといろ",
+   "meaning": "十人十色",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[好|この]みは[十人十色|じゅうにんといろ]だ。",
+   "example_zh": "每個人的喜好各不相同。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "千差万別",
+    "人それぞれ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05293",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「十人十色」的讀音是？",
+    "options": [
+     "じゅうにんといろう",
+     "じゅうにんといろ",
+     "しゅうにんといろ",
+     "じゅうにんどいろ"
+    ],
+    "answer": 1,
+    "explanation": "十人十色（じゅうにんといろ）：十人十色。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "他力本願",
+   "reading": "たりきほんがん",
+   "meaning": "依賴他人",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[他力本願|たりきほんがん]では[何|なに]も[成|な]し[遂|と]げられない。",
+   "example_zh": "光靠依賴別人什麼都做不成。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "人任せ",
+    "依存"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05294",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「他力本願」的讀音是？",
+    "options": [
+     "たりきほんがん",
+     "たりきほうんがん",
+     "だりきほんがん",
+     "たりぎほんがん"
+    ],
+    "answer": 0,
+    "explanation": "他力本願（たりきほんがん）：依賴他人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "東奔西走",
+   "reading": "とうほんせいそう",
+   "meaning": "東奔西走",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[資金|しきん]を[集|あつ]めるために[東奔西走|とうほんせいそう]した。",
+   "example_zh": "為了籌措資金而東奔西走。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "奔走",
+    "駆け回る"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05295",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「東奔西走」的讀音是？",
+    "options": [
+     "とうほんせいぞう",
+     "とうほんせいっそう",
+     "どうほんせいそう",
+     "とうほんせいそう"
+    ],
+    "answer": 3,
+    "explanation": "東奔西走（とうほんせいそう）：東奔西走。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "馬耳東風",
+   "reading": "ばじとうふう",
+   "meaning": "馬耳東風",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[忠告|ちゅうこく]も[彼|かれ]には[馬耳東風|ばじとうふう]だ。",
+   "example_zh": "勸告對他來說是馬耳東風。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "聞き流す",
+    "どこ吹く風"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05296",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「馬耳東風」的讀音是？",
+    "options": [
+     "ばじとうふう",
+     "ばじどうふう",
+     "はじとうふう",
+     "ばじとうぶう"
+    ],
+    "answer": 0,
+    "explanation": "馬耳東風（ばじとうふう）：馬耳東風。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "面目躍如",
+   "reading": "めんもくやくじょ",
+   "meaning": "大顯身手、真面目躍然",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[大舞台|おおぶたい]で[彼|かれ]の[面目躍如|めんもくやくじょ]たる[活躍|かつやく]を[見|み]た。",
+   "example_zh": "在大舞台上看到了他大顯身手的活躍。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "真骨頂",
+    "本領発揮"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05297",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「面目躍如」的讀音是？",
+    "options": [
+     "めんもくやくじょ",
+     "めんもくやっくじょ",
+     "めんもぐやくじょ",
+     "めんもくやくじょう"
+    ],
+    "answer": 0,
+    "explanation": "面目躍如（めんもくやくじょ）：大顯身手、真面目躍然。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "疑心暗鬼",
+   "reading": "ぎしんあんき",
+   "meaning": "疑神疑鬼",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[疑心暗鬼|ぎしんあんき]になって[誰|だれ]も[信|しん]じられない。",
+   "example_zh": "變得疑神疑鬼，誰都不能信。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "疑い",
+    "不信"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05298",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「疑心暗鬼」的讀音是？",
+    "options": [
+     "きしんあんき",
+     "ぎしんあんき",
+     "ぎっしんあんき",
+     "ぎしんあんぎ"
+    ],
+    "answer": 1,
+    "explanation": "疑心暗鬼（ぎしんあんき）：疑神疑鬼。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "空前絶後",
+   "reading": "くうぜんぜつご",
+   "meaning": "空前絕後",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[空前絶後|くうぜんぜつご]の[大|だい]ヒットを[記録|きろく]した。",
+   "example_zh": "創下了空前絕後的大熱賣。",
+   "tags": {
+    "domain": [
+     "reading",
+     "news"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "前代未聞",
+    "未曾有"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05299",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「空前絶後」的讀音是？",
+    "options": [
+     "くうせんぜつご",
+     "くうぜんぜっつご",
+     "くうぜんぜつご",
+     "くうぜんせつご"
+    ],
+    "answer": 2,
+    "explanation": "空前絶後（くうぜんぜつご）：空前絕後。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "千差万別",
+   "reading": "せんさばんべつ",
+   "meaning": "千差萬別",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[人|ひと]の[考|かんが]え[方|かた]は[千差万別|せんさばんべつ]だ。",
+   "example_zh": "人的想法千差萬別。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "十人十色",
+    "様々"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05300",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「千差万別」的讀音是？",
+    "options": [
+     "せんさばんべつ",
+     "せんさばんへつ",
+     "ぜんさばんべつ",
+     "せんざばんべつ"
+    ],
+    "answer": 0,
+    "explanation": "千差万別（せんさばんべつ）：千差萬別。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "自画自賛",
+   "reading": "じがじさん",
+   "meaning": "自我讚美、自吹自擂",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[自画自賛|じがじさん]するようで[恥|は]ずかしいが、よくできた。",
+   "example_zh": "說來像自吹自擂很難為情，但做得很好。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "自慢",
+    "自賛"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05301",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「自画自賛」的讀音是？",
+    "options": [
+     "じがじさん",
+     "しがじさん",
+     "じがじっさん",
+     "じかじさん"
+    ],
+    "answer": 0,
+    "explanation": "自画自賛（じがじさん）：自我讚美、自吹自擂。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "画竜点睛",
+   "reading": "がりょうてんせい",
+   "meaning": "畫龍點睛",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[最後|さいご]の[一言|ひとこと]が[文章|ぶんしょう]の[画竜点睛|がりょうてんせい]となった。",
+   "example_zh": "最後一句話成了文章的畫龍點睛之處。",
+   "tags": {
+    "domain": [
+     "reading",
+     "culture"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "仕上げ",
+    "締めくくり"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05302",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「画竜点睛」的讀音是？",
+    "options": [
+     "がりょうてんせい",
+     "がりょてんせい",
+     "かりょうてんせい",
+     "がりょうてんっせい"
+    ],
+    "answer": 0,
+    "explanation": "画竜点睛（がりょうてんせい）：畫龍點睛。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "紆余曲折",
+   "reading": "うよきょくせつ",
+   "meaning": "曲折、一波三折",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[紆余曲折|うよきょくせつ]を[経|へ]て[計画|けいかく]が[実現|じつげん]した。",
+   "example_zh": "歷經曲折計畫得以實現。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "曲折",
+    "波乱"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05303",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「紆余曲折」的讀音是？",
+    "options": [
+     "うよきょぐせつ",
+     "うよきょくせづ",
+     "うよきょくせつ",
+     "うようきょくせつ"
+    ],
+    "answer": 2,
+    "explanation": "紆余曲折（うよきょくせつ）：曲折、一波三折。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "朝令暮改",
+   "reading": "ちょうれいぼかい",
+   "meaning": "朝令夕改",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[朝令暮改|ちょうれいぼかい]の[方針|ほうしん]に[現場|げんば]が[混乱|こんらん]した。",
+   "example_zh": "朝令夕改的方針讓現場陷入混亂。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "猫の目",
+    "一貫性がない"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05304",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「朝令暮改」的讀音是？",
+    "options": [
+     "ちょれいぼかい",
+     "ちょうれいぼうかい",
+     "ちょうれいぼっかい",
+     "ちょうれいぼかい"
+    ],
+    "answer": 3,
+    "explanation": "朝令暮改（ちょうれいぼかい）：朝令夕改。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "周知徹底",
+   "reading": "しゅうちてってい",
+   "meaning": "徹底週知",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[新|あたら]しいルールを[全員|ぜんいん]に[周知徹底|しゅうちてってい]する。",
+   "example_zh": "向全員徹底週知新規則。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "周知",
+    "浸透"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05305",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「周知徹底」的讀音是？",
+    "options": [
+     "しゅうちてってい",
+     "しゅうちてっでい",
+     "しゅうっちてってい",
+     "しゅうぢてってい"
+    ],
+    "answer": 0,
+    "explanation": "周知徹底（しゅうちてってい）：徹底週知。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "玉石混交",
+   "reading": "ぎょくせきこんこう",
+   "meaning": "良莠不齊",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "ネットの[情報|じょうほう]は[玉石混交|ぎょくせきこんこう]だ。",
+   "example_zh": "網路上的資訊良莠不齊。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "雑多",
+    "優劣"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05306",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「玉石混交」的讀音是？",
+    "options": [
+     "きょくせきこんこう",
+     "ぎょくせきっこんこう",
+     "ぎょくせぎこんこう",
+     "ぎょくせきこんこう"
+    ],
+    "answer": 3,
+    "explanation": "玉石混交（ぎょくせきこんこう）：良莠不齊。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "縦横無尽",
+   "reading": "じゅうおうむじん",
+   "meaning": "縱橫無阻",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]はコートを[縦横無尽|じゅうおうむじん]に[駆|か]け[回|まわ]った。",
+   "example_zh": "他在球場上縱橫馳騁。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "自由自在",
+    "思うまま"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05307",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「縦横無尽」的讀音是？",
+    "options": [
+     "じゅうおうむしん",
+     "じゅうおむじん",
+     "じゅうおうむじん",
+     "しゅうおうむじん"
+    ],
+    "answer": 2,
+    "explanation": "縦横無尽（じゅうおうむじん）：縱橫無阻。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "初志貫徹",
+   "reading": "しょしかんてつ",
+   "meaning": "貫徹初衷",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[初志貫徹|しょしかんてつ]して[夢|ゆめ]をかなえた。",
+   "example_zh": "貫徹初衷實現了夢想。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "貫く",
+    "初心"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05308",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「初志貫徹」的讀音是？",
+    "options": [
+     "しょしかんてつ",
+     "しょじかんてつ",
+     "しょしかんでつ",
+     "しょうしかんてつ"
+    ],
+    "answer": 0,
+    "explanation": "初志貫徹（しょしかんてつ）：貫徹初衷。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "五里霧中",
+   "reading": "ごりむちゅう",
+   "meaning": "如墜五里霧中",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[原因|げんいん]は[五里霧中|ごりむちゅう]のままだ。",
+   "example_zh": "原因依然如墜五里霧中。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "手探り",
+    "見当がつかない"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05309",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「五里霧中」的讀音是？",
+    "options": [
+     "ごうりむちゅう",
+     "ごりむぢゅう",
+     "ごりむちゅう",
+     "ごりむっちゅう"
+    ],
+    "answer": 2,
+    "explanation": "五里霧中（ごりむちゅう）：如墜五里霧中。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "呉越同舟",
+   "reading": "ごえつどうしゅう",
+   "meaning": "吳越同舟",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "ライバル[同士|どうし]が[呉越同舟|ごえつどうしゅう]で[協力|きょうりょく]した。",
+   "example_zh": "競爭對手們吳越同舟地合作了。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "敵同士",
+    "協力"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05310",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「呉越同舟」的讀音是？",
+    "options": [
+     "ごえつどうっしゅう",
+     "ごうえつどうしゅう",
+     "ごえつとうしゅう",
+     "ごえつどうしゅう"
+    ],
+    "answer": 3,
+    "explanation": "呉越同舟（ごえつどうしゅう）：吳越同舟。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "窺う",
+   "reading": "うかがう",
+   "meaning": "窺視、觀察",
+   "pos": "動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[相手|あいて]の[顔色|かおいろ]を[窺|うかが]う。",
+   "example_zh": "觀察對方的臉色。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "覗く",
+    "探る"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05311",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「窺う」的讀音是？",
+    "options": [
+     "うががう",
+     "うっかがう",
+     "うかがう",
+     "うかかう"
+    ],
+    "answer": 2,
+    "explanation": "窺う（うかがう）：窺視、觀察。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "拝む",
+   "reading": "おがむ",
+   "meaning": "合掌祈拜、懇求",
+   "pos": "動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[神社|じんじゃ]で[手|て]を[合|あ]わせて[拝|おが]んだ。",
+   "example_zh": "在神社合掌祈拜。",
+   "tags": {
+    "domain": [
+     "daily",
+     "culture"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "祈る",
+    "参る"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05312",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「拝む」的讀音是？",
+    "options": [
+     "おうがむ",
+     "おかむ",
+     "げんり",
+     "おがむ"
+    ],
+    "answer": 3,
+    "explanation": "拝む（おがむ）：合掌祈拜、懇求。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "嘆願",
+   "reading": "たんがん",
+   "meaning": "懇求、請願",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[減刑|げんけい]を[嘆願|たんがん]した。",
+   "example_zh": "懇求減刑。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "懇願",
+    "陳情"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05313",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「嘆願」的讀音是？",
+    "options": [
+     "たんかん",
+     "たんがん",
+     "だんがん",
+     "じょうせい"
+    ],
+    "answer": 1,
+    "explanation": "嘆願（たんがん）：懇求、請願。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "懇願",
+   "reading": "こんがん",
+   "meaning": "懇求",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[許|ゆる]しを[懇願|こんがん]した。",
+   "example_zh": "他懇求原諒。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "嘆願",
+    "哀願"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05314",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「懇願」的讀音是？",
+    "options": [
+     "こうんがん",
+     "こんかん",
+     "こんがん",
+     "ごんがん"
+    ],
+    "answer": 2,
+    "explanation": "懇願（こんがん）：懇求。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "祈願",
+   "reading": "きがん",
+   "meaning": "祈願",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[合格|ごうかく]を[祈願|きがん]してお[守|まも]りを[買|か]った。",
+   "example_zh": "祈求考上而買了護身符。",
+   "tags": {
+    "domain": [
+     "culture",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "祈る",
+    "願掛け"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05315",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「祈願」的讀音是？",
+    "options": [
+     "きかん",
+     "きがん",
+     "ぎがん",
+     "りんぎ"
+    ],
+    "answer": 1,
+    "explanation": "祈願（きがん）：祈願。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "切望",
+   "reading": "せつぼう",
+   "meaning": "殷切盼望",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[平和|へいわ]を[切望|せつぼう]している。",
+   "example_zh": "殷切盼望和平。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "熱望",
+    "念願"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05316",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「切望」的讀音是？",
+    "options": [
+     "ぜつぼう",
+     "せつぼう",
+     "せっつぼう",
+     "せつぼ"
+    ],
+    "answer": 1,
+    "explanation": "切望（せつぼう）：殷切盼望。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "熱望",
+   "reading": "ねつぼう",
+   "meaning": "熱切盼望",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[海外|かいがい][勤務|きんむ]を[熱望|ねつぼう]している。",
+   "example_zh": "他熱切希望到海外工作。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "切望",
+    "希望"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05317",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「熱望」的讀音是？",
+    "options": [
+     "ねつほう",
+     "ねつぼう",
+     "ねつぼ",
+     "ねづぼう"
+    ],
+    "answer": 1,
+    "explanation": "熱望（ねつぼう）：熱切盼望。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "渇望",
+   "reading": "かつぼう",
+   "meaning": "渴望",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[自由|じゆう]を[渇望|かつぼう]する。",
+   "example_zh": "渴望自由。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "切望",
+    "飢える"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05318",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「渇望」的讀音是？",
+    "options": [
+     "かつぼう",
+     "かつぼ",
+     "かつほう",
+     "がつぼう"
+    ],
+    "answer": 0,
+    "explanation": "渇望（かつぼう）：渴望。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "懇談",
+   "reading": "こんだん",
+   "meaning": "懇談",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[保護者|ほごしゃ]と[先生|せんせい]が[懇談|こんだん]する。",
+   "example_zh": "家長與老師懇談。",
+   "tags": {
+    "domain": [
+     "daily",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "面談",
+    "話し合い"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05319",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「懇談」的讀音是？",
+    "options": [
+     "ごんだん",
+     "こんたん",
+     "こうんだん",
+     "こんだん"
+    ],
+    "answer": 3,
+    "explanation": "懇談（こんだん）：懇談。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "懇親",
+   "reading": "こんしん",
+   "meaning": "聯誼、交流",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[懇親|こんしん][会|かい]で[交流|こうりゅう]を[深|ふか]めた。",
+   "example_zh": "在聯誼會上加深了交流。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "親睦",
+    "交流"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05320",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「懇親」的讀音是？",
+    "options": [
+     "こんしん",
+     "こんっしん",
+     "こんじん",
+     "こうんしん"
+    ],
+    "answer": 0,
+    "explanation": "懇親（こんしん）：聯誼、交流。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歓談",
+   "reading": "かんだん",
+   "meaning": "愉快交談",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[皆|みな]で[楽|たの]しく[歓談|かんだん]した。",
+   "example_zh": "大家愉快地交談。",
+   "tags": {
+    "domain": [
+     "business",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "談笑",
+    "会話"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05321",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歓談」的讀音是？",
+    "options": [
+     "がんだん",
+     "かんたん",
+     "ひかんてき",
+     "かんだん"
+    ],
+    "answer": 3,
+    "explanation": "歓談（かんだん）：愉快交談。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "談笑",
+   "reading": "だんしょう",
+   "meaning": "談笑",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[食後|しょくご]は[談笑|だんしょう]の[時間|じかん]となった。",
+   "example_zh": "飯後成了談笑的時間。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "歓談",
+    "雑談"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05322",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「談笑」的讀音是？",
+    "options": [
+     "だんっしょう",
+     "だんしょう",
+     "たんしょう",
+     "だんじょう"
+    ],
+    "answer": 1,
+    "explanation": "談笑（だんしょう）：談笑。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歓待",
+   "reading": "かんたい",
+   "meaning": "盛情款待",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[遠方|えんぽう]から[来|き]た[客|きゃく]を[歓待|かんたい]する。",
+   "example_zh": "盛情款待遠道而來的客人。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "もてなし",
+    "接待"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05323",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歓待」的讀音是？",
+    "options": [
+     "かんだい",
+     "がんたい",
+     "かんったい",
+     "かんたい"
+    ],
+    "answer": 3,
+    "explanation": "歓待（かんたい）：盛情款待。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "厚遇",
+   "reading": "こうぐう",
+   "meaning": "優厚待遇",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[優秀|ゆうしゅう]な[人材|じんざい]を[厚遇|こうぐう]する。",
+   "example_zh": "以優厚待遇對待優秀人才。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "優遇",
+    "冷遇"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05324",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「厚遇」的讀音是？",
+    "options": [
+     "ごうぐう",
+     "こぐう",
+     "こうくう",
+     "こうぐう"
+    ],
+    "answer": 3,
+    "explanation": "厚遇（こうぐう）：優厚待遇。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "冷遇",
+   "reading": "れいぐう",
+   "meaning": "冷遇",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[上司|じょうし]に[冷遇|れいぐう]された。",
+   "example_zh": "被新上司冷遇了。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "厚遇",
+    "軽視"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05325",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「冷遇」的讀音是？",
+    "options": [
+     "れいくう",
+     "ぎんみ",
+     "ゆうじゅうふだん",
+     "れいぐう"
+    ],
+    "answer": 3,
+    "explanation": "冷遇（れいぐう）：冷遇。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "優遇",
+   "reading": "ゆうぐう",
+   "meaning": "優待",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[子育|こそだ]て[世帯|せたい]を[優遇|ゆうぐう]する[制度|せいど]。",
+   "example_zh": "優待育兒家庭的制度。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "厚遇",
+    "優先"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05326",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「優遇」的讀音是？",
+    "options": [
+     "ゆうくう",
+     "かんちがい",
+     "ゆうぐう",
+     "めがまわる"
+    ],
+    "answer": 2,
+    "explanation": "優遇（ゆうぐう）：優待。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "接待",
+   "reading": "せったい",
+   "meaning": "接待、招待",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[取引先|とりひきさき]を[接待|せったい]する。",
+   "example_zh": "接待客戶。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "もてなし",
+    "歓待"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05327",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「接待」的讀音是？",
+    "options": [
+     "せたい",
+     "ぜったい",
+     "せっだい",
+     "せったい"
+    ],
+    "answer": 3,
+    "explanation": "接待（せったい）：接待、招待。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "応酬",
+   "reading": "おうしゅう",
+   "meaning": "應酬、互相攻訐",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[激|はげ]しい[言葉|ことば]の[応酬|おうしゅう]が[続|つづ]いた。",
+   "example_zh": "激烈的言詞交鋒持續著。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "やり取り",
+    "応答"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05328",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「応酬」的讀音是？",
+    "options": [
+     "おうしゅう",
+     "おしゅう",
+     "おうっしゅう",
+     "おうじゅう"
+    ],
+    "answer": 0,
+    "explanation": "応酬（おうしゅう）：應酬、互相攻訐。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "呼応",
+   "reading": "こおう",
+   "meaning": "呼應",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[市民|しみん]の[声|こえ]に[呼応|こおう]して[政府|せいふ]が[動|うご]いた。",
+   "example_zh": "政府響應市民的聲音採取了行動。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "応じる",
+    "連動"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05329",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「呼応」的讀音是？",
+    "options": [
+     "こおう",
+     "こお",
+     "ごおう",
+     "こうおう"
+    ],
+    "answer": 0,
+    "explanation": "呼応（こおう）：呼應。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "照応",
+   "reading": "しょうおう",
+   "meaning": "對應、前後呼應",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[文章|ぶんしょう]の[前後|ぜんご]が[照応|しょうおう]している。",
+   "example_zh": "文章前後相呼應。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "対応",
+    "呼応"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05330",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「照応」的讀音是？",
+    "options": [
+     "しょうおう",
+     "じょうおう",
+     "しょうお",
+     "しょおう"
+    ],
+    "answer": 0,
+    "explanation": "照応（しょうおう）：對應、前後呼應。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "感応",
+   "reading": "かんのう",
+   "meaning": "感應",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[光|ひかり]に[感応|かんのう]するセンサーだ。",
+   "example_zh": "是對光線有感應的感測器。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "反応",
+    "感知"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05331",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「感応」的讀音是？",
+    "options": [
+     "がんのう",
+     "かんのう",
+     "かんの",
+     "つきはなす"
+    ],
+    "answer": 1,
+    "explanation": "感応（かんのう）：感應。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "順応",
+   "reading": "じゅんのう",
+   "meaning": "適應",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[環境|かんきょう]に[順応|じゅんのう]するのに[時間|じかん]がかかった。",
+   "example_zh": "花了時間適應新環境。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "適応",
+    "慣れる"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05332",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「順応」的讀音是？",
+    "options": [
+     "しゅんのう",
+     "じゅんのう",
+     "じゅんの",
+     "なか"
+    ],
+    "answer": 1,
+    "explanation": "順応（じゅんのう）：適應。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "適合",
+   "reading": "てきごう",
+   "meaning": "適合、符合",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[基準|きじゅん]に[適合|てきごう]した[製品|せいひん]だけが[販売|はんばい]できる。",
+   "example_zh": "只有符合標準的產品才能販售。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "適応",
+    "合致"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05333",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「適合」的讀音是？",
+    "options": [
+     "てぎごう",
+     "できごう",
+     "てっきごう",
+     "てきごう"
+    ],
+    "answer": 3,
+    "explanation": "適合（てきごう）：適合、符合。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "適宜",
+   "reading": "てきぎ",
+   "meaning": "適當地、斟酌",
+   "pos": "副詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[状況|じょうきょう]に[応|おう]じて[適宜|てきぎ][判断|はんだん]してください。",
+   "example_zh": "請視狀況酌情判斷。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "随時",
+    "臨機応変"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05334",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「適宜」的讀音是？",
+    "options": [
+     "てっきぎ",
+     "てきぎ",
+     "てきき",
+     "てぎぎ"
+    ],
+    "answer": 1,
+    "explanation": "適宜（てきぎ）：適當地、斟酌。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "適度",
+   "reading": "てきど",
+   "meaning": "適度",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[適度|てきど]な[運動|うんどう]は[健康|けんこう]によい。",
+   "example_zh": "適度的運動對健康有益。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "適当",
+    "ほどほど"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05335",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「適度」的讀音是？",
+    "options": [
+     "てきど",
+     "できど",
+     "てきと",
+     "てぎど"
+    ],
+    "answer": 0,
+    "explanation": "適度（てきど）：適度。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "適性",
+   "reading": "てきせい",
+   "meaning": "適性",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[自分|じぶん]の[適性|てきせい]に[合|あ]った[仕事|しごと]を[選|えら]ぶ。",
+   "example_zh": "選擇適合自己適性的工作。",
+   "tags": {
+    "domain": [
+     "business",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "適正",
+    "素質"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05336",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「適性」的讀音是？",
+    "options": [
+     "てきっせい",
+     "てきせい",
+     "できせい",
+     "てぎせい"
+    ],
+    "answer": 1,
+    "explanation": "適性（てきせい）：適性。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "適任",
+   "reading": "てきにん",
+   "meaning": "適任",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]はこの[役|やく]に[適任|てきにん]だ。",
+   "example_zh": "他很適合這個職務。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "適格",
+    "ふさわしい"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05337",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「適任」的讀音是？",
+    "options": [
+     "できにん",
+     "てきにん",
+     "てっきにん",
+     "てぎにん"
+    ],
+    "answer": 1,
+    "explanation": "適任（てきにん）：適任。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "適格",
+   "reading": "てきかく",
+   "meaning": "合格、符合資格",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[応募|おうぼ][資格|しかく]に[適格|てきかく]かどうか[確認|かくにん]する。",
+   "example_zh": "確認是否符合應徵資格。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "適任",
+    "資格"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05338",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「適格」的讀音是？",
+    "options": [
+     "てきかぐ",
+     "てきがく",
+     "てきかく",
+     "できかく"
+    ],
+    "answer": 2,
+    "explanation": "適格（てきかく）：合格、符合資格。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "適用",
+   "reading": "てきよう",
+   "meaning": "適用",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "この[規則|きそく]は[全|すべ]ての[社員|しゃいん]に[適用|てきよう]される。",
+   "example_zh": "這項規定適用於全體員工。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "応用",
+    "当てはめる"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05339",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「適用」的讀音是？",
+    "options": [
+     "できよう",
+     "てぎよう",
+     "てきよう",
+     "てっきよう"
+    ],
+    "answer": 2,
+    "explanation": "適用（てきよう）：適用。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "強いる",
+   "reading": "しいる",
+   "meaning": "強迫、強求",
+   "pos": "動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[無理|むり]を[強|し]いるつもりはありません。",
+   "example_zh": "我無意勉強你。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "強制",
+    "迫る"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05340",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「強いる」的讀音是？",
+    "options": [
+     "じいる",
+     "しいる",
+     "ひっぱく",
+     "かんれんがいしゃ"
+    ],
+    "answer": 1,
+    "explanation": "強いる（しいる）：強迫、強求。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "余地",
+   "reading": "よち",
+   "meaning": "餘地",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[改善|かいぜん]の[余地|よち]がまだある。",
+   "example_zh": "還有改善的餘地。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "余裕",
+    "可能性"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05341",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「余地」的讀音是？",
+    "options": [
+     "よち",
+     "ようち",
+     "よぢ",
+     "けいかく"
+    ],
+    "answer": 0,
+    "explanation": "余地（よち）：餘地。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "余韻",
+   "reading": "よいん",
+   "meaning": "餘韻",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[映画|えいが]の[余韻|よいん]に[浸|ひた]る。",
+   "example_zh": "沉浸在電影的餘韻中。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "後味",
+    "名残"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05342",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「余韻」的讀音是？",
+    "options": [
+     "よういん",
+     "ふゆ",
+     "れじ",
+     "よいん"
+    ],
+    "answer": 3,
+    "explanation": "余韻（よいん）：餘韻。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "余暇",
+   "reading": "よか",
+   "meaning": "餘暇",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[余暇|よか]を[利用|りよう]して[趣味|しゅみ]を[楽|たの]しむ。",
+   "example_zh": "利用餘暇享受興趣。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "暇",
+    "自由時間"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05343",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「余暇」的讀音是？",
+    "options": [
+     "ようか",
+     "よが",
+     "よか",
+     "ふくりこうせい"
+    ],
+    "answer": 2,
+    "explanation": "余暇（よか）：餘暇。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "余剰",
+   "reading": "よじょう",
+   "meaning": "剩餘",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[余剰|よじょう]の[資金|しきん]を[投資|とうし]に[回|まわ]す。",
+   "example_zh": "把剩餘資金拿去投資。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "余り",
+    "過剰"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05344",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「余剰」的讀音是？",
+    "options": [
+     "よじょ",
+     "よじょう",
+     "ようじょう",
+     "よしょう"
+    ],
+    "answer": 1,
+    "explanation": "余剰（よじょう）：剩餘。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "余力",
+   "reading": "よりょく",
+   "meaning": "餘力",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "まだ[余力|よりょく]を[残|のこ]して[走|はし]っている。",
+   "example_zh": "還留著餘力在跑。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "余裕",
+    "予備"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05345",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「余力」的讀音是？",
+    "options": [
+     "よりょうく",
+     "よりょぐ",
+     "ようりょく",
+     "よりょく"
+    ],
+    "answer": 3,
+    "explanation": "余力（よりょく）：餘力。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "安堵",
+   "reading": "あんど",
+   "meaning": "放心、安心",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[無事|ぶじ]と[聞|き]いて[安堵|あんど]した。",
+   "example_zh": "聽說平安無事而鬆了口氣。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "安心",
+    "ほっとする"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05346",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「安堵」的讀音是？",
+    "options": [
+     "あんどう",
+     "あんど",
+     "あんと",
+     "ぎゅっと"
+    ],
+    "answer": 1,
+    "explanation": "安堵（あんど）：放心、安心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "満悦",
+   "reading": "まんえつ",
+   "meaning": "非常滿意、喜悅",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]はご[満悦|まんえつ]の[様子|ようす]だった。",
+   "example_zh": "他看起來非常高興。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "上機嫌",
+    "満足"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05347",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「満悦」的讀音是？",
+    "options": [
+     "まんえづ",
+     "あんてい",
+     "まんえつ",
+     "とりわけ"
+    ],
+    "answer": 2,
+    "explanation": "満悦（まんえつ）：非常滿意、喜悅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歓喜",
+   "reading": "かんき",
+   "meaning": "歡喜",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[優勝|ゆうしょう]が[決|き]まり[観客|かんきゃく]は[歓喜|かんき]した。",
+   "example_zh": "確定奪冠後觀眾歡呼雀躍。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "大喜び",
+    "喜び"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05348",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歓喜」的讀音是？",
+    "options": [
+     "かんき",
+     "がんき",
+     "かんぎ",
+     "しょくいん"
+    ],
+    "answer": 0,
+    "explanation": "歓喜（かんき）：歡喜。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "狂喜",
+   "reading": "きょうき",
+   "meaning": "狂喜",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[合格|ごうかく]の[知|し]らせに[狂喜|きょうき]した。",
+   "example_zh": "聽到合格的消息欣喜若狂。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "歓喜",
+    "大喜び"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05349",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「狂喜」的讀音是？",
+    "options": [
+     "きょき",
+     "きょうぎ",
+     "きょうき",
+     "ぎょうき"
+    ],
+    "answer": 2,
+    "explanation": "狂喜（きょうき）：狂喜。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "恍惚",
+   "reading": "こうこつ",
+   "meaning": "恍惚、出神",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[美|うつく]しい[音楽|おんがく]に[恍惚|こうこつ]とした。",
+   "example_zh": "沉醉於優美的音樂。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "うっとり",
+    "陶酔"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05350",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「恍惚」的讀音是？",
+    "options": [
+     "こうこつ",
+     "ここつ",
+     "こうごつ",
+     "こうっこつ"
+    ],
+    "answer": 0,
+    "explanation": "恍惚（こうこつ）：恍惚、出神。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "陶酔",
+   "reading": "とうすい",
+   "meaning": "陶醉",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[自分|じぶん]の[歌|うた]に[陶酔|とうすい]している。",
+   "example_zh": "陶醉在自己的歌聲裡。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "酔いしれる",
+    "恍惚"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05351",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「陶酔」的讀音是？",
+    "options": [
+     "とすい",
+     "とうっすい",
+     "とうずい",
+     "とうすい"
+    ],
+    "answer": 3,
+    "explanation": "陶酔（とうすい）：陶醉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "感激",
+   "reading": "かんげき",
+   "meaning": "感激",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[温|あたた]かい[言葉|ことば]に[感激|かんげき]して[涙|なみだ]が[出|で]た。",
+   "example_zh": "被溫暖的話語感動而流下淚來。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "感動",
+    "感謝"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05352",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「感激」的讀音是？",
+    "options": [
+     "かんげぎ",
+     "かんけき",
+     "かんげき",
+     "がんげき"
+    ],
+    "answer": 2,
+    "explanation": "感激（かんげき）：感激。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "感嘆",
+   "reading": "かんたん",
+   "meaning": "讚嘆",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[演奏|えんそう]に[思|おも]わず[感嘆|かんたん]の[声|こえ]を[上|あ]げた。",
+   "example_zh": "不禁對他的演奏發出讚嘆聲。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "感心",
+    "驚嘆"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05353",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「感嘆」的讀音是？",
+    "options": [
+     "がんたん",
+     "かんったん",
+     "かんだん",
+     "かんたん"
+    ],
+    "answer": 3,
+    "explanation": "感嘆（かんたん）：讚嘆。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "感慨",
+   "reading": "かんがい",
+   "meaning": "感慨",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[十年|じゅうねん]ぶりの[故郷|こきょう]に[感慨|かんがい]を[覚|おぼ]えた。",
+   "example_zh": "對隔了十年的故鄉心生感慨。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "感無量",
+    "思い"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05354",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「感慨」的讀音是？",
+    "options": [
+     "かんかい",
+     "がんがい",
+     "かんがい",
+     "えんき"
+    ],
+    "answer": 2,
+    "explanation": "感慨（かんがい）：感慨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "感銘",
+   "reading": "かんめい",
+   "meaning": "感銘",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[講演|こうえん]に[深|ふか]く[感銘|かんめい]を[受|う]けた。",
+   "example_zh": "深受他的演講感動。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "感動",
+    "感激"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05355",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「感銘」的讀音是？",
+    "options": [
+     "がんめい",
+     "かなう",
+     "かんめい",
+     "はんぼうき"
+    ],
+    "answer": 2,
+    "explanation": "感銘（かんめい）：感銘。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "感無量",
+   "reading": "かんむりょう",
+   "meaning": "感慨無量",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[卒業式|そつぎょうしき]の[日|ひ]は[感無量|かんむりょう]だった。",
+   "example_zh": "畢業典禮那天感慨無量。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "感慨",
+    "感動"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05356",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「感無量」的讀音是？",
+    "options": [
+     "かんむりょ",
+     "がんむりょう",
+     "かんむりょう",
+     "ぜんかい"
+    ],
+    "answer": 2,
+    "explanation": "感無量（かんむりょう）：感慨無量。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "感傷",
+   "reading": "かんしょう",
+   "meaning": "多愁善感",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[感傷|かんしょう]に[浸|ひた]っている[場合|ばあい]ではない。",
+   "example_zh": "不是沉浸在感傷中的時候。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "センチメンタル",
+    "哀愁"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05357",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「感傷」的讀音是？",
+    "options": [
+     "かんしょ",
+     "かんしょう",
+     "がんしょう",
+     "かんじょう"
+    ],
+    "answer": 1,
+    "explanation": "感傷（かんしょう）：多愁善感。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "哀愁",
+   "reading": "あいしゅう",
+   "meaning": "哀愁",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[秋|あき]の[夕暮|ゆうぐ]れには[哀愁|あいしゅう]が[漂|ただよ]う。",
+   "example_zh": "秋天的黃昏瀰漫著哀愁。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "郷愁",
+    "物悲しさ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05358",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「哀愁」的讀音是？",
+    "options": [
+     "あいしゅう",
+     "あいっしゅう",
+     "あいじゅう",
+     "はなしがまとまる"
+    ],
+    "answer": 0,
+    "explanation": "哀愁（あいしゅう）：哀愁。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "郷愁",
+   "reading": "きょうしゅう",
+   "meaning": "鄉愁",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[故郷|こきょう]の[味|あじ]に[郷愁|きょうしゅう]を[覚|おぼ]えた。",
+   "example_zh": "對故鄉的味道感到鄉愁。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "ノスタルジー",
+    "懐かしさ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05359",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「郷愁」的讀音是？",
+    "options": [
+     "きょうっしゅう",
+     "きょしゅう",
+     "きょうじゅう",
+     "きょうしゅう"
+    ],
+    "answer": 3,
+    "explanation": "郷愁（きょうしゅう）：鄉愁。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "旅愁",
+   "reading": "りょしゅう",
+   "meaning": "旅愁",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[見知|みし]らぬ[街|まち]で[旅愁|りょしゅう]を[感|かん]じた。",
+   "example_zh": "在陌生的城市感受到旅愁。",
+   "tags": {
+    "domain": [
+     "reading",
+     "travel"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "郷愁",
+    "寂しさ"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05360",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「旅愁」的讀音是？",
+    "options": [
+     "りょしゅう",
+     "りょうしゅう",
+     "りょっしゅう",
+     "りょじゅう"
+    ],
+    "answer": 0,
+    "explanation": "旅愁（りょしゅう）：旅愁。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "無念",
+   "reading": "むねん",
+   "meaning": "遺憾、不甘心",
+   "pos": "名詞・な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[勝|か]てなくて[無念|むねん]だ。",
+   "example_zh": "沒能贏而覺得不甘心。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "悔しい",
+    "残念"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05361",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「無念」的讀音是？",
+    "options": [
+     "むねん",
+     "はんかち",
+     "よこばい",
+     "はさん"
+    ],
+    "answer": 0,
+    "explanation": "無念（むねん）：遺憾、不甘心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "悔恨",
+   "reading": "かいこん",
+   "meaning": "悔恨",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[悔恨|かいこん]の[念|ねん]に[苛|さいな]まれる。",
+   "example_zh": "為悔恨之情所折磨。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "後悔",
+    "悔い"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05362",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「悔恨」的讀音是？",
+    "options": [
+     "がいこん",
+     "かいこうん",
+     "かいこん",
+     "かいごん"
+    ],
+    "answer": 2,
+    "explanation": "悔恨（かいこん）：悔恨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "自責",
+   "reading": "じせき",
+   "meaning": "自責",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[自責|じせき]の[念|ねん]に[駆|か]られる。",
+   "example_zh": "被自責的念頭所驅使。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "反省",
+    "後悔"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05363",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「自責」的讀音是？",
+    "options": [
+     "じっせき",
+     "じぜき",
+     "じせぎ",
+     "じせき"
+    ],
+    "answer": 3,
+    "explanation": "自責（じせき）：自責。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "自嘲",
+   "reading": "じちょう",
+   "meaning": "自嘲",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[自嘲|じちょう][気味|きみ]に[笑|わら]った。",
+   "example_zh": "他有些自嘲地笑了。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "自虐",
+    "冷笑"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05364",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「自嘲」的讀音是？",
+    "options": [
+     "じぢょう",
+     "じちょう",
+     "じっちょう",
+     "しちょう"
+    ],
+    "answer": 1,
+    "explanation": "自嘲（じちょう）：自嘲。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "自負",
+   "reading": "じふ",
+   "meaning": "自負",
+   "pos": "名詞・サ變動詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[一流|いちりゅう]の[職人|しょくにん]だと[自負|じふ]している。",
+   "example_zh": "他自負是一流的工匠。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "自信",
+    "自慢"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05365",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「自負」的讀音是？",
+    "options": [
+     "しふ",
+     "じぶ",
+     "じふ",
+     "しあい"
+    ],
+    "answer": 2,
+    "explanation": "自負（じふ）：自負。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "自惚れ",
+   "reading": "うぬぼれ",
+   "meaning": "自負、自滿",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[自惚|うぬぼ]れが[強|つよ]い[人|ひと]は[成長|せいちょう]しにくい。",
+   "example_zh": "自負心強的人不易成長。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "自慢",
+    "慢心"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05366",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「自惚れ」的讀音是？",
+    "options": [
+     "うぬぼれ",
+     "うぬぼうれ",
+     "うぬほれ",
+     "つうち"
+    ],
+    "answer": 0,
+    "explanation": "自惚れ（うぬぼれ）：自負、自滿。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "自尊心",
+   "reading": "じそんしん",
+   "meaning": "自尊心",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[自尊心|じそんしん]を[傷|きず]つけてしまった。",
+   "example_zh": "傷到了他的自尊心。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "プライド",
+    "誇り"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05367",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「自尊心」的讀音是？",
+    "options": [
+     "しそんしん",
+     "じそんじん",
+     "じそんしん",
+     "じそうんしん"
+    ],
+    "answer": 2,
+    "explanation": "自尊心（じそんしん）：自尊心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "自己嫌悪",
+   "reading": "じこけんお",
+   "meaning": "自我厭惡",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[言|い]い[過|す]ぎて[自己嫌悪|じこけんお]に[陥|おちい]った。",
+   "example_zh": "說得太過分而陷入自我厭惡。",
+   "tags": {
+    "domain": [
+     "daily",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "後悔",
+    "自責"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05368",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「自己嫌悪」的讀音是？",
+    "options": [
+     "じこげんお",
+     "じこけんお",
+     "じこっけんお",
+     "じっこけんお"
+    ],
+    "answer": 1,
+    "explanation": "自己嫌悪（じこけんお）：自我厭惡。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "虚栄",
+   "reading": "きょえい",
+   "meaning": "虛榮",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[虚栄|きょえい]のために[高価|こうか]な[物|もの]を[買|か]う。",
+   "example_zh": "為了虛榮而買昂貴的東西。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "見栄",
+    "見せびらかし"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05369",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「虚栄」的讀音是？",
+    "options": [
+     "きょえい",
+     "きょうえい",
+     "ぎょえい",
+     "ゆそう"
+    ],
+    "answer": 0,
+    "explanation": "虚栄（きょえい）：虛榮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "虚勢",
+   "reading": "きょせい",
+   "meaning": "虛張聲勢",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[虚勢|きょせい]を[張|は]っているだけだ。",
+   "example_zh": "他只是在虛張聲勢。",
+   "tags": {
+    "domain": [
+     "reading",
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "強がり",
+    "見栄"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05370",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「虚勢」的讀音是？",
+    "options": [
+     "ぎょせい",
+     "きょうせい",
+     "きょぜい",
+     "きょせい"
+    ],
+    "answer": 3,
+    "explanation": "虚勢（きょせい）：虛張聲勢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見栄",
+   "reading": "みえ",
+   "meaning": "虛榮、面子",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[見栄|みえ]を[張|は]って[高|たか]い[店|みせ]に[入|はい]った。",
+   "example_zh": "為了面子進了貴的店。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "虚栄",
+    "格好"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05371",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見栄」的讀音是？",
+    "options": [
+     "みえ",
+     "だんご",
+     "そそっかしい",
+     "ついほう"
+    ],
+    "answer": 0,
+    "explanation": "見栄（みえ）：虛榮、面子。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

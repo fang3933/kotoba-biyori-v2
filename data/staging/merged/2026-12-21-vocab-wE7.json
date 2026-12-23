@@ -1,0 +1,3578 @@
+{
+ "batch": "wE7",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到 1 萬（分工 E：N2 動詞・形容詞・副詞・接続詞・慣用句）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "したがって",
+   "reading": "したがって",
+   "meaning": "因此",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[売上|うりあげ]が[減少|げんしょう]した。したがって、[計画|けいかく]を[見直|みなお]す[必要|ひつよう]がある。",
+   "example_zh": "營業額下降了。因此有必要重新檢討計畫。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "ゆえに",
+    "そのため"
+   ],
+   "id": "V-05786",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「したがって」的意思是？",
+    "options": [
+     "空間",
+     "並駕齊驅",
+     "跳入、闖入",
+     "因此"
+    ],
+    "answer": 3,
+    "explanation": "したがって（接続詞）：因此。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ゆえに",
+   "reading": "ゆえに",
+   "meaning": "所以(書面)",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[我|われ][思|おも]う、ゆえに[我|わが]あり。",
+   "example_zh": "我思故我在。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "したがって",
+    "だから"
+   ],
+   "id": "V-05787",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ゆえに」的意思是？",
+    "options": [
+     "關鍵、要緊",
+     "所以(書面)",
+     "依賴",
+     "影印、複寫"
+    ],
+    "answer": 1,
+    "explanation": "ゆえに（接続詞）：所以(書面)。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "すなわち",
+   "reading": "すなわち",
+   "meaning": "亦即、也就是",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[日本|にっぽん]の[首都|しゅと]、すなわち[東京|とうきょう]は、[人口|じんこう]が[多|おお]い。",
+   "example_zh": "日本的首都，也就是東京，人口很多。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "つまり",
+    "要するに"
+   ],
+   "id": "V-05788",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「すなわち」的意思是？",
+    "options": [
+     "一旦、暫且",
+     "庫存",
+     "一號；一日",
+     "亦即、也就是"
+    ],
+    "answer": 3,
+    "explanation": "すなわち（接続詞）：亦即、也就是。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "つまり",
+   "reading": "つまり",
+   "meaning": "也就是說",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は、つまり、この[計画|けいかく]に[反対|はんたい]だということだ。",
+   "example_zh": "他也就是說，反對這個計畫。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "すなわち",
+    "要するに"
+   ],
+   "id": "V-05789",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「つまり」的意思是？",
+    "options": [
+     "順序",
+     "（股票）上市",
+     "狡猾",
+     "也就是說"
+    ],
+    "answer": 3,
+    "explanation": "つまり（接続詞）：也就是說。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "要するに",
+   "reading": "ようするに",
+   "meaning": "總之、簡單說",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[要|よう]するに、[時間|じかん]が[足|た]りないということですね。",
+   "example_zh": "簡單說，就是時間不夠對吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "つまり",
+    "結局"
+   ],
+   "id": "V-05790",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「要するに」的讀音是？",
+    "options": [
+     "よするに",
+     "ようずるに",
+     "ようっするに",
+     "ようするに"
+    ],
+    "answer": 3,
+    "explanation": "要するに（ようするに）：總之、簡單說。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ところが",
+   "reading": "ところが",
+   "meaning": "然而、不料",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[早|はや]く[着|つ]いた。ところが、[店|みせ]はまだ[開|ひら]いていなかった。",
+   "example_zh": "很早就到了。不料，店還沒開。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "しかし",
+    "けれども"
+   ],
+   "id": "V-05791",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ところが」的意思是？",
+    "options": [
+     "攤販",
+     "政府",
+     "然而、不料",
+     "咕嘟咕嘟（煮）"
+    ],
+    "answer": 2,
+    "explanation": "ところが（接続詞）：然而、不料。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ところで",
+   "reading": "ところで",
+   "meaning": "話說回來",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "ところで、[来週|らいしゅう]の[予定|よてい]はどうなっていますか。",
+   "example_zh": "話說回來，下週的行程怎麼樣了？",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "さて",
+    "それはそうと"
+   ],
+   "id": "V-05792",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ところで」的意思是？",
+    "options": [
+     "赤字、虧損",
+     "正式、道地",
+     "居酒屋",
+     "話說回來"
+    ],
+    "answer": 3,
+    "explanation": "ところで（接続詞）：話說回來。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "さて",
+   "reading": "さて",
+   "meaning": "那麼、話說",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "さて、そろそろ[本題|ほんだい]に[入|はい]りましょう。",
+   "example_zh": "那麼，差不多該進入正題了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "ところで",
+    "では"
+   ],
+   "id": "V-05793",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「さて」的意思是？",
+    "options": [
+     "那麼、話說",
+     "志願",
+     "國內",
+     "未來"
+    ],
+    "answer": 0,
+    "explanation": "さて（接続詞）：那麼、話說。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "そのうえ",
+   "reading": "そのうえ",
+   "meaning": "而且、再加上",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "この[店|みせ]は[安|やす]い。そのうえ、[味|あじ]もいい。",
+   "example_zh": "這家店很便宜，而且味道也好。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "しかも",
+    "さらに"
+   ],
+   "id": "V-05794",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「そのうえ」的意思是？",
+    "options": [
+     "弄錯",
+     "貨物裝卸",
+     "而且、再加上",
+     "桌子"
+    ],
+    "answer": 2,
+    "explanation": "そのうえ（接続詞）：而且、再加上。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "しかも",
+   "reading": "しかも",
+   "meaning": "而且",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[頭|あたま]がいい。しかも、[努力|どりょく][家|か]だ。",
+   "example_zh": "他很聰明，而且很努力。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "そのうえ",
+    "さらに"
+   ],
+   "id": "V-05795",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「しかも」的意思是？",
+    "options": [
+     "而且",
+     "晾衣架",
+     "官僚",
+     "機艙內"
+    ],
+    "answer": 0,
+    "explanation": "しかも（接続詞）：而且。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "なお",
+   "reading": "なお",
+   "meaning": "此外、尚",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[会議|かいぎ]は[三|さん][時|じ]からです。なお、[資料|しりょう]は[当日|とうじつ][配布|はいふ]します。",
+   "example_zh": "會議從三點開始。此外，資料當天發放。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "また",
+    "ただし"
+   ],
+   "id": "V-05796",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「なお」的意思是？",
+    "options": [
+     "此外、尚",
+     "意外",
+     "發售",
+     "主要原因"
+    ],
+    "answer": 0,
+    "explanation": "なお（接続詞）：此外、尚。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ただし",
+   "reading": "ただし",
+   "meaning": "但是、不過",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[参加|さんか]は[自由|じゆう]です。ただし、[事前|じぜん]の[申し込|もうしこ]みが[必要|ひつよう]です。",
+   "example_zh": "可自由參加。不過，需要事先報名。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "しかし",
+    "なお"
+   ],
+   "id": "V-05797",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ただし」的意思是？",
+    "options": [
+     "但是、不過",
+     "會計、財務",
+     "引擎",
+     "夢"
+    ],
+    "answer": 0,
+    "explanation": "ただし（接続詞）：但是、不過。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "もっとも",
+   "reading": "もっとも",
+   "meaning": "不過、話雖如此",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "この[店|みせ]はおいしい。もっとも、[少|すこ]し[値段|ねだん]は[高|たか]い。",
+   "example_zh": "這家店很好吃。不過價格有點貴。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "ただし",
+    "とはいえ"
+   ],
+   "id": "V-05798",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「もっとも」的意思是？",
+    "options": [
+     "不過、話雖如此",
+     "有效",
+     "每月（的）",
+     "小孩"
+    ],
+    "answer": 0,
+    "explanation": "もっとも（接続詞）：不過、話雖如此。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "それでも",
+   "reading": "それでも",
+   "meaning": "儘管如此",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[雨|あめ]が[降|ふ]っている。それでも、[出|で]かけることにした。",
+   "example_zh": "在下雨。儘管如此，我還是決定出門。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "しかし",
+    "それなのに"
+   ],
+   "id": "V-05799",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「それでも」的意思是？",
+    "options": [
+     "險峻",
+     "務必、一定要",
+     "經濟的、省錢的",
+     "儘管如此"
+    ],
+    "answer": 3,
+    "explanation": "それでも（接続詞）：儘管如此。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "とはいえ",
+   "reading": "とはいえ",
+   "meaning": "話雖如此",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[準備|じゅんび]は[十分|じゅうぶん]した。とはいえ、[不安|ふあん]は[残|のこ]る。",
+   "example_zh": "準備很充分。話雖如此，仍然不安。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "それでも",
+    "しかし"
+   ],
+   "id": "V-05800",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「とはいえ」的意思是？",
+    "options": [
+     "賜教",
+     "教、告知",
+     "話雖如此",
+     "使用"
+    ],
+    "answer": 2,
+    "explanation": "とはいえ（接続詞）：話雖如此。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "それどころか",
+   "reading": "それどころか",
+   "meaning": "豈止如此、反而",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[謝|あやま]るどころか、それどころか、[怒|おこ]り[出|だ]した。",
+   "example_zh": "他別說道歉，反而還發起脾氣。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "むしろ",
+    "それなのに"
+   ],
+   "id": "V-05801",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「それどころか」的意思是？",
+    "options": [
+     "神轎",
+     "暫且",
+     "豈止如此、反而",
+     "表面"
+    ],
+    "answer": 2,
+    "explanation": "それどころか（接続詞）：豈止如此、反而。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "そこで",
+   "reading": "そこで",
+   "meaning": "於是",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[売上|うりあげ]が[落|お]ちた。そこで、[新|しん][商品|しょうひん]を[開発|かいはつ]した。",
+   "example_zh": "營業額下滑了。於是我們開發了新商品。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "それで",
+    "だから"
+   ],
+   "id": "V-05802",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「そこで」的意思是？",
+    "options": [
+     "獲得",
+     "作業",
+     "方法",
+     "於是"
+    ],
+    "answer": 3,
+    "explanation": "そこで（接続詞）：於是。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "そのため",
+   "reading": "そのため",
+   "meaning": "因此、為此",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[大雪|おおゆき]が[降|ふ]った。そのため、[電車|でんしゃ]が[止|と]まった。",
+   "example_zh": "下了大雪。因此電車停駛了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "したがって",
+    "だから"
+   ],
+   "id": "V-05803",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「そのため」的意思是？",
+    "options": [
+     "因此、為此",
+     "見識",
+     "論據",
+     "沿襲"
+    ],
+    "answer": 0,
+    "explanation": "そのため（接続詞）：因此、為此。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "なぜなら",
+   "reading": "なぜなら",
+   "meaning": "因為、原因是",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[私|わたくし]は[行|い]けません。なぜなら、[先約|せんやく]があるからです。",
+   "example_zh": "我不能去。因為我有約了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "というのは",
+    "だから"
+   ],
+   "id": "V-05804",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「なぜなら」的意思是？",
+    "options": [
+     "因為、原因是",
+     "漸漸",
+     "獲利減少",
+     "適合"
+    ],
+    "answer": 0,
+    "explanation": "なぜなら（接続詞）：因為、原因是。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "あるいは",
+   "reading": "あるいは",
+   "meaning": "或者",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[電話|でんわ]、あるいはメールでご[連絡|れんらく]ください。",
+   "example_zh": "請用電話或電子郵件聯絡。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "または",
+    "もしくは"
+   ],
+   "id": "V-05805",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「あるいは」的意思是？",
+    "options": [
+     "溫故知新",
+     "調查",
+     "素材",
+     "或者"
+    ],
+    "answer": 3,
+    "explanation": "あるいは（接続詞）：或者。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "もしくは",
+   "reading": "もしくは",
+   "meaning": "或、或者",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[現金|げんきん]、もしくはカードでお[支払|しはら]いください。",
+   "example_zh": "請以現金或信用卡付款。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "あるいは",
+    "または"
+   ],
+   "id": "V-05806",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「もしくは」的意思是？",
+    "options": [
+     "不乾淨",
+     "伸長、長高",
+     "紅蘿蔔",
+     "或、或者"
+    ],
+    "answer": 3,
+    "explanation": "もしくは（接続詞）：或、或者。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "かつ",
+   "reading": "かつ",
+   "meaning": "且、同時",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "この[製品|せいひん]は、[安全|あんぜん]かつ[便利|べんり]です。",
+   "example_zh": "這個產品安全而且方便。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "および",
+    "そして"
+   ],
+   "id": "V-05807",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「かつ」的意思是？",
+    "options": [
+     "能勝任",
+     "且、同時",
+     "關稅稅率",
+     "變化"
+    ],
+    "answer": 1,
+    "explanation": "かつ（接続詞）：且、同時。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "および",
+   "reading": "および",
+   "meaning": "以及",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[申込|もうしこみ][書|しょ]および[身分|みぶん][証明|しょうめい][書|しょ]を[提出|ていしゅつ]してください。",
+   "example_zh": "請提交申請書以及身分證明文件。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "かつ",
+    "ならびに"
+   ],
+   "id": "V-05808",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「および」的意思是？",
+    "options": [
+     "廢止",
+     "讚嘆不已",
+     "有名無實",
+     "以及"
+    ],
+    "answer": 3,
+    "explanation": "および（接続詞）：以及。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ならびに",
+   "reading": "ならびに",
+   "meaning": "以及(正式)",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[氏名|しめい]ならびに[住所|じゅうしょ]を、こちらにご[記入|きにゅう]ください。",
+   "example_zh": "請在這裡填寫姓名以及住址。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "および",
+    "かつ"
+   ],
+   "id": "V-05809",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「ならびに」的意思是？",
+    "options": [
+     "倡導、提倡",
+     "默契、不言明",
+     "並駕齊驅",
+     "以及(正式)"
+    ],
+    "answer": 3,
+    "explanation": "ならびに（接続詞）：以及(正式)。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "さらに",
+   "reading": "さらに",
+   "meaning": "更加、再者",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "さらに、[新|あたら]しい[機能|きのう]が[追加|ついか]された。",
+   "example_zh": "再者，還新增了新功能。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "そのうえ",
+    "もっと"
+   ],
+   "id": "V-05810",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「さらに」的意思是？",
+    "options": [
+     "馬上",
+     "不在家",
+     "更加、再者",
+     "貫穿、貫徹"
+    ],
+    "answer": 2,
+    "explanation": "さらに（接続詞）：更加、再者。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "いっぽう",
+   "reading": "いっぽう",
+   "meaning": "另一方面",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[都市|とし]は[便利|べんり]だ。[一方|いっぽう]、[地方|ちほう]には[自然|しぜん]がある。",
+   "example_zh": "都市很方便。另一方面，地方有大自然。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "ところが",
+    "反面"
+   ],
+   "id": "V-05811",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「いっぽう」的意思是？",
+    "options": [
+     "優秀",
+     "成果",
+     "OK繃",
+     "另一方面"
+    ],
+    "answer": 3,
+    "explanation": "いっぽう（接続詞）：另一方面。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "他方",
+   "reading": "たほう",
+   "meaning": "另一方面",
+   "pos": "接続詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[一方|いっぽう]は[賛成|さんせい]し、[他方|たほう]は[反対|はんたい]した。",
+   "example_zh": "一方贊成，另一方反對。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "一方",
+    "反対に"
+   ],
+   "id": "V-05812",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「他方」的讀音是？",
+    "options": [
+     "たほ",
+     "だほう",
+     "たぼう",
+     "たほう"
+    ],
+    "answer": 3,
+    "explanation": "他方（たほう）：另一方面。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "むしろ",
+   "reading": "むしろ",
+   "meaning": "反而、寧可",
+   "pos": "副詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は、[怒|おこ]るどころか、むしろ[喜|よろこ]んでいた。",
+   "example_zh": "他非但沒生氣，反而很高興。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "かえって",
+    "いっそ"
+   ],
+   "id": "V-05813",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「むしろ」的意思是？",
+    "options": [
+     "答覆（敬語）",
+     "反而、寧可",
+     "塞車",
+     "起床"
+    ],
+    "answer": 1,
+    "explanation": "むしろ（副詞）：反而、寧可。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "引き上げる",
+   "reading": "ひきあげる",
+   "meaning": "提高、撤回",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[来月|らいげつ]から、[料金|りょうきん]を[引き上|ひきあ]げる[予定|よてい]だ。",
+   "example_zh": "預定下個月起調漲費用。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "引き下げる",
+    "引き出す"
+   ],
+   "id": "V-05814",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「引き上げる」的讀音是？",
+    "options": [
+     "びきあげる",
+     "ひぎあげる",
+     "ひきあげる",
+     "ひきあける"
+    ],
+    "answer": 2,
+    "explanation": "引き上げる（ひきあげる）：提高、撤回。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "引き下げる",
+   "reading": "ひきさげる",
+   "meaning": "降低、下調",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[銀行|ぎんこう]は、[金利|きんり]を[引き下|ひきさ]げた。",
+   "example_zh": "銀行下調了利率。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "引き上げる",
+    "下げる"
+   ],
+   "id": "V-05815",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「引き下げる」的讀音是？",
+    "options": [
+     "ひきさげる",
+     "ひっきさげる",
+     "ひきざげる",
+     "びきさげる"
+    ],
+    "answer": 0,
+    "explanation": "引き下げる（ひきさげる）：降低、下調。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "引き出す",
+   "reading": "ひきだす",
+   "meaning": "引出、提領",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[銀行|ぎんこう]で、[貯金|ちょきん]を[引き出|ひきだ]した。",
+   "example_zh": "我在銀行提領了存款。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "引き上げる",
+    "引っ張る"
+   ],
+   "id": "V-05816",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「引き出す」的讀音是？",
+    "options": [
+     "ひきだす",
+     "ひぎだす",
+     "ひきたす",
+     "びきだす"
+    ],
+    "answer": 0,
+    "explanation": "引き出す（ひきだす）：引出、提領。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "引き継ぐ",
+   "reading": "ひきつぐ",
+   "meaning": "接手、繼承",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[後任|こうにん]の[人|ひと]に、[仕事|しごと]を[引き継|ひきつ]いだ。",
+   "example_zh": "我把工作交接給了接任的人。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "受け継ぐ",
+    "引き受ける"
+   ],
+   "id": "V-05817",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「引き継ぐ」的讀音是？",
+    "options": [
+     "ひきつく",
+     "ひきっつぐ",
+     "ひきつぐ",
+     "ひっきつぐ"
+    ],
+    "answer": 2,
+    "explanation": "引き継ぐ（ひきつぐ）：接手、繼承。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "受け継ぐ",
+   "reading": "うけつぐ",
+   "meaning": "繼承",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[祖父|そふ]の[店|みせ]を、[孫|まご]が[受け継|うけつ]いだ。",
+   "example_zh": "孫子繼承了祖父的店。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "引き継ぐ",
+    "継ぐ"
+   ],
+   "id": "V-05818",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「受け継ぐ」的讀音是？",
+    "options": [
+     "うっけつぐ",
+     "うけつく",
+     "うけつぐ",
+     "うけづぐ"
+    ],
+    "answer": 2,
+    "explanation": "受け継ぐ（うけつぐ）：繼承。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "受け付ける",
+   "reading": "うけつける",
+   "meaning": "受理、接受",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[予約|よやく]は、[三|みっ][日|か][前|まえ]まで[受け付|うけつ]けています。",
+   "example_zh": "預約受理到三天前。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "受け取る",
+    "受ける"
+   ],
+   "id": "V-05819",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「受け付ける」的讀音是？",
+    "options": [
+     "うけつける",
+     "うけつっける",
+     "うけづける",
+     "うっけつける"
+    ],
+    "answer": 0,
+    "explanation": "受け付ける（うけつける）：受理、接受。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "受け止める",
+   "reading": "うけとめる",
+   "meaning": "接住、接受",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]は、[厳|きび]しい[批判|ひはん]を[素直|すなお]に[受け止|うけと]めた。",
+   "example_zh": "她坦率地接受了嚴厲的批評。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "受け入れる",
+    "受け取る"
+   ],
+   "id": "V-05820",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「受け止める」的讀音是？",
+    "options": [
+     "うげとめる",
+     "うけっとめる",
+     "うけとめる",
+     "うけとうめる"
+    ],
+    "answer": 2,
+    "explanation": "受け止める（うけとめる）：接住、接受。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "打ち消す",
+   "reading": "うちけす",
+   "meaning": "否定、消除",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は、うわさを[強|つよ]く[打ち消|うちけ]した。",
+   "example_zh": "他強烈否認了謠言。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "否定する",
+    "取り消す"
+   ],
+   "id": "V-05821",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「打ち消す」的讀音是？",
+    "options": [
+     "うちげす",
+     "うっちけす",
+     "うちけす",
+     "うぢけす"
+    ],
+    "answer": 2,
+    "explanation": "打ち消す（うちけす）：否定、消除。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "打ち明ける",
+   "reading": "うちあける",
+   "meaning": "坦白、吐露",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[友達|ともだち]に、[悩|なや]みを[打ち明|うちあ]けた。",
+   "example_zh": "我向朋友吐露了煩惱。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "告白する",
+    "話す"
+   ],
+   "id": "V-05822",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「打ち明ける」的讀音是？",
+    "options": [
+     "うっちあける",
+     "うちあげる",
+     "うぢあける",
+     "うちあける"
+    ],
+    "answer": 3,
+    "explanation": "打ち明ける（うちあける）：坦白、吐露。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "打ち切る",
+   "reading": "うちきる",
+   "meaning": "中止、截止",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[時間|じかん]になったので、[議論|ぎろん]を[打ち切|うちき]った。",
+   "example_zh": "時間到了，所以中止了討論。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "中止する",
+    "切る"
+   ],
+   "id": "V-05823",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「打ち切る」的讀音是？",
+    "options": [
+     "うちっきる",
+     "うっちきる",
+     "うちぎる",
+     "うちきる"
+    ],
+    "answer": 3,
+    "explanation": "打ち切る（うちきる）：中止、截止。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "追い掛ける",
+   "reading": "おいかける",
+   "meaning": "追趕",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[夢|ゆめ]を[追い掛|おいか]けて、[東京|とうきょう]に[出|で]てきた。",
+   "example_zh": "我為了追逐夢想來到了東京。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "追う",
+    "追い付く"
+   ],
+   "id": "V-05824",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「追い掛ける」的讀音是？",
+    "options": [
+     "おいっかける",
+     "おいかっける",
+     "おいかける",
+     "おいかげる"
+    ],
+    "answer": 2,
+    "explanation": "追い掛ける（おいかける）：追趕。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "追い込む",
+   "reading": "おいこむ",
+   "meaning": "逼入、趕進",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[犬|いぬ]を[小屋|こや]に[追い込|おいこ]んだ。",
+   "example_zh": "我把狗趕進了狗屋。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "追い詰める",
+    "追う"
+   ],
+   "id": "V-05825",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「追い込む」的讀音是？",
+    "options": [
+     "おういこむ",
+     "おいこむ",
+     "おいこうむ",
+     "おいっこむ"
+    ],
+    "answer": 1,
+    "explanation": "追い込む（おいこむ）：逼入、趕進。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "追い詰める",
+   "reading": "おいつめる",
+   "meaning": "逼到絕境",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[警察|けいさつ]は、[犯人|はんにん]を[追い詰|おいつ]めた。",
+   "example_zh": "警察把犯人逼到了絕境。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "追い込む",
+    "追う"
+   ],
+   "id": "V-05826",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「追い詰める」的讀音是？",
+    "options": [
+     "おういつめる",
+     "おいづめる",
+     "おいつめる",
+     "おいっつめる"
+    ],
+    "answer": 2,
+    "explanation": "追い詰める（おいつめる）：逼到絕境。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "思い詰める",
+   "reading": "おもいつめる",
+   "meaning": "鑽牛角尖",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[一人|ひとり]で[思い詰|おもいつ]めないで、[相談|そうだん]してください。",
+   "example_zh": "不要一個人鑽牛角尖，請找人商量。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "思い込む",
+    "悩む"
+   ],
+   "id": "V-05827",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「思い詰める」的讀音是？",
+    "options": [
+     "おもいつめる",
+     "おもういつめる",
+     "おうもいつめる",
+     "おもいっつめる"
+    ],
+    "answer": 0,
+    "explanation": "思い詰める（おもいつめる）：鑽牛角尖。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "思い返す",
+   "reading": "おもいかえす",
+   "meaning": "回想",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "あの[日|ひ]のことを、[何|なん][度|ど]も[思い返|おもいかえ]した。",
+   "example_zh": "我多次回想那一天的事。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "思い出す",
+    "振り返る"
+   ],
+   "id": "V-05828",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「思い返す」的讀音是？",
+    "options": [
+     "おもいっかえす",
+     "おもいかえす",
+     "おもいかえず",
+     "おもいがえす"
+    ],
+    "answer": 1,
+    "explanation": "思い返す（おもいかえす）：回想。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "思い知る",
+   "reading": "おもいしる",
+   "meaning": "深刻體會",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[自分|じぶん]の[力|ちから][不足|ふそく]を、[思い知|おもいし]らされた。",
+   "example_zh": "我被迫深刻體會到自己能力不足。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "悟る",
+    "知る"
+   ],
+   "id": "V-05829",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「思い知る」的讀音是？",
+    "options": [
+     "おもういしる",
+     "おもいっしる",
+     "おもいしる",
+     "おもいじる"
+    ],
+    "answer": 2,
+    "explanation": "思い知る（おもいしる）：深刻體會。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "思い浮かぶ",
+   "reading": "おもいうかぶ",
+   "meaning": "浮現(腦海)",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "いい[言葉|ことば]が、なかなか[思い浮|おもいう]かばない。",
+   "example_zh": "怎麼也想不出好詞句。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "思い付く",
+    "浮かぶ"
+   ],
+   "id": "V-05830",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「思い浮かぶ」的讀音是？",
+    "options": [
+     "おもいうかふ",
+     "おもいうかぶ",
+     "おもいうがぶ",
+     "おうもいうかぶ"
+    ],
+    "answer": 1,
+    "explanation": "思い浮かぶ（おもいうかぶ）：浮現(腦海)。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "思い描く",
+   "reading": "おもいえがく",
+   "meaning": "描繪、想像",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[将来|しょうらい]の[自分|じぶん]を、[思い描|おもいえが]いてみた。",
+   "example_zh": "我試著描繪未來的自己。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "想像する",
+    "描く"
+   ],
+   "id": "V-05831",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「思い描く」的讀音是？",
+    "options": [
+     "おもいえがぐ",
+     "おもいえがく",
+     "おもういえがく",
+     "おもいえかく"
+    ],
+    "answer": 1,
+    "explanation": "思い描く（おもいえがく）：描繪、想像。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "買い占める",
+   "reading": "かいしめる",
+   "meaning": "囤積、全買下",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[台風|たいふう]の[前|まえ]に、[水|みず]が[買い占|かいし]められた。",
+   "example_zh": "颱風前，水被搶購一空。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "買い込む",
+    "買い溜める"
+   ],
+   "id": "V-05832",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「買い占める」的讀音是？",
+    "options": [
+     "かいしめる",
+     "かいじめる",
+     "かいっしめる",
+     "がいしめる"
+    ],
+    "answer": 0,
+    "explanation": "買い占める（かいしめる）：囤積、全買下。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "買い込む",
+   "reading": "かいこむ",
+   "meaning": "大量購買",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[年末|ねんまつ]に、[食料|しょくりょう]を[買い込|かいこ]んだ。",
+   "example_zh": "年底我大量採購了食物。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "買い占める",
+    "買う"
+   ],
+   "id": "V-05833",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「買い込む」的讀音是？",
+    "options": [
+     "かいこうむ",
+     "かいっこむ",
+     "かいこむ",
+     "がいこむ"
+    ],
+    "answer": 2,
+    "explanation": "買い込む（かいこむ）：大量購買。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "書き込む",
+   "reading": "かきこむ",
+   "meaning": "填寫、寫入",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[必要|ひつよう][事項|じこう]を、[用紙|ようし]に[書き込|かきこ]んでください。",
+   "example_zh": "請把必要事項填寫在表格上。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "記入する",
+    "書き入れる"
+   ],
+   "id": "V-05834",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「書き込む」的讀音是？",
+    "options": [
+     "がきこむ",
+     "かきこうむ",
+     "かきこむ",
+     "かきごむ"
+    ],
+    "answer": 2,
+    "explanation": "書き込む（かきこむ）：填寫、寫入。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "駆け込む",
+   "reading": "かけこむ",
+   "meaning": "衝進、跑進",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[電車|でんしゃ]に、ぎりぎりで[駆け込|かけこ]んだ。",
+   "example_zh": "我在最後一刻衝進了電車。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "飛び込む",
+    "駆け付ける"
+   ],
+   "id": "V-05835",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「駆け込む」的讀音是？",
+    "options": [
+     "かけごむ",
+     "かっけこむ",
+     "かけこむ",
+     "かけっこむ"
+    ],
+    "answer": 2,
+    "explanation": "駆け込む（かけこむ）：衝進、跑進。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "勝ち抜く",
+   "reading": "かちぬく",
+   "meaning": "連勝晉級",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は、[厳|きび]しい[予選|よせん]を[勝|か]ち[抜|ぬ]いた。",
+   "example_zh": "他在嚴苛的預賽中連勝晉級。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "勝ち進む",
+    "勝つ"
+   ],
+   "id": "V-05836",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「勝ち抜く」的讀音是？",
+    "options": [
+     "かちぬぐ",
+     "かっちぬく",
+     "かぢぬく",
+     "かちぬく"
+    ],
+    "answer": 3,
+    "explanation": "勝ち抜く（かちぬく）：連勝晉級。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "絡み合う",
+   "reading": "からみあう",
+   "meaning": "交錯、糾纏",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "いくつかの[問題|もんだい]が、[複雑|ふくざつ]に[絡み合|からみあ]っている。",
+   "example_zh": "好幾個問題複雜地交錯在一起。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "絡む",
+    "混ざる"
+   ],
+   "id": "V-05837",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「絡み合う」的讀音是？",
+    "options": [
+     "からみあう",
+     "がらみあう",
+     "たおす",
+     "にゅうきん"
+    ],
+    "answer": 0,
+    "explanation": "絡み合う（からみあう）：交錯、糾纏。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "切り出す",
+   "reading": "きりだす",
+   "meaning": "開口提出",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "なかなか[話|はなし]を[切り出|きりだ]せなくて、[困|こま]った。",
+   "example_zh": "我遲遲無法開口提出話題，很困擾。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "言い出す",
+    "切る"
+   ],
+   "id": "V-05838",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「切り出す」的讀音是？",
+    "options": [
+     "きりだす",
+     "きりたす",
+     "きりだず",
+     "ぎりだす"
+    ],
+    "answer": 0,
+    "explanation": "切り出す（きりだす）：開口提出。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "切り開く",
+   "reading": "きりひらく",
+   "meaning": "開拓、開闢",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[自分|じぶん]の[力|ちから]で、[未来|みらい]を[切り開|きりひら]きたい。",
+   "example_zh": "我想靠自己的力量開拓未來。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "切る",
+    "開く"
+   ],
+   "id": "V-05839",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「切り開く」的讀音是？",
+    "options": [
+     "きりびらく",
+     "きりひらぐ",
+     "きりひらく",
+     "ぎりひらく"
+    ],
+    "answer": 2,
+    "explanation": "切り開く（きりひらく）：開拓、開闢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "切り抜ける",
+   "reading": "きりぬける",
+   "meaning": "突破、度過",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[何|なん]とか、この[危機|きき]を[切り抜|きりぬ]けた。",
+   "example_zh": "總算度過了這個危機。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "乗り越える",
+    "抜ける"
+   ],
+   "id": "V-05840",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「切り抜ける」的讀音是？",
+    "options": [
+     "きりぬっける",
+     "きりぬける",
+     "ぎりぬける",
+     "きりぬげる"
+    ],
+    "answer": 1,
+    "explanation": "切り抜ける（きりぬける）：突破、度過。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "くじける",
+   "reading": "くじける",
+   "meaning": "氣餒、受挫",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[何|なん][度|ど][失敗|しっぱい]しても、くじけずに[挑戦|ちょうせん]する。",
+   "example_zh": "無論失敗幾次，都不氣餒地挑戰。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "挫ける",
+    "落ち込む"
+   ],
+   "id": "V-05841",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「くじける」的意思是？",
+    "options": [
+     "協調",
+     "機關",
+     "氣餒、受挫",
+     "杯子"
+    ],
+    "answer": 2,
+    "explanation": "くじける（動詞）：氣餒、受挫。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "締め切る",
+   "reading": "しめきる",
+   "meaning": "截止",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[応募|おうぼ]は、[今月|こんげつ][末|まつ]で[締め切|しめき]ります。",
+   "example_zh": "報名於本月底截止。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "締める",
+    "閉める"
+   ],
+   "id": "V-05842",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「締め切る」的讀音是？",
+    "options": [
+     "しめきる",
+     "しめぎる",
+     "しめっきる",
+     "じめきる"
+    ],
+    "answer": 0,
+    "explanation": "締め切る（しめきる）：截止。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "話し合う",
+   "reading": "はなしあう",
+   "meaning": "商量、討論",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[家族|かぞく]で、[引っ越|ひっこ]しのことを[話し合|はなしあ]った。",
+   "example_zh": "我和家人商量了搬家的事。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "相談する",
+    "話す"
+   ],
+   "id": "V-05843",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「話し合う」的讀音是？",
+    "options": [
+     "はなっしあう",
+     "ばなしあう",
+     "はなしあう",
+     "はなじあう"
+    ],
+    "answer": 2,
+    "explanation": "話し合う（はなしあう）：商量、討論。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見落とす",
+   "reading": "みおとす",
+   "meaning": "漏看、忽略",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[大事|だいじ]なミスを、[見落|みお]としてしまった。",
+   "example_zh": "我漏看了重要的錯誤。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "見逃す",
+    "見過ごす"
+   ],
+   "id": "V-05844",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見落とす」的讀音是？",
+    "options": [
+     "みおとうす",
+     "みおとず",
+     "みおどす",
+     "みおとす"
+    ],
+    "answer": 3,
+    "explanation": "見落とす（みおとす）：漏看、忽略。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見過ごす",
+   "reading": "みすごす",
+   "meaning": "放過、忽視",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "このミスは、[見過|みす]ごすわけにはいかない。",
+   "example_zh": "這個錯誤不能放過。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "見逃す",
+    "見落とす"
+   ],
+   "id": "V-05845",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見過ごす」的讀音是？",
+    "options": [
+     "みすごず",
+     "みすごす",
+     "みずごす",
+     "みっすごす"
+    ],
+    "answer": 1,
+    "explanation": "見過ごす（みすごす）：放過、忽視。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見かける",
+   "reading": "みかける",
+   "meaning": "看到、遇見",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[駅前|えきまえ]で、よく[彼女|かのじょ]を[見|み]かける。",
+   "example_zh": "我常在車站前看到她。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "見る",
+    "見つける"
+   ],
+   "id": "V-05846",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見かける」的讀音是？",
+    "options": [
+     "みっかける",
+     "みかける",
+     "みがける",
+     "みかげる"
+    ],
+    "answer": 1,
+    "explanation": "見かける（みかける）：看到、遇見。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見つめる",
+   "reading": "みつめる",
+   "meaning": "凝視",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は、じっと[彼女|かのじょ]の[顔|かお]を[見|み]つめた。",
+   "example_zh": "他凝視著她的臉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "眺める",
+    "見る"
+   ],
+   "id": "V-05847",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見つめる」的讀音是？",
+    "options": [
+     "みづめる",
+     "みっつめる",
+     "みつめる",
+     "しんごうまち"
+    ],
+    "answer": 2,
+    "explanation": "見つめる（みつめる）：凝視。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見計らう",
+   "reading": "みはからう",
+   "meaning": "估量、斟酌",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "タイミングを[見計|みはか]らって、[話|はな]しかけた。",
+   "example_zh": "我看準時機搭話。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "見極める",
+    "計る"
+   ],
+   "id": "V-05848",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見計らう」的讀音是？",
+    "options": [
+     "みばからう",
+     "みはがらう",
+     "みはからう",
+     "みはっからう"
+    ],
+    "answer": 2,
+    "explanation": "見計らう（みはからう）：估量、斟酌。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見極める",
+   "reading": "みきわめる",
+   "meaning": "看清、辨明",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[本物|ほんもの]かどうか、しっかり[見極|みきわ]める[必要|ひつよう]がある。",
+   "example_zh": "有必要仔細辨明是否為真品。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "見分ける",
+    "見抜く"
+   ],
+   "id": "V-05849",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見極める」的讀音是？",
+    "options": [
+     "みっきわめる",
+     "みぎわめる",
+     "こんきょ",
+     "みきわめる"
+    ],
+    "answer": 3,
+    "explanation": "見極める（みきわめる）：看清、辨明。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見抜く",
+   "reading": "みぬく",
+   "meaning": "看穿",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は、[相手|あいて]のうそを[見抜|みぬ]いた。",
+   "example_zh": "他看穿了對方的謊言。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "見極める",
+    "見破る"
+   ],
+   "id": "V-05850",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見抜く」的讀音是？",
+    "options": [
+     "みぬぐ",
+     "ゆちゃく",
+     "こころぐるしい",
+     "みぬく"
+    ],
+    "answer": 3,
+    "explanation": "見抜く（みぬく）：看穿。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見直す",
+   "reading": "みなおす",
+   "meaning": "重新檢視、重新評價",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[計画|けいかく]を、もう[一|いち][度|ど][見直|みなお]してみよう。",
+   "example_zh": "讓我們再重新檢視一次計畫。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "見る",
+    "振り返る"
+   ],
+   "id": "V-05851",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見直す」的讀音是？",
+    "options": [
+     "みなおうす",
+     "みなおす",
+     "みなおず",
+     "うけもつ"
+    ],
+    "answer": 1,
+    "explanation": "見直す（みなおす）：重新檢視、重新評價。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "見渡す",
+   "reading": "みわたす",
+   "meaning": "眺望",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[山頂|さんちょう]から、[町|まち][全体|ぜんたい]を[見渡|みわた]した。",
+   "example_zh": "我從山頂眺望了整座城鎮。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "眺める",
+    "見回す"
+   ],
+   "id": "V-05852",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「見渡す」的讀音是？",
+    "options": [
+     "みわだす",
+     "みわたす",
+     "みわったす",
+     "みわたず"
+    ],
+    "answer": 1,
+    "explanation": "見渡す（みわたす）：眺望。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "乗り越える",
+   "reading": "のりこえる",
+   "meaning": "克服、越過",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[困難|こんなん]を[乗り越|のりこ]えて、[夢|ゆめ]を[実現|じつげん]した。",
+   "example_zh": "他克服困難，實現了夢想。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "乗り切る",
+    "越える"
+   ],
+   "id": "V-05853",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「乗り越える」的讀音是？",
+    "options": [
+     "のりこうえる",
+     "のりっこえる",
+     "のりこえる",
+     "のりごえる"
+    ],
+    "answer": 2,
+    "explanation": "乗り越える（のりこえる）：克服、越過。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "乗り切る",
+   "reading": "のりきる",
+   "meaning": "撐過、度過",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[忙|いそが]しい[時期|じき]を、[何|なん]とか[乗り切|のりき]った。",
+   "example_zh": "我總算撐過了忙碌的時期。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "乗り越える",
+    "切り抜ける"
+   ],
+   "id": "V-05854",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「乗り切る」的讀音是？",
+    "options": [
+     "のうりきる",
+     "のりっきる",
+     "のりきる",
+     "のりぎる"
+    ],
+    "answer": 2,
+    "explanation": "乗り切る（のりきる）：撐過、度過。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "乗り込む",
+   "reading": "のりこむ",
+   "meaning": "搭上、闖入",
+   "pos": "動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[選手|せんしゅ]たちは、バスに[乗り込|のりこ]んだ。",
+   "example_zh": "選手們搭上了巴士。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "乗る",
+    "入り込む"
+   ],
+   "id": "V-05855",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「乗り込む」的讀音是？",
+    "options": [
+     "のりごむ",
+     "のうりこむ",
+     "のりこうむ",
+     "のりこむ"
+    ],
+    "answer": 3,
+    "explanation": "乗り込む（のりこむ）：搭上、闖入。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

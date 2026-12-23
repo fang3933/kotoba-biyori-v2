@@ -1,0 +1,5104 @@
+{
+ "batch": "2026-12-21-vocab-wG3",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增（目標 1 萬）：商務・國際貿易・職場",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "お世話になっております",
+   "reading": "おせわになっております",
+   "meaning": "平時承蒙關照（商務開頭問候）",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[電話|でんわ]で「お[世話|せわ]になっております」と[挨拶|あいさつ]した。",
+   "example_zh": "在電話裡用「平時承蒙關照」打了招呼。",
+   "confusable": [
+    "お疲れ様です",
+    "お世話様です"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03442",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お世話になっております」的讀音是？",
+    "options": [
+     "おせわになっでおります",
+     "おせわになっております",
+     "おせわになっておりまず",
+     "おぜわになっております"
+    ],
+    "answer": 1,
+    "explanation": "お世話になっております（おせわになっております）：平時承蒙關照（商務開頭問候）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お疲れ様です",
+   "reading": "おつかれさまです",
+   "meaning": "辛苦了（同事間問候）",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[廊下|ろうか]で[同僚|どうりょう]に「お[疲|つか]れ[様|さま]です」と[声|こえ]をかけた。",
+   "example_zh": "在走廊對同事說了「辛苦了」。",
+   "confusable": [
+    "ご苦労様です",
+    "お世話になっております"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03443",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お疲れ様です」的讀音是？",
+    "options": [
+     "おうつかれさまです",
+     "おっつかれさまです",
+     "おつかれさまでず",
+     "おつかれさまです"
+    ],
+    "answer": 3,
+    "explanation": "お疲れ様です（おつかれさまです）：辛苦了（同事間問候）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "よろしくお願いいたします",
+   "reading": "よろしくおねがいいたします",
+   "meaning": "麻煩您了、請多關照",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[資料|しりょう]を[送|おく]ります。よろしくお[願|ねが]いいたします。",
+   "example_zh": "資料寄出，麻煩您了。",
+   "confusable": [
+    "よろしくお願いします",
+    "お願い申し上げます"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03444",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「よろしくお願いいたします」的讀音是？",
+    "options": [
+     "よろしくおねがいいったします",
+     "よろしくおうねがいいたします",
+     "よろしくおねがいいたします",
+     "よろうしくおねがいいたします"
+    ],
+    "answer": 2,
+    "explanation": "よろしくお願いいたします（よろしくおねがいいたします）：麻煩您了、請多關照。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お待たせいたしました",
+   "reading": "おまたせいたしました",
+   "meaning": "讓您久等了",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[待|ま]たせいたしました。[資料|しりょう]をお[持|も]ちしました。",
+   "example_zh": "讓您久等了，資料帶來了。",
+   "confusable": [
+    "お待たせしました",
+    "お待ちください"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03445",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お待たせいたしました」的讀音是？",
+    "options": [
+     "おまたせいたじました",
+     "おまたぜいたしました",
+     "おまたせいたしました",
+     "おまだせいたしました"
+    ],
+    "answer": 2,
+    "explanation": "お待たせいたしました（おまたせいたしました）：讓您久等了。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "失礼いたします",
+   "reading": "しつれいいたします",
+   "meaning": "失陪了、打擾了",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[電話|でんわ]を[切|き]る[前|まえ]に「[失礼|しつれい]いたします」と[言|い]う。",
+   "example_zh": "掛電話前說「失陪了」。",
+   "confusable": [
+    "失礼しました",
+    "失礼ですが"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03446",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「失礼いたします」的讀音是？",
+    "options": [
+     "しつれいいたじます",
+     "じつれいいたします",
+     "しつれいいたっします",
+     "しつれいいたします"
+    ],
+    "answer": 3,
+    "explanation": "失礼いたします（しつれいいたします）：失陪了、打擾了。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "失礼ですが",
+   "reading": "しつれいですが",
+   "meaning": "不好意思請問",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[失礼|しつれい]ですが、お[名前|なまえ]をうかがってもよろしいですか。",
+   "example_zh": "不好意思，請問您貴姓大名？",
+   "confusable": [
+    "恐れ入りますが",
+    "すみませんが"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03447",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「失礼ですが」的讀音是？",
+    "options": [
+     "しつれいでっすが",
+     "じつれいですが",
+     "しつれいですが",
+     "しつれいですか"
+    ],
+    "answer": 2,
+    "explanation": "失礼ですが（しつれいですが）：不好意思請問。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "かしこまりました",
+   "reading": "かしこまりました",
+   "meaning": "明白了（對客人、上司）",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "「かしこまりました。すぐに[確認|かくにん]いたします」と[答|こた]えた。",
+   "example_zh": "回答「明白了，立刻確認」。",
+   "confusable": [
+    "承知しました",
+    "了解しました"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03448",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「かしこまりました」的意思是？",
+    "options": [
+     "哭",
+     "目的地",
+     "結婚",
+     "明白了（對客人、上司）"
+    ],
+    "answer": 3,
+    "explanation": "かしこまりました（表現）：明白了（對客人、上司）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "承知いたしました",
+   "reading": "しょうちいたしました",
+   "meaning": "知道了、明白了（謙讓語）",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[納期|のうき]の[件|けん]、[承知|しょうち]いたしました。",
+   "example_zh": "交期一事，已了解。",
+   "confusable": [
+    "かしこまりました",
+    "了解しました"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03449",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「承知いたしました」的讀音是？",
+    "options": [
+     "しょうちいたしました",
+     "しょうちいたしましだ",
+     "しょうぢいたしました",
+     "しょうちいたしまじた"
+    ],
+    "answer": 0,
+    "explanation": "承知いたしました（しょうちいたしました）：知道了、明白了（謙讓語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "申し訳ございません",
+   "reading": "もうしわけございません",
+   "meaning": "非常抱歉",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[返信|へんしん]が[遅|おく]れ、[申|もう]し[訳|わけ]ございません。",
+   "example_zh": "回信遲了，非常抱歉。",
+   "confusable": [
+    "申し訳ありません",
+    "恐れ入ります"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03450",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「申し訳ございません」的讀音是？",
+    "options": [
+     "もうしわけごさいません",
+     "もうしわけございません",
+     "もうしわっけございません",
+     "もうしわけごうざいません"
+    ],
+    "answer": 1,
+    "explanation": "申し訳ございません（もうしわけございません）：非常抱歉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご迷惑をおかけします",
+   "reading": "ごめいわくをおかけします",
+   "meaning": "給您添麻煩了",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[迷惑|めいわく]をおかけして[申|もう]し[訳|わけ]ありません。",
+   "example_zh": "給您添麻煩，非常抱歉。",
+   "confusable": [
+    "お手数をおかけします",
+    "ご心配をおかけします"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03451",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご迷惑をおかけします」的讀音是？",
+    "options": [
+     "ごめいわぐをおかけします",
+     "ごめいわくをおかけします",
+     "こめいわくをおかけします",
+     "ごめいわくをおかけしまず"
+    ],
+    "answer": 1,
+    "explanation": "ご迷惑をおかけします（ごめいわくをおかけします）：給您添麻煩了。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お手数ですが",
+   "reading": "おてすうですが",
+   "meaning": "麻煩您了",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[手数|てすう]ですが、ご[確認|かくにん]をお[願|ねが]いします。",
+   "example_zh": "麻煩您，請確認一下。",
+   "confusable": [
+    "恐れ入りますが",
+    "お忙しいところ"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03452",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お手数ですが」的讀音是？",
+    "options": [
+     "おてすうですか",
+     "おですうですが",
+     "おってすうですが",
+     "おてすうですが"
+    ],
+    "answer": 3,
+    "explanation": "お手数ですが（おてすうですが）：麻煩您了。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お手数をおかけします",
+   "reading": "おてすうをおかけします",
+   "meaning": "造成您的麻煩",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[手数|てすう]をおかけしますが、よろしくお[願|ねが]いします。",
+   "example_zh": "造成您的麻煩，還請多多關照。",
+   "confusable": [
+    "ご迷惑をおかけします",
+    "お手数ですが"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03453",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お手数をおかけします」的讀音是？",
+    "options": [
+     "おてすうをおうかけします",
+     "おてすうをおかけじます",
+     "おてすうをおかけしまず",
+     "おてすうをおかけします"
+    ],
+    "answer": 3,
+    "explanation": "お手数をおかけします（おてすうをおかけします）：造成您的麻煩。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お忙しいところ恐縮ですが",
+   "reading": "おいそがしいところきょうしゅくですが",
+   "meaning": "百忙之中不好意思打擾",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[忙|いそが]しいところ[恐縮|きょうしゅく]ですが、お[時間|じかん]をいただけますか。",
+   "example_zh": "百忙之中不好意思，能耽誤您一點時間嗎？",
+   "confusable": [
+    "お忙しい中",
+    "恐れ入りますが"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03454",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お忙しいところ恐縮ですが」的讀音是？",
+    "options": [
+     "おいぞがしいところきょうしゅくですが",
+     "おいそがしいとごろきょうしゅくですが",
+     "おいそがしいところきょうしゅくですが",
+     "おいそがしいところきょうしゅっくですが"
+    ],
+    "answer": 2,
+    "explanation": "お忙しいところ恐縮ですが（おいそがしいところきょうしゅくですが）：百忙之中不好意思打擾。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご確認ください",
+   "reading": "ごかくにんください",
+   "meaning": "請確認",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[添付|てんぷ]の[資料|しりょう]をご[確認|かくにん]ください。",
+   "example_zh": "請確認附件的資料。",
+   "confusable": [
+    "ご覧ください",
+    "ご検討ください"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03455",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご確認ください」的讀音是？",
+    "options": [
+     "ごかぐにんください",
+     "ごうかくにんください",
+     "ごかくにんくたさい",
+     "ごかくにんください"
+    ],
+    "answer": 3,
+    "explanation": "ご確認ください（ごかくにんください）：請確認。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご検討ください",
+   "reading": "ごけんとうください",
+   "meaning": "請您考慮",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[見積|みつも]りの[内容|ないよう]をご[検討|けんとう]ください。",
+   "example_zh": "請考慮報價的內容。",
+   "confusable": [
+    "ご確認ください",
+    "ご相談ください"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03456",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご検討ください」的讀音是？",
+    "options": [
+     "ごけんとうくだっさい",
+     "ごけんとうくだざい",
+     "ごけんとうください",
+     "ごけんとうっください"
+    ],
+    "answer": 2,
+    "explanation": "ご検討ください（ごけんとうください）：請您考慮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご連絡いたします",
+   "reading": "ごれんらくいたします",
+   "meaning": "我會與您聯絡",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[結果|けっか]が[出|で]ましたら、ご[連絡|れんらく]いたします。",
+   "example_zh": "結果出來後我會與您聯絡。",
+   "confusable": [
+    "ご連絡ください",
+    "ご報告いたします"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03457",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご連絡いたします」的讀音是？",
+    "options": [
+     "ごうれんらくいたします",
+     "ごれんらくいたじます",
+     "ごれんらくいたっします",
+     "ごれんらくいたします"
+    ],
+    "answer": 3,
+    "explanation": "ご連絡いたします（ごれんらくいたします）：我會與您聯絡。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご都合",
+   "reading": "ごつごう",
+   "meaning": "您的方便（時間）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[都合|つごう]のよろしい[日|ひ]をお[知|し]らせください。",
+   "example_zh": "請告知您方便的日期。",
+   "confusable": [
+    "ご事情",
+    "ご予定"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03458",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご都合」的讀音是？",
+    "options": [
+     "こつごう",
+     "ごつごう",
+     "ごづごう",
+     "ごっつごう"
+    ],
+    "answer": 1,
+    "explanation": "ご都合（ごつごう）：您的方便（時間）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご多忙",
+   "reading": "ごたぼう",
+   "meaning": "百忙",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[多忙|たぼう]のところ、ありがとうございます。",
+   "example_zh": "百忙之中，非常感謝。",
+   "confusable": [
+    "ご多用",
+    "お忙しい"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03459",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご多忙」的讀音是？",
+    "options": [
+     "ごったぼう",
+     "ごうたぼう",
+     "ごたぼう",
+     "ごだぼう"
+    ],
+    "answer": 2,
+    "explanation": "ご多忙（ごたぼう）：百忙。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご多用",
+   "reading": "ごたよう",
+   "meaning": "百忙（繁忙）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[多用|たよう][中|なか][恐|おそ]れ[入|い]りますが、お[願|ねが]いいたします。",
+   "example_zh": "您公務繁忙，不好意思還請多關照。",
+   "confusable": [
+    "ご多忙",
+    "お忙しい"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03460",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご多用」的讀音是？",
+    "options": [
+     "こたよう",
+     "ごうたよう",
+     "ごたよう",
+     "ごたよ"
+    ],
+    "answer": 2,
+    "explanation": "ご多用（ごたよう）：百忙（繁忙）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご足労",
+   "reading": "ごそくろう",
+   "meaning": "勞駕（特地前來）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[足労|そくろう]をおかけしました。",
+   "example_zh": "勞煩您特地前來。",
+   "confusable": [
+    "ご来訪",
+    "お越し"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03461",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご足労」的讀音是？",
+    "options": [
+     "ごそうくろう",
+     "ごそくろう",
+     "ごそっくろう",
+     "ごっそくろう"
+    ],
+    "answer": 1,
+    "explanation": "ご足労（ごそくろう）：勞駕（特地前來）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご来社",
+   "reading": "ごらいしゃ",
+   "meaning": "蒞臨敝公司",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[来社|らいしゃ]の[際|さい]は、[受付|うけつけ]にお[越|こ]しください。",
+   "example_zh": "蒞臨敝公司時，請到櫃台。",
+   "confusable": [
+    "ご来訪",
+    "ご訪問"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03462",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご来社」的讀音是？",
+    "options": [
+     "ごらいじゃ",
+     "ごうらいしゃ",
+     "こらいしゃ",
+     "ごらいしゃ"
+    ],
+    "answer": 3,
+    "explanation": "ご来社（ごらいしゃ）：蒞臨敝公司。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご来訪",
+   "reading": "ごらいほう",
+   "meaning": "蒞臨拜訪",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[来訪|らいほう]をお[待|ま]ちしております。",
+   "example_zh": "恭候您的光臨。",
+   "confusable": [
+    "ご来社",
+    "ご訪問"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03463",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご来訪」的讀音是？",
+    "options": [
+     "ごらいぼう",
+     "ごらいほう",
+     "ごうらいほう",
+     "こらいほう"
+    ],
+    "answer": 1,
+    "explanation": "ご来訪（ごらいほう）：蒞臨拜訪。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご教示",
+   "reading": "ごきょうじ",
+   "meaning": "賜教",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[手順|てじゅん]をご[教示|きょうじ]いただけますと[幸|さいわ]いです。",
+   "example_zh": "若能得到您關於步驟的指教，將不勝感激。",
+   "confusable": [
+    "ご指導",
+    "ご説明"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03464",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご教示」的讀音是？",
+    "options": [
+     "ごうきょうじ",
+     "ごきょうじ",
+     "ごっきょうじ",
+     "ごぎょうじ"
+    ],
+    "answer": 1,
+    "explanation": "ご教示（ごきょうじ）：賜教。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご指導",
+   "reading": "ごしどう",
+   "meaning": "指導",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[今後|こんご]ともご[指導|しどう]をお[願|ねが]いいたします。",
+   "example_zh": "今後也請您多多指導。",
+   "confusable": [
+    "ご教示",
+    "ご指摘"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03465",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご指導」的讀音是？",
+    "options": [
+     "ごしどう",
+     "ごうしどう",
+     "ごじどう",
+     "ごしとう"
+    ],
+    "answer": 0,
+    "explanation": "ご指導（ごしどう）：指導。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご指摘",
+   "reading": "ごしてき",
+   "meaning": "指正、指出",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[指摘|してき]の[点|てん]を[修正|しゅうせい]いたしました。",
+   "example_zh": "已修正您指出的部分。",
+   "confusable": [
+    "ご指導",
+    "ご意見"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03466",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご指摘」的讀音是？",
+    "options": [
+     "ごしてき",
+     "ごしでき",
+     "ごうしてき",
+     "ごしてぎ"
+    ],
+    "answer": 0,
+    "explanation": "ご指摘（ごしてき）：指正、指出。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご不明な点",
+   "reading": "ごふめいなてん",
+   "meaning": "不清楚的地方",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[不明|ふめい]な[点|てん]がございましたら、お[問|と]い[合|あ]わせください。",
+   "example_zh": "若有不清楚之處，請來信詢問。",
+   "confusable": [
+    "ご質問",
+    "ご不安"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03467",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご不明な点」的讀音是？",
+    "options": [
+     "ごぶめいなてん",
+     "ごふめいなでん",
+     "ごふめいなってん",
+     "ごふめいなてん"
+    ],
+    "answer": 3,
+    "explanation": "ご不明な点（ごふめいなてん）：不清楚的地方。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご不便",
+   "reading": "ごふべん",
+   "meaning": "不便",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[不便|ふべん]をおかけして[申|もう]し[訳|わけ]ございません。",
+   "example_zh": "造成您的不便，非常抱歉。",
+   "confusable": [
+    "ご迷惑",
+    "ご不満"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03468",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご不便」的讀音是？",
+    "options": [
+     "ごぶべん",
+     "ごふべん",
+     "ごうふべん",
+     "こふべん"
+    ],
+    "answer": 1,
+    "explanation": "ご不便（ごふべん）：不便。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご容赦",
+   "reading": "ごようしゃ",
+   "meaning": "海涵、見諒",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "どうかご[容赦|ようしゃ]くださいますようお[願|ねが]いいたします。",
+   "example_zh": "懇請您見諒。",
+   "confusable": [
+    "ご了承",
+    "ご理解"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03469",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご容赦」的讀音是？",
+    "options": [
+     "ごようしゃ",
+     "ごよしゃ",
+     "こようしゃ",
+     "ごうようしゃ"
+    ],
+    "answer": 0,
+    "explanation": "ご容赦（ごようしゃ）：海涵、見諒。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご了承",
+   "reading": "ごりょうしょう",
+   "meaning": "請您諒解、同意",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[予|あらかじ]めご[了承|りょうしょう]ください。",
+   "example_zh": "請事先諒解。",
+   "confusable": [
+    "ご理解",
+    "ご承知"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03470",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご了承」的讀音是？",
+    "options": [
+     "ごりょうしょ",
+     "ごりょうっしょう",
+     "ごりょうじょう",
+     "ごりょうしょう"
+    ],
+    "answer": 3,
+    "explanation": "ご了承（ごりょうしょう）：請您諒解、同意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご承知",
+   "reading": "ごしょうち",
+   "meaning": "您知悉",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[承知|しょうち]のとおり、[来月|らいげつ]から[値上|ねあ]げいたします。",
+   "example_zh": "如您所知，下個月起將調漲價格。",
+   "confusable": [
+    "ご存じ",
+    "ご了承"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03471",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご承知」的讀音是？",
+    "options": [
+     "ごしょうち",
+     "ごじょうち",
+     "ごうしょうち",
+     "こしょうち"
+    ],
+    "answer": 0,
+    "explanation": "ご承知（ごしょうち）：您知悉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "拝啓",
+   "reading": "はいけい",
+   "meaning": "敬啓者（書信開頭語）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[手紙|てがみ]は「[拝啓|はいけい]」で[始|はじ]まり、「[敬具|けいぐ]」で[終|お]わる。",
+   "example_zh": "信以「敬啟者」開頭，以「敬上」結尾。",
+   "confusable": [
+    "謹啓",
+    "前略"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03472",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「拝啓」的讀音是？",
+    "options": [
+     "ばいけい",
+     "はいっけい",
+     "はいげい",
+     "はいけい"
+    ],
+    "answer": 3,
+    "explanation": "拝啓（はいけい）：敬啓者（書信開頭語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "敬具",
+   "reading": "けいぐ",
+   "meaning": "敬上（書信結尾語）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[手紙|てがみ]の[最後|さいご]に「[敬具|けいぐ]」と[書|か]く。",
+   "example_zh": "在信的最後寫上「敬上」。",
+   "confusable": [
+    "草々",
+    "拝啓"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03473",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「敬具」的讀音是？",
+    "options": [
+     "けいく",
+     "けいぐ",
+     "げいぐ",
+     "ほうこくしょ"
+    ],
+    "answer": 1,
+    "explanation": "敬具（けいぐ）：敬上（書信結尾語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "取り急ぎ",
+   "reading": "とりいそぎ",
+   "meaning": "匆忙之中先（簡短告知）",
+   "pos": "副詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[取|と]り[急|いそ]ぎ、お[礼|れい]まで。",
+   "example_zh": "匆忙之中，先向您致謝。",
+   "confusable": [
+    "早速",
+    "とりあえず"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03474",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「取り急ぎ」的讀音是？",
+    "options": [
+     "とりいそき",
+     "とりいそぎ",
+     "とりいそうぎ",
+     "とうりいそぎ"
+    ],
+    "answer": 1,
+    "explanation": "取り急ぎ（とりいそぎ）：匆忙之中先（簡短告知）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "早速ですが",
+   "reading": "さっそくですが",
+   "meaning": "冒昧直接進入正題",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[早速|さっそく]ですが、[本題|ほんだい]に[入|はい]らせていただきます。",
+   "example_zh": "冒昧直接進入正題。",
+   "confusable": [
+    "さて",
+    "ところで"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03475",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「早速ですが」的讀音是？",
+    "options": [
+     "さっぞくですが",
+     "ざっそくですが",
+     "さっそくですが",
+     "さそくですが"
+    ],
+    "answer": 2,
+    "explanation": "早速ですが（さっそくですが）：冒昧直接進入正題。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "つきましては",
+   "reading": "つきましては",
+   "meaning": "因此、就此（承接前文）",
+   "pos": "接続詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[新製品|しんせいひん]を[発売|はつばい]いたします。つきましては、[説明会|せつめいかい]を[開|ひら]きます。",
+   "example_zh": "將發售新產品。因此將舉辦說明會。",
+   "confusable": [
+    "したがって",
+    "そこで"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03476",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「つきましては」的意思是？",
+    "options": [
+     "發抖",
+     "因此、就此（承接前文）",
+     "好笑的、奇怪的",
+     "度過"
+    ],
+    "answer": 1,
+    "explanation": "つきましては（接続詞）：因此、就此（承接前文）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "念のため",
+   "reading": "ねんのため",
+   "meaning": "為保險起見",
+   "pos": "副詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[念|ねん]のため、もう[一度|いちど][確認|かくにん]してください。",
+   "example_zh": "為保險起見，請再確認一次。",
+   "confusable": [
+    "万が一",
+    "一応"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03477",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「念のため」的讀音是？",
+    "options": [
+     "ねんのだめ",
+     "ねんのため",
+     "ねんのっため",
+     "ねんのうため"
+    ],
+    "answer": 1,
+    "explanation": "念のため（ねんのため）：為保險起見。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "追って",
+   "reading": "おって",
+   "meaning": "隨後、日後再",
+   "pos": "副詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[詳細|しょうさい]は[追|お]ってご[連絡|れんらく]いたします。",
+   "example_zh": "詳情日後再通知您。",
+   "confusable": [
+    "後ほど",
+    "改めて"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03478",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「追って」的讀音是？",
+    "options": [
+     "おうって",
+     "おって",
+     "おて",
+     "おっで"
+    ],
+    "answer": 1,
+    "explanation": "追って（おって）：隨後、日後再。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "何卒",
+   "reading": "なにとぞ",
+   "meaning": "懇請",
+   "pos": "副詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[何卒|なにとぞ]、よろしくお[願|ねが]い[申|もう]し[上|あ]げます。",
+   "example_zh": "懇請多多關照。",
+   "confusable": [
+    "どうか",
+    "ぜひ"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03479",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「何卒」的讀音是？",
+    "options": [
+     "なにとうぞ",
+     "なにとそ",
+     "なにどぞ",
+     "なにとぞ"
+    ],
+    "answer": 3,
+    "explanation": "何卒（なにとぞ）：懇請。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "誠に",
+   "reading": "まことに",
+   "meaning": "誠摯地、實在",
+   "pos": "副詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[誠|まこと]に[申|もう]し[訳|わけ]ございません。",
+   "example_zh": "實在非常抱歉。",
+   "confusable": [
+    "大変",
+    "本当に"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03480",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「誠に」的讀音是？",
+    "options": [
+     "まこっとに",
+     "まごとに",
+     "まこどに",
+     "まことに"
+    ],
+    "answer": 3,
+    "explanation": "誠に（まことに）：誠摯地、實在。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "重ねて",
+   "reading": "かさねて",
+   "meaning": "再次、重複",
+   "pos": "副詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[重|かさ]ねてお[礼|れい]を[申|もう]し[上|あ]げます。",
+   "example_zh": "再次向您致謝。",
+   "confusable": [
+    "改めて",
+    "再度"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03481",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「重ねて」的讀音是？",
+    "options": [
+     "かさねで",
+     "がさねて",
+     "かさねて",
+     "かっさねて"
+    ],
+    "answer": 2,
+    "explanation": "重ねて（かさねて）：再次、重複。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "改めて",
+   "reading": "あらためて",
+   "meaning": "重新、另行",
+   "pos": "副詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[改|あらた]めてご[連絡|れんらく]いたします。",
+   "example_zh": "我會另行與您聯絡。",
+   "confusable": [
+    "後ほど",
+    "追って"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03482",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「改めて」的讀音是？",
+    "options": [
+     "あらためで",
+     "あらだめて",
+     "あらためて",
+     "あらっためて"
+    ],
+    "answer": 2,
+    "explanation": "改めて（あらためて）：重新、另行。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "させていただきます",
+   "reading": "させていただきます",
+   "meaning": "請容我（謙讓表達）",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[私|わたし]から[説明|せつめい]させていただきます。",
+   "example_zh": "請容我來說明。",
+   "confusable": [
+    "いたします",
+    "申し上げます"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03483",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「させていただきます」的意思是？",
+    "options": [
+     "眼看就要",
+     "請容我（謙讓表達）",
+     "鬆一口氣",
+     "規格"
+    ],
+    "answer": 1,
+    "explanation": "させていただきます（表現）：請容我（謙讓表達）。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お目にかかる",
+   "reading": "おめにかかる",
+   "meaning": "見面、拜見（謙讓）",
+   "pos": "動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[明日|あした]、[社長|しゃちょう]にお[目|め]にかかります。",
+   "example_zh": "明天要去拜見社長。",
+   "confusable": [
+    "会う",
+    "お会いする"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03484",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お目にかかる」的讀音是？",
+    "options": [
+     "おめにかかる",
+     "おめにがかる",
+     "おめにかっかる",
+     "おうめにかかる"
+    ],
+    "answer": 0,
+    "explanation": "お目にかかる（おめにかかる）：見面、拜見（謙讓）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お越しになる",
+   "reading": "おこしになる",
+   "meaning": "蒞臨、前來（尊敬）",
+   "pos": "動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[明日|あした]、[何時|なんじ]にお[越|こ]しになりますか。",
+   "example_zh": "您明天幾點會來呢？",
+   "confusable": [
+    "いらっしゃる",
+    "来られる"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03485",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お越しになる」的讀音是？",
+    "options": [
+     "おこしになる",
+     "おこじになる",
+     "おこっしになる",
+     "おっこしになる"
+    ],
+    "answer": 0,
+    "explanation": "お越しになる（おこしになる）：蒞臨、前來（尊敬）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お見えになる",
+   "reading": "おみえになる",
+   "meaning": "蒞臨、駕到（尊敬）",
+   "pos": "動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[客様|きゃくさま]がお[見|み]えになりました。",
+   "example_zh": "客人到了。",
+   "confusable": [
+    "お越しになる",
+    "いらっしゃる"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03486",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お見えになる」的讀音是？",
+    "options": [
+     "おみえになる",
+     "おうみえになる",
+     "おんなのひと",
+     "ふる"
+    ],
+    "answer": 0,
+    "explanation": "お見えになる（おみえになる）：蒞臨、駕到（尊敬）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご覧になる",
+   "reading": "ごらんになる",
+   "meaning": "看（尊敬語）",
+   "pos": "動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[資料|しりょう]をご[覧|らん]になりましたか。",
+   "example_zh": "您看過資料了嗎？",
+   "confusable": [
+    "拝見する",
+    "見る"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03487",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご覧になる」的讀音是？",
+    "options": [
+     "こらんになる",
+     "ごうらんになる",
+     "ごらんになる",
+     "かいごし"
+    ],
+    "answer": 2,
+    "explanation": "ご覧になる（ごらんになる）：看（尊敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご存じ",
+   "reading": "ごぞんじ",
+   "meaning": "您知道（尊敬）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "この[件|けん]についてご[存|ぞん]じですか。",
+   "example_zh": "關於這件事，您知道嗎？",
+   "confusable": [
+    "ご承知",
+    "ご存知"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03488",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご存じ」的讀音是？",
+    "options": [
+     "ごぞんし",
+     "ごそんじ",
+     "こぞんじ",
+     "ごぞんじ"
+    ],
+    "answer": 3,
+    "explanation": "ご存じ（ごぞんじ）：您知道（尊敬）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お気軽に",
+   "reading": "おきがるに",
+   "meaning": "請別客氣、輕鬆地",
+   "pos": "副詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[質問|しつもん]はお[気軽|きがる]にどうぞ。",
+   "example_zh": "有問題請隨時發問。",
+   "confusable": [
+    "遠慮なく",
+    "ご自由に"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03489",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お気軽に」的讀音是？",
+    "options": [
+     "おきかるに",
+     "おうきがるに",
+     "おぎがるに",
+     "おきがるに"
+    ],
+    "answer": 3,
+    "explanation": "お気軽に（おきがるに）：請別客氣、輕鬆地。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お気遣い",
+   "reading": "おきづかい",
+   "meaning": "費心、關心",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[気遣|きづか]いありがとうございます。",
+   "example_zh": "謝謝您的費心。",
+   "confusable": [
+    "お心遣い",
+    "ご配慮"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03490",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お気遣い」的讀音是？",
+    "options": [
+     "おきづっかい",
+     "おぎづかい",
+     "おっきづかい",
+     "おきづかい"
+    ],
+    "answer": 3,
+    "explanation": "お気遣い（おきづかい）：費心、關心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お力添え",
+   "reading": "おちからぞえ",
+   "meaning": "協助、鼎力相助",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[皆様|みなさま]のお[力添|ちからぞ]えのおかげです。",
+   "example_zh": "多虧各位的鼎力相助。",
+   "confusable": [
+    "ご協力",
+    "ご支援"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03491",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お力添え」的讀音是？",
+    "options": [
+     "おちからそえ",
+     "おうちからぞえ",
+     "おちがらぞえ",
+     "おちからぞえ"
+    ],
+    "answer": 3,
+    "explanation": "お力添え（おちからぞえ）：協助、鼎力相助。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご愛顧",
+   "reading": "ごあいこ",
+   "meaning": "關愛惠顧",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[長年|ながねん]のご[愛顧|あいこ]に[感謝|かんしゃ]いたします。",
+   "example_zh": "感謝長年來的惠顧。",
+   "confusable": [
+    "ご利用",
+    "ご支援"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03492",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご愛顧」的讀音是？",
+    "options": [
+     "ごあいこう",
+     "こあいこ",
+     "ごあいご",
+     "ごあいこ"
+    ],
+    "answer": 3,
+    "explanation": "ご愛顧（ごあいこ）：關愛惠顧。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご高配",
+   "reading": "ごこうはい",
+   "meaning": "關照、費心",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[高配|こうはい]を[賜|たまわ]り、[厚|あつ]く[御礼|おんれい]を[申|もう]し[上|あ]げます。",
+   "example_zh": "承蒙您關照，謹致上深深的謝意。",
+   "confusable": [
+    "ご配慮",
+    "ご厚意"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03493",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご高配」的讀音是？",
+    "options": [
+     "ここうはい",
+     "ごこうはい",
+     "ごごうはい",
+     "ごこはい"
+    ],
+    "answer": 1,
+    "explanation": "ご高配（ごこうはい）：關照、費心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご厚意",
+   "reading": "ごこうい",
+   "meaning": "好意",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[厚意|こうい]に[深|ふか]く[感謝|かんしゃ]いたします。",
+   "example_zh": "深深感謝您的好意。",
+   "confusable": [
+    "ご好意",
+    "ご厚情"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03494",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご厚意」的讀音是？",
+    "options": [
+     "ごごうい",
+     "ごっこうい",
+     "ここうい",
+     "ごこうい"
+    ],
+    "answer": 3,
+    "explanation": "ご厚意（ごこうい）：好意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご無沙汰",
+   "reading": "ごぶさた",
+   "meaning": "久未問候",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[無沙汰|ぶさた]しております。お[元気|げんき]でしょうか。",
+   "example_zh": "久疏問候，您別來無恙嗎？",
+   "confusable": [
+    "お久しぶり",
+    "ご無事"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03495",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご無沙汰」的讀音是？",
+    "options": [
+     "ごぶさた",
+     "こぶさた",
+     "ごふさた",
+     "ごぶさだ"
+    ],
+    "answer": 0,
+    "explanation": "ご無沙汰（ごぶさた）：久未問候。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お先に失礼します",
+   "reading": "おさきにしつれいします",
+   "meaning": "我先走了（下班時）",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[用事|ようじ]があるので、お[先|さき]に[失礼|しつれい]します。",
+   "example_zh": "我有事，先走一步。",
+   "confusable": [
+    "お疲れ様です",
+    "失礼します"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03496",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お先に失礼します」的讀音是？",
+    "options": [
+     "おさきにしつれいしまず",
+     "おうさきにしつれいします",
+     "おさきにじつれいします",
+     "おさきにしつれいします"
+    ],
+    "answer": 3,
+    "explanation": "お先に失礼します（おさきにしつれいします）：我先走了（下班時）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お言葉に甘えて",
+   "reading": "おことばにあまえて",
+   "meaning": "恭敬不如從命",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[言葉|ことば]に[甘|あま]えて、[先|さき]に[帰|かえ]らせていただきます。",
+   "example_zh": "恭敬不如從命，我先告辭了。",
+   "confusable": [
+    "遠慮なく",
+    "ありがたく"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03497",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お言葉に甘えて」的讀音是？",
+    "options": [
+     "おことばにあまえて",
+     "おことはにあまえて",
+     "おこうとばにあまえて",
+     "おっことばにあまえて"
+    ],
+    "answer": 0,
+    "explanation": "お言葉に甘えて（おことばにあまえて）：恭敬不如從命。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お手すき",
+   "reading": "おてすき",
+   "meaning": "有空的時候",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[手|て]すきの[際|さい]に、ご[連絡|れんらく]をいただければ[幸|さいわ]いです。",
+   "example_zh": "您有空時若能聯絡我，將不勝感激。",
+   "confusable": [
+    "お暇",
+    "お時間"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03498",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お手すき」的讀音是？",
+    "options": [
+     "おてずき",
+     "おうてすき",
+     "おてすぎ",
+     "おてすき"
+    ],
+    "answer": 3,
+    "explanation": "お手すき（おてすき）：有空的時候。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お時間をいただく",
+   "reading": "おじかんをいただく",
+   "meaning": "請您撥冗",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[十分|じゅっぷん]ほど、お[時間|じかん]をいただけませんか。",
+   "example_zh": "能請您撥冗十分鐘左右嗎？",
+   "confusable": [
+    "お時間をください",
+    "ご都合"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03499",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お時間をいただく」的讀音是？",
+    "options": [
+     "おうじかんをいただく",
+     "おじかんをいただぐ",
+     "おじかんをいたたく",
+     "おじかんをいただく"
+    ],
+    "answer": 3,
+    "explanation": "お時間をいただく（おじかんをいただく）：請您撥冗。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "心苦しい",
+   "reading": "こころぐるしい",
+   "meaning": "過意不去、於心不安",
+   "pos": "い形容詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[願|ねが]いばかりで[心苦|こころぐる]しいのですが、お[力|ちから]を[貸|か]してください。",
+   "example_zh": "總是拜託您實在過意不去，還請助我一臂之力。",
+   "confusable": [
+    "申し訳ない",
+    "つらい"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03500",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「心苦しい」的讀音是？",
+    "options": [
+     "こころくるしい",
+     "こころぐるしい",
+     "こごろぐるしい",
+     "こころうぐるしい"
+    ],
+    "answer": 1,
+    "explanation": "心苦しい（こころぐるしい）：過意不去、於心不安。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "不躾",
+   "reading": "ぶしつけ",
+   "meaning": "冒昧、失禮",
+   "pos": "な形容詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[不躾|ぶしつけ]なお[願|ねが]いで[恐縮|きょうしゅく]ですが、ご[協力|きょうりょく]ください。",
+   "example_zh": "提出冒昧的請求很不好意思，還請協助。",
+   "confusable": [
+    "失礼",
+    "無礼"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03501",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「不躾」的讀音是？",
+    "options": [
+     "ぶじつけ",
+     "ぶしつげ",
+     "ぶしつけ",
+     "ぶっしつけ"
+    ],
+    "answer": 2,
+    "explanation": "不躾（ぶしつけ）：冒昧、失禮。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "勝手ながら",
+   "reading": "かってながら",
+   "meaning": "恕我擅自",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[勝手|かって]ながら、[来週|らいしゅう]は[休業|きゅうぎょう]とさせていただきます。",
+   "example_zh": "恕我擅自決定，下週休業。",
+   "confusable": [
+    "恐縮ですが",
+    "恐れ入りますが"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03502",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「勝手ながら」的讀音是？",
+    "options": [
+     "かってなから",
+     "がってながら",
+     "かてながら",
+     "かってながら"
+    ],
+    "answer": 3,
+    "explanation": "勝手ながら（かってながら）：恕我擅自。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "あしからず",
+   "reading": "あしからず",
+   "meaning": "請見諒、請勿見怪",
+   "pos": "副詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[事情|じじょう]をご[理解|りかい]の[上|うえ]、あしからずご[了承|りょうしょう]ください。",
+   "example_zh": "請體諒情況，還望見諒。",
+   "confusable": [
+    "ご容赦",
+    "悪しからず"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03503",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「あしからず」的意思是？",
+    "options": [
+     "事項",
+     "不便",
+     "節儉",
+     "請見諒、請勿見怪"
+    ],
+    "answer": 3,
+    "explanation": "あしからず（副詞）：請見諒、請勿見怪。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お力になれず",
+   "reading": "おちからになれず",
+   "meaning": "未能幫上忙",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[力|ちから]になれず、[申|もう]し[訳|わけ]ございません。",
+   "example_zh": "未能幫上忙，非常抱歉。",
+   "confusable": [
+    "お役に立てず",
+    "力不足"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03504",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お力になれず」的讀音是？",
+    "options": [
+     "おちがらになれず",
+     "おちからになれず",
+     "おちからになれす",
+     "おうちからになれず"
+    ],
+    "answer": 1,
+    "explanation": "お力になれず（おちからになれず）：未能幫上忙。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お役に立てず",
+   "reading": "おやくにたてず",
+   "meaning": "無法派上用場",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[役|やく]に[立|た]てず[残念|ざんねん]です。",
+   "example_zh": "無法幫上忙，很遺憾。",
+   "confusable": [
+    "お力になれず",
+    "恐縮です"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03505",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お役に立てず」的讀音是？",
+    "options": [
+     "おやっくにたてず",
+     "おやぐにたてず",
+     "おうやくにたてず",
+     "おやくにたてず"
+    ],
+    "answer": 3,
+    "explanation": "お役に立てず（おやくにたてず）：無法派上用場。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お言葉ですが",
+   "reading": "おことばですが",
+   "meaning": "恕我直言",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[言葉|ことば]ですが、その[数字|すうじ]は[違|ちが]うと[思|おも]います。",
+   "example_zh": "恕我直言，我認為那個數字不對。",
+   "confusable": [
+    "失礼ですが",
+    "恐れながら"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03506",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お言葉ですが」的讀音是？",
+    "options": [
+     "おっことばですが",
+     "おことばですが",
+     "おことうばですが",
+     "おごとばですが"
+    ],
+    "answer": 1,
+    "explanation": "お言葉ですが（おことばですが）：恕我直言。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご存知の通り",
+   "reading": "ごぞんじのとおり",
+   "meaning": "如您所知",
+   "pos": "表現",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[存知|ぞんじ]の[通|とお]り、[弊社|へいしゃ]は[来月|らいげつ][移転|いてん]します。",
+   "example_zh": "如您所知，敝公司下個月搬遷。",
+   "confusable": [
+    "ご承知のとおり",
+    "周知の通り"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03507",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご存知の通り」的讀音是？",
+    "options": [
+     "こぞんじのとおり",
+     "ごぞんじのとおり",
+     "ごぞんじのとうおり",
+     "ごぞんじのっとおり"
+    ],
+    "answer": 1,
+    "explanation": "ご存知の通り（ごぞんじのとおり）：如您所知。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お断り",
+   "reading": "おことわり",
+   "meaning": "拒絕、謝絕",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[申|もう]し[訳|わけ]ありませんが、お[断|ことわ]りさせていただきます。",
+   "example_zh": "很抱歉，請容我婉拒。",
+   "confusable": [
+    "拒否",
+    "辞退"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03508",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お断り」的讀音是？",
+    "options": [
+     "おことうわり",
+     "おこどわり",
+     "おこっとわり",
+     "おことわり"
+    ],
+    "answer": 3,
+    "explanation": "お断り（おことわり）：拒絕、謝絕。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お引き受け",
+   "reading": "おひきうけ",
+   "meaning": "承接",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[今回|こんかい]の[仕事|しごと]は、お[引|ひ]き[受|う]けできません。",
+   "example_zh": "這次的工作我們無法承接。",
+   "confusable": [
+    "お断り",
+    "受注"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03509",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お引き受け」的讀音是？",
+    "options": [
+     "おひっきうけ",
+     "おひきうけ",
+     "おびきうけ",
+     "おうひきうけ"
+    ],
+    "answer": 1,
+    "explanation": "お引き受け（おひきうけ）：承接。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お支払い",
+   "reading": "おしはらい",
+   "meaning": "付款（敬語）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "お[支払|しはら]いは[現金|げんきん]でもカードでも[可能|かのう]です。",
+   "example_zh": "付款可用現金或刷卡。",
+   "confusable": [
+    "ご入金",
+    "お会計"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03510",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お支払い」的讀音是？",
+    "options": [
+     "おしはらい",
+     "おうしはらい",
+     "おじはらい",
+     "おしばらい"
+    ],
+    "answer": 0,
+    "explanation": "お支払い（おしはらい）：付款（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お届け",
+   "reading": "おとどけ",
+   "meaning": "送達",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[商品|しょうひん]は[三日後|みっかご]にお[届|とど]けします。",
+   "example_zh": "商品會在三天後送達。",
+   "confusable": [
+    "お渡し",
+    "お持ち"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03511",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お届け」的讀音是？",
+    "options": [
+     "おとどけ",
+     "おっとどけ",
+     "おどどけ",
+     "おととけ"
+    ],
+    "answer": 0,
+    "explanation": "お届け（おとどけ）：送達。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お問い合わせ",
+   "reading": "おといあわせ",
+   "meaning": "詢問",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[詳|くわ]しくはお[問|と]い[合|あ]わせください。",
+   "example_zh": "詳情請洽詢。",
+   "confusable": [
+    "ご質問",
+    "ご相談"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03512",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お問い合わせ」的讀音是？",
+    "options": [
+     "おっといあわせ",
+     "おといあわせ",
+     "おどいあわせ",
+     "おうといあわせ"
+    ],
+    "answer": 1,
+    "explanation": "お問い合わせ（おといあわせ）：詢問。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お申し込み",
+   "reading": "おもうしこみ",
+   "meaning": "申請、報名",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[参加|さんか]のお[申|もう]し[込|こ]みは[今日|きょう]までです。",
+   "example_zh": "報名參加到今天截止。",
+   "confusable": [
+    "ご応募",
+    "お申し出"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03513",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お申し込み」的讀音是？",
+    "options": [
+     "おもうしこみ",
+     "おもしこみ",
+     "おもうしごみ",
+     "おもうしっこみ"
+    ],
+    "answer": 0,
+    "explanation": "お申し込み（おもうしこみ）：申請、報名。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お預かり",
+   "reading": "おあずかり",
+   "meaning": "代為保管、收下",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[一万円|いちまんえん]、お[預|あず]かりいたします。",
+   "example_zh": "收您一萬圓。",
+   "confusable": [
+    "お受け取り",
+    "お渡し"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03514",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お預かり」的讀音是？",
+    "options": [
+     "おあずがり",
+     "おあすかり",
+     "おあずっかり",
+     "おあずかり"
+    ],
+    "answer": 3,
+    "explanation": "お預かり（おあずかり）：代為保管、收下。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お取り寄せ",
+   "reading": "おとりよせ",
+   "meaning": "訂購（從他處調貨）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[在庫|ざいこ]がないので、お[取|と]り[寄|よ]せになります。",
+   "example_zh": "因為沒有庫存，需要調貨。",
+   "confusable": [
+    "お取り扱い",
+    "ご注文"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03515",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お取り寄せ」的讀音是？",
+    "options": [
+     "おとりよせ",
+     "おどりよせ",
+     "おうとりよせ",
+     "おっとりよせ"
+    ],
+    "answer": 0,
+    "explanation": "お取り寄せ（おとりよせ）：訂購（從他處調貨）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "お申し付け",
+   "reading": "おもうしつけ",
+   "meaning": "吩咐",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[用|よう]があれば、なんなりとお[申|もう]し[付|つ]けください。",
+   "example_zh": "有什麼需要請儘管吩咐。",
+   "confusable": [
+    "ご用命",
+    "ご依頼"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03516",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「お申し付け」的讀音是？",
+    "options": [
+     "おうもうしつけ",
+     "おもうしつげ",
+     "おもうっしつけ",
+     "おもうしつけ"
+    ],
+    "answer": 3,
+    "explanation": "お申し付け（おもうしつけ）：吩咐。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご用件",
+   "reading": "ごようけん",
+   "meaning": "您的事情、來意",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[用件|ようけん]をお[伺|うかが]いします。",
+   "example_zh": "請問您有什麼事？",
+   "confusable": [
+    "ご用命",
+    "ご用"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03517",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご用件」的讀音是？",
+    "options": [
+     "こようけん",
+     "ごようげん",
+     "ごうようけん",
+     "ごようけん"
+    ],
+    "answer": 3,
+    "explanation": "ご用件（ごようけん）：您的事情、來意。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご用命",
+   "reading": "ごようめい",
+   "meaning": "吩咐、訂購",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[用命|ようめい]をお[待|ま]ちしております。",
+   "example_zh": "期待您的惠顧。",
+   "confusable": [
+    "お申し付け",
+    "ご注文"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03518",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご用命」的讀音是？",
+    "options": [
+     "こようめい",
+     "ごうようめい",
+     "ごよめい",
+     "ごようめい"
+    ],
+    "answer": 3,
+    "explanation": "ご用命（ごようめい）：吩咐、訂購。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご用意",
+   "reading": "ごよい",
+   "meaning": "準備（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[必要|ひつよう]な[書類|しょるい]をご[用意|ようい]ください。",
+   "example_zh": "請準備必要的文件。",
+   "confusable": [
+    "ご準備",
+    "お支度"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03519",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご用意」的讀音是？",
+    "options": [
+     "こよい",
+     "ごようい",
+     "ごうよい",
+     "ごよい"
+    ],
+    "answer": 3,
+    "explanation": "ご用意（ごよい）：準備（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご準備",
+   "reading": "ごじゅんび",
+   "meaning": "準備（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[当日|とうじつ]は、[印鑑|いんかん]をご[準備|じゅんび]ください。",
+   "example_zh": "當天請準備印章。",
+   "confusable": [
+    "ご用意",
+    "ご用心"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03520",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご準備」的讀音是？",
+    "options": [
+     "ごしゅんび",
+     "ごじゅんひ",
+     "ごうじゅんび",
+     "ごじゅんび"
+    ],
+    "answer": 3,
+    "explanation": "ご準備（ごじゅんび）：準備（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご提出",
+   "reading": "ごていしゅつ",
+   "meaning": "提出（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[書類|しょるい]のご[提出|ていしゅつ]は[金曜日|きんようび]までです。",
+   "example_zh": "文件請在週五前提交。",
+   "confusable": [
+    "ご提示",
+    "ご報告"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03521",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご提出」的讀音是？",
+    "options": [
+     "ごでいしゅつ",
+     "ごていじゅつ",
+     "ごていっしゅつ",
+     "ごていしゅつ"
+    ],
+    "answer": 3,
+    "explanation": "ご提出（ごていしゅつ）：提出（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご返信",
+   "reading": "ごへんしん",
+   "meaning": "回信（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[返信|へんしん]をお[待|ま]ちしております。",
+   "example_zh": "期待您的回信。",
+   "confusable": [
+    "ご返事",
+    "ご連絡"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03522",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご返信」的讀音是？",
+    "options": [
+     "ごうへんしん",
+     "ごへんじん",
+     "ごへんしん",
+     "ごへんっしん"
+    ],
+    "answer": 2,
+    "explanation": "ご返信（ごへんしん）：回信（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご回答",
+   "reading": "ごかいとう",
+   "meaning": "答覆（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[来週|らいしゅう]までにご[回答|かいとう]をいただけますか。",
+   "example_zh": "能否請您在下週前答覆？",
+   "confusable": [
+    "ご返答",
+    "ご返信"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03523",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご回答」的讀音是？",
+    "options": [
+     "ごっかいとう",
+     "ごかいっとう",
+     "こかいとう",
+     "ごかいとう"
+    ],
+    "answer": 3,
+    "explanation": "ご回答（ごかいとう）：答覆（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご報告",
+   "reading": "ごほうこく",
+   "meaning": "報告（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[調査|ちょうさ]の[結果|けっか]をご[報告|ほうこく]いたします。",
+   "example_zh": "向您報告調查結果。",
+   "confusable": [
+    "ご連絡",
+    "ご説明"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03524",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご報告」的讀音是？",
+    "options": [
+     "ごほこく",
+     "ごぼうこく",
+     "ごほうごく",
+     "ごほうこく"
+    ],
+    "answer": 3,
+    "explanation": "ご報告（ごほうこく）：報告（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご相談",
+   "reading": "ごそうだん",
+   "meaning": "商量（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[価格|かかく]についてご[相談|そうだん]したいことがあります。",
+   "example_zh": "關於價格，有些事想跟您商量。",
+   "confusable": [
+    "ご連絡",
+    "ご依頼"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03525",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご相談」的讀音是？",
+    "options": [
+     "ごそうだん",
+     "ごぞうだん",
+     "ごっそうだん",
+     "ごそだん"
+    ],
+    "answer": 0,
+    "explanation": "ご相談（ごそうだん）：商量（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご注文",
+   "reading": "ごちゅうもん",
+   "meaning": "您的訂購",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[注文|ちゅうもん]をありがとうございます。",
+   "example_zh": "感謝您的訂購。",
+   "confusable": [
+    "ご依頼",
+    "ご契約"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03526",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご注文」的讀音是？",
+    "options": [
+     "ごぢゅうもん",
+     "ごちゅうもん",
+     "こちゅうもん",
+     "ごうちゅうもん"
+    ],
+    "answer": 1,
+    "explanation": "ご注文（ごちゅうもん）：您的訂購。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご契約",
+   "reading": "ごけいやく",
+   "meaning": "簽約（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[契約|けいやく]ありがとうございます。",
+   "example_zh": "感謝您簽約。",
+   "confusable": [
+    "ご注文",
+    "ご加入"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03527",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご契約」的讀音是？",
+    "options": [
+     "ごっけいやく",
+     "ごけいやく",
+     "ごけいやぐ",
+     "こけいやく"
+    ],
+    "answer": 1,
+    "explanation": "ご契約（ごけいやく）：簽約（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご利用",
+   "reading": "ごりよう",
+   "meaning": "使用（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[利用|りよう]いただき、ありがとうございます。",
+   "example_zh": "感謝您的使用。",
+   "confusable": [
+    "ご使用",
+    "ご来店"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03528",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご利用」的讀音是？",
+    "options": [
+     "ごりよ",
+     "ごうりよう",
+     "ごりよう",
+     "こりよう"
+    ],
+    "answer": 2,
+    "explanation": "ご利用（ごりよう）：使用（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご請求",
+   "reading": "ごせいきゅう",
+   "meaning": "請款（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[請求|せいきゅう]の[金額|きんがく]を[確認|かくにん]いたしました。",
+   "example_zh": "已確認您請款的金額。",
+   "confusable": [
+    "ご入金",
+    "お支払い"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03529",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご請求」的讀音是？",
+    "options": [
+     "ごうせいきゅう",
+     "ごっせいきゅう",
+     "ごせいきゅう",
+     "ごせいっきゅう"
+    ],
+    "answer": 2,
+    "explanation": "ご請求（ごせいきゅう）：請款（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご入金",
+   "reading": "ごにゅうきん",
+   "meaning": "入帳（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[入金|にゅうきん]を[確認|かくにん]いたしました。",
+   "example_zh": "已確認收到您的款項。",
+   "confusable": [
+    "ご請求",
+    "お支払い"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03530",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご入金」的讀音是？",
+    "options": [
+     "ごにゅうっきん",
+     "ごにゅうぎん",
+     "ごうにゅうきん",
+     "ごにゅうきん"
+    ],
+    "answer": 3,
+    "explanation": "ご入金（ごにゅうきん）：入帳（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご発送",
+   "reading": "ごはっそう",
+   "meaning": "寄出（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[商品|しょうひん]のご[発送|はっそう]は[明日|あした]の[予定|よてい]です。",
+   "example_zh": "商品預計明天寄出。",
+   "confusable": [
+    "ご配送",
+    "ご出荷"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03531",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご発送」的讀音是？",
+    "options": [
+     "ごはっそう",
+     "ごはっそ",
+     "ごうはっそう",
+     "ごばっそう"
+    ],
+    "answer": 0,
+    "explanation": "ご発送（ごはっそう）：寄出（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご配慮",
+   "reading": "ごはいりょ",
+   "meaning": "費心照顧（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[細|こま]やかなご[配慮|はいりょ]に[感謝|かんしゃ]します。",
+   "example_zh": "感謝您細心的照顧。",
+   "confusable": [
+    "ご高配",
+    "ご協力"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03532",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご配慮」的讀音是？",
+    "options": [
+     "こはいりょ",
+     "ごはいりょ",
+     "ごばいりょ",
+     "ごはいりょう"
+    ],
+    "answer": 1,
+    "explanation": "ご配慮（ごはいりょ）：費心照顧（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご協力",
+   "reading": "ごきょうりょく",
+   "meaning": "協助（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "ご[協力|きょうりょく]のほど、よろしくお[願|ねが]いいたします。",
+   "example_zh": "還請您多多協助。",
+   "confusable": [
+    "ご支援",
+    "お力添え"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03533",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご協力」的讀音是？",
+    "options": [
+     "ごぎょうりょく",
+     "ごきょうりょく",
+     "ごきょうりょぐ",
+     "ごきょりょく"
+    ],
+    "answer": 1,
+    "explanation": "ご協力（ごきょうりょく）：協助（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご支援",
+   "reading": "ごしえん",
+   "meaning": "支援（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[今後|こんご]ともご[支援|しえん]をお[願|ねが]いいたします。",
+   "example_zh": "今後也請您多多支持。",
+   "confusable": [
+    "ご協力",
+    "ご声援"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03534",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご支援」的讀音是？",
+    "options": [
+     "ごっしえん",
+     "ごうしえん",
+     "ごしえん",
+     "ごじえん"
+    ],
+    "answer": 2,
+    "explanation": "ご支援（ごしえん）：支援（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご芳名",
+   "reading": "ごほうめい",
+   "meaning": "大名、尊姓大名",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[受付|うけつけ]のノートにご[芳名|ほうめい]をお[書|か]きください。",
+   "example_zh": "請在櫃台的簿子上填寫大名。",
+   "confusable": [
+    "お名前",
+    "ご氏名"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03535",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご芳名」的讀音是？",
+    "options": [
+     "こほうめい",
+     "ごほうめい",
+     "ごほめい",
+     "ごうほうめい"
+    ],
+    "answer": 1,
+    "explanation": "ご芳名（ごほうめい）：大名、尊姓大名。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご氏名",
+   "reading": "ごしめい",
+   "meaning": "姓名（敬語）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[申込書|もうしこみしょ]にご[氏名|しめい]をご[記入|きにゅう]ください。",
+   "example_zh": "請在申請書上填寫姓名。",
+   "confusable": [
+    "ご芳名",
+    "お名前"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03536",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご氏名」的讀音是？",
+    "options": [
+     "ごっしめい",
+     "ごしめい",
+     "こしめい",
+     "ごじめい"
+    ],
+    "answer": 1,
+    "explanation": "ご氏名（ごしめい）：姓名（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご記入",
+   "reading": "ごきにゅう",
+   "meaning": "填寫（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[用紙|ようし]にご[記入|きにゅう]のうえ、[提出|ていしゅつ]してください。",
+   "example_zh": "請填寫表格後提交。",
+   "confusable": [
+    "ご入力",
+    "ご署名"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03537",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご記入」的讀音是？",
+    "options": [
+     "ごうきにゅう",
+     "ごっきにゅう",
+     "ごぎにゅう",
+     "ごきにゅう"
+    ],
+    "answer": 3,
+    "explanation": "ご記入（ごきにゅう）：填寫（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご署名",
+   "reading": "ごしょめい",
+   "meaning": "簽名（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[契約書|けいやくしょ]にご[署名|しょめい]をお[願|ねが]いします。",
+   "example_zh": "請在合約書上簽名。",
+   "confusable": [
+    "ご捺印",
+    "ご記入"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03538",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご署名」的讀音是？",
+    "options": [
+     "ごじょめい",
+     "ごしょうめい",
+     "ごしょめい",
+     "ごうしょめい"
+    ],
+    "answer": 2,
+    "explanation": "ご署名（ごしょめい）：簽名（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "ご捺印",
+   "reading": "ごなついん",
+   "meaning": "蓋章（敬語）",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[最後|さいご]のページにご[捺印|なついん]ください。",
+   "example_zh": "請在最後一頁蓋章。",
+   "confusable": [
+    "ご署名",
+    "ご押印"
+   ],
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03539",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「ご捺印」的讀音是？",
+    "options": [
+     "ごなづいん",
+     "ごなっついん",
+     "ごうなついん",
+     "ごなついん"
+    ],
+    "answer": 3,
+    "explanation": "ご捺印（ごなついん）：蓋章（敬語）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "batch": "wH-fix1",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "分工 H：振假名修正",
+ "items": [
+  {
+   "word": "徒歩",
+   "reading": "とほ",
+   "meaning": "步行",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[駅|えき]から[徒歩|とほ][五|ご][分|ふん]のところに[住|す]んでいます。",
+   "example_zh": "住在離車站步行五分鐘的地方。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "歩く",
+    "走る"
+   ],
+   "id": "V-02471",
+   "exercise": {
+    "type": "reading",
+    "question": "「徒歩」的讀音是？",
+    "options": [
+     "とほう",
+     "とうほ",
+     "とぼ",
+     "とほ"
+    ],
+    "answer": 3,
+    "explanation": "徒歩（とほ）：步行。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "搭乗",
+   "reading": "とうじょう",
+   "meaning": "登機・搭乘",
+   "pos": "名サ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[搭乗|とうじょう]は[三十分|さんじゅっぷん][前|まえ]に[始|はじ]まります。",
+   "example_zh": "登機從三十分鐘前開始。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "乗車",
+    "出発"
+   ],
+   "id": "V-02487",
+   "exercise": {
+    "type": "reading",
+    "question": "「搭乗」的讀音是？",
+    "options": [
+     "どうじょう",
+     "とうじょう",
+     "とじょう",
+     "とうしょう"
+    ],
+    "answer": 1,
+    "explanation": "搭乗（とうじょう）：登機・搭乘。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "入国",
+   "reading": "にゅうこく",
+   "meaning": "入境",
+   "pos": "名サ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[入国|にゅうこく]の[手続|てつづ]きに[三十分|さんじゅっぷん]かかりました。",
+   "example_zh": "入境手續花了三十分鐘。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "出国",
+    "帰国"
+   ],
+   "id": "V-02495",
+   "exercise": {
+    "type": "reading",
+    "question": "「入国」的讀音是？",
+    "options": [
+     "にゅうこく",
+     "にゅうこぐ",
+     "にゅうごく",
+     "にゅうこうく"
+    ],
+    "answer": 0,
+    "explanation": "入国（にゅうこく）：入境。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "時刻表",
+   "reading": "じこくひょう",
+   "meaning": "時刻表",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[時刻表|じこくひょう]を[見|み]たら、[次|つぎ]は[十分後|じゅっぷんご]でした。",
+   "example_zh": "看了時刻表，下一班是十分鐘後。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "予定表",
+    "運行"
+   ],
+   "id": "V-02483",
+   "exercise": {
+    "type": "reading",
+    "question": "「時刻表」的讀音是？",
+    "options": [
+     "じこぐひょう",
+     "じこくひょう",
+     "じこくびょう",
+     "じこくひょ"
+    ],
+    "answer": 1,
+    "explanation": "時刻表（じこくひょう）：時刻表。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "一泊",
+   "reading": "いっぱく",
+   "meaning": "住一晚",
+   "pos": "名サ",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[京都|きょうと]で[一泊|いっぱく]してから[帰|かえ]ります。",
+   "example_zh": "在京都住一晚再回去。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "日帰り",
+    "宿泊"
+   ],
+   "id": "V-02507",
+   "exercise": {
+    "type": "reading",
+    "question": "「一泊」的讀音是？",
+    "options": [
+     "いっぱく",
+     "いぱく",
+     "いっぱぐ",
+     "きちょう"
+    ],
+    "answer": 0,
+    "explanation": "一泊（いっぱく）：住一晚。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "円安",
+   "reading": "えんやす",
+   "meaning": "日圓貶值",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[円安|えんやす]なので、[外国人|がいこくじん][観光客|かんこうきゃく]が[増|ふ]えています。",
+   "example_zh": "因為日圓貶值，外國觀光客增加了。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "円高",
+    "為替"
+   ],
+   "id": "V-02499",
+   "exercise": {
+    "type": "reading",
+    "question": "「円安」的讀音是？",
+    "options": [
+     "えんやず",
+     "じっし",
+     "あわせる",
+     "えんやす"
+    ],
+    "answer": 3,
+    "explanation": "円安（えんやす）：日圓貶值。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  },
+  {
+   "word": "通行止め",
+   "reading": "つうこうどめ",
+   "meaning": "禁止通行",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[雪|ゆき]で、[道|みち]が[通行止|つうこうど]めになっています。",
+   "example_zh": "路因為下雪而禁止通行。",
+   "tags": {
+    "domain": [
+     "travel"
+    ],
+    "frequency": "unrated",
+    "register": "polite",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "行き止まり",
+    "立ち入り禁止"
+   ],
+   "id": "V-02531",
+   "exercise": {
+    "type": "reading",
+    "question": "「通行止め」的讀音是？",
+    "options": [
+     "づうこうどめ",
+     "つうごうどめ",
+     "つうこうどめ",
+     "つうこどめ"
+    ],
+    "answer": 2,
+    "explanation": "通行止め（つうこうどめ）：禁止通行。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab"
+  }
+ ]
+}

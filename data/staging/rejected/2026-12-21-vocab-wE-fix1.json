@@ -1,0 +1,92 @@
+{
+ "batch": "wE-fix1",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "分工E 振假名修正",
+ "items": [
+  {
+   "id": "V-02029",
+   "word": "脅かす",
+   "reading": "おどかす",
+   "meaning": "嚇唬、威脅",
+   "pos": "動詞",
+   "level": "N2",
+   "example": "[後|うし]ろから[大声|おおごえ]を[出|だ]して[友達|ともだち]を[脅|おど]かした。",
+   "example_zh": "我從後面大叫嚇了朋友。",
+   "exercise": {
+    "type": "reading",
+    "question": "「脅かす」的讀音是？",
+    "options": [
+     "おどうかす",
+     "おどがす",
+     "おどかず",
+     "おどかす"
+    ],
+    "answer": 3,
+    "explanation": "脅かす（おどかす）：嚇唬、威脅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "license": "ことば日和 原創教材（CC BY-NC 4.0 預定，站長可改）",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "_reason": [
+    "缺少欄位 review_status",
+    "缺少欄位 level_basis",
+    "缺少欄位 sources"
+   ]
+  },
+  {
+   "id": "V-02030",
+   "word": "驚かす",
+   "reading": "おどろかす",
+   "meaning": "使吃驚",
+   "pos": "動詞",
+   "level": "N2",
+   "example": "[誕生日|たんじょうび]に[彼女|かのじょ]を[驚|おどろ]かそうと[計画|けいかく]している。",
+   "example_zh": "我正計劃在生日時給她一個驚喜。",
+   "exercise": {
+    "type": "reading",
+    "question": "「驚かす」的讀音是？",
+    "options": [
+     "おどろがす",
+     "おどうろかす",
+     "おどろかす",
+     "おとろかす"
+    ],
+    "answer": 2,
+    "explanation": "驚かす（おどろかす）：使吃驚。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "license": "ことば日和 原創教材（CC BY-NC 4.0 預定，站長可改）",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "register": "plain",
+    "style": "neutral",
+    "frequency": "unrated",
+    "similar": []
+   },
+   "kind": "vocab",
+   "_reason": [
+    "缺少欄位 review_status",
+    "缺少欄位 level_basis",
+    "缺少欄位 sources"
+   ]
+  }
+ ]
+}

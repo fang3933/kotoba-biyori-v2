@@ -1,0 +1,3718 @@
+{
+ "batch": "2026-12-21-vocab-wG5",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "單字擴增（目標 1 萬）：商務・國際貿易・職場",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "調達",
+   "reading": "ちょうたつ",
+   "meaning": "籌措、採購調度",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[部品|ぶひん]を[海外|かいがい]から[調達|ちょうたつ]する。",
+   "example_zh": "從海外採購零件。",
+   "confusable": [
+    "購入",
+    "仕入れ"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05372",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「調達」的讀音是？",
+    "options": [
+     "ぢょうたつ",
+     "ちょうたづ",
+     "ちょうたつ",
+     "ちょうったつ"
+    ],
+    "answer": 2,
+    "explanation": "調達（ちょうたつ）：籌措、採購調度。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "購買",
+   "reading": "こうばい",
+   "meaning": "採購",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[購買|こうばい][部|ぶ]で[材料|ざいりょう]を[手配|てはい]する。",
+   "example_zh": "由採購部門安排材料。",
+   "confusable": [
+    "購入",
+    "調達"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05373",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「購買」的讀音是？",
+    "options": [
+     "こばい",
+     "こうはい",
+     "こうばい",
+     "ごうばい"
+    ],
+    "answer": 2,
+    "explanation": "購買（こうばい）：採購。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "下請け",
+   "reading": "したうけ",
+   "meaning": "轉包、下游承包",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[下請|したう]けの[工場|こうじょう]に[依頼|いらい]する。",
+   "example_zh": "委託下游承包工廠。",
+   "confusable": [
+    "外注",
+    "元請け"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05374",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「下請け」的讀音是？",
+    "options": [
+     "したうけ",
+     "したうげ",
+     "しったうけ",
+     "しだうけ"
+    ],
+    "answer": 0,
+    "explanation": "下請け（したうけ）：轉包、下游承包。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "外注",
+   "reading": "がいちゅう",
+   "meaning": "外包",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[一部|いちぶ]の[作業|さぎょう]を[外注|がいちゅう]する。",
+   "example_zh": "將部分作業外包。",
+   "confusable": [
+    "委託",
+    "下請け"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05375",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「外注」的讀音是？",
+    "options": [
+     "かいちゅう",
+     "がいぢゅう",
+     "がいっちゅう",
+     "がいちゅう"
+    ],
+    "answer": 3,
+    "explanation": "外注（がいちゅう）：外包。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "委託",
+   "reading": "いたく",
+   "meaning": "委託",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[販売|はんばい]を[代理店|だいりてん]に[委託|いたく]する。",
+   "example_zh": "將銷售委託給代理商。",
+   "confusable": [
+    "依頼",
+    "受託"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05376",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「委託」的讀音是？",
+    "options": [
+     "いたぐ",
+     "いったく",
+     "いたく",
+     "いだく"
+    ],
+    "answer": 2,
+    "explanation": "委託（いたく）：委託。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "元請け",
+   "reading": "もとうけ",
+   "meaning": "總承包",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[元請|もとう]けの[会社|かいしゃ]と[契約|けいやく]する。",
+   "example_zh": "與總承包公司簽約。",
+   "confusable": [
+    "下請け",
+    "請負"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05377",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「元請け」的讀音是？",
+    "options": [
+     "もとうげ",
+     "もうとうけ",
+     "もっとうけ",
+     "もとうけ"
+    ],
+    "answer": 3,
+    "explanation": "元請け（もとうけ）：總承包。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "量産",
+   "reading": "りょうさん",
+   "meaning": "量產",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[試作|しさく]が[終|お]わったら[量産|りょうさん]に[入|はい]る。",
+   "example_zh": "試作結束後進入量產。",
+   "confusable": [
+    "生産",
+    "大量"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05378",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「量産」的讀音是？",
+    "options": [
+     "りょうざん",
+     "りょさん",
+     "りょうさん",
+     "りょうっさん"
+    ],
+    "answer": 2,
+    "explanation": "量産（りょうさん）：量產。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "試作",
+   "reading": "しさく",
+   "meaning": "試做",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[製品|せいひん]を[試作|しさく]する。",
+   "example_zh": "試做新產品。",
+   "confusable": [
+    "試験",
+    "製作"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05379",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「試作」的讀音是？",
+    "options": [
+     "しっさく",
+     "しさく",
+     "しさぐ",
+     "しざく"
+    ],
+    "answer": 1,
+    "explanation": "試作（しさく）：試做。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "試作品",
+   "reading": "しさくひん",
+   "meaning": "試作品",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[試作品|しさくひん]を[客|きゃく]に[見|み]せる。",
+   "example_zh": "把試作品給客戶看。",
+   "confusable": [
+    "見本",
+    "製品"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05380",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「試作品」的讀音是？",
+    "options": [
+     "しざくひん",
+     "しさっくひん",
+     "しさくひん",
+     "しっさくひん"
+    ],
+    "answer": 2,
+    "explanation": "試作品（しさくひん）：試作品。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "設計",
+   "reading": "せっけい",
+   "meaning": "設計",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[機械|きかい]の[設計|せっけい]を[担当|たんとう]している。",
+   "example_zh": "負責機器的設計。",
+   "confusable": [
+    "企画",
+    "計画"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05381",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「設計」的讀音是？",
+    "options": [
+     "ぜっけい",
+     "せっげい",
+     "せけい",
+     "せっけい"
+    ],
+    "answer": 3,
+    "explanation": "設計（せっけい）：設計。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "図面",
+   "reading": "ずめん",
+   "meaning": "圖面、設計圖",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[図面|ずめん]を[見|み]ながら[組|く]み[立|た]てる。",
+   "example_zh": "一邊看設計圖一邊組裝。",
+   "confusable": [
+    "地図",
+    "設計図"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05382",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「図面」的讀音是？",
+    "options": [
+     "すめん",
+     "とうせん",
+     "なまえ",
+     "ずめん"
+    ],
+    "answer": 3,
+    "explanation": "図面（ずめん）：圖面、設計圖。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "原材料",
+   "reading": "げんざいりょう",
+   "meaning": "原物料",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[原材料|げんざいりょう]の[価格|かかく]が[上|あ]がっている。",
+   "example_zh": "原物料價格正在上漲。",
+   "confusable": [
+    "原料",
+    "材料"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05383",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「原材料」的讀音是？",
+    "options": [
+     "げんざいりょ",
+     "げんさいりょう",
+     "けんざいりょう",
+     "げんざいりょう"
+    ],
+    "answer": 3,
+    "explanation": "原材料（げんざいりょう）：原物料。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "資材",
+   "reading": "しざい",
+   "meaning": "資材、物料",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[建築|けんちく]の[資材|しざい]を[運|はこ]ぶ。",
+   "example_zh": "搬運建築的資材。",
+   "confusable": [
+    "材料",
+    "物資"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05384",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「資材」的讀音是？",
+    "options": [
+     "じざい",
+     "しさい",
+     "うけもつ",
+     "しざい"
+    ],
+    "answer": 3,
+    "explanation": "資材（しざい）：資材、物料。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "組み立て",
+   "reading": "くみたて",
+   "meaning": "組裝",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[部品|ぶひん]の[組|く]み[立|た]ては[手作業|てさぎょう]だ。",
+   "example_zh": "零件的組裝是手工作業。",
+   "confusable": [
+    "組立",
+    "製造"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05385",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「組み立て」的讀音是？",
+    "options": [
+     "くみたて",
+     "くみだて",
+     "ぐみたて",
+     "くみったて"
+    ],
+    "answer": 0,
+    "explanation": "組み立て（くみたて）：組裝。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "加工",
+   "reading": "かこう",
+   "meaning": "加工",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[金属|きんぞく]を[加工|かこう]して[部品|ぶひん]を[作|つく]る。",
+   "example_zh": "加工金屬製作零件。",
+   "confusable": [
+    "製造",
+    "処理"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05386",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「加工」的讀音是？",
+    "options": [
+     "かごう",
+     "かっこう",
+     "かこ",
+     "かこう"
+    ],
+    "answer": 3,
+    "explanation": "加工（かこう）：加工。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "塗装",
+   "reading": "とそう",
+   "meaning": "塗裝",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[車|くるま]の[塗装|とそう]を[行|おこな]う。",
+   "example_zh": "進行汽車的塗裝。",
+   "confusable": [
+    "塗料",
+    "着色"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05387",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「塗装」的讀音是？",
+    "options": [
+     "とぞう",
+     "とそう",
+     "とそ",
+     "とうそう"
+    ],
+    "answer": 1,
+    "explanation": "塗装（とそう）：塗裝。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "溶接",
+   "reading": "ようせつ",
+   "meaning": "焊接",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[鉄|てつ]の[板|いた]を[溶接|ようせつ]する。",
+   "example_zh": "焊接鐵板。",
+   "confusable": [
+    "接合",
+    "加工"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05388",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「溶接」的讀音是？",
+    "options": [
+     "ようせづ",
+     "ようせつ",
+     "ようぜつ",
+     "ようっせつ"
+    ],
+    "answer": 1,
+    "explanation": "溶接（ようせつ）：焊接。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "切削",
+   "reading": "せっさく",
+   "meaning": "切削",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[金属|きんぞく]を[切削|せっさく]する[機械|きかい]だ。",
+   "example_zh": "這是切削金屬的機器。",
+   "confusable": [
+    "研削",
+    "加工"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05389",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「切削」的讀音是？",
+    "options": [
+     "せっさく",
+     "せさく",
+     "せっさぐ",
+     "せっざく"
+    ],
+    "answer": 0,
+    "explanation": "切削（せっさく）：切削。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "鋳造",
+   "reading": "ちゅうぞう",
+   "meaning": "鑄造",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[溶|と]かした[金属|きんぞく]で[部品|ぶひん]を[鋳造|ちゅうぞう]する。",
+   "example_zh": "用熔化的金屬鑄造零件。",
+   "confusable": [
+    "鍛造",
+    "製造"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05390",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「鋳造」的讀音是？",
+    "options": [
+     "ちゅうそう",
+     "ぢゅうぞう",
+     "ちゅうぞう",
+     "ちゅうぞ"
+    ],
+    "answer": 2,
+    "explanation": "鋳造（ちゅうぞう）：鑄造。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "品質管理",
+   "reading": "ひんしつかんり",
+   "meaning": "品質管理",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[品質管理|ひんしつかんり]の[担当者|たんとうしゃ]が[検査|けんさ]する。",
+   "example_zh": "品質管理的負責人進行檢驗。",
+   "confusable": [
+    "品質保証",
+    "検品"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05391",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「品質管理」的讀音是？",
+    "options": [
+     "ひんしっつかんり",
+     "ひんじつかんり",
+     "ひんしつかんり",
+     "ひんしつっかんり"
+    ],
+    "answer": 2,
+    "explanation": "品質管理（ひんしつかんり）：品質管理。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "工程",
+   "reading": "こうてい",
+   "meaning": "工序、製程",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[工程|こうてい]を[見直|みなお]して[時間|じかん]を[短縮|たんしゅく]する。",
+   "example_zh": "檢討工序以縮短時間。",
+   "confusable": [
+    "過程",
+    "手順"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05392",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「工程」的讀音是？",
+    "options": [
+     "こうってい",
+     "こうでい",
+     "こてい",
+     "こうてい"
+    ],
+    "answer": 3,
+    "explanation": "工程（こうてい）：工序、製程。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "稼働率",
+   "reading": "かどうりつ",
+   "meaning": "開工率",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[工場|こうじょう]の[稼働率|かどうりつ]が[上|あ]がった。",
+   "example_zh": "工廠的開工率提高了。",
+   "confusable": [
+    "生産性",
+    "効率"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05393",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「稼働率」的讀音是？",
+    "options": [
+     "かどうりつ",
+     "がどうりつ",
+     "かどりつ",
+     "かどうりづ"
+    ],
+    "answer": 0,
+    "explanation": "稼働率（かどうりつ）：開工率。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "歩留まり",
+   "reading": "ぶどまり",
+   "meaning": "良率、成品率",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[歩留|ぶど]まりを[改善|かいぜん]する。",
+   "example_zh": "改善良率。",
+   "confusable": [
+    "良品率",
+    "効率"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05394",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「歩留まり」的讀音是？",
+    "options": [
+     "ふどまり",
+     "ぶとまり",
+     "ぶどうまり",
+     "ぶどまり"
+    ],
+    "answer": 3,
+    "explanation": "歩留まり（ぶどまり）：良率、成品率。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "不良率",
+   "reading": "ふりょうりつ",
+   "meaning": "不良率",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[不良率|ふりょうりつ]を[一|いっ]パーセント[以下|いか]に[抑|おさ]える。",
+   "example_zh": "把不良率控制在百分之一以下。",
+   "confusable": [
+    "歩留まり",
+    "不良品"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05395",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「不良率」的讀音是？",
+    "options": [
+     "ふりょうりづ",
+     "ぶりょうりつ",
+     "ふりょりつ",
+     "ふりょうりつ"
+    ],
+    "answer": 3,
+    "explanation": "不良率（ふりょうりつ）：不良率。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "輸出許可",
+   "reading": "ゆしゅつきょか",
+   "meaning": "出口許可",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[輸出許可|ゆしゅつきょか]を[申請|しんせい]する。",
+   "example_zh": "申請出口許可。",
+   "confusable": [
+    "輸入許可",
+    "許可"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05396",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「輸出許可」的讀音是？",
+    "options": [
+     "ゆっしゅつきょか",
+     "ゆしゅつぎょか",
+     "ゆしゅっつきょか",
+     "ゆしゅつきょか"
+    ],
+    "answer": 3,
+    "explanation": "輸出許可（ゆしゅつきょか）：出口許可。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "輸入許可",
+   "reading": "ゆにゅうきょか",
+   "meaning": "進口許可",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[輸入許可|ゆにゅうきょか]が[下|お]りるのを[待|ま]つ。",
+   "example_zh": "等待進口許可下來。",
+   "confusable": [
+    "輸出許可",
+    "許可"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05397",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「輸入許可」的讀音是？",
+    "options": [
+     "ゆにゅうきょうか",
+     "ゆにゅうぎょか",
+     "ゆにゅうきょか",
+     "ゆにゅうっきょか"
+    ],
+    "answer": 2,
+    "explanation": "輸入許可（ゆにゅうきょか）：進口許可。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "検疫",
+   "reading": "けんえき",
+   "meaning": "檢疫",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[空港|くうこう]で[果物|くだもの]の[検疫|けんえき]を[受|う]ける。",
+   "example_zh": "在機場接受水果檢疫。",
+   "confusable": [
+    "検査",
+    "防疫"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05398",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「検疫」的讀音是？",
+    "options": [
+     "げんえき",
+     "けんえき",
+     "けんえぎ",
+     "あにめ"
+    ],
+    "answer": 1,
+    "explanation": "検疫（けんえき）：檢疫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "植物検疫",
+   "reading": "しょくぶつけんえき",
+   "meaning": "植物檢疫",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[植物検疫|しょくぶつけんえき]の[証明書|しょうめいしょ]が[必要|ひつよう]だ。",
+   "example_zh": "需要植物檢疫證明書。",
+   "confusable": [
+    "動物検疫",
+    "検疫"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05399",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「植物検疫」的讀音是？",
+    "options": [
+     "しょくふつけんえき",
+     "じょくぶつけんえき",
+     "しょっくぶつけんえき",
+     "しょくぶつけんえき"
+    ],
+    "answer": 3,
+    "explanation": "植物検疫（しょくぶつけんえき）：植物檢疫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "原産地証明書",
+   "reading": "げんさんちしょうめいしょ",
+   "meaning": "原產地證明書",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[原産地証明書|げんさんちしょうめいしょ]を[取得|しゅとく]する。",
+   "example_zh": "取得原產地證明書。",
+   "confusable": [
+    "原産地",
+    "証明書"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05400",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「原産地証明書」的讀音是？",
+    "options": [
+     "げんさんちしょうめいしょ",
+     "げんさんちしょうめいじょ",
+     "げんっさんちしょうめいしょ",
+     "げんさんぢしょうめいしょ"
+    ],
+    "answer": 0,
+    "explanation": "原産地証明書（げんさんちしょうめいしょ）：原產地證明書。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "積荷",
+   "reading": "つみに",
+   "meaning": "所裝載的貨物",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[積荷|つみに]の[重|おも]さを[量|はか]る。",
+   "example_zh": "測量所載貨物的重量。",
+   "confusable": [
+    "貨物",
+    "荷物"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05401",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「積荷」的讀音是？",
+    "options": [
+     "づみに",
+     "しゅみ",
+     "ぶたい",
+     "つみに"
+    ],
+    "answer": 3,
+    "explanation": "積荷（つみに）：所裝載的貨物。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "船会社",
+   "reading": "ふながいしゃ",
+   "meaning": "船公司",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[船会社|ふながいしゃ]に[船腹|せんぷく]を[予約|よやく]する。",
+   "example_zh": "向船公司預訂艙位。",
+   "confusable": [
+    "海運会社",
+    "運送会社"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05402",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「船会社」的讀音是？",
+    "options": [
+     "ふながいしゃ",
+     "ふながいっしゃ",
+     "ふなかいしゃ",
+     "ふながいじゃ"
+    ],
+    "answer": 0,
+    "explanation": "船会社（ふながいしゃ）：船公司。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "貨物船",
+   "reading": "かもつせん",
+   "meaning": "貨輪",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[貨物船|かもつせん]が[港|みなと]に[入|はい]った。",
+   "example_zh": "貨輪進港了。",
+   "confusable": [
+    "客船",
+    "タンカー"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05403",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「貨物船」的讀音是？",
+    "options": [
+     "かもつぜん",
+     "かもっつせん",
+     "かもつせん",
+     "がもつせん"
+    ],
+    "answer": 2,
+    "explanation": "貨物船（かもつせん）：貨輪。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "荷揚げ",
+   "reading": "にあげ",
+   "meaning": "卸貨",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[荷揚|にあ]げは[朝|あさ]から[始|はじ]まる。",
+   "example_zh": "卸貨從早上開始。",
+   "confusable": [
+    "荷下ろし",
+    "船積み"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05404",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「荷揚げ」的讀音是？",
+    "options": [
+     "にあけ",
+     "ごたぼう",
+     "にあげ",
+     "ちょうりし"
+    ],
+    "answer": 2,
+    "explanation": "荷揚げ（にあげ）：卸貨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "荷下ろし",
+   "reading": "におろし",
+   "meaning": "卸貨",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "トラックの[荷下|にお]ろしを[手伝|てつだ]う。",
+   "example_zh": "幫忙卸下卡車的貨。",
+   "confusable": [
+    "荷揚げ",
+    "積み込み"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05405",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「荷下ろし」的讀音是？",
+    "options": [
+     "におろじ",
+     "におうろし",
+     "におろし",
+     "におろうし"
+    ],
+    "answer": 2,
+    "explanation": "荷下ろし（におろし）：卸貨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "荷造り",
+   "reading": "にづくり",
+   "meaning": "打包行李、包裝貨物",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[出荷|しゅっか]のために[荷造|にづく]りをする。",
+   "example_zh": "為了出貨而打包貨物。",
+   "confusable": [
+    "梱包",
+    "包装"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05406",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「荷造り」的讀音是？",
+    "options": [
+     "にづっくり",
+     "にづくり",
+     "にづぐり",
+     "につくり"
+    ],
+    "answer": 1,
+    "explanation": "荷造り（にづくり）：打包行李、包裝貨物。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "保税",
+   "reading": "ほぜい",
+   "meaning": "保稅",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[保税|ほぜい][倉庫|そうこ]に[一時|いちじ][保管|ほかん]する。",
+   "example_zh": "暫時存放在保稅倉庫。",
+   "confusable": [
+    "免税",
+    "関税"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05407",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「保税」的讀音是？",
+    "options": [
+     "ぼぜい",
+     "ほぜい",
+     "ほうぜい",
+     "ほせい"
+    ],
+    "answer": 1,
+    "explanation": "保税（ほぜい）：保稅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "保税倉庫",
+   "reading": "ほぜいそうこ",
+   "meaning": "保稅倉庫",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[輸入|ゆにゅう]した[荷物|にもつ]を[保税倉庫|ほぜいそうこ]に[置|お]く。",
+   "example_zh": "把進口的貨物放在保稅倉庫。",
+   "confusable": [
+    "倉庫",
+    "保税"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05408",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「保税倉庫」的讀音是？",
+    "options": [
+     "ぼぜいそうこ",
+     "ほうぜいそうこ",
+     "ほぜいそうこう",
+     "ほぜいそうこ"
+    ],
+    "answer": 3,
+    "explanation": "保税倉庫（ほぜいそうこ）：保稅倉庫。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "関税率",
+   "reading": "かんぜいりつ",
+   "meaning": "關稅稅率",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[国|くに]によって[関税率|かんぜいりつ]が[違|ちが]う。",
+   "example_zh": "各國的關稅稅率不同。",
+   "confusable": [
+    "税率",
+    "関税"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05409",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「関税率」的讀音是？",
+    "options": [
+     "がんぜいりつ",
+     "かんぜいりつ",
+     "かんぜいりづ",
+     "かんせいりつ"
+    ],
+    "answer": 1,
+    "explanation": "関税率（かんぜいりつ）：關稅稅率。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "輸出国",
+   "reading": "ゆしゅつこく",
+   "meaning": "出口國",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[日本|にほん]は[自動車|じどうしゃ]の[輸出国|ゆしゅつこく]だ。",
+   "example_zh": "日本是汽車出口國。",
+   "confusable": [
+    "輸入国",
+    "生産国"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05410",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「輸出国」的讀音是？",
+    "options": [
+     "ゆしゅつこうく",
+     "ゆしゅつっこく",
+     "ゆしゅつこく",
+     "ゆしゅづこく"
+    ],
+    "answer": 2,
+    "explanation": "輸出国（ゆしゅつこく）：出口國。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "輸入国",
+   "reading": "ゆにゅうこく",
+   "meaning": "進口國",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[輸入国|ゆにゅうこく]の[規制|きせい]を[調|しら]べる。",
+   "example_zh": "調查進口國的管制。",
+   "confusable": [
+    "輸出国",
+    "消費国"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05411",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「輸入国」的讀音是？",
+    "options": [
+     "ゆにゅうこうく",
+     "ゆにゅうっこく",
+     "ゆにゅうごく",
+     "ゆにゅうこく"
+    ],
+    "answer": 3,
+    "explanation": "輸入国（ゆにゅうこく）：進口國。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "輸出品",
+   "reading": "ゆしゅつひん",
+   "meaning": "出口商品",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[主|おも]な[輸出品|ゆしゅつひん]は[機械|きかい]だ。",
+   "example_zh": "主要出口商品是機械。",
+   "confusable": [
+    "輸入品",
+    "輸出"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05412",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「輸出品」的讀音是？",
+    "options": [
+     "ゆじゅつひん",
+     "ゆしゅづひん",
+     "ゆしゅつひん",
+     "ゆしゅつびん"
+    ],
+    "answer": 2,
+    "explanation": "輸出品（ゆしゅつひん）：出口商品。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "輸入品",
+   "reading": "ゆにゅうひん",
+   "meaning": "進口商品",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[輸入品|ゆにゅうひん]には[関税|かんぜい]がかかる。",
+   "example_zh": "進口商品要課關稅。",
+   "confusable": [
+    "輸出品",
+    "外国製"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05413",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「輸入品」的讀音是？",
+    "options": [
+     "ゆにゅうびん",
+     "みる",
+     "ゆにゅうひん",
+     "いきもの"
+    ],
+    "answer": 2,
+    "explanation": "輸入品（ゆにゅうひん）：進口商品。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "商社",
+   "reading": "しょうしゃ",
+   "meaning": "貿易公司、商社",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[大手|おおて][商社|しょうしゃ]に[就職|しゅうしょく]した。",
+   "example_zh": "進了大型商社工作。",
+   "confusable": [
+    "貿易会社",
+    "商店"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05414",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「商社」的讀音是？",
+    "options": [
+     "しょうっしゃ",
+     "しょうしゃ",
+     "じょうしゃ",
+     "しょしゃ"
+    ],
+    "answer": 1,
+    "explanation": "商社（しょうしゃ）：貿易公司、商社。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "引き渡し",
+   "reading": "ひきわたし",
+   "meaning": "交付、交貨",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[商品|しょうひん]の[引|ひ]き[渡|わた]しは[来月|らいげつ]です。",
+   "example_zh": "商品交付在下個月。",
+   "confusable": [
+    "受け渡し",
+    "納品"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05415",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「引き渡し」的讀音是？",
+    "options": [
+     "ひきわたじ",
+     "ひきわたし",
+     "ひぎわたし",
+     "ひきわったし"
+    ],
+    "answer": 1,
+    "explanation": "引き渡し（ひきわたし）：交付、交貨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "受け渡し",
+   "reading": "うけわたし",
+   "meaning": "交接、收授",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[現金|げんきん]の[受|う]け[渡|わた]しをする。",
+   "example_zh": "進行現金的收付。",
+   "confusable": [
+    "引き渡し",
+    "受領"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05416",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「受け渡し」的讀音是？",
+    "options": [
+     "うけわたし",
+     "うけわたじ",
+     "うっけわたし",
+     "うけわだし"
+    ],
+    "answer": 0,
+    "explanation": "受け渡し（うけわたし）：交接、收授。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "引き取り",
+   "reading": "ひきとり",
+   "meaning": "領取、取走",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[商品|しょうひん]の[引|ひ]き[取|と]りに[伺|うかが]います。",
+   "example_zh": "我去領取商品。",
+   "confusable": [
+    "受領",
+    "回収"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05417",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「引き取り」的讀音是？",
+    "options": [
+     "ひきどり",
+     "ひきっとり",
+     "ひきとり",
+     "ひぎとり"
+    ],
+    "answer": 2,
+    "explanation": "引き取り（ひきとり）：領取、取走。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "受領",
+   "reading": "じゅりょう",
+   "meaning": "收領",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[荷物|にもつ]を[確|たし]かに[受領|じゅりょう]しました。",
+   "example_zh": "貨物已確實收到。",
+   "confusable": [
+    "受け取り",
+    "納品"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05418",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「受領」的讀音是？",
+    "options": [
+     "じゅりょ",
+     "しゅりょう",
+     "じゅりょう",
+     "よぼう"
+    ],
+    "answer": 2,
+    "explanation": "受領（じゅりょう）：收領。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "受領書",
+   "reading": "じゅりょうしょ",
+   "meaning": "收據（收領證明）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[受領書|じゅりょうしょ]に[署名|しょめい]する。",
+   "example_zh": "在收領證明上簽名。",
+   "confusable": [
+    "領収書",
+    "納品書"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05419",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「受領書」的讀音是？",
+    "options": [
+     "じゅりょうっしょ",
+     "じゅりょうしょ",
+     "しゅりょうしょ",
+     "じゅりょうしょう"
+    ],
+    "answer": 1,
+    "explanation": "受領書（じゅりょうしょ）：收據（收領證明）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "着荷",
+   "reading": "ちゃっか",
+   "meaning": "貨物到達",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[着荷|ちゃっか]を[確認|かくにん]したら[連絡|れんらく]してください。",
+   "example_zh": "確認貨物到達後請聯絡我。",
+   "confusable": [
+    "到着",
+    "入荷"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05420",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「着荷」的讀音是？",
+    "options": [
+     "ちゃっが",
+     "ちゃか",
+     "ちゃっか",
+     "ぢゃっか"
+    ],
+    "answer": 2,
+    "explanation": "着荷（ちゃっか）：貨物到達。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "着払い",
+   "reading": "ちゃくばらい",
+   "meaning": "到付",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[送料|そうりょう]は[着払|ちゃくばら]いでお[願|ねが]いします。",
+   "example_zh": "運費請以到付處理。",
+   "confusable": [
+    "元払い",
+    "代引き"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05421",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「着払い」的讀音是？",
+    "options": [
+     "ちゃぐばらい",
+     "ちゃくばらい",
+     "ぢゃくばらい",
+     "ちゃくはらい"
+    ],
+    "answer": 1,
+    "explanation": "着払い（ちゃくばらい）：到付。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "元払い",
+   "reading": "もとばらい",
+   "meaning": "寄件人付費（寄方付）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[送料|そうりょう]は[元払|もとばら]いです。",
+   "example_zh": "運費由寄件人支付。",
+   "confusable": [
+    "着払い",
+    "前払い"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05422",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「元払い」的讀音是？",
+    "options": [
+     "もとはらい",
+     "もどばらい",
+     "もうとばらい",
+     "もとばらい"
+    ],
+    "answer": 3,
+    "explanation": "元払い（もとばらい）：寄件人付費（寄方付）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "送り状",
+   "reading": "おくりじょう",
+   "meaning": "託運單、發票（送貨）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[送|おく]り[状|じょう]を[荷物|にもつ]に[貼|は]る。",
+   "example_zh": "把託運單貼在貨物上。",
+   "confusable": [
+    "伝票",
+    "納品書"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05423",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「送り状」的讀音是？",
+    "options": [
+     "おくりじょう",
+     "おぐりじょう",
+     "おくりじょ",
+     "おっくりじょう"
+    ],
+    "answer": 0,
+    "explanation": "送り状（おくりじょう）：託運單、發票（送貨）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "棚卸し",
+   "reading": "たなおろし",
+   "meaning": "盤點存貨",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[月末|げつまつ]に[棚卸|たなおろ]しをする。",
+   "example_zh": "月底進行盤點。",
+   "confusable": [
+    "在庫確認",
+    "点検"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05424",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「棚卸し」的讀音是？",
+    "options": [
+     "たなおろじ",
+     "たなおうろし",
+     "だなおろし",
+     "たなおろし"
+    ],
+    "answer": 3,
+    "explanation": "棚卸し（たなおろし）：盤點存貨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "商談",
+   "reading": "しょうだん",
+   "meaning": "商談",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[取引先|とりひきさき]と[商談|しょうだん]をする。",
+   "example_zh": "和客戶進行商談。",
+   "confusable": [
+    "交渉",
+    "打ち合わせ"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05425",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「商談」的讀音是？",
+    "options": [
+     "じょうだん",
+     "しょうだん",
+     "しょだん",
+     "しょうたん"
+    ],
+    "answer": 1,
+    "explanation": "商談（しょうだん）：商談。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "折衝",
+   "reading": "せっしょう",
+   "meaning": "協商、折衝",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[関係|かんけい][機関|きかん]と[折衝|せっしょう]を[重|かさ]ねる。",
+   "example_zh": "與相關機構反覆協商。",
+   "confusable": [
+    "交渉",
+    "調整"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05426",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「折衝」的讀音是？",
+    "options": [
+     "ぜっしょう",
+     "せっしょ",
+     "せしょう",
+     "せっしょう"
+    ],
+    "answer": 3,
+    "explanation": "折衝（せっしょう）：協商、折衝。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "成約",
+   "reading": "せいやく",
+   "meaning": "成交、簽成合約",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[今月|こんげつ]は[三件|さんけん][成約|せいやく]した。",
+   "example_zh": "本月成交了三件。",
+   "confusable": [
+    "契約",
+    "商談"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05427",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「成約」的讀音是？",
+    "options": [
+     "ぜいやく",
+     "せいやぐ",
+     "おくれる",
+     "せいやく"
+    ],
+    "answer": 3,
+    "explanation": "成約（せいやく）：成交、簽成合約。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "引き合い",
+   "reading": "ひきあい",
+   "meaning": "詢價、洽詢",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[海外|かいがい]から[引|ひ]き[合|あ]いが[来|き]ている。",
+   "example_zh": "有海外來詢價。",
+   "confusable": [
+    "問い合わせ",
+    "注文"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05428",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「引き合い」的讀音是？",
+    "options": [
+     "びきあい",
+     "ひきあい",
+     "ひぎあい",
+     "ひっきあい"
+    ],
+    "answer": 1,
+    "explanation": "引き合い（ひきあい）：詢價、洽詢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "新規",
+   "reading": "しんき",
+   "meaning": "新（客戶、案件）",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[新規|しんき]の[顧客|こきゃく]を[増|ふ]やす。",
+   "example_zh": "增加新客戶。",
+   "confusable": [
+    "既存",
+    "新しい"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05429",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「新規」的讀音是？",
+    "options": [
+     "じんき",
+     "しんぎ",
+     "こうさつ",
+     "しんき"
+    ],
+    "answer": 3,
+    "explanation": "新規（しんき）：新（客戶、案件）。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "既存",
+   "reading": "きぞん",
+   "meaning": "既有",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[既存|きぞん]のシステムを[改良|かいりょう]する。",
+   "example_zh": "改良既有的系統。",
+   "confusable": [
+    "新規",
+    "従来"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05430",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「既存」的讀音是？",
+    "options": [
+     "ぎぞん",
+     "きそん",
+     "きぞうん",
+     "きぞん"
+    ],
+    "answer": 3,
+    "explanation": "既存（きぞん）：既有。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "外回り",
+   "reading": "そとまわり",
+   "meaning": "外出跑業務",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[営業|えいぎょう]の[外回|そとまわ]りに[出|で]かける。",
+   "example_zh": "出門跑業務拜訪。",
+   "confusable": [
+    "訪問",
+    "巡回"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05431",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「外回り」的讀音是？",
+    "options": [
+     "そとまわり",
+     "そとうまわり",
+     "そうとまわり",
+     "そどまわり"
+    ],
+    "answer": 0,
+    "explanation": "外回り（そとまわり）：外出跑業務。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "先方",
+   "reading": "せんぽう",
+   "meaning": "對方",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[先方|せんぽう]の[都合|つごう]を[確認|かくにん]する。",
+   "example_zh": "確認對方的時間。",
+   "confusable": [
+    "相手",
+    "当方"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05432",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「先方」的讀音是？",
+    "options": [
+     "せんぽう",
+     "せんっぽう",
+     "せんぽ",
+     "ぜんぽう"
+    ],
+    "answer": 0,
+    "explanation": "先方（せんぽう）：對方。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "当方",
+   "reading": "とうほう",
+   "meaning": "我方",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[当方|とうほう]のミスでご[迷惑|めいわく]をおかけしました。",
+   "example_zh": "是我方的失誤給您添麻煩了。",
+   "confusable": [
+    "先方",
+    "弊社"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05433",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「当方」的讀音是？",
+    "options": [
+     "とうほ",
+     "とほう",
+     "とうほう",
+     "どうほう"
+    ],
+    "answer": 2,
+    "explanation": "当方（とうほう）：我方。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "当社",
+   "reading": "とうしゃ",
+   "meaning": "本公司",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[当社|とうしゃ]の[製品|せいひん]をご[紹介|しょうかい]します。",
+   "example_zh": "向您介紹本公司的產品。",
+   "confusable": [
+    "弊社",
+    "貴社"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05434",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「当社」的讀音是？",
+    "options": [
+     "とうじゃ",
+     "としゃ",
+     "とうしゃ",
+     "どうしゃ"
+    ],
+    "answer": 2,
+    "explanation": "当社（とうしゃ）：本公司。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "各位",
+   "reading": "かくい",
+   "meaning": "各位",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[関係者|かんけいしゃ][各位|かくい]に[送|おく]るお[知|し]らせ。",
+   "example_zh": "寄給各位相關人士的通知。",
+   "confusable": [
+    "皆様",
+    "諸君"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05435",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「各位」的讀音是？",
+    "options": [
+     "かくい",
+     "かっくい",
+     "かぐい",
+     "がくい"
+    ],
+    "answer": 0,
+    "explanation": "各位（かくい）：各位。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "関係者",
+   "reading": "かんけいしゃ",
+   "meaning": "相關人士",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[関係者|かんけいしゃ][以外|いがい]は[入|はい]れません。",
+   "example_zh": "相關人士以外不得進入。",
+   "confusable": [
+    "担当者",
+    "当事者"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05436",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「関係者」的讀音是？",
+    "options": [
+     "かんけいしゃ",
+     "かんけいっしゃ",
+     "がんけいしゃ",
+     "かんけいじゃ"
+    ],
+    "answer": 0,
+    "explanation": "関係者（かんけいしゃ）：相關人士。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "件名",
+   "reading": "けんめい",
+   "meaning": "（郵件）主旨",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[件名|けんめい]に[用件|ようけん]を[書|か]く。",
+   "example_zh": "在主旨寫上事由。",
+   "confusable": [
+    "題名",
+    "表題"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05437",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「件名」的讀音是？",
+    "options": [
+     "げんめい",
+     "きがらく",
+     "ゆうびん",
+     "けんめい"
+    ],
+    "answer": 3,
+    "explanation": "件名（けんめい）：（郵件）主旨。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "本文",
+   "reading": "ほんぶん",
+   "meaning": "正文、內文",
+   "pos": "名詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "メールの[本文|ほんぶん]に[詳細|しょうさい]を[書|か]く。",
+   "example_zh": "在郵件內文寫上詳情。",
+   "confusable": [
+    "件名",
+    "文章"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05438",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「本文」的讀音是？",
+    "options": [
+     "ほんぶん",
+     "ほうんぶん",
+     "ほんふん",
+     "ぼんぶん"
+    ],
+    "answer": 0,
+    "explanation": "本文（ほんぶん）：正文、內文。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "下書き",
+   "reading": "したがき",
+   "meaning": "草稿",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[手紙|てがみ]の[下書|したが]きをする。",
+   "example_zh": "撰寫信件的草稿。",
+   "confusable": [
+    "草稿",
+    "清書"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05439",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「下書き」的讀音是？",
+    "options": [
+     "したかき",
+     "したがき",
+     "しだがき",
+     "したがぎ"
+    ],
+    "answer": 1,
+    "explanation": "下書き（したがき）：草稿。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "清書",
+   "reading": "せいしょ",
+   "meaning": "謄寫、重新謄清",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[下書|したが]きを[清書|せいしょ]する。",
+   "example_zh": "把草稿謄清。",
+   "confusable": [
+    "下書き",
+    "書き写し"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05440",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「清書」的讀音是？",
+    "options": [
+     "せいしょ",
+     "せいしょう",
+     "せいっしょ",
+     "ぜいしょ"
+    ],
+    "answer": 0,
+    "explanation": "清書（せいしょ）：謄寫、重新謄清。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "校正",
+   "reading": "こうせい",
+   "meaning": "校對",
+   "pos": "名詞・サ變動詞",
+   "level": "商業",
+   "lesson_days": [],
+   "example": "[提出|ていしゅつ]の[前|まえ]に[誤字|ごじ]を[校正|こうせい]する。",
+   "example_zh": "提交前校對錯字。",
+   "confusable": [
+    "訂正",
+    "修正"
+   ],
+   "tags": {
+    "domain": [
+     "business",
+     "trade"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "review_status": "draft",
+   "level_basis": "參考分級：商務／貿易常用詞（JLPT 官方未公布單字清單，依商務日語教材與實務常用度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05441",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「校正」的讀音是？",
+    "options": [
+     "こせい",
+     "こうぜい",
+     "こうせい",
+     "こうっせい"
+    ],
+    "answer": 2,
+    "explanation": "校正（こうせい）：校對。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

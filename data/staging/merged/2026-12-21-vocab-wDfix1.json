@@ -1,0 +1,589 @@
+{
+ "batch": "wDfix1",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "分工D 修正（振假名／confusable）",
+ "items": [
+  {
+   "word": "投票",
+   "reading": "とうひょう",
+   "meaning": "投票",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[日曜|にちよう][日|び]に[学校|がっこう]で[投票|とうひょう]した。",
+   "example_zh": "星期天在學校投了票。",
+   "tags": {
+    "domain": [
+     "politics"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "投稿",
+    "当選"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01889",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「投票」的讀音是？",
+    "options": [
+     "とうひょう",
+     "とひょう",
+     "とうひょ",
+     "どうひょう"
+    ],
+    "answer": 0,
+    "explanation": "投票（とうひょう）：投票。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "国会",
+   "reading": "こっかい",
+   "meaning": "國會",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[国会|こっかい]で[来|らい][年度|ねんど]の[予算|よさん]が[話|はな]し[合|あ]われている。",
+   "example_zh": "國會正在討論明年度的預算。",
+   "tags": {
+    "domain": [
+     "politics"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "議会",
+    "国家"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01892",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「国会」的讀音是？",
+    "options": [
+     "こうっかい",
+     "こっがい",
+     "こっかい",
+     "ごっかい"
+    ],
+    "answer": 2,
+    "explanation": "国会（こっかい）：國會。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "義務教育",
+   "reading": "ぎむきょういく",
+   "meaning": "義務教育",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[日本|にほん]では[中|ちゅう][学校|がっこう]まで[義務|ぎむ][教育|きょういく]だ。",
+   "example_zh": "在日本，到國中為止是義務教育。",
+   "tags": {
+    "domain": [
+     "education"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "教育",
+    "義務"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01903",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「義務教育」的讀音是？",
+    "options": [
+     "きむきょういく",
+     "ぎむきょいく",
+     "ぎむきょういく",
+     "ぎむぎょういく"
+    ],
+    "answer": 2,
+    "explanation": "義務教育（ぎむきょういく）：義務教育。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "担当者",
+   "reading": "たんとうしゃ",
+   "meaning": "承辦人",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[担当|たんとう][者|しゃ]に[直接|ちょくせつ]お[問|と]い[合|あ]わせください。",
+   "example_zh": "請直接洽詢承辦人。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated",
+    "register": "keigo",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "責任者",
+    "代表者"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01906",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「担当者」的讀音是？",
+    "options": [
+     "たんとうっしゃ",
+     "だんとうしゃ",
+     "たんとうしゃ",
+     "たんとうじゃ"
+    ],
+    "answer": 2,
+    "explanation": "担当者（たんとうしゃ）：承辦人。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "代表",
+   "reading": "だいひょう",
+   "meaning": "代表",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[日本|にほん][代表|だいひょう]として[大会|たいかい]に[出|で]た。",
+   "example_zh": "他作為日本代表參加了大賽。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "代理",
+    "表面"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01907",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「代表」的讀音是？",
+    "options": [
+     "だいびょう",
+     "だいひょう",
+     "たいひょう",
+     "だいひょ"
+    ],
+    "answer": 1,
+    "explanation": "代表（だいひょう）：代表。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "出費",
+   "reading": "しゅっぴ",
+   "meaning": "開銷",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[引|ひ]っ[越|こ]しで[出費|しゅっぴ]が[重|かさ]なった。",
+   "example_zh": "搬家導致開銷接連增加。",
+   "tags": {
+    "domain": [
+     "economy"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "支出",
+    "費用"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01917",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「出費」的讀音是？",
+    "options": [
+     "しゅっぴ",
+     "じゅっぴ",
+     "しゅぴ",
+     "げんき"
+    ],
+    "answer": 0,
+    "explanation": "出費（しゅっぴ）：開銷。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "市場",
+   "reading": "しじょう",
+   "meaning": "市場",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[商品|しょうひん]が[市場|しじょう]に[出|で]た。",
+   "example_zh": "新商品上市了。",
+   "tags": {
+    "domain": [
+     "economy"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "市内"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01921",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「市場」的讀音是？",
+    "options": [
+     "しじょ",
+     "じじょう",
+     "しじょう",
+     "ししょう"
+    ],
+    "answer": 2,
+    "explanation": "市場（しじょう）：市場。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "過疎",
+   "reading": "かそ",
+   "meaning": "人口過稀",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[過疎|かそ]の[村|むら]に[若|わか]い[人|ひと]が[移|うつ]り[住|す]んでいる。",
+   "example_zh": "年輕人正遷居到人口稀少的村莊。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "過密",
+    "過剰"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01939",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「過疎」的讀音是？",
+    "options": [
+     "かぞ",
+     "かそ",
+     "かそう",
+     "がそ"
+    ],
+    "answer": 1,
+    "explanation": "過疎（かそ）：人口過稀。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "文学",
+   "reading": "ぶんがく",
+   "meaning": "文學",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[大学|だいがく]で[日本|にほん]の[文学|ぶんがく]を[勉強|べんきょう]した。",
+   "example_zh": "在大學學了日本文學。",
+   "tags": {
+    "domain": [
+     "culture"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "文化",
+    "科学"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01952",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「文学」的讀音是？",
+    "options": [
+     "ぶんがぐ",
+     "ぶんかく",
+     "ふんがく",
+     "ぶんがく"
+    ],
+    "answer": 3,
+    "explanation": "文学（ぶんがく）：文學。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "取材",
+   "reading": "しゅざい",
+   "meaning": "採訪",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[記者|きしゃ]が[現場|げんば]で[取材|しゅざい]している。",
+   "example_zh": "記者在現場採訪。",
+   "tags": {
+    "domain": [
+     "media"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "採集"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01956",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「取材」的讀音是？",
+    "options": [
+     "しゅざい",
+     "しゅさい",
+     "じゅざい",
+     "りゅうがく"
+    ],
+    "answer": 0,
+    "explanation": "取材（しゅざい）：採訪。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "発見",
+   "reading": "はっけん",
+   "meaning": "發現",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[古|ふる]い[手紙|てがみ]を[引|ひ]き[出|だ]しの[中|なか]から[発見|はっけん]した。",
+   "example_zh": "在抽屜裡發現了舊信。",
+   "tags": {
+    "domain": [
+     "technology"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "発明",
+    "発行"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-01962",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「発見」的讀音是？",
+    "options": [
+     "はっけん",
+     "はっげん",
+     "ばっけん",
+     "はけん"
+    ],
+    "answer": 0,
+    "explanation": "発見（はっけん）：發現。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

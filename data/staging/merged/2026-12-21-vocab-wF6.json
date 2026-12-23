@@ -1,0 +1,166 @@
+{
+ "batch": "wF6",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到 1 萬個（N1 分工 F）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "論点",
+   "reading": "ろんてん",
+   "meaning": "論點",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[議論|ぎろん]の[論点|ろんてん]を[整理|せいり]する。",
+   "example_zh": "整理議論的論點。",
+   "tags": {
+    "domain": [
+     "business",
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "争点",
+    "論拠"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05590",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「論点」的讀音是？",
+    "options": [
+     "ろんでん",
+     "ろうんてん",
+     "ろんてん",
+     "ろんってん"
+    ],
+    "answer": 2,
+    "explanation": "論点（ろんてん）：論點。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "野心",
+   "reading": "やしん",
+   "meaning": "野心",
+   "pos": "名詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[野心|やしん]に[燃|も]える[若者|わかもの]が[集|あつ]まった。",
+   "example_zh": "充滿野心的年輕人聚集了起來。",
+   "tags": {
+    "domain": [
+     "reading"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "野望",
+    "向上心"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05591",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「野心」的讀音是？",
+    "options": [
+     "やじん",
+     "やっしん",
+     "ほうれい",
+     "やしん"
+    ],
+    "answer": 3,
+    "explanation": "野心（やしん）：野心。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "果敢",
+   "reading": "かかん",
+   "meaning": "果敢",
+   "pos": "な形容詞",
+   "level": "N1",
+   "lesson_days": [],
+   "example": "[果敢|かかん]に[新|あたら]しい[市場|しじょう]に[挑|いど]んだ。",
+   "example_zh": "果敢地挑戰了新市場。",
+   "tags": {
+    "domain": [
+     "reading",
+     "business"
+    ],
+    "style": "written",
+    "frequency": "unrated"
+   },
+   "confusable": [
+    "勇敢",
+    "大胆"
+   ],
+   "review_status": "draft",
+   "level_basis": "參考分級：N1 書面語／抽象詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05592",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「果敢」的讀音是？",
+    "options": [
+     "かがん",
+     "かっかん",
+     "かかん",
+     "がかん"
+    ],
+    "answer": 2,
+    "explanation": "果敢（かかん）：果敢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

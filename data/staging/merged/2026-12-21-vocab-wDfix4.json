@@ -1,0 +1,538 @@
+{
+ "batch": "wDfix4",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "分工D 修正（振假名／confusable）",
+ "items": [
+  {
+   "word": "急増",
+   "reading": "きゅうぞう",
+   "meaning": "急增",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[外国人|がいこくじん]の[観光|かんこう][客|きゃく]が[急増|きゅうぞう]している。",
+   "example_zh": "外國觀光客正在急增。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "増加",
+    "急速"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03872",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「急増」的讀音是？",
+    "options": [
+     "きゅうぞ",
+     "きゅうぞう",
+     "きゅうそう",
+     "ぎゅうぞう"
+    ],
+    "answer": 1,
+    "explanation": "急増（きゅうぞう）：急增。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "作業",
+   "reading": "さぎょう",
+   "meaning": "作業",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[工場|こうじょう]で[一日中|いちにちじゅう]、[機械|きかい]の[作業|さぎょう]をしている。",
+   "example_zh": "在工廠一整天操作機器。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "作用",
+    "仕事"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03982",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「作業」的讀音是？",
+    "options": [
+     "さぎょう",
+     "さきょう",
+     "ざぎょう",
+     "さぎょ"
+    ],
+    "answer": 0,
+    "explanation": "作業（さぎょう）：作業。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "本来",
+   "reading": "ほんらい",
+   "meaning": "本來",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "これは[本来|ほんらい]、[私|わたし]の[仕事|しごと]ではない。",
+   "example_zh": "這本來不是我的工作。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "元来",
+    "本質"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04333",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「本来」的讀音是？",
+    "options": [
+     "ぼんらい",
+     "ほんらい",
+     "ほうんらい",
+     "こうし"
+    ],
+    "answer": 1,
+    "explanation": "本来（ほんらい）：本來。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "体質",
+   "reading": "たいしつ",
+   "meaning": "體質",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[私|わたし]は[寒|さむ]さに[弱|よわ]い[体質|たいしつ]だ。",
+   "example_zh": "我是怕冷的體質。",
+   "tags": {
+    "domain": [
+     "medical"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "性質",
+    "体力"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03078",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「体質」的讀音是？",
+    "options": [
+     "たいしづ",
+     "たいしつ",
+     "だいしつ",
+     "たいじつ"
+    ],
+    "answer": 1,
+    "explanation": "体質（たいしつ）：體質。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "在住",
+   "reading": "ざいじゅう",
+   "meaning": "居住",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[日本|にほん]に[在住|ざいじゅう]する[外国人|がいこくじん]が[増|ふ]えている。",
+   "example_zh": "居住在日本的外國人在增加。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "居住",
+    "在籍"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05121",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「在住」的讀音是？",
+    "options": [
+     "さいじゅう",
+     "ざいしゅう",
+     "ざいじゅう",
+     "りゅうがく"
+    ],
+    "answer": 2,
+    "explanation": "在住（ざいじゅう）：居住。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "売却",
+   "reading": "ばいきゃく",
+   "meaning": "賣出",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[古|ふる]い[家|いえ]を[売却|ばいきゃく]して[引|ひ]っ[越|こ]すことにした。",
+   "example_zh": "決定賣掉舊房子搬家。",
+   "tags": {
+    "domain": [
+     "economy"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "売買",
+    "処分"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05123",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「売却」的讀音是？",
+    "options": [
+     "ばいきゃぐ",
+     "ばいぎゃく",
+     "ばいきゃく",
+     "はいきゃく"
+    ],
+    "answer": 2,
+    "explanation": "売却（ばいきゃく）：賣出。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "専用",
+   "reading": "せんよう",
+   "meaning": "專用",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "ここは[車椅子|くるまいす][専用|せんよう]の[入|い]り[口|ぐち]だ。",
+   "example_zh": "這裡是輪椅專用的入口。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "専門",
+    "共用"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05127",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「専用」的讀音是？",
+    "options": [
+     "せんよ",
+     "ぜんよう",
+     "こうさつ",
+     "せんよう"
+    ],
+    "answer": 3,
+    "explanation": "専用（せんよう）：專用。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "講座",
+   "reading": "こうざ",
+   "meaning": "講座",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[市民|しみん]のための[無料|むりょう]の[講座|こうざ]に[申|もう]し[込|こ]んだ。",
+   "example_zh": "報名了為市民開辦的免費講座。",
+   "tags": {
+    "domain": [
+     "education"
+    ],
+    "frequency": "unrated",
+    "register": "keigo",
+    "style": "spoken",
+    "similar": []
+   },
+   "confusable": [
+    "講義",
+    "講習"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05180",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「講座」的讀音是？",
+    "options": [
+     "こざ",
+     "ごうざ",
+     "こうさ",
+     "こうざ"
+    ],
+    "answer": 3,
+    "explanation": "講座（こうざ）：講座。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "財産",
+   "reading": "ざいさん",
+   "meaning": "財產",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[親|おや]から[財産|ざいさん]を[受|う]け[継|つ]いだ。",
+   "example_zh": "從父母那裡繼承了財產。",
+   "tags": {
+    "domain": [
+     "economy"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "資産",
+    "所有"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05182",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「財産」的讀音是？",
+    "options": [
+     "ざいざん",
+     "ざいさん",
+     "さいさん",
+     "ざいっさん"
+    ],
+    "answer": 1,
+    "explanation": "財産（ざいさん）：財產。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "word": "指標",
+   "reading": "しひょう",
+   "meaning": "指標",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[売|う]り[上|あ]げは[経営|けいえい]の[大切|たいせつ]な[指標|しひょう]だ。",
+   "example_zh": "銷售額是經營的重要指標。",
+   "tags": {
+    "domain": [
+     "economy"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "指数",
+    "目標"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-05226",
+   "kind": "vocab",
+   "exercise": {
+    "type": "reading",
+    "question": "「指標」的讀音是？",
+    "options": [
+     "しひょう",
+     "じひょう",
+     "しひょ",
+     "しびょう"
+    ],
+    "answer": 0,
+    "explanation": "指標（しひょう）：指標。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

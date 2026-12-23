@@ -1,0 +1,303 @@
+{
+ "batch": "wD2",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到一萬個（分工D：N2名詞・サ変）",
+ "items": [
+  {
+   "word": "訓練",
+   "reading": "くんれん",
+   "meaning": "訓練",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[新入|しんにゅう][社員|しゃいん]は[一|いち]か[月|げつ][間|かん][訓練|くんれん]を[受|う]ける。",
+   "example_zh": "新進員工要接受一個月的訓練。",
+   "tags": {
+    "domain": [
+     "education"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "練習",
+    "特訓"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03052",
+   "exercise": {
+    "type": "reading",
+    "question": "「訓練」的讀音是？",
+    "options": [
+     "くんれん",
+     "ぐんれん",
+     "ていしょう",
+     "ぬる"
+    ],
+    "answer": 0,
+    "explanation": "訓練（くんれん）：訓練。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-02935"
+   ]
+  },
+  {
+   "word": "津波",
+   "reading": "つなみ",
+   "meaning": "海嘯",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[海|うみ]の[近|ちか]くの[人|ひと]は[津波|つなみ]に[注意|ちゅうい]している。",
+   "example_zh": "海邊的人們提防著海嘯。",
+   "tags": {
+    "domain": [
+     "environment"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "波",
+    "洪水"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03087",
+   "exercise": {
+    "type": "reading",
+    "question": "「津波」的讀音是？",
+    "options": [
+     "づなみ",
+     "おそれいる",
+     "たんい",
+     "つなみ"
+    ],
+    "answer": 3,
+    "explanation": "津波（つなみ）：海嘯。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-02927"
+   ]
+  },
+  {
+   "word": "洪水",
+   "reading": "こうずい",
+   "meaning": "洪水",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[大雨|おおあめ]で[川|かわ]があふれて[洪水|こうずい]になった。",
+   "example_zh": "大雨使河川氾濫成洪水。",
+   "tags": {
+    "domain": [
+     "environment"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "水害",
+    "津波"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03088",
+   "exercise": {
+    "type": "reading",
+    "question": "「洪水」的讀音是？",
+    "options": [
+     "ごうずい",
+     "こうすい",
+     "こずい",
+     "こうずい"
+    ],
+    "answer": 3,
+    "explanation": "洪水（こうずい）：洪水。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-02926"
+   ]
+  },
+  {
+   "word": "救助",
+   "reading": "きゅうじょ",
+   "meaning": "救助",
+   "pos": "名詞・サ變動詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[消防|しょうぼう][士|し]が[川|かわ]に[落|お]ちた[子|こ]どもを[救助|きゅうじょ]した。",
+   "example_zh": "消防員救出了掉進河裡的孩子。",
+   "tags": {
+    "domain": [
+     "environment"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "救急",
+    "援助"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03089",
+   "exercise": {
+    "type": "reading",
+    "question": "「救助」的讀音是？",
+    "options": [
+     "きゅうじょ",
+     "ぎゅうじょ",
+     "きゅうじょう",
+     "きゅうしょ"
+    ],
+    "answer": 0,
+    "explanation": "救助（きゅうじょ）：救助。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-02928"
+   ]
+  },
+  {
+   "word": "事件",
+   "reading": "じけん",
+   "meaning": "事件",
+   "pos": "名詞",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[駅|えき]の[近|ちか]くで[大|おお]きな[事件|じけん]が[起|お]きた。",
+   "example_zh": "車站附近發生了大案件。",
+   "tags": {
+    "domain": [
+     "society"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "confusable": [
+    "事故",
+    "事情"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-03104",
+   "exercise": {
+    "type": "reading",
+    "question": "「事件」的讀音是？",
+    "options": [
+     "じっけん",
+     "じけん",
+     "じげん",
+     "しけん"
+    ],
+    "answer": 1,
+    "explanation": "事件（じけん）：事件。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-02925"
+   ]
+  }
+ ]
+}

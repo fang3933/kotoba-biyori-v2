@@ -1,0 +1,68 @@
+{
+ "batch": "wH4",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴增到 1 萬（分工 H：旅遊・生活・科技）",
+ "items": [
+  {
+   "word": "劇場",
+   "reading": "げきじょう",
+   "meaning": "劇場",
+   "pos": "名詞",
+   "level": "N3",
+   "lesson_days": [],
+   "example": "[古|ふる]い[劇場|げきじょう]で、[演劇|えんげき]を[見|み]ました。",
+   "example_zh": "在老劇場看了戲劇。",
+   "tags": {
+    "domain": [
+     "daily",
+     "entertainment"
+    ],
+    "frequency": "unrated",
+    "register": "plain",
+    "style": "neutral",
+    "similar": []
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N3 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "映画館",
+    "舞台"
+   ],
+   "id": "V-04128",
+   "exercise": {
+    "type": "reading",
+    "question": "「劇場」的讀音是？",
+    "options": [
+     "けきじょう",
+     "げっきじょう",
+     "げぎじょう",
+     "げきじょう"
+    ],
+    "answer": 3,
+    "explanation": "劇場（げきじょう）：劇場。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   },
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "version": 1,
+   "kind": "vocab",
+   "_reason": [
+    "與現有教材重複：V-04057"
+   ]
+  }
+ ]
+}

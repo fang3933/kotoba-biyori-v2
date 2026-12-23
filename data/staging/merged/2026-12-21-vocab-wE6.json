@@ -1,0 +1,2507 @@
+{
+ "batch": "wE6",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到 1 萬（分工 E：N2 動詞・形容詞・副詞・接続詞・慣用句）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "一石二鳥",
+   "reading": "いっせきにちょう",
+   "meaning": "一石二鳥",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[歩|ある]いて[通勤|つうきん]すれば、[運動|うんどう]にもなって[一|いち][石|こく][二鳥|にちょう]だ。",
+   "example_zh": "走路通勤同時也能運動，一石二鳥。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "一挙両得",
+    "一朝一夕"
+   ],
+   "id": "V-05737",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一石二鳥」的讀音是？",
+    "options": [
+     "いっせきにっちょう",
+     "いっせきにぢょう",
+     "いっせきにちょう",
+     "いせきにちょう"
+    ],
+    "answer": 2,
+    "explanation": "一石二鳥（いっせきにちょう）：一石二鳥。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一朝一夕",
+   "reading": "いっちょういっせき",
+   "meaning": "一朝一夕",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[語学|ごがく]は、[一朝|いっちょう][一夕|いっせき]には[身|み]につかない。",
+   "example_zh": "語言不是一朝一夕就能學會。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "一石二鳥",
+    "一生懸命"
+   ],
+   "id": "V-05738",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一朝一夕」的讀音是？",
+    "options": [
+     "いっちょういっせき",
+     "いっちょういっぜき",
+     "いっぢょういっせき",
+     "いっちょういっせぎ"
+    ],
+    "answer": 0,
+    "explanation": "一朝一夕（いっちょういっせき）：一朝一夕。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一生懸命",
+   "reading": "いっしょうけんめい",
+   "meaning": "拚命、努力",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は、[毎日|まいにち][一生|いっしょう][懸命|けんめい]に[練習|れんしゅう]している。",
+   "example_zh": "他每天都拚命練習。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "一所懸命",
+    "一朝一夕"
+   ],
+   "id": "V-05739",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一生懸命」的讀音是？",
+    "options": [
+     "いっしょけんめい",
+     "いっじょうけんめい",
+     "いっしょうっけんめい",
+     "いっしょうけんめい"
+    ],
+    "answer": 3,
+    "explanation": "一生懸命（いっしょうけんめい）：拚命、努力。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "十人十色",
+   "reading": "じゅうにんといろ",
+   "meaning": "人各有異",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[好|この]みは[十|じゅう][人|にん][十|じゅう][色|しょく]で、[正解|せいかい]はない。",
+   "example_zh": "喜好因人而異，沒有標準答案。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "千差万別",
+    "十中八九"
+   ],
+   "id": "V-05740",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「十人十色」的讀音是？",
+    "options": [
+     "しゅうにんといろ",
+     "じゅうにんといろう",
+     "じゅうにんっといろ",
+     "じゅうにんといろ"
+    ],
+    "answer": 3,
+    "explanation": "十人十色（じゅうにんといろ）：人各有異。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "十中八九",
+   "reading": "じゅうちゅうはっく",
+   "meaning": "十之八九",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "この[天気|てんき]では、[十|じゅう][中|ちゅう][八|はち][九|きゅう]、[雨|あめ]になるだろう。",
+   "example_zh": "這種天氣，十之八九會下雨。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "十人十色",
+    "八方美人"
+   ],
+   "id": "V-05741",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「十中八九」的讀音是？",
+    "options": [
+     "じゅうぢゅうはっく",
+     "じゅうちゅうはく",
+     "しゅうちゅうはっく",
+     "じゅうちゅうはっく"
+    ],
+    "answer": 3,
+    "explanation": "十中八九（じゅうちゅうはっく）：十之八九。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "自画自賛",
+   "reading": "じがじさん",
+   "meaning": "自吹自擂",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[自画|じが][自賛|じさん]するようだが、[今回|こんかい]の[出来|でき]は[最高|さいこう]だ。",
+   "example_zh": "雖然像在自誇，這次的成果是最棒的。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "自己満足",
+    "自信満々"
+   ],
+   "id": "V-05742",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「自画自賛」的讀音是？",
+    "options": [
+     "じがじさん",
+     "しがじさん",
+     "じがしさん",
+     "じがじざん"
+    ],
+    "answer": 0,
+    "explanation": "自画自賛（じがじさん）：自吹自擂。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "自給自足",
+   "reading": "じきゅうじそく",
+   "meaning": "自給自足",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[祖父|そふ]は、[田舎|いなか]で[自給|じきゅう][自足|じそく]の[生活|せいかつ]を[送|おく]っている。",
+   "example_zh": "祖父在鄉下過著自給自足的生活。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "自力",
+    "自然"
+   ],
+   "id": "V-05743",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「自給自足」的讀音是？",
+    "options": [
+     "しきゅうじそく",
+     "じぎゅうじそく",
+     "じきゅうじぞく",
+     "じきゅうじそく"
+    ],
+    "answer": 3,
+    "explanation": "自給自足（じきゅうじそく）：自給自足。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "以心伝心",
+   "reading": "いしんでんしん",
+   "meaning": "心有靈犀",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[長年|ながねん]の[友人|ゆうじん]とは、[以心|いしん][伝心|でんしん]で[通じ合|つうじあ]える。",
+   "example_zh": "和多年的朋友，能心有靈犀地相互理解。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "意気投合",
+    "暗黙"
+   ],
+   "id": "V-05744",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「以心伝心」的讀音是？",
+    "options": [
+     "いしんでんっしん",
+     "いしんてんしん",
+     "いしんでんしん",
+     "いしんでんじん"
+    ],
+    "answer": 2,
+    "explanation": "以心伝心（いしんでんしん）：心有靈犀。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "意気投合",
+   "reading": "いきとうごう",
+   "meaning": "意氣相投",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[初|はつ][対面|たいめん]なのに、[二人|ふたり]はすぐに[意気|いき][投合|とうごう]した。",
+   "example_zh": "雖然是初次見面，兩人立刻意氣相投。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "以心伝心",
+    "気が合う"
+   ],
+   "id": "V-05745",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「意気投合」的讀音是？",
+    "options": [
+     "いきどうごう",
+     "いきとうごう",
+     "いきとごう",
+     "いきとうこう"
+    ],
+    "answer": 1,
+    "explanation": "意気投合（いきとうごう）：意氣相投。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一期一会",
+   "reading": "いちごいちえ",
+   "meaning": "一期一會",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[茶道|さどう]の[心得|こころえ]として、[一|いち][期|き][一会|いちえ]を[大切|たいせつ]にする。",
+   "example_zh": "身為茶道的心得，珍惜一期一會。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "一生懸命",
+    "一石二鳥"
+   ],
+   "id": "V-05746",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一期一会」的讀音是？",
+    "options": [
+     "いちごいっちえ",
+     "いちごういちえ",
+     "いちこいちえ",
+     "いちごいちえ"
+    ],
+    "answer": 3,
+    "explanation": "一期一会（いちごいちえ）：一期一會。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "温故知新",
+   "reading": "おんこちしん",
+   "meaning": "溫故知新",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[温故|おんこ][知新|ちしん]の[精神|せいしん]で、[古|ふる]い[技術|ぎじゅつ]を[見直|みなお]している。",
+   "example_zh": "我以溫故知新的精神重新檢視舊技術。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "不易流行",
+    "古今東西"
+   ],
+   "id": "V-05747",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「温故知新」的讀音是？",
+    "options": [
+     "おんこちしん",
+     "おんこちじん",
+     "おんこっちしん",
+     "おんごちしん"
+    ],
+    "answer": 0,
+    "explanation": "温故知新（おんこちしん）：溫故知新。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "四苦八苦",
+   "reading": "しくはっく",
+   "meaning": "千辛萬苦",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[新|あたら]しい[機械|きかい]の[使|つか]い[方|かた]に、[四苦|しく][八苦|はっく]した。",
+   "example_zh": "我為了新機器的使用方式吃盡苦頭。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "悪戦苦闘",
+    "七転八倒"
+   ],
+   "id": "V-05748",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「四苦八苦」的讀音是？",
+    "options": [
+     "しっくはっく",
+     "しくはっぐ",
+     "しくはっく",
+     "しぐはっく"
+    ],
+    "answer": 2,
+    "explanation": "四苦八苦（しくはっく）：千辛萬苦。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "七転八倒",
+   "reading": "しちてんばっとう",
+   "meaning": "痛得打滾",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[歯|は]が[痛|いた]くて、[一|いち][晩|ばん][中|ちゅう][七転|しちてん][八倒|はっとう]した。",
+   "example_zh": "牙痛得整晚打滾。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "四苦八苦",
+    "七転び八起き"
+   ],
+   "id": "V-05749",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「七転八倒」的讀音是？",
+    "options": [
+     "しちでんばっとう",
+     "しちてんはっとう",
+     "しちてんばっとう",
+     "しちてんばっどう"
+    ],
+    "answer": 2,
+    "explanation": "七転八倒（しちてんばっとう）：痛得打滾。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "七転び八起き",
+   "reading": "ななころびやおき",
+   "meaning": "七起八落、屢仆屢起",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[人生|じんせい]は、[七|なな][転|ころ]び[八|はち][起|お]きの[連続|れんぞく]だ。",
+   "example_zh": "人生就是不斷地跌倒再爬起來。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "七転八倒",
+    "不屈"
+   ],
+   "id": "V-05750",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「七転び八起き」的讀音是？",
+    "options": [
+     "ななころうびやおき",
+     "ななころびやおき",
+     "ななころびやおうき",
+     "ななっころびやおき"
+    ],
+    "answer": 1,
+    "explanation": "七転び八起き（ななころびやおき）：七起八落、屢仆屢起。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "臨機応変",
+   "reading": "りんきおうへん",
+   "meaning": "隨機應變",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[状況|じょうきょう]に[合|あ]わせて、[臨機|りんき][応変|おうへん]に[対応|たいおう]する。",
+   "example_zh": "配合狀況隨機應變地處理。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "当意即妙",
+    "柔軟"
+   ],
+   "id": "V-05751",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「臨機応変」的讀音是？",
+    "options": [
+     "りんっきおうへん",
+     "りんぎおうへん",
+     "りんきおうへん",
+     "りんきおうべん"
+    ],
+    "answer": 2,
+    "explanation": "臨機応変（りんきおうへん）：隨機應變。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "大器晩成",
+   "reading": "たいきばんせい",
+   "meaning": "大器晚成",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[大器|たいき][晩成|ばんせい][型|がた]で、[四十|よんじゅう][歳|さい]から[才能|さいのう]を[発揮|はっき]した。",
+   "example_zh": "他是大器晚成型，四十歲起才發揮才華。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "早熟",
+    "一朝一夕"
+   ],
+   "id": "V-05752",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「大器晩成」的讀音是？",
+    "options": [
+     "たいきばんぜい",
+     "だいきばんせい",
+     "たいきばんせい",
+     "たいっきばんせい"
+    ],
+    "answer": 2,
+    "explanation": "大器晩成（たいきばんせい）：大器晚成。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "自業自得",
+   "reading": "じごうじとく",
+   "meaning": "自作自受",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[遅刻|ちこく]して[怒|おこ]られたのは、[自業|じごう][自得|じとく]だ。",
+   "example_zh": "遲到被罵是自作自受。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "因果応報",
+    "自己責任"
+   ],
+   "id": "V-05753",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「自業自得」的讀音是？",
+    "options": [
+     "じごうしとく",
+     "しごうじとく",
+     "じごうじとうく",
+     "じごうじとく"
+    ],
+    "answer": 3,
+    "explanation": "自業自得（じごうじとく）：自作自受。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "因果応報",
+   "reading": "いんがおうほう",
+   "meaning": "因果報應",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[悪|わる]いことをすれば、いつか[因果|いんが][応報|おうほう]で[返|かえ]ってくる。",
+   "example_zh": "做壞事遲早會因果報應。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "自業自得",
+    "勧善懲悪"
+   ],
+   "id": "V-05754",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「因果応報」的讀音是？",
+    "options": [
+     "いんがおうほう",
+     "いんがおほう",
+     "いんがおうほ",
+     "いんかおうほう"
+    ],
+    "answer": 0,
+    "explanation": "因果応報（いんがおうほう）：因果報應。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "弱肉強食",
+   "reading": "じゃくにくきょうしょく",
+   "meaning": "弱肉強食",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[自然|しぜん][界|かい]は、[弱肉|じゃくにく][強食|きょうしょく]の[世界|せかい]だ。",
+   "example_zh": "自然界是弱肉強食的世界。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "適者生存",
+    "優勝劣敗"
+   ],
+   "id": "V-05755",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「弱肉強食」的讀音是？",
+    "options": [
+     "じゃくにくきょうっしょく",
+     "じゃくにくきょうしょく",
+     "じゃぐにくきょうしょく",
+     "じゃくにっくきょうしょく"
+    ],
+    "answer": 1,
+    "explanation": "弱肉強食（じゃくにくきょうしょく）：弱肉強食。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "適材適所",
+   "reading": "てきざいてきしょ",
+   "meaning": "適才適所",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[社員|しゃいん]の[特技|とくぎ]を[生|い]かして、[適材|てきざい][適所|てきしょ]に[配置|はいち]する。",
+   "example_zh": "發揮員工專長，適才適所地配置。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "人材",
+    "臨機応変"
+   ],
+   "id": "V-05756",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「適材適所」的讀音是？",
+    "options": [
+     "てきざいってきしょ",
+     "てきざいてきっしょ",
+     "てぎざいてきしょ",
+     "てきざいてきしょ"
+    ],
+    "answer": 3,
+    "explanation": "適材適所（てきざいてきしょ）：適才適所。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "前代未聞",
+   "reading": "ぜんだいみもん",
+   "meaning": "前所未聞",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "それは、[前代|ぜんだい][未聞|みもん]の[大|だい][事件|じけん]だった。",
+   "example_zh": "那是前所未聞的大事件。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "空前絶後",
+    "前人未到"
+   ],
+   "id": "V-05757",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「前代未聞」的讀音是？",
+    "options": [
+     "ぜんだいみもん",
+     "ぜんたいみもん",
+     "ぜんだいみもうん",
+     "せんだいみもん"
+    ],
+    "answer": 0,
+    "explanation": "前代未聞（ぜんだいみもん）：前所未聞。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "空前絶後",
+   "reading": "くうぜんぜつご",
+   "meaning": "空前絕後",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "その[選手|せんしゅ]の[記録|きろく]は、[空前|くうぜん][絶後|ぜつご]と[言|い]われている。",
+   "example_zh": "那位選手的紀錄被稱為空前絕後。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "前代未聞",
+    "史上最高"
+   ],
+   "id": "V-05758",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「空前絶後」的讀音是？",
+    "options": [
+     "くうぜんぜつご",
+     "くうせんぜつご",
+     "ぐうぜんぜつご",
+     "くうぜんぜづご"
+    ],
+    "answer": 0,
+    "explanation": "空前絶後（くうぜんぜつご）：空前絕後。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一目瞭然",
+   "reading": "いちもくりょうぜん",
+   "meaning": "一目了然",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "グラフを[見|み]れば、[結果|けっか]は[一目|いちもく][瞭然|りょうぜん]だ。",
+   "example_zh": "看圖表，結果一目了然。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "明白",
+    "明々白々"
+   ],
+   "id": "V-05759",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一目瞭然」的讀音是？",
+    "options": [
+     "いちもっくりょうぜん",
+     "いちもくりょぜん",
+     "いちもくりょうぜん",
+     "いぢもくりょうぜん"
+    ],
+    "answer": 2,
+    "explanation": "一目瞭然（いちもくりょうぜん）：一目了然。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "首尾一貫",
+   "reading": "しゅびいっかん",
+   "meaning": "始終如一",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]の[主張|しゅちょう]は、[首尾|しゅび][一貫|いっかん]している。",
+   "example_zh": "他的主張始終如一。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "一貫",
+    "終始"
+   ],
+   "id": "V-05760",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「首尾一貫」的讀音是？",
+    "options": [
+     "しゅびいっかん",
+     "しゅびいっがん",
+     "しゅびいかん",
+     "じゅびいっかん"
+    ],
+    "answer": 0,
+    "explanation": "首尾一貫（しゅびいっかん）：始終如一。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "言語道断",
+   "reading": "ごんごどうだん",
+   "meaning": "豈有此理",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[約束|やくそく]を[破|やぶ]るなんて、[言語|げんご][道断|どうだん]だ。",
+   "example_zh": "違背約定，簡直豈有此理。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "論外",
+    "もってのほか"
+   ],
+   "id": "V-05761",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「言語道断」的讀音是？",
+    "options": [
+     "ごんごどうだん",
+     "ごうんごどうだん",
+     "ごんごとうだん",
+     "ごんこどうだん"
+    ],
+    "answer": 0,
+    "explanation": "言語道断（ごんごどうだん）：豈有此理。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "理路整然",
+   "reading": "りろせいぜん",
+   "meaning": "條理分明",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼女|かのじょ]の[説明|せつめい]は、[理路|りろ][整然|せいぜん]としていて[分|わ]かりやすい。",
+   "example_zh": "她的說明條理分明，很容易懂。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "論理的",
+    "筋道"
+   ],
+   "id": "V-05762",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「理路整然」的讀音是？",
+    "options": [
+     "りろぜいぜん",
+     "りろっせいぜん",
+     "りろうせいぜん",
+     "りろせいぜん"
+    ],
+    "answer": 3,
+    "explanation": "理路整然（りろせいぜん）：條理分明。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "公明正大",
+   "reading": "こうめいせいだい",
+   "meaning": "光明正大",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[選挙|せんきょ]は、[公明|こうめい][正大|せいだい]に[行|おこな]われなければならない。",
+   "example_zh": "選舉必須光明正大地舉行。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "正直",
+    "誠実"
+   ],
+   "id": "V-05763",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「公明正大」的讀音是？",
+    "options": [
+     "こうめいぜいだい",
+     "こうめいせいだい",
+     "こめいせいだい",
+     "こうめいせいたい"
+    ],
+    "answer": 1,
+    "explanation": "公明正大（こうめいせいだい）：光明正大。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "単刀直入",
+   "reading": "たんとうちょくにゅう",
+   "meaning": "開門見山",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[単刀|たんとう][直入|ちょくにゅう]に[言|ゆ]うと、この[案|あん]には[反対|はんたい]です。",
+   "example_zh": "開門見山地說，我反對這個方案。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "率直",
+    "遠回し"
+   ],
+   "id": "V-05764",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「単刀直入」的讀音是？",
+    "options": [
+     "たんとうちょくにゅう",
+     "たんどうちょくにゅう",
+     "たんとうぢょくにゅう",
+     "たんっとうちょくにゅう"
+    ],
+    "answer": 0,
+    "explanation": "単刀直入（たんとうちょくにゅう）：開門見山。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "試行錯誤",
+   "reading": "しこうさくご",
+   "meaning": "反覆嘗試、摸索",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[試行|しこう][錯誤|さくご]を[重|かさ]ねて、ようやく[完成|かんせい]した。",
+   "example_zh": "反覆摸索後，終於完成了。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "試す",
+    "手探り"
+   ],
+   "id": "V-05765",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「試行錯誤」的讀音是？",
+    "options": [
+     "しこうさっくご",
+     "しっこうさくご",
+     "しこうさくご",
+     "しこさくご"
+    ],
+    "answer": 2,
+    "explanation": "試行錯誤（しこうさくご）：反覆嘗試、摸索。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "本末転倒",
+   "reading": "ほんまつてんとう",
+   "meaning": "本末倒置",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[健康|けんこう]のために[働|はたら]いて[病気|びょうき]になるのは、[本末|ほんまつ][転倒|てんとう]だ。",
+   "example_zh": "為了健康而工作卻生病，這是本末倒置。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "主客転倒",
+    "逆さま"
+   ],
+   "id": "V-05766",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「本末転倒」的讀音是？",
+    "options": [
+     "ほんまつてんどう",
+     "ぼんまつてんとう",
+     "ほんまつてんとう",
+     "ほうんまつてんとう"
+    ],
+    "answer": 2,
+    "explanation": "本末転倒（ほんまつてんとう）：本末倒置。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "半信半疑",
+   "reading": "はんしんはんぎ",
+   "meaning": "半信半疑",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "うまい[話|はなし]だが、[半信|はんしん][半疑|はんぎ]で[聞|き]いていた。",
+   "example_zh": "雖然是好康的事，我半信半疑地聽著。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "疑心暗鬼",
+    "信じる"
+   ],
+   "id": "V-05767",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「半信半疑」的讀音是？",
+    "options": [
+     "はんしんはんき",
+     "はんしんばんぎ",
+     "はんしんはんぎ",
+     "はんっしんはんぎ"
+    ],
+    "answer": 2,
+    "explanation": "半信半疑（はんしんはんぎ）：半信半疑。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "疑心暗鬼",
+   "reading": "ぎしんあんき",
+   "meaning": "疑神疑鬼",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[一|いち][度|ど][裏切|うらぎ]られると、[疑心|ぎしん][暗鬼|あんき]になりやすい。",
+   "example_zh": "一旦被背叛過，就容易疑神疑鬼。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "半信半疑",
+    "心配"
+   ],
+   "id": "V-05768",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「疑心暗鬼」的讀音是？",
+    "options": [
+     "ぎじんあんき",
+     "ぎっしんあんき",
+     "きしんあんき",
+     "ぎしんあんき"
+    ],
+    "answer": 3,
+    "explanation": "疑心暗鬼（ぎしんあんき）：疑神疑鬼。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "右往左往",
+   "reading": "うおうさおう",
+   "meaning": "東奔西跑、慌亂",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[突然|とつぜん]の[停電|ていでん]に、みんなが[右往|うおう][左往|さおう]した。",
+   "example_zh": "突然停電，大家都慌亂地東奔西跑。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "四苦八苦",
+    "右左"
+   ],
+   "id": "V-05769",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「右往左往」的讀音是？",
+    "options": [
+     "うおうさおう",
+     "うおうさお",
+     "うおうっさおう",
+     "うおうざおう"
+    ],
+    "answer": 0,
+    "explanation": "右往左往（うおうさおう）：東奔西跑、慌亂。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "東奔西走",
+   "reading": "とうほんせいそう",
+   "meaning": "東奔西走",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[資金|しきん]を[集|あつ]めるために、[東奔|とうほん][西走|せいそう]している。",
+   "example_zh": "為了籌措資金而東奔西走。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "奔走",
+    "右往左往"
+   ],
+   "id": "V-05770",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「東奔西走」的讀音是？",
+    "options": [
+     "とほんせいそう",
+     "とうほんせいそう",
+     "とうぼんせいそう",
+     "とうほんっせいそう"
+    ],
+    "answer": 1,
+    "explanation": "東奔西走（とうほんせいそう）：東奔西走。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "無我夢中",
+   "reading": "むがむちゅう",
+   "meaning": "忘我、拚命",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[無我|むが][夢中|むちゅう]で[走|はし]って、[気|き]づいたらゴールしていた。",
+   "example_zh": "我拚命地跑，回過神時已經抵達終點。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "夢中",
+    "一心不乱"
+   ],
+   "id": "V-05771",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「無我夢中」的讀音是？",
+    "options": [
+     "むがむちゅう",
+     "むがむっちゅう",
+     "むかむちゅう",
+     "むがむぢゅう"
+    ],
+    "answer": 0,
+    "explanation": "無我夢中（むがむちゅう）：忘我、拚命。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一心不乱",
+   "reading": "いっしんふらん",
+   "meaning": "專心致志",
+   "pos": "四字熟語",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[彼|かれ]は[一心|いっしん][不乱|ふらん]に、[答案|とうあん]を[書|か]いていた。",
+   "example_zh": "他專心致志地寫著答案。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "無我夢中",
+    "一生懸命"
+   ],
+   "id": "V-05772",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一心不乱」的讀音是？",
+    "options": [
+     "いしんふらん",
+     "いっしんふらん",
+     "いっじんふらん",
+     "いっしんぶらん"
+    ],
+    "answer": 1,
+    "explanation": "一心不乱（いっしんふらん）：專心致志。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "朝飯前",
+   "reading": "あさめしまえ",
+   "meaning": "輕而易舉",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "この[程度|ていど]の[仕事|しごと]は、[朝飯|あさめし][前|まえ]だ。",
+   "example_zh": "這種程度的工作，輕而易舉。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "朝一番",
+    "お安い御用"
+   ],
+   "id": "V-05773",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「朝飯前」的讀音是？",
+    "options": [
+     "あさめじまえ",
+     "あざめしまえ",
+     "あさめしまえ",
+     "あさめっしまえ"
+    ],
+    "answer": 2,
+    "explanation": "朝飯前（あさめしまえ）：輕而易舉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "急がば回れ",
+   "reading": "いそがばまわれ",
+   "meaning": "欲速則不達",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[急|いそ]がば[回|まわ]れで、[基礎|きそ]からやり[直|なお]そう。",
+   "example_zh": "欲速則不達，從基礎重新開始吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "急いては事を仕損じる",
+    "石の上にも三年"
+   ],
+   "id": "V-05774",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「急がば回れ」的讀音是？",
+    "options": [
+     "いそがはまわれ",
+     "いそがばまわれ",
+     "いそうがばまわれ",
+     "いっそがばまわれ"
+    ],
+    "answer": 1,
+    "explanation": "急がば回れ（いそがばまわれ）：欲速則不達。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "石の上にも三年",
+   "reading": "いしのうえにもさんねん",
+   "meaning": "功到自然成",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[石|いし]の[上|うえ]にも[三|さん][年|ねん]と[言|ゆ]うから、もう[少|すこ]し[続|つづ]けてみよう。",
+   "example_zh": "俗話說功到自然成，再繼續一陣子看看吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "急がば回れ",
+    "七転び八起き"
+   ],
+   "id": "V-05775",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「石の上にも三年」的讀音是？",
+    "options": [
+     "いしのえにもさんねん",
+     "いしのうえにもさんねん",
+     "いしのうえにもっさんねん",
+     "いしのうえにもざんねん"
+    ],
+    "answer": 1,
+    "explanation": "石の上にも三年（いしのうえにもさんねん）：功到自然成。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "猿も木から落ちる",
+   "reading": "さるもきからおちる",
+   "meaning": "智者千慮必有一失",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[猿|さる]も[木|き]から[落|お]ちるというし、[専門|せんもん][家|か]でも[間違|まちが]えることはある。",
+   "example_zh": "人有失手馬有失蹄，專家也會犯錯。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "弘法も筆の誤り",
+    "蛙の子は蛙"
+   ],
+   "id": "V-05776",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「猿も木から落ちる」的讀音是？",
+    "options": [
+     "さるもきからおぢる",
+     "さるもきからおちる",
+     "さるもきからおうちる",
+     "ざるもきからおちる"
+    ],
+    "answer": 1,
+    "explanation": "猿も木から落ちる（さるもきからおちる）：智者千慮必有一失。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "弘法にも筆の誤り",
+   "reading": "こうぼうにもふでのあやまり",
+   "meaning": "人有失手",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[弘法|ぐほう]にも[筆|ふで]の[誤|あやま]りで、[先生|せんせい]が[漢字|かんじ]を[間違|まちが]えた。",
+   "example_zh": "聖人也有疏漏，老師把漢字寫錯了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "猿も木から落ちる",
+    "河童の川流れ"
+   ],
+   "id": "V-05777",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「弘法にも筆の誤り」的讀音是？",
+    "options": [
+     "こうぼうにもふでのあやまり",
+     "こうほうにもふでのあやまり",
+     "こぼうにもふでのあやまり",
+     "こうぼうにもふでのうあやまり"
+    ],
+    "answer": 0,
+    "explanation": "弘法にも筆の誤り（こうぼうにもふでのあやまり）：人有失手。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "案ずるより産むが易し",
+   "reading": "あんずるよりうむがやすし",
+   "meaning": "事情做了就沒那麼難",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[案|あん]ずるより[産|う]むが[易|やす]しで、やってみたら[意外|いがい]と[簡単|かんたん]だった。",
+   "example_zh": "做了才發現沒那麼難，實際做起來意外簡單。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "急がば回れ",
+    "習うより慣れよ"
+   ],
+   "id": "V-05778",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「案ずるより産むが易し」的讀音是？",
+    "options": [
+     "あんずるよりうむがやずし",
+     "あんずるよりうむがやすし",
+     "あんずるよりうむかやすし",
+     "あんずるよりうむがやすじ"
+    ],
+    "answer": 1,
+    "explanation": "案ずるより産むが易し（あんずるよりうむがやすし）：事情做了就沒那麼難。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "習うより慣れよ",
+   "reading": "ならうよりなれよ",
+   "meaning": "熟能生巧",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[習|なら]うより[慣|な]れよ、まずは[使|つか]ってみよう。",
+   "example_zh": "熟能生巧，先用用看吧。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "案ずるより産むが易し",
+    "継続は力なり"
+   ],
+   "id": "V-05779",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「習うより慣れよ」的讀音是？",
+    "options": [
+     "ならうようりなれよ",
+     "ならうよりなれよう",
+     "ならうよりなれよ",
+     "こういん"
+    ],
+    "answer": 2,
+    "explanation": "習うより慣れよ（ならうよりなれよ）：熟能生巧。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "継続は力なり",
+   "reading": "けいぞくはちからなり",
+   "meaning": "持續就是力量",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[継続|けいぞく]は[力|ちから]なりで、[毎日|まいにち][少|すこ]しずつ[勉強|べんきょう]している。",
+   "example_zh": "持續就是力量，我每天一點一點地讀書。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "習うより慣れよ",
+    "石の上にも三年"
+   ],
+   "id": "V-05780",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「継続は力なり」的讀音是？",
+    "options": [
+     "けいぞくはちからなり",
+     "げいぞくはちからなり",
+     "けいぞぐはちからなり",
+     "けいぞくはちっからなり"
+    ],
+    "answer": 0,
+    "explanation": "継続は力なり（けいぞくはちからなり）：持續就是力量。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "花より団子",
+   "reading": "はなよりだんご",
+   "meaning": "重實惠輕風雅",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[桜|さくら]は[見|み]ずに、[花|はな]より[団子|だんご]で[屋台|やたい]を[回|まわ]った。",
+   "example_zh": "我不看櫻花，重實惠地逛起攤販。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "色気より食い気",
+    "絵に描いた餅"
+   ],
+   "id": "V-05781",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「花より団子」的讀音是？",
+    "options": [
+     "はなようりだんご",
+     "はなよりだんご",
+     "ばなよりだんご",
+     "はなよりだんごう"
+    ],
+    "answer": 1,
+    "explanation": "花より団子（はなよりだんご）：重實惠輕風雅。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "絵に描いた餅",
+   "reading": "えにかいたもち",
+   "meaning": "畫餅充飢",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[実行|じっこう]できない[計画|けいかく]は、[絵|え]に[描|えが]いた[餅|もち]だ。",
+   "example_zh": "無法執行的計畫只是畫餅。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "花より団子",
+    "取らぬ狸の皮算用"
+   ],
+   "id": "V-05782",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「絵に描いた餅」的讀音是？",
+    "options": [
+     "えにかいだもち",
+     "えにかいたもち",
+     "えにがいたもち",
+     "えにかいったもち"
+    ],
+    "answer": 1,
+    "explanation": "絵に描いた餅（えにかいたもち）：畫餅充飢。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "取らぬ狸の皮算用",
+   "reading": "とらぬたぬきのかわざんよう",
+   "meaning": "還沒到手就先打算",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "まだ[当|あ]たってもいないのに[使い道|つかいみち]を[考|かんが]えるなんて、[取|と]らぬ[狸|たぬき]の[皮|かわ][算用|さんよう]だ。",
+   "example_zh": "還沒中獎就想著怎麼用，根本是空想。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "絵に描いた餅",
+    "棚からぼた餅"
+   ],
+   "id": "V-05783",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「取らぬ狸の皮算用」的讀音是？",
+    "options": [
+     "とらぬたぬきのかわざんよう",
+     "とらぬたぬきのっかわざんよう",
+     "とらぬたぬきのうかわざんよう",
+     "とらぬたぬきのかわざんよ"
+    ],
+    "answer": 0,
+    "explanation": "取らぬ狸の皮算用（とらぬたぬきのかわざんよう）：還沒到手就先打算。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "棚からぼた餅",
+   "reading": "たなからぼたもち",
+   "meaning": "天上掉下禮物",
+   "pos": "ことわざ",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "[友人|ゆうじん]から[旅行|りょこう][券|けん]をもらうなんて、[棚|たな]からぼた[餅|もち]だ。",
+   "example_zh": "朋友送我旅遊券，真是天上掉下來的好運。",
+   "tags": {
+    "domain": [
+     "daily"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "取らぬ狸の皮算用",
+    "災い転じて福となす"
+   ],
+   "id": "V-05784",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「棚からぼた餅」的讀音是？",
+    "options": [
+     "たなからぼたもち",
+     "たなからぼだもち",
+     "だなからぼたもち",
+     "たなからぼうたもち"
+    ],
+    "answer": 0,
+    "explanation": "棚からぼた餅（たなからぼたもち）：天上掉下禮物。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "一石を投じる",
+   "reading": "いっせきをとうじる",
+   "meaning": "投下一石、引起討論",
+   "pos": "慣用句",
+   "level": "N2",
+   "lesson_days": [],
+   "example": "その[発言|はつげん]は、[社会|しゃかい]に[一石|いっせき]を[投|とう]じた。",
+   "example_zh": "那番發言在社會上投下了一顆石子。",
+   "tags": {
+    "domain": [
+     "business"
+    ],
+    "frequency": "unrated"
+   },
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N2 常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "confusable": [
+    "一石二鳥",
+    "波紋を呼ぶ"
+   ],
+   "id": "V-05785",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「一石を投じる」的讀音是？",
+    "options": [
+     "いっぜきをとうじる",
+     "いっせきをっとうじる",
+     "いっせぎをとうじる",
+     "いっせきをとうじる"
+    ],
+    "answer": 3,
+    "explanation": "一石を投じる（いっせきをとうじる）：投下一石、引起討論。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}

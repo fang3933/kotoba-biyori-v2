@@ -1,0 +1,711 @@
+{
+ "batch": "wA5",
+ "created": "2026-12-21",
+ "generator": "claude",
+ "request": "站長：單字擴充到一萬個（分工 A：N5/N4 補缺）",
+ "items": [
+  {
+   "kind": "vocab",
+   "word": "溢れる",
+   "reading": "あふれる",
+   "meaning": "滿出來；溢出",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "お[風呂|ふろ]のお[湯|ゆ]があふれました。",
+   "example_zh": "洗澡水滿出來了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "こぼれる",
+    "流れる"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04239",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「溢れる」的讀音是？",
+    "options": [
+     "あぶれる",
+     "あふれる",
+     "とうちゃく",
+     "どうせ"
+    ],
+    "answer": 1,
+    "explanation": "溢れる（あふれる）：滿出來；溢出。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "こぼれる",
+   "reading": "こぼれる",
+   "meaning": "灑出來",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[牛乳|ぎゅうにゅう]がこぼれました。",
+   "example_zh": "牛奶灑出來了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "こぼす",
+    "あふれる"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04240",
+   "_new": true,
+   "exercise": {
+    "type": "meaning",
+    "question": "「こぼれる」的意思是？",
+    "options": [
+     "灑出來",
+     "吸；抽（菸）",
+     "積極的",
+     "偽造"
+    ],
+    "answer": 0,
+    "explanation": "こぼれる（動詞）：灑出來。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "流す",
+   "reading": "ながす",
+   "meaning": "沖；使流動",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "トイレの[水|みず]を[流|なが]します。",
+   "example_zh": "沖馬桶的水。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "流れる",
+    "泣かす"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04241",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「流す」的讀音是？",
+    "options": [
+     "ながす",
+     "ながず",
+     "なかす",
+     "めにゅー"
+    ],
+    "answer": 0,
+    "explanation": "流す（ながす）：沖；使流動。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "混む",
+   "reading": "こむ",
+   "meaning": "擁擠",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[朝|あさ]の[電車|でんしゃ]はとても[混|こ]んでいます。",
+   "example_zh": "早上的電車非常擁擠。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "空く",
+    "込む"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04242",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「混む」的讀音是？",
+    "options": [
+     "こむ",
+     "こうむ",
+     "ごむ",
+     "なる"
+    ],
+    "answer": 0,
+    "explanation": "混む（こむ）：擁擠。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "焼く",
+   "reading": "やく",
+   "meaning": "烤；燒",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "パンを[焼|や]いて[朝ご飯|あさごはん]にします。",
+   "example_zh": "烤麵包當早餐。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "焼ける",
+    "炒める"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04243",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「焼く」的讀音是？",
+    "options": [
+     "やく",
+     "やぐ",
+     "ぎぼ",
+     "ちょめい"
+    ],
+    "answer": 0,
+    "explanation": "焼く（やく）：烤；燒。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "焼ける",
+   "reading": "やける",
+   "meaning": "被烤好；曬黑",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[魚|さかな]がおいしそうに[焼|や]けました。",
+   "example_zh": "魚烤得很好吃的樣子。",
+   "tags": {
+    "domain": [
+     "daily",
+     "food"
+    ]
+   },
+   "confusable": [
+    "焼く",
+    "燃える"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04244",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「焼ける」的讀音是？",
+    "options": [
+     "やげる",
+     "やける",
+     "やっける",
+     "そんえき"
+    ],
+    "answer": 1,
+    "explanation": "焼ける（やける）：被烤好；曬黑。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "売れる",
+   "reading": "うれる",
+   "meaning": "暢銷；賣得掉",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "この[商品|しょうひん]はよく[売|う]れています。",
+   "example_zh": "這個商品賣得很好。",
+   "tags": {
+    "domain": [
+     "daily",
+     "business"
+    ]
+   },
+   "confusable": [
+    "売る",
+    "売り切れ"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04245",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「売れる」的讀音是？",
+    "options": [
+     "ばめん",
+     "じじょう",
+     "やはり",
+     "うれる"
+    ],
+    "answer": 3,
+    "explanation": "売れる（うれる）：暢銷；賣得掉。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "無くなる",
+   "reading": "なくなる",
+   "meaning": "消失；用完",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[牛乳|ぎゅうにゅう]がなくなったので[買|か]いに[行|い]きます。",
+   "example_zh": "牛奶用完了所以去買。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "亡くなる",
+    "無くす"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04246",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「無くなる」的讀音是？",
+    "options": [
+     "なっくなる",
+     "なくなる",
+     "なぐなる",
+     "きがらく"
+    ],
+    "answer": 1,
+    "explanation": "無くなる（なくなる）：消失；用完。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "亡くなる",
+   "reading": "なくなる",
+   "meaning": "去世",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[祖父|そふ]は[去年|きょねん][亡|な]くなりました。",
+   "example_zh": "爺爺去年過世了。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "無くなる",
+    "死ぬ"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04247",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「亡くなる」的讀音是？",
+    "options": [
+     "なっくなる",
+     "なぐなる",
+     "げんざい",
+     "なくなる"
+    ],
+    "answer": 3,
+    "explanation": "亡くなる（なくなる）：去世。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "増える",
+   "reading": "ふえる",
+   "meaning": "增加",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[最近|さいきん]、[観光|かんこう][客|きゃく]が[増|ふ]えています。",
+   "example_zh": "最近觀光客在增加。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "減る",
+    "増やす"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04248",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「増える」的讀音是？",
+    "options": [
+     "ぶえる",
+     "にゅうじょうりょう",
+     "ふえる",
+     "がいけん"
+    ],
+    "answer": 2,
+    "explanation": "増える（ふえる）：增加。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "伸ばす",
+   "reading": "のばす",
+   "meaning": "拉長；留長",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[髪|かみ]を[伸|の]ばしています。",
+   "example_zh": "我在留頭髮。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "伸びる",
+    "延ばす"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04249",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「伸ばす」的讀音是？",
+    "options": [
+     "のばす",
+     "のうばす",
+     "のはす",
+     "のばず"
+    ],
+    "answer": 0,
+    "explanation": "伸ばす（のばす）：拉長；留長。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "痩せる",
+   "reading": "やせる",
+   "meaning": "變瘦",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[運動|うんどう]して[三|さん]キロ[痩|や]せました。",
+   "example_zh": "運動後瘦了三公斤。",
+   "tags": {
+    "domain": [
+     "health"
+    ]
+   },
+   "confusable": [
+    "太る",
+    "細い"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04250",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「痩せる」的讀音是？",
+    "options": [
+     "やせる",
+     "やぜる",
+     "やっせる",
+     "けんざい"
+    ],
+    "answer": 0,
+    "explanation": "痩せる（やせる）：變瘦。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "似合う",
+   "reading": "にあう",
+   "meaning": "適合；相配",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "その[帽子|ぼうし]はよく[似合|にあ]いますね。",
+   "example_zh": "那頂帽子很適合你呢。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "似る",
+    "合う"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04251",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「似合う」的讀音是？",
+    "options": [
+     "しょうひん",
+     "さんぱい",
+     "いぞん",
+     "にあう"
+    ],
+    "answer": 3,
+    "explanation": "似合う（にあう）：適合；相配。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  },
+  {
+   "kind": "vocab",
+   "word": "頑張る",
+   "reading": "がんばる",
+   "meaning": "加油；努力",
+   "pos": "動詞",
+   "level": "N4",
+   "lesson_days": [],
+   "example": "[試験|しけん]までもう[少|すこ]し[頑張|がんば]ります。",
+   "example_zh": "到考試前再努力一下。",
+   "tags": {
+    "domain": [
+     "daily"
+    ]
+   },
+   "confusable": [
+    "頑固",
+    "努力"
+   ],
+   "review_status": "needs_review",
+   "level_basis": "參考分級：N4 基礎常用詞（JLPT 官方未公布單字清單，依常見教材與頻度判斷）",
+   "sources": [
+    {
+     "source_id": "claude-original",
+     "url": "",
+     "note": ""
+    },
+    {
+     "source_id": "jmdict",
+     "url": "",
+     "note": "讀音校驗"
+    }
+   ],
+   "license": "ことば日和 原創教材",
+   "id": "V-04252",
+   "_new": true,
+   "exercise": {
+    "type": "reading",
+    "question": "「頑張る」的讀音是？",
+    "options": [
+     "かんばる",
+     "がんはる",
+     "やすみ",
+     "がんばる"
+    ],
+    "answer": 3,
+    "explanation": "頑張る（がんばる）：加油；努力。其他選項多為長音、促音或濁音的常見混淆。",
+    "auto": true
+   }
+  }
+ ]
+}
